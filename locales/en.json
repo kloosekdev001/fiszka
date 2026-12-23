@@ -6,6 +6,7 @@
     "appearance": "Appearance",
     "prevElement": "Previous element",
     "nextElement": "Next element",
+    "paletteRelease": "All themes now use softer colours for backgrounds, text and buttons, including when following the system setting.",
     "theme_system": "System",
     "systemThemeRelease": "Choose System under Appearance in the menu to switch between light and dark with your device.",
     "iconNavRelease": "Navigation now uses icons. The left arrow beside the flashcard and quiz icons returns to your course list.",

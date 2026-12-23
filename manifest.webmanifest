@@ -7,8 +7,8 @@
   "start_url": "./telefon/",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f8f7f3",
-  "theme_color": "#fffefa",
+  "background_color": "#eeede9",
+  "theme_color": "#f5f4f0",
   "icons": [
     {
       "src": "icon-192.png",
