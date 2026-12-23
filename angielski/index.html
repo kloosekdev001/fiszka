@@ -577,6 +577,63 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
  .listitem[data-builtin=rail]>.thumb.badge{width:34px;height:56px}
 }
 
+#courseList .ownActions{gap:8px}
+.ownActions .btn{min-height:44px;min-width:44px}
+.studyLink,.studyLabel,.studyFields summary{color:#17644e;background:#e6f4eb}
+.studyLink:hover,.studyFields summary:hover{background:#d8eddf;color:#114b39}
+.studyToggle,.studyFields summary,.studyHead,.studyLabel{display:flex;align-items:center;gap:10px}
+.studyToggle{cursor:pointer;min-height:44px;margin-top:12px}
+.studyToggle input{margin:0}
+#studyHint{display:block;color:#615f59}
+.studyFields{margin-top:16px;border:1px solid #d5e5dd;border-radius:12px;overflow:hidden}
+.studyFields summary{padding:12px 14px;cursor:pointer;list-style:none;font-weight:650;flex-wrap:wrap;gap:7px}
+.studyFields summary::-webkit-details-marker{display:none}
+.studyFields summary small{margin-left:auto;color:#366653;font-weight:500}
+.studyFields[open] summary svg:last-child{transform:rotate(180deg)}
+.studyFields summary:focus-visible{outline:3px solid #ffa780;outline-offset:-3px}
+.studyInputs{padding:14px}
+.studyInputs label{margin-top:12px}
+.studyHead{gap:18px;flex-wrap:wrap}
+.studyHead h1{overflow-wrap:anywhere;font-size:clamp(23px,3vw,32px)}
+.studyLabel{width:fit-content;border-radius:10px;padding:5px 10px;font-size:14px;margin-bottom:8px}
+#studySearch{max-width:365px;font-size:16px;border-radius:14px}
+#studyMatches:not(:empty){font-size:14px;color:#625f59;margin:0 0 14px}
+#ownGuide summary .grow{overflow-wrap:anywhere}
+#ownGuide .itnumber{font-size:14px;min-width:34px}
+.studyRow{align-items:flex-start}
+.studyRow .railZoom{height:122px}
+.studyCopy{min-width:0}
+.studyCopy h3,.studyCopy p,.studyCopy li{white-space:pre-wrap}
+.studyCopy p{font-size:15px;line-height:1.55}
+.studyCopy .studyPrompt,.studyCopy .studyPhrase{color:var(--ink);font-weight:620}
+.studyCopy small{display:block;font-size:12px;margin:12px 0 0;color:#526459}
+.studyCopy ul{font-size:15px;margin-top:3px}
+@media(min-width:901px){
+ #ownGuide .railRow:only-child .railZoom{width:180px;height:168px}
+}
+@media(max-width:900px){
+ #studySearch{max-width:none;margin-top:12px}
+}
+@media(max-width:800px){
+ #courseList .ownActions{gap:6px}
+ .ownActions .btn{padding:9px 10px;gap:5px;font-size:14px}
+ .ownActions .removeOwn{margin-right:auto;padding:6px;color:#933326}
+}
+@media(max-width:540px){
+ .studyHead{display:block}
+ #studyAll{margin-top:16px;width:100%;min-height:44px}
+ .studyRow{flex-direction:column;align-items:stretch}
+ .studyRow .railZoom{width:100%;height:clamp(134px,48vw,216px)}
+ .studyInputs{padding:12px}
+ .studyFields summary{font-size:14px;padding:12px 9px}
+ .studyFields summary small{font-size:12px}
+}
+@media(max-width:365px){
+ .ownActions .btn{padding:8px 6px;font-size:13px}
+ .ownActions .primary svg,.studyFields summary small{display:none}
+ .studyFields summary svg:last-child{margin-left:auto}
+}
+
 .sheet .action{scroll-margin-block:10px}
 @media(max-width:800px){
  .sheet.compact{padding:8px}
@@ -621,7 +678,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .quick button:nth-child(2) img{object-fit:contain}
 @media(max-width:440px){nav button{padding:10px 6px;font-size:13px;gap:4px}nav button svg{width:16px}}
 @media(max-width:374px){nav button svg{display:none}.quick img,.quick .badge{width:46px;height:46px}}
-</style><meta name="fiszka-build" content="2ef960f17f87a9"><style>
+</style><meta name="fiszka-build" content="fca477c78aa01d"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:26px auto;scroll-margin-top:16px}
@@ -1068,7 +1125,10 @@ for(const course of Object.values(languages)){
 }
 // Preserve the Italian flag used by saved attempts and earlier course files.
 function courseLanguage(q){return ['en','es','it'].includes(q?.language)?q.language:q?.italian?'it':''}
-function courseHome(q){return q.ranks?'ranks':q.rail?'rail':q.moto==='B'?'car':q.moto?'moto':languages[courseLanguage(q)]?.menu||'library'}
+function courseHome(q){
+ const own=ownCourse(q)
+ if(own)return own.studyDisabled?'library':'study'
+ return q.ranks?'ranks':q.rail?'rail':q.moto==='B'?'car':q.moto?'moto':languages[courseLanguage(q)]?.menu||'library'}
 function languageGroups(lang){
  const course=languages[lang]
  return course.groups.map((group,i)=>partCards(languageKeys[lang],lang+i,group))
@@ -1697,13 +1757,13 @@ let mobileStore
 let mine=read('quizzes'),historyList=read('scores'),mode='play',game,draft,dirty=false,storageWarning=false
 const count=n=>n===1?'1 pytanie':n+' '+(n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14)?'pytania':'pytań')
 function header(){
- const section=['rail','england','italy','spain','moto','car','ranks','files','create'].includes(mode)?'library':mode
+ const section=['rail','england','italy','spain','moto','car','ranks','files','study','create'].includes(mode)?'library':mode
  const items=[['play','book','Rozwiązuj'],['library','layers','Biblioteka'],['scores','chart','Wyniki']]
  $('#bar').innerHTML=`<button class="brand" onclick="go('library')">${logo}Fiszka</button><nav aria-label="Nawigacja główna">${items.map(([m,i,t])=>`<button ${section===m?'class="active" aria-current="page"':''} onclick="go('${m}')">${icon(i)}${t}</button>`).join('')}</nav><button class="btn dark" onclick="go('create')">${icon('plus')} Utwórz quiz</button>`
 }
 function quizCover(q){
- const photo=q.cards.find(c=>c.img)
- return q.cover?art[q.cover]:photo?imageSrc(photo):''
+ const photo=q.cards.find(c=>c.img)||(!q.studyDisabled&&q.cards.find(c=>c.studyImg))
+ return q.cover?art[q.cover]:photo?imageSrc({img:photo.img||photo.studyImg}):''
 }
 function quickStart(){
  const drive=cat=>[edition(drivingKey(cat))?libraryName(drivingKey(cat))+(cat==='B'?'':' · '+cat):'Prawo jazdy '+cat,drivingGroups(cat).filter(g=>g.cards.length).length,cat==='B'?art.auto:art.moto,()=>ride(-2,cat)]
@@ -1719,7 +1779,7 @@ function quickStart(){
  <button class="btn outline" onclick="go('library')">${icon('layers',18)} Pełne kursy i tematy</button>`
  app.querySelectorAll('.quick button').forEach((el,i)=>el.onclick=choices[i][3])
 }
-function go(next,showResult=false){
+function go(next,showResult=false,course=game?.q){
  if(savingQuiz)return
  if(dirty&&!confirm('Opuścić edytor i odrzucić niezapisane zmiany?'))return
  if(courseLanguage(game?.q)||$('#languageGuide'))synth?.cancel()
@@ -1727,6 +1787,7 @@ function go(next,showResult=false){
  if(mode==='create'){draft=null;removedCard=null}
  dirty=false;mode=next;header()
  if(next==='play'){if(!game||game.finished&&!showResult)quickStart();else render()}
+ if(next==='study')studyView(course)
  if(next==='library')library()
  if(next==='rail')railway()
  if(next==='moto')motorMenu()
@@ -1772,6 +1833,7 @@ function render(){
  const g=game,c=g.cards[g.index],n=g.cards.length
  if(g.q.moto&&g.q.moto!=='B')motorCategory=g.q.moto
  if(g.finished)return summary()
+ const own=ownCourse(g.q)
  const wide=c.answers.length>4&&!c.page
  app.innerHTML=`<div class="row"><button class="topic" title="Zmień quiz" onclick="go(courseHome(game.q))"><div class="badge">${g.q.id==='ang'||courseLanguage(g.q)==='en'||g.q.moto?`<img style="width:100%;height:100%;object-fit:cover;border-radius:inherit" alt="" src="${g.q.moto==='B'?art.auto:g.q.moto?art.moto:art.london}">`:icon(g.q.id==='geo'?'globe':'layers',24)}</div><span>${esc(g.q.moto&&g.q.name.startsWith('Prawo jazdy '+g.q.moto+' · '+c.topic)?'Prawo jazdy '+g.q.moto:g.q.name)}</span>${icon('down',18,'#77746e')}</button>
  <div class="flex stats"><span><span class="hide">Pytanie </span><strong>${g.index+1}</strong> z ${n}</span><strong class="flex score">${icon('cup',21,'#e95221')}${g.points} pkt</strong></div></div>
@@ -1783,7 +1845,7 @@ function render(){
  <div class="answers ${c.multi?'multi':''} ${wide&&c.answers.every(a=>a.text.length<=8)?'short':''}">${c.answers.map((a,i)=>`<button type="button" class="option" onclick="pick(${i})"><span class="letter">${answerLabels(c)[i]}</span>${esc(a.text)}<span class="marker"></span></button>`).join('')}</div>
  <div id="msg" role="status"></div><div class="error" role="alert"></div>
  <button class="action btn primary" onclick="check()"></button></section></div></div>
- <div class="row foot"><div>${g.q.moto||g.q.ranks||courseLanguage(g.q)?`<button onclick="go(courseHome(game.q))">${icon('layers')} Zmień temat</button>`:''}${g.q.rail?`<button onclick="go('rail')">${icon('layers')} Zmień dział</button>`:''}${c.hint&&!g.checked?`<button onclick="hint()" id="hint">${icon('bulb')} Podpowiedź</button>`:''}</div>${!g.checked?`<button onclick="skip()">Pomiń pytanie ${icon('skip',19)}</button>`:''}</div><div class="tip" id="tip"></div>${railFooter(c)}`
+ <div class="row foot"><div>${own?(own.studyDisabled?'':`<button onclick="go('study')">${icon('book')} Nauka</button>`):g.q.moto||g.q.ranks||courseLanguage(g.q)?`<button onclick="go(courseHome(game.q))">${icon('layers')} Zmień temat</button>`:''}${!own&&g.q.rail?`<button onclick="go('rail')">${icon('layers')} Zmień dział</button>`:''}${c.hint&&!g.checked?`<button onclick="hint()" id="hint">${icon('bulb')} Podpowiedź</button>`:''}</div>${!g.checked?`<button onclick="skip()">Pomiń pytanie ${icon('skip',19)}</button>`:''}</div><div class="tip" id="tip"></div>${railFooter(c)}`
  paint()
  if(g.hint&&!g.checked)showHint()
 }
@@ -1805,7 +1867,10 @@ function paint(){
  const right=g.results[g.index].right
  $('#msg').innerHTML=`<div class="feedback ${right?'good':'bad'}"><b>${right?'Brawo! +1 pkt':'Nie tym razem. '}</b>${phraseFeedback(c)} ${esc(c.info||(!right?'Poprawne odpowiedzi oznaczono znakiem ✓.':''))}</div>`
  if(c.phrase)voiceButton()
- if(!g.q.rail&&!g.q.moto&&!g.q.ranks&&!courseLanguage(g.q)){$('.foot').hidden=true;$('.foot').style.display='none'}else{$('.foot').lastElementChild.matches('button')&&$('.foot').lastElementChild.remove()}$('#tip').textContent=''
+ $('#hint')?.remove()
+ $('.foot > button')?.remove()
+ if(!$('.foot button'))$('.foot').style.display='none'
+ $('#tip').textContent=''
  }
  $('.action').innerHTML=(g.checked?(g.index+1===g.cards.length?'Zobacz wynik':'Następne pytanie'):'Sprawdź odpowiedź')+icon('arrow',21)
 }
@@ -1856,7 +1921,9 @@ function review(c,r){
 }
 function summary(){
  const g=game,errors=g.cards.filter((_,i)=>!g.results[i].right)
- app.innerHTML=`<section class="panel center">${icon('cup',54,'#ec561e')}<h1>${g.points} z ${g.cards.length} pkt · ${Math.round(100*g.points/g.cards.length)}%</h1><h2>${esc(g.q.name)}</h2><p>${errors.length?'Do powtórki — '+count(errors.length):'Wszystkie odpowiedzi poprawne!'}</p><div class="flex">${errors.length?`<button class="btn primary" onclick="repeatErrors()">Powtórz błędy</button>`:''}<button class="btn dark" onclick="start(game.q)">Zagraj ponownie</button><button class="btn outline" onclick="go(courseHome(game.q))">${g.q.rail?'Wybierz dział':g.q.moto||g.q.ranks||courseLanguage(g.q)?'Wybierz temat':'Biblioteka'}</button></div>${storageWarning?'<p class="error">Nie udało się trwale zapisać wyniku.</p>':''}</section>${errors.length?`<section class="panel"><h2>Błędy i pominięte pytania</h2>${g.cards.map((c,i)=>g.results[i].right?'':review(c,g.results[i])).join('')}</section>`:''}`
+ const home=courseHome(g.q)
+ const homeLabel=home==='study'?'Nauka':home==='library'?'Biblioteka':home==='rail'?'Wybierz dział':'Wybierz temat'
+ app.innerHTML=`<section class="panel center">${icon('cup',54,'#ec561e')}<h1>${g.points} z ${g.cards.length} pkt · ${Math.round(100*g.points/g.cards.length)}%</h1><h2>${esc(g.q.name)}</h2><p>${errors.length?'Do powtórki — '+count(errors.length):'Wszystkie odpowiedzi poprawne!'}</p><div class="flex">${errors.length?`<button class="btn primary" onclick="repeatErrors()">Powtórz błędy</button>`:''}<button class="btn dark" onclick="start(game.q)">Zagraj ponownie</button><button class="btn outline" onclick="go(courseHome(game.q))">${homeLabel}</button></div>${storageWarning?'<p class="error">Nie udało się trwale zapisać wyniku.</p>':''}</section>${errors.length?`<section class="panel"><h2>Błędy i pominięte pytania</h2>${g.cards.map((c,i)=>g.results[i].right?'':review(c,g.results[i])).join('')}</section>`:''}`
 }
 function repeatErrors(){start(game.q,game.cards.filter((_,i)=>!game.results[i].right))}
 function scores(){
@@ -1880,7 +1947,7 @@ function library(){
  <div id="emptyFavorites" hidden class="muted">Wybierz „Wszystkie” i zaznacz gwiazdkę przy kursie, aby dodać go do ulubionych.</div><div id="courseList">`+Object.values(builtIns).join('')+available.map(q=>{
  const i=mine.indexOf(q)
  const picture=quizCover(q)
- return `<div class="panel listitem" data-quiz-index="${i}">${picture?`<img alt="" src="${picture}">`:`<div class="thumb badge">${icon('book',33)}</div>`}<div class="grow"><h2>${esc(q.name)}</h2><small>${count(q.cards.length)}</small>${mobileStore?mobileStore.shareControl(i):''}</div><div class="flex"><button class="btn" onclick="removeQuiz(${i})">Usuń</button><button class="btn primary" onclick="start(mine[${i}])">Rozpocznij ${icon('arrow',17)}</button></div></div>`
+ return `<div class="panel listitem" data-quiz-index="${i}">${picture?`<img alt="" src="${picture}">`:`<div class="thumb badge">${icon('book',33)}</div>`}<div class="grow"><h2>${esc(q.name)}</h2><small>${count(q.cards.length)}</small>${mobileStore?mobileStore.shareControl(i):''}</div><div class="flex ownActions"><button class="btn removeOwn" onclick="removeQuiz(${i})">Usuń</button>${q.studyDisabled?'':`<button class="btn studyLink" onclick="go('study',false,mine[${i}])">${icon('book',17)} Nauka</button>`}<button class="btn primary" onclick="start(mine[${i}])">Quiz ${icon('arrow',17)}</button></div></div>`
  }).join('')+'</div>'
  const entries=[...app.querySelectorAll('.panel.listitem')]
  const byKey=new Map(keys.map((key,i)=>[key,entries[i]]))
@@ -1921,7 +1988,7 @@ function library(){
   pencil.setAttribute('aria-label','Edytuj quiz „'+name+'”')
   pencil.innerHTML=icon('edit',20)
   pencil.onclick=builtin?()=>editBuiltin(builtin):()=>edit(mine[quizIndex])
-  actions.querySelector('.primary').before(pencil)
+  actions.querySelector('.studyLink,.primary').before(pencil)
   const star=document.createElement('button')
   star.className='favorite'
   star.innerHTML=icon('star',23)
@@ -2054,12 +2121,14 @@ function edit(q,copy=false){
  app.innerHTML=`<section class="editor">
   <h1>${!q?'Utwórz quiz':copy?'Własna kopia quizu':'Edytuj quiz'}</h1>
   ${copy?'<p class="muted">Zapiszesz osobny quiz w Bibliotece. Oryginał pozostanie bez zmian.</p>':''}
-  ${draft.builtin?`<p class="builtinInfo">Zapiszesz prywatną wersję kursu. Oryginał przywrócisz w Bibliotece.${draft.rail||draft.ranks?' Tablice do nauki pozostaną bez zmian.':''}</p>`:''}
+  ${draft.builtin?`<p class="builtinInfo">Zapiszesz prywatną wersję kursu. Oryginał przywrócisz w Bibliotece. Tablice do nauki pozostaną bez zmian.</p>`:''}
   <div class="panel editName">
    ${!q?'<label>Zacznij od<select id="copyCourse"><option value="">Pusty quiz</option></select></label>':''}
    <label>Nazwa quizu<input id="name" maxlength="${draft.builtin?110:200}" placeholder="np. Znaki drogowe" value="${esc(draft.name)}" oninput="draft.name=this.value;dirty=true"></label>
    ${draft.builtin?`<label>Dział<select id="partFilter"><option value="">Wszystkie działy</option>${partOptions(draft)}</select></label>`:''}
   </div>
+  ${draft.builtin?'':`<label class="studyToggle"><input type="checkbox" id="enableStudy" ${draft.studyDisabled?'':'checked'} onchange="toggleStudy(this.checked)">Pokaż „Naukę” przy quizie</label>
+  <small id="studyHint">${studyHint()}</small>`}
   <div class="editTools"><h2>Pytania <span id="questionCount"></span></h2>
    <input type="search" id="findCard" aria-label="Szukaj w pytaniach i odpowiedziach" placeholder="Szukaj pytania lub odpowiedzi" autocomplete="off"></div>
   <div id="questionList"></div>
@@ -2119,7 +2188,7 @@ function filterCards(){
  const term=$('#findCard').value.toLowerCase().trim()
  let visible=0
  draft.cards.forEach((c,i)=>{
-  const match=(!part||c.part===part)&&(!term||[String(i+1),c.prompt,c.topic,c.phrase,c.info,c.hint,...c.answers.map(a=>a.text)].some(t=>t?.toLowerCase().includes(term)))
+  const match=(!part||c.part===part)&&(!term||[String(i+1),c.prompt,c.topic,c.phrase,c.info,c.hint,c.studyTitle,c.studyText,...c.answers.map(a=>a.text)].some(t=>t?.toLowerCase().includes(term)))
   $('#card'+i).hidden=!match
   if(match)visible++
  })
@@ -2171,10 +2240,10 @@ function showCard(i){
  ${c.answers.map((a,j)=>`<div class="flex editanswer">
  <input aria-label="Poprawna odpowiedź ${'ABCDEFGH'[j]}" type="${c.multi?'checkbox':'radio'}" name="key${i}" ${c.key.includes(a.id)?'checked':''} onchange="setKey(${i},${j},this.checked)">
  <span class="letter">${'ABCDEFGH'[j]}</span><textarea rows="${a.text.length>25?2:1}" maxlength="500" aria-label="Odpowiedź ${'ABCDEFGH'[j]}" placeholder="Odpowiedź ${'ABCDEFGH'[j]}" oninput="draft.cards[${i}].answers[${j}].text=this.value">${esc(a.text)}</textarea></div>`).join('')}
- ${!draft.builtin&&(c.topic||courseLanguage(draft)||draft.moto||draft.ranks)?`<label>Temat (opcjonalnie)<input maxlength="200" value="${esc(c.topic)}" oninput="optionalCardField(${i},'topic',this.value)"></label>`:''}
  ${c.phrase||courseLanguage(draft)?`<label>Zwrot do odsłuchania (opcjonalnie)<input maxlength="1000" value="${esc(c.phrase)}" oninput="optionalCardField(${i},'phrase',this.value)"></label>`:''}
  <label>Podpowiedź (opcjonalnie)<input maxlength="1000" value="${esc(c.hint)}" oninput="draft.cards[${i}].hint=this.value"></label>
  <label>Wyjaśnienie po sprawdzeniu (opcjonalnie)<textarea rows="2" maxlength="3000" oninput="draft.cards[${i}].info=this.value">${esc(c.info)}</textarea></label>
+ ${draft.builtin?'':studyFields(i,c)}
  ${c.page?`<div class="editReference">${reference(c)}<button onclick="delete draft.cards[${i}].page;delete draft.cards[${i}].ref;refresh()">Usuń odnośnik</button></div>`:''}
  <div class="editDone"><button class="btn outline" onclick="toggleCard(${i});$('#card${i}').scrollIntoView({block:'nearest'})">Zwiń pytanie</button></div>
  </div>`)
@@ -2182,6 +2251,8 @@ function showCard(i){
   dirty=true
   section.querySelector('.copyNotice')?.remove()
   $('.editor .error').textContent=''
+  const status=section.querySelector('.studyFields summary small')
+  if(status)status.textContent=c.studyTitle||c.studyImg||c.studyText?'Własna':'Automatyczna'
   const head=section.querySelector('.cardHead')
   head.querySelector('strong').textContent=c.prompt.trim()||'Nowe pytanie'
   head.querySelector('small').textContent=answerSummary(c)
@@ -2193,7 +2264,9 @@ function optionalCardField(i,field,value){
 }
 function refresh(){
  dirty=true
+ const opened=$('.studyFields')?.open
  showCard(expandedCard)
+ if(opened&&$('.studyFields'))$('.studyFields').open=true
 }
 function insertCard(source){
  if(pending)return alert('Poczekaj na wczytanie ilustracji.')
@@ -2224,7 +2297,7 @@ function insertCard(source){
 }
 function deleteCard(i){
  if(pending)return alert('Poczekaj na wczytanie ilustracji.')
- if(!confirm('Usunąć pytanie '+(i+1)+' razem z odpowiedziami i ilustracją?'))return
+ if(!confirm('Usunąć pytanie '+(i+1)+' razem z odpowiedziami, ilustracjami i materiałem do nauki?'))return
  const [card]=draft.cards.splice(i,1)
  removedCard={card,next:draft.cards[i],i}
  dirty=true
@@ -2267,7 +2340,7 @@ function resizeAnswers(i,s){
  while(c.answers.length<n)c.answers.push({id:uid(),text:''})
  refresh()
 }
-async function upload(input,i){
+async function upload(input,i,field='img'){
  const f=input.files[0],c=draft.cards[i]
  if(!f)return
  pending++
@@ -2277,10 +2350,12 @@ async function upload(input,i){
  const canvas=document.createElement('canvas')
  canvas.width=Math.max(1,Math.round(pic.width*ratio));canvas.height=Math.max(1,Math.round(pic.height*ratio))
  canvas.getContext('2d').drawImage(pic,0,0,canvas.width,canvas.height);pic.close()
- c.img=canvas.toDataURL('image/webp',.84)
+ c[field]=canvas.toDataURL('image/webp',.84)
  if(mode==='create'&&draft.cards.includes(c)){
-  if(expandedCard===i)refresh()
-  else $('#card'+i+' .cardHead').innerHTML=cardSummary(i)
+  dirty=true
+  const index=draft.cards.indexOf(c)
+  if(expandedCard===index)refresh()
+  else $('#card'+index+' .cardHead').innerHTML=cardSummary(index)
  }
  }catch{alert('Wybierz prawidłowy obraz JPG, PNG lub WebP o wielkości do 20 MB.')}
  finally{pending--}
@@ -2319,6 +2394,137 @@ async function saveDraft(){
  if(draft.builtin)return openLibraryItem(draft.builtin)
  onlyFavorites=false;go('library')
  app.querySelector(`[data-quiz-index="${Math.max(0,index)}"]`)?.scrollIntoView({block:'nearest'})
+}
+
+// Existing quizzes get a guide at read time. Only overrides are saved on a card.
+function ownCourse(q){
+ return q?.id&&mine.find(item=>!item.builtin&&item.id===q.id)
+}
+function studyHint(){
+ return draft.studyDisabled?'Materiały do nauki pozostaną w kopii zapasowej. Udostępniany quiz pominie własne opisy i ilustracje do nauki.':
+ 'Tablica powstanie z pytań, poprawnych odpowiedzi i wyjaśnień. W każdym pytaniu możesz uzupełnić „Bazę wiedzy”.'
+}
+function toggleStudy(enabled){
+ if(enabled)delete draft.studyDisabled
+ else draft.studyDisabled=true
+ dirty=true
+ $('#studyHint').textContent=studyHint()
+ if(expandedCard>=0)refresh()
+}
+function studyFields(i,c){
+ const topic=`<label>Temat (opcjonalnie)<input class="studyTopic" list="studyTopics" maxlength="200" placeholder="np. Znaki ostrzegawcze" value="${esc(c.topic)}" oninput="optionalCardField(${i},'topic',this.value)"></label>`
+ if(draft.studyDisabled)return c.topic||courseLanguage(draft)||draft.moto||draft.ranks?topic:''
+ const topics=[...new Set(draft.cards.map(card=>card.topic?.trim()).filter(Boolean))]
+ return `<details class="studyFields">
+  <summary>${icon('book',19)} Baza wiedzy <small>${c.studyText||c.studyImg||c.studyTitle?'Własna':'Automatyczna'}</small>${icon('down',16)}</summary>
+  <div class="studyInputs">
+   <small>Wpisz ten sam temat przy kilku pytaniach, aby połączyć je w dział. Pozostałe pola możesz zostawić puste.</small>
+   ${topic}<datalist id="studyTopics">${topics.map(t=>`<option value="${esc(t)}"></option>`).join('')}</datalist>
+   <label>Tytuł zagadnienia<input class="studyTitle" maxlength="200" placeholder="Domyślnie treść pytania" value="${esc(c.studyTitle)}" oninput="optionalCardField(${i},'studyTitle',this.value)"></label>
+   <label>Treść do nauki<textarea class="studyText" maxlength="6000" rows="4" placeholder="Opis, definicja lub przykład" oninput="optionalCardField(${i},'studyText',this.value)">${esc(c.studyText)}</textarea></label>
+   <div class="flex upload">
+    ${c.studyImg?`<img src="${imageSrc({img:c.studyImg})}" alt="Ilustracja do nauki">`:`<small class="grow">${c.img?'Tablica korzysta z obrazka pytania.':'Możesz dodać ilustrację tylko do nauki.'}</small>`}
+    <button class="btn outline" onclick="$('#studyFile').click()">${icon('image',18)} ${c.studyImg?'Zmień ilustrację':'Dodaj osobną ilustrację'}</button>
+    <input hidden type="file" id="studyFile" accept="image/png,image/jpeg,image/webp" onchange="upload(this,${i},'studyImg')">
+    ${c.studyImg?`<button class="btn" onclick="delete draft.cards[${i}].studyImg;refresh()">${c.img?'Użyj obrazka pytania':'Usuń ilustrację'}</button>`:''}
+   </div>
+  </div>
+ </details>`
+}
+function studyLesson(c){
+ const answers=c.answers.filter(a=>c.key.includes(a.id)).map(a=>a.text)
+ const title=c.studyTitle||c.prompt
+ const text=c.studyText||''
+ const info=c.info&&c.info.trim()!==text.trim()?c.info:''
+ const img=c.studyImg||c.img
+ const search=normalizeSearch([title,text,c.prompt,c.phrase,...answers,info].join(' '))
+ return {c,answers,title,text,info,img,search}
+}
+function studyRow({c,answers,title,text,info,img}){
+ const caption=esc(title)
+ return `<li class="railRow studyRow">
+  ${img?`<button class="railZoom" aria-label="Powiększ ilustrację — ${caption}"><img loading="lazy" src="${imageSrc({img})}" alt="${caption}">${icon('expand',16)}</button>`:''}
+  <div class="studyCopy">
+   <h3>${caption}</h3>
+   ${text?`<p>${esc(text)}</p>`:''}
+   ${c.phrase&&c.phrase!==title?`<p class="studyPhrase">${esc(c.phrase)}</p>`:''}
+   ${title!==c.prompt?`<p class="studyPrompt">${esc(c.prompt)}</p>`:''}
+   <small>${answers.length>1?'Poprawne odpowiedzi':'Poprawna odpowiedź'}</small>
+   <ul>${answers.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>
+   ${info?`<p>${esc(info)}</p>`:''}
+   ${c.page?reference(c):''}
+  </div></li>`
+}
+function studyView(course){
+ const q=ownCourse(course)
+ if(!q||q.studyDisabled){mode='library';library();return}
+ const groups=new Map()
+ for(const c of q.cards){
+  const topic=c.topic?.trim()||''
+  if(!groups.has(topic))groups.set(topic,[])
+  groups.get(topic).push(studyLesson(c))
+ }
+ const resume=game&&!game.finished&&game.q.id===q.id
+ app.innerHTML=`<div class="railTop"><button onclick="go('library')">‹ &nbsp; Biblioteka</button><small>Własny quiz · ${count(q.cards.length)}</small></div>
+  ${resume?`<section class="resume row"><div class="grow"><strong>${esc(game.q.name)}</strong><small>Pytanie ${game.index+1} z ${game.cards.length} · ${game.points} pkt</small></div><button class="btn dark" onclick="go('play')">Kontynuuj ${icon('arrow',16)}</button></section>`:''}
+  <section class="panel studyHead">
+   <div class="grow"><div class="studyLabel">${icon('book',19)} Baza wiedzy</div><h1>${esc(q.name)}</h1></div>
+   <button class="btn primary" id="studyAll">Zacznij cały quiz ${icon('arrow',17)}</button>
+  </section>
+  <div class="railIntro"><div><h2>Materiały do nauki</h2><p>Przejrzyj materiał i wybierz „Quiz”, żeby się sprawdzić.</p></div>
+   <input type="search" id="studySearch" aria-label="Szukaj w bazie wiedzy" placeholder="Szukaj tematu, pytania lub odpowiedzi" autocomplete="off"></div>
+  <p id="studyMatches" role="status"></p><div id="ownGuide"></div>`
+ $('#studyAll').onclick=()=>start(q)
+ const list=$('#ownGuide'),search=$('#studySearch'),status=$('#studyMatches')
+ const sections=[...groups].map(([topic,rows],i)=>{
+  const name=topic||(groups.size===1?'Wszystkie pytania':'Bez tematu')
+  const root=document.createElement('section')
+  root.className='railSection'
+  root.innerHTML=`<details><summary><span class="badge itnumber">${String(i+1).padStart(2,'0')}</span>
+   <span class="grow">${esc(name)}<small>${count(rows.length)}</small></span>${icon('down',18)}</summary>
+   <div class="railContent"><ul class="railRows"></ul>
+    <div class="railActions"><button class="btn dark">${groups.size===1?'Cały quiz':'Quiz z całego tematu'} · ${count(rows.length)} ${icon('arrow',16)}</button>
+    <button class="railFold">Zwiń temat</button></div>
+   </div></details>
+   <button class="railQuiz" aria-label="Quiz — ${esc(name)}">Quiz ${icon('arrow',16)}</button>`
+  list.append(root)
+  const details=root.querySelector('details'),content=root.querySelector('.railRows')
+  const begin=()=>groups.size===1?start(q):start({...q,name:(q.name+' · '+name).slice(0,200),cards:rows.map(r=>r.c)})
+  root.querySelector('.railQuiz').onclick=begin
+  root.querySelector('.railActions .btn').onclick=begin
+  root.querySelector('.railFold').onclick=()=>{
+   details.open=false
+   details.querySelector('summary').focus({preventScroll:true})
+   details.scrollIntoView({block:'start'})
+  }
+  let matches=rows,wasOpen=groups.size===1
+  function show(){
+   if(details.open&&!content.childElementCount)content.innerHTML=matches.map(studyRow).join('')
+  }
+  details.ontoggle=show
+  details.open=wasOpen
+  show()
+  return (term,filtering)=>{
+   if(!filtering)wasOpen=details.open
+   matches=normalizeSearch(name).includes(term)?rows:rows.filter(r=>r.search.includes(term))
+   root.hidden=!matches.length
+   content.replaceChildren()
+   details.open=term?!!matches.length:wasOpen
+   show()
+   return matches.length
+  }
+ })
+ let filtering=false
+ search.oninput=()=>{
+  const term=normalizeSearch(search.value)
+  const n=sections.reduce((sum,filter)=>sum+filter(term,filtering),0)
+  filtering=!!term
+  status.textContent=!term?'':n?`Wyniki wyszukiwania · ${n} z ${q.cards.length}`:'Nie znaleziono wyników. Spróbuj innego słowa.'
+ }
+ list.onclick=e=>{
+  const img=e.target.closest('.railZoom')?.querySelector('img')
+  if(img)enlarge(img.src,img.alt)
+ }
 }
 
 window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue=true}})
@@ -2612,14 +2818,14 @@ async function shareQuiz(q){
  const dialog=document.createElement('dialog')
  dialog.id='quizShareDialog'
  dialog.setAttribute('aria-labelledby','quizShareTitle')
- const pictures=new Set(q.cards.map(c=>c.img).filter(Boolean))
+ const pictures=new Set(q.cards.flatMap(c=>q.studyDisabled?[c.img]:[c.img,c.studyImg]).filter(Boolean))
  dialog.innerHTML=`<div class="quizShareBody">
   <button class="closeQuizShare" type="button" aria-label="Zamknij okno udostępniania" autofocus>${icon('x',20)}</button>
   <h2 id="quizShareTitle">Udostępnij quiz</h2>
   <div class="quizSummary">
    <div class="grow"><strong>${esc(q.name)}</strong><small>${count(q.cards.length)} · Obrazki: ${pictures.size}</small></div>
   </div>
-  <p>Plik zawiera pytania, obrazki, odpowiedzi z kluczem, podpowiedzi i wyjaśnienia. Twoje wyniki pozostają na urządzeniu.</p>
+  <p>Plik zawiera pytania, obrazki, odpowiedzi z kluczem, podpowiedzi i wyjaśnienia. ${q.studyDisabled?'Osobne materiały do nauki są pomijane.':'Odbiorca otrzyma też bazę wiedzy.'} Twoje wyniki pozostają na urządzeniu.</p>
   <div class="quizShareState" role="status">Przygotowuję plik…</div>
   <div class="quizShareActions"></div>
   <div class="quizRecipient"><strong>Jak otworzyć quiz?</strong>
@@ -2630,7 +2836,7 @@ async function shareQuiz(q){
  if(pictures.size){
   const img=new Image()
   img.alt=''
-  img.src=imageSrc(q.cards.find(c=>c.img))
+  img.src=quizCover(q)
   summary.prepend(img)
  }
  const status=dialog.querySelector('.quizShareState')
@@ -2673,6 +2879,11 @@ async function shareQuiz(q){
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.16.0',date:'23 grudnia 2026',changes:[
+  'Wybierz „Nauka” przy własnym quizie. Także w starszych quizach znajdziesz pytania, poprawne odpowiedzi, obrazki i wyjaśnienia.',
+  'W edytorze rozwiń „Bazę wiedzy” przy pytaniu. Dodaj temat, tytuł, treść lub osobną ilustrację. Z każdego tematu możesz przejść do quizu.',
+  'Kopia zapasowa zachowuje materiały do nauki. Przy udostępnianiu quizu osobne materiały trafią do pliku, jeśli „Nauka” jest włączona.'
+ ]},
  {version:'1.15.0',date:'23 grudnia 2026',changes:[
   'Kursy prawa jazdy A, A2 i B mają bazę wiedzy. Rozwiń temat, przeczytaj objaśnienia i zobacz przykłady z poprawnymi odpowiedziami.',
   'Wyszukaj zasadę lub oznaczenie znaku, powiększ ilustrację i przejdź do quizu z wybranego tematu.'
@@ -2961,12 +3172,19 @@ async function embedImage(key){
 async function portableFile(selected){
  const backup=!selected
  const images=new Map()
+ function imageIndex(img){
+  if(!img)return null
+  if(!images.has(img))images.set(img,images.size)
+  return images.get(img)
+ }
  function pack(q){
   const builtin=backup?q.builtin:undefined
-  return {name:q.name,builtin,rail:!!q.rail,ranks:!!q.ranks,italian:!!q.italian,moto:q.moto,language:courseLanguage(q)||undefined,cards:q.cards.map(c=>{
-   if(c.img&&!images.has(c.img))images.set(c.img,images.size)
+  const includeStudy=backup||!q.studyDisabled
+  return {name:q.name,builtin,studyDisabled:q.studyDisabled||undefined,rail:!!q.rail,ranks:!!q.ranks,italian:!!q.italian,moto:q.moto,language:courseLanguage(q)||undefined,cards:q.cards.map(c=>{
    const position=id=>c.answers.findIndex(a=>a.id===id)
-   return {prompt:c.prompt,part:builtin?c.part:undefined,img:c.img?images.get(c.img):null,answers:c.answers.map(a=>a.text),
+   return {prompt:c.prompt,part:builtin?c.part:undefined,img:imageIndex(c.img),
+    studyTitle:includeStudy?c.studyTitle:undefined,studyText:includeStudy?c.studyText:undefined,
+    studyImg:includeStudy&&c.studyImg?imageIndex(c.studyImg):undefined,answers:c.answers.map(a=>a.text),
     key:c.key.map(position),hint:c.hint,info:c.info,topic:c.topic,phrase:c.phrase,page:c.page,ref:c.ref}
   })}
  }
@@ -2975,7 +3193,8 @@ async function portableFile(selected){
   file.scores=historyList
   if(activeAttempt){
    const positions=(ids,i)=>ids.map(id=>game.cards[i].answers.findIndex(a=>a.id===id))
-   file.session={course:pack(game.q),order:game.cards.map(c=>game.q.cards.indexOf(c)),
+   const owner=ownCourse(game.q)
+   file.session={course:pack(game.q),owner:owner?mine.indexOf(owner):undefined,order:game.cards.map(c=>game.q.cards.indexOf(c)),
     index:game.index,checked:game.checked,hint:game.hint,picked:positions(game.picked,game.index),
     results:game.results.map((r,i)=>positions(r.picks,i))}
   }
@@ -3018,9 +3237,12 @@ function unpackCourse(q,images){
   if(item.page!==undefined){c.page=integer(item.page,10000);c.ref=field(item.ref,200)}
   if(item.phrase!==undefined)c.phrase=field(item.phrase)
   if(item.topic!==undefined)c.topic=field(item.topic,200)
+  if(item.studyTitle!==undefined)c.studyTitle=field(item.studyTitle,200)
+  if(item.studyText!==undefined)c.studyText=field(item.studyText,6000)
+  if(item.studyImg!==undefined)c.studyImg=images[integer(item.studyImg,images.length-1)]
   return c
  })
- return {id:uid(),name:field(q.name,200),rail:q.rail===true,ranks:q.ranks===true,moto:['A','A2','B'].includes(q.moto)?q.moto:undefined,italian:q.italian===true,language:courseLanguage(q)||undefined,cards}
+ return {id:uid(),name:field(q.name,200),...(q.studyDisabled===true?{studyDisabled:true}:{}),rail:q.rail===true,ranks:q.ranks===true,moto:['A','A2','B'].includes(q.moto)?q.moto:undefined,italian:q.italian===true,language:courseLanguage(q)||undefined,cards}
 }
 function unpackSession(s,images){
  const q=unpackCourse(s.course,images)
@@ -3068,7 +3290,13 @@ async function unpackFile(file){
   ensure(total>0)
   return {id:field(r.id,150,true),name:field(r.name,200),points:integer(r.points,total),total,date:field(r.date,100)}
  })
- return {courses,scores,backup:true,session:f.session?unpackSession(f.session,f.images):null}
+ const session=f.session?unpackSession(f.session,f.images):null
+ if(session){
+  // A topic attempt can contain only a subset of its source quiz.
+  const owner=f.session.owner===undefined?courses.find(q=>sameCourse(q,session.q)):courses[integer(f.session.owner,courses.length-1)]
+  if(owner&&!owner.builtin)session.q.id=owner.id
+ }
+ return {courses,scores,backup:true,session}
 }
 
 function filesView(){
@@ -3078,12 +3306,12 @@ function filesView(){
   <h1>Kursy i kopia zapasowa</h1>
   <p class="muted">Dane są zapisane na tym urządzeniu. ${android?'Kopię możesz zapisać w folderze Pobrane lub na Dysku Google. Aby przenieść naukę z iPhone’a, wybierz poniżej plik kopii z Fiszki.':ios?'Plik możesz zachować w iCloud Drive lub przenieść na inny telefon.':'Zapisz kopię, aby przenieść naukę na inne urządzenie.'}</p>
   <section class="panel"><h2>Kopia nauki</h2>
-   <p>Własne kursy z obrazkami (${mine.length}), historia wyników (${historyList.length})${activeAttempt?' i niedokończony quiz „'+esc(game.q.name)+'”':''}.</p>
+   <p>Własne kursy z obrazkami i materiałami do nauki (${mine.length}), historia wyników (${historyList.length})${activeAttempt?' i niedokończony quiz „'+esc(game.q.name)+'”':''}.</p>
    <button id="backup" class="btn dark">Utwórz kopię</button>
    <div class="output" role="status"></div>
   </section>
   <section class="panel"><h2>Eksport kursu</h2>
-   <p>Przekaż pytania, odpowiedzi i obrazki bez swoich wyników.</p>
+   <p>Przekaż pytania, odpowiedzi, obrazki i włączone materiały do nauki bez swoich wyników.</p>
    <label>Wybierz kurs<select id="courseChoice">${choices.map((q,i)=>`<option value="${i}">${esc(q.name)} · ${count(q.cards.length)}</option>`).join('')}</select></label>
    <button class="btn outline" id="exportCourse">Przygotuj plik kursu</button>
    <div class="output" role="status"></div>
@@ -3147,11 +3375,11 @@ async function prepareFile(button,q){
  finally{button.disabled=false;if(q)select.disabled=false}
 }
 function sameCourse(a,b){
- if(a.builtin!==b.builtin)return false
+ if(a.builtin!==b.builtin||!!a.studyDisabled!==!!b.studyDisabled)return false
  if(a.moto!==b.moto||a.name!==b.name||a.cards.length!==b.cards.length||courseLanguage(a)!==courseLanguage(b)||!!a.ranks!==!!b.ranks||!!a.rail!==!!b.rail)return false
  return a.cards.every((c,i)=>{
   const other=b.cards[i]
-  return (!a.builtin||c.part===other.part)&&['prompt','img','hint','info','topic','phrase','page','ref'].every(k=>c[k]===other[k])&&
+  return (!a.builtin||c.part===other.part)&&['prompt','img','hint','info','topic','phrase','page','ref','studyTitle','studyText','studyImg'].every(k=>c[k]===other[k])&&
    c.answers.length===other.answers.length&&c.answers.every((v,j)=>v.text===other.answers[j].text&&c.key.includes(v.id)===other.key.includes(other.answers[j].id))
  })
 }
@@ -3165,7 +3393,11 @@ async function previewImport(input,file){
   const additions=[],conflicts=[]
   for(const q of data.courses){
    const all=[...mine,...additions]
-   if(all.some(c=>sameCourse(c,q)))continue
+   const existing=all.find(c=>sameCourse(c,q))
+   if(existing){
+    if(data.session?.q.id===q.id)data.session.q.id=existing.id
+    continue
+   }
    if(q.builtin){
     if(edition(q.builtin))conflicts.push(q)
     else if(!additions.some(c=>c.builtin===q.builtin))additions.push(q)
