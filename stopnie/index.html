@@ -1,11 +1,15 @@
 <!doctype html>
 <html lang="pl"><head><base href="../"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fiszka – Stopnie służbowe</title><meta name="author" content="Kloosek">
-<meta name="description" content="Fiszka to autorska aplikacja do nauki i powtórek, którą stworzył Kloosek. Rozwiązuj gotowe quizy lub twórz własne z obrazkami. Możesz ćwiczyć także offline.">
+<meta name="description" content="Fiszka to autorska aplikacja do nauki i powtórek, którą stworzył Kloosek. Działa w przeglądarce bez logowania. Gotowe i własne quizy możesz rozwiązywać także offline.
+
+Możesz dodać ikonę Fiszki do ekranu głównego telefonu lub na pulpit komputera. Instalacja nie wymaga specjalnych uprawnień.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:title" content="Fiszka · Kloosek">
-<meta property="og:description" content="Fiszka to autorska aplikacja do nauki i powtórek, którą stworzył Kloosek. Rozwiązuj gotowe quizy lub twórz własne z obrazkami. Możesz ćwiczyć także offline.">
+<meta property="og:description" content="Fiszka to autorska aplikacja do nauki i powtórek, którą stworzył Kloosek. Działa w przeglądarce bez logowania. Gotowe i własne quizy możesz rozwiązywać także offline.
+
+Możesz dodać ikonę Fiszki do ekranu głównego telefonu lub na pulpit komputera. Instalacja nie wymaga specjalnych uprawnień.">
 <meta property="og:image" content="https://kloosekdev001.github.io/fiszka/icon-512.png">
 <meta property="og:image:alt" content="Ikona aplikacji Fiszka">
 <meta name="theme-color" content="#fffefa">
@@ -332,16 +336,36 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .rankcard .option{padding:7px;gap:8px}
 }
 
+.libraryTop{gap:10px}
+.libraryTop button{font-size:14px;min-height:44px;color:#a13812}
+.courseFilters{display:flex;gap:4px;background:#eeeae4;border-radius:14px;width:fit-content;padding:4px}
+.courseFilters button{border-radius:11px;min-height:40px;padding:8px 16px;font-size:14px;gap:6px;color:#625b54}
+.courseFilters [aria-pressed=true]{background:white;box-shadow:0 1px 5px #31241c17;color:#ac3911}
+.courseFilters [aria-pressed=true] svg,.favorite[aria-pressed=true] svg{fill:#ffb942;stroke:#aa490c}
+.favorite{width:44px;height:44px;border-radius:50%;color:#81786e;flex:none}
+.favorite:hover,.favorite[aria-pressed=true]{background:#fff3e1}
+.listitem[hidden]{display:none}
+.listitem .grow{overflow-wrap:anywhere}
+.listitem>.flex{flex-wrap:wrap;justify-content:end}
+#emptyFavorites{padding:24px 12px;text-align:center;line-height:1.55}
+@media(max-width:800px){
+ .listitem h2{font-size:18px;line-height:1.22}
+ .listitem small{font-size:13px}
+ .listitem .favorite{align-self:flex-start;margin:-5px -5px 0 0}
+ .libraryTop button{font-size:13px;gap:4px;text-align:right}
+ .courseFilters{width:100%}
+ .courseFilters button{padding:7px;flex:1}
+}
 .quick{margin:22px 0}
 .quick .grow{min-width:0;overflow-wrap:anywhere}
 .quick img,.quick .badge{width:63px;height:58px;object-fit:cover;border-radius:12px;flex-shrink:0}
 .quick button:nth-child(2) img{object-fit:contain}
 @media(max-width:440px){nav button{padding:10px 6px;font-size:13px;gap:4px}nav button svg{width:16px}}
 @media(max-width:374px){nav button svg{display:none}.quick img,.quick .badge{width:46px;height:46px}}
-</style><meta name="fiszka-build" content="0cbaaf2a092153"><style>
+</style><meta name="fiszka-build" content="d4cb848fed417e"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
-#phone{margin:0 auto 26px}
+#phone{margin:26px auto;scroll-margin-top:16px}
 #phone[hidden],#phone [hidden],#deviceLink[hidden]{display:none}
 #phone details{border:1px solid var(--line);border-radius:18px;background:#fff;margin-bottom:16px}
 #phone summary{display:flex;align-items:center;gap:12px;padding:14px 18px;cursor:pointer;list-style:none}
@@ -404,8 +428,9 @@ header{padding-top:env(safe-area-inset-top)}
 </style>
 <style>
 #releaseFooter{text-align:center;padding:0 12px 24px;color:#68635e}
-#releaseFooter button{font-size:14px;min-height:44px;gap:14px;flex-wrap:wrap;font-weight:500}
+#releaseFooter button{font-size:14px;min-height:44px;gap:4px 14px;flex-wrap:wrap;font-weight:500}
 #releaseFooter b{display:flex;align-items:center;gap:6px;border-left:1px solid #d5d0c8;padding-left:14px;color:#aa3917;font-weight:620}
+@media(max-width:425px){#releaseFooter button{flex-direction:column}#releaseFooter b{padding:0;border:0}}
 #releaseHistory{width:min(480px,92vw);max-height:85vh;max-height:85dvh;overflow:auto;overscroll-behavior:contain;border-radius:22px;color:var(--ink);background:#fffefa}
 #releaseHistory::backdrop{background:#211b1766}
 .historyBody{padding:24px}
@@ -460,12 +485,12 @@ header{padding-top:env(safe-area-inset-top)}
 #appLinkDialog p{margin:8px 0 0;font-size:14px}
 #appLinkDialog .includeDescription{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:38px}
 .includeDescription input{margin:0}
-#appLinkDialog #appUrl{display:block;margin-top:5px;font-size:16px;letter-spacing:normal;resize:none;overflow-wrap:anywhere;line-height:1.35}
+#appLinkDialog #appUrl{display:block;margin-top:5px;font-size:16px;letter-spacing:normal;resize:none;overflow-wrap:anywhere;line-height:1.35;max-height:clamp(135px,calc(88dvh - 420px),460px)}
 #copyAppLink{position:static;width:100%;margin:12px 0 4px;min-height:46px;background:#262624;border-radius:12px}
 #copyAppLink:hover{background:#41413f}
 #copyNote{color:#145539}
 #copyNote:empty{display:none}
-@media(max-height:740px){.appLinkBody{padding:16px}.appLinkBody h2+p{display:none}#appLinkDialog img{margin:4px auto}#appLinkDialog #appUrl{padding:7px 9px;line-height:1.25}#appLinkDialog{max-height:92vh;max-height:92dvh}}
+@media(max-height:840px){.appLinkBody{padding:16px}.appLinkBody h2+p{display:none}#appLinkDialog img{margin:4px auto;width:123px}#appLinkDialog #appUrl{padding:7px 9px;line-height:1.25;max-height:max(135px,calc(92dvh - 325px))}#appLinkDialog{max-height:92vh;max-height:92dvh}}
 @media(max-width:365px){
  #shareRow{margin:0 10px}
  #shareRow button{font-size:13px;gap:5px}
@@ -511,6 +536,7 @@ header{padding-top:env(safe-area-inset-top)}
 <main id="app"></main><dialog id="zoom"><button aria-label="Zamknij"></button><img alt="Powiększona ilustracja pytania"></dialog>
 <script>
 const paths={
+star:'M12 2l3.05 6.28L22 9.3l-5.03 4.86L18.16 21 12 17.76 5.84 21l1.19-6.84L2 9.3l6.95-1.02Z',
 book:'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15',
 layers:'m12 3 10 5-10 5L2 8z M2 12l10 5 10-5M2 16l10 5 10-5',
 chart:'M5 20V10m7 10V4m7 16v-7',
@@ -1036,11 +1062,57 @@ function repeatErrors(){start(game.q,game.cards.filter((_,i)=>!game.results[i].r
 function scores(){
  app.innerHTML='<h1>Wyniki</h1>'+(historyList.length?historyList.map(r=>`<div class="panel row"><div class="grow"><h2>${esc(r.name)}</h2><small>${esc(r.date)}</small></div><b>${r.points} / ${r.total} pkt</b></div>`).join(''):'<div class="panel center"><h2>Tu zobaczysz swoje wyniki</h2><p class="muted">Ukończ quiz, aby zapisać pierwszy wynik.</p><br><button class="btn primary" onclick="go(\'play\')">Rozwiązuj</button></div>')
 }
+let onlyFavorites=false
 function library(){
- app.innerHTML='<h1>Biblioteka</h1><p class="muted">Wybierz kurs lub temat. Tu możesz też tworzyć i edytować własne quizy.</p>'+railEntry()+rankEntry()+carEntry()+motorEntry()+languageEntry('it')+languageEntry('es')+quizzes().map((q,i)=>{
+ const builtIns={rail:railEntry(),ranks:rankEntry(),car:carEntry(),moto:motorEntry(),italy:languageEntry('it'),spain:languageEntry('es')}
+ const available=quizzes()
+ const keys=[...Object.keys(builtIns),...available.map(q=>'quiz-'+q.id)]
+ const saved=read('favorites')
+ const favorites=new Set(Array.isArray(saved)?saved.filter(key=>keys.includes(key)):[])
+ if(!favorites.size)onlyFavorites=false
+ app.innerHTML=`<div class="row libraryTop"><h1>Biblioteka</h1></div>
+ <div class="courseFilters" role="group" aria-label="Pokaż kursy">
+  <button id="allCourses">Wszystkie · ${keys.length}</button>
+  <button id="favoriteCourses">${icon('star',18)} Ulubione · <span></span></button>
+ </div>
+ <div id="emptyFavorites" hidden class="muted">Wybierz „Wszystkie” i zaznacz gwiazdkę przy kursie, aby dodać go do ulubionych.</div>`+Object.values(builtIns).join('')+available.map((q,i)=>{
  const picture=quizCover(q)
  return `<div class="panel listitem">${picture?`<img alt="" src="${picture}">`:`<div class="thumb badge">${icon('book',33)}</div>`}<div class="grow"><h2>${esc(q.name)}</h2><small>${count(q.cards.length)}${samples.includes(q)?' · Przykład':''}</small>${!samples.includes(q)&&mobileStore?mobileStore.shareControl(i):''}</div><div class="flex">${!samples.includes(q)?`<button class="btn" onclick="removeQuiz(${i})">Usuń</button>`:''}<button class="btn outline" onclick="edit(quizzes()[${i}])">${icon('edit',16)}${samples.includes(q)?'Edytuj kopię':'Edytuj'}</button><button class="btn primary" onclick="start(quizzes()[${i}])">Rozpocznij ${icon('arrow',17)}</button></div></div>`
  }).join('')
+ const entries=[...app.querySelectorAll('.panel.listitem')]
+ const all=$('#allCourses'),liked=$('#favoriteCourses')
+ function filter(value){
+  onlyFavorites=value
+  all.setAttribute('aria-pressed',String(!value))
+  liked.setAttribute('aria-pressed',String(value))
+  liked.querySelector('span').textContent=favorites.size
+  $('#emptyFavorites').hidden=!value||favorites.size>0
+  entries.forEach((entry,i)=>{
+   const selected=favorites.has(keys[i])
+   entry.hidden=value&&!selected
+   const star=entry.querySelector('.favorite')
+   star.setAttribute('aria-pressed',String(selected))
+   star.title=selected?'Usuń z ulubionych':'Dodaj do ulubionych'
+  })
+ }
+ entries.forEach((entry,i)=>{
+  const star=document.createElement('button')
+  star.className='favorite'
+  star.innerHTML=icon('star',23)
+  star.setAttribute('aria-label','Ulubione · '+entry.querySelector('h2').textContent)
+  entry.querySelector(':scope > .flex').before(star)
+  star.onclick=()=>{
+   const key=keys[i]
+   if(favorites.has(key))favorites.delete(key)
+   else favorites.add(key)
+   if(!save('favorites',[...favorites]))alert('Nie udało się zapisać ulubionych na tym urządzeniu.')
+   filter(onlyFavorites)
+   if(entry.hidden)liked.focus({preventScroll:true})
+  }
+ })
+ all.onclick=()=>filter(false)
+ liked.onclick=()=>filter(true)
+ filter(onlyFavorites)
 }
 function saveCourses(list){
  return mobileStore?mobileStore.saveCourses(list):save('quizzes',list)
@@ -1049,6 +1121,8 @@ async function removeQuiz(i){
  if(!confirm('Usunąć quiz „'+mine[i].name+'”?'))return
  const list=mine.filter((_,idx)=>idx!==i)
  if(!await saveCourses(list))return alert('Nie udało się zapisać zmian.')
+ const favorites=read('favorites')
+ if(Array.isArray(favorites))save('favorites',favorites.filter(k=>k!=='quiz-'+mine[i].id))
  mine=list;go('library')
 }
 function blank(){return card('','','|||',[],'','')}
@@ -1138,7 +1212,7 @@ async function saveDraft(){
  }
  const list=[draft,...mine.filter(q=>q.id!==draft.id)]
  if(!await saveCourses(list))return invalid('Brak miejsca lub dostęp do pamięci jest zablokowany. Sprawdź ustawienia przeglądarki lub zmniejsz liczbę obrazów.')
- mine=list;dirty=false;go('library')
+ mine=list;dirty=false;onlyFavorites=false;go('library')
 }
 window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue=true}})
 function initialView(){
@@ -1146,7 +1220,7 @@ function initialView(){
  const key=location.hash.slice(1)
  if(key==='semafory'&&!game)return train(0)
  const path=location.pathname.split('/').at(-2)
- const next=Object.hasOwn(routes,key)?routes[key]:Object.hasOwn(routes,path)?routes[path]:game?'play':'library'
+ const next=Object.hasOwn(routes,key)?routes[key]:Object.hasOwn(routes,path)?routes[path]:'library'
  if(next==='moto'&&game?.q.moto==='A2')motorCategory='A2'
  go(next)
 }
@@ -1185,7 +1259,14 @@ function dailyItem(){
 function deviceView(){
  deviceLink.hidden=mode==='library'||mode==='create'
  if(mode!=='library')return
- app.prepend(phonePanel)
+ const jump=document.createElement('button')
+ jump.innerHTML='Instalacja i udostępnianie '+icon('down',16)
+ jump.onclick=()=>{
+  phonePanel.scrollIntoView({block:'start'})
+  setup.querySelector('summary').focus({preventScroll:true})
+ }
+ app.querySelector('.libraryTop').append(jump)
+ app.append(phonePanel)
  phonePanel.hidden=false
  $('#dailyTitle').textContent=dailyItem().subject+' · 1 pytanie'
 }
@@ -1466,6 +1547,12 @@ async function shareQuiz(q){
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.9.0',date:'23 grudnia 2026',changes:[
+  'Fiszka otwiera Bibliotekę. Wybierz „Wznów”, aby wrócić do przerwanego quizu, lub „Powtórz”, aby ponownie rozwiązać ostatni ukończony quiz.',
+  'Gwiazdka przy kursie dodaje go do listy „Ulubione” na tym urządzeniu.',
+  'Obok numeru wersji widać podpis autora aplikacji — Kloosek.',
+  'Wiadomość z linkiem do Fiszki informuje o działaniu w przeglądarce, ikonie na ekranie głównym i uprawnieniach.'
+ ]},
  {version:'1.8.0',date:'23 grudnia 2026',changes:[
   'Nowy kurs „Stopnie służbowe” obejmuje 81 oznak wojska, Policji i Państwowej Straży Pożarnej. Porównaj je na tablicach lub rozwiąż quiz wybranej formacji.',
   'Wylosuj 12 pytań z czterech działów albo sprawdź znajomość 22 par odpowiedników stopni w Wojskach Lądowych i Marynarce Wojennej.',
@@ -1511,7 +1598,8 @@ const currentVersion=releases[0].version
 const releaseFooter=document.createElement('footer')
 releaseFooter.id='releaseFooter'
 releaseFooter.innerHTML=`<button aria-haspopup="dialog" aria-controls="releaseHistory">
- <span>Fiszka ${currentVersion}</span><b>Historia zmian ${icon('arrow',15)}</b></button>`
+ <span>Fiszka ${currentVersion} · Autor — <strong>${esc(document.querySelector('meta[name="author"]').content)}</strong></span>
+ <b>Historia zmian ${icon('arrow',15)}</b></button>`
 deviceLink.after(releaseFooter)
 const releaseHistory=document.createElement('dialog')
 releaseHistory.id='releaseHistory'
@@ -1548,7 +1636,7 @@ function announceRelease(){
 }
 
 // The question set is written once. Each answer updates only the small cursor.
-let database,activeAttempt=false
+let database,activeAttempt=false,lastQuiz
 const notice=document.createElement('p')
 notice.id='storageNote'
 notice.setAttribute('role','alert')
@@ -1603,9 +1691,10 @@ async function loadData(){
  // Migrate earlier installations without removing the originals.
  if(!data.courses)await writeData({courses:mine,scores:historyList})
  else {mine=data.courses;historyList=data.scores||[]}
- if(data.deck&&data.cursor?.id===data.deck.attempt){
+ if(data.deck){
   const q=data.deck.q||mine.find(course=>course.id===data.deck.courseId)
-  if(q){
+  if(q&&!data.cursor)lastQuiz=q
+  if(q&&data.cursor?.id===data.deck.attempt){
    const cards=data.deck.order.map(i=>q.cards[i])
    game={q,cards,attempt:data.deck.attempt,...data.cursor,finished:false}
    activeAttempt=true
@@ -1625,7 +1714,10 @@ function deck(g,library=mine){
 function checkpoint(begin=false){
  activeAttempt=!game.finished
  if(begin||!game.attempt){game.attempt=uid();begin=true}
- const updates=game.finished?{scores:historyList,deck:null,cursor:null}:{cursor:cursor(game)}
+ // A deck without a cursor is the most recently completed quiz. A new
+ // attempt replaces it, so there is never a second copy of the questions.
+ if(game.finished)lastQuiz=game.q
+ const updates=game.finished?{scores:historyList,cursor:null}:{cursor:cursor(game)}
  if(begin&&!game.finished)updates.deck=deck(game)
  writeData(updates).catch(warnStorage)
 }
@@ -1633,19 +1725,29 @@ async function saveLocalCourses(courses){
  const updates={courses}
  // Freeze the previous version if its course changes during an attempt.
  if(activeAttempt&&mine.includes(game.q)&&!courses.includes(game.q))updates.deck=deck(game,[])
- try{await writeData(updates);return true}catch{warnStorage();return false}
+ const edited=!activeAttempt&&lastQuiz&&mine.includes(lastQuiz)
+ const replacement=edited?courses.find(q=>q.id===lastQuiz.id):null
+ if(edited&&!replacement)updates.deck=null
+ try{
+  await writeData(updates)
+  if(edited)lastQuiz=replacement
+  return true
+ }catch{warnStorage();return false}
 }
 async function openFiszka(){
  try{await loadData()}catch{database=null;warnStorage()}
  mobileStore={view:progressView,checkpoint,saveCourses:saveLocalCourses,shareControl:quizShareControl}
  initialView()
- if(new URLSearchParams(location.search).has('dzien')&&game?.q.id!=='daily')start(dailyItem())
+ if(new URLSearchParams(location.search).has('dzien')){
+  if(game?.q.id==='daily')go('play')
+  else start(dailyItem())
+ }
 }
 function progressView(){
  deviceView()
  if(mode==='files'){filesView();return}
  if(!['library','scores'].includes(mode))return
- const heading=app.querySelector('h1')
+ const heading=app.querySelector('.libraryTop')||app.querySelector('h1')
  heading.insertAdjacentHTML('afterend',`<div class="libraryLinks">
   <button class="fileLink" onclick="go('files')">${icon('layers',18)}Kursy i kopia zapasowa ${icon('arrow',17)}</button>
   ${mode==='library'?'<button class="fileLink" id="loadQuiz">'+icon('plus',17)+'Wczytaj quiz</button>':''}
@@ -1655,10 +1757,15 @@ function progressView(){
   $('#importButton').scrollIntoView({block:'center'})
   $('#inputFile').click()
  }
- if(activeAttempt)heading.insertAdjacentHTML('beforebegin',`
-  <section class="resume row"><div class="grow"><strong>${esc(game.q.name)}</strong>
-  <small>Pytanie ${game.index+1} z ${game.cards.length} · ${game.points} pkt</small></div>
-  <button class="btn dark" onclick="go('play')">Kontynuuj ${icon('arrow',16)}</button></section>`)
+ const recent=activeAttempt?game.q:lastQuiz
+ if(recent&&(activeAttempt||mode==='library')){
+  const place=mode==='library'?app.querySelector('.courseFilters'):heading
+  place.insertAdjacentHTML('beforebegin',`
+   <section class="resume row"><div class="grow"><small>Ostatni quiz</small><strong>${esc(recent.name)}</strong>
+   <small>${activeAttempt?'Pytanie '+(game.index+1)+' z '+game.cards.length+' · '+game.points+' pkt':count(recent.cards.length)+' · Ukończono'}</small></div>
+   <button class="btn dark">${activeAttempt?'Wznów':'Powtórz'} ${icon('arrow',16)}</button></section>`)
+  place.previousElementSibling.querySelector('button').onclick=()=>activeAttempt?go('play'):start(recent)
+ }
 }
 
 // Portable files use a single table of embedded images, shared by all questions.
@@ -1903,6 +2010,7 @@ async function previewImport(input,file){
    try{
     await writeData(changes)
     mine=courses;historyList=combined
+    if(additions.length)onlyFavorites=false
     if(s){game=s;activeAttempt=true}
     go(s?'play':additions.length?'library':'scores')
     const message=document.createElement('div')
