@@ -527,6 +527,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .copyNotice{font-size:14px;color:var(--green);margin-top:12px}
 .restoreBuiltin{display:block;color:#9d3913;text-align:left;font-size:13px;padding:8px 0}
 .listitem[data-builtin]>.flex{gap:8px}
+#courseList .editQuiz{flex:none;width:44px;height:44px;padding:0}
 .builtinInfo{margin:12px 0;font-size:14px;color:#625f59}
 .editor .editName:has(#partFilter){grid-template-columns:repeat(2,minmax(0,1fr))}
 .editor .editName label{min-width:0}
@@ -540,7 +541,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
  .restoreBuiltin{min-height:44px}
 }
 
-.listitem[data-builtin=rail]>.thumb.badge{width:64px;height:64px}
+.listitem[data-builtin=rail]>.thumb.badge{display:block;width:64px;height:64px}
 .listitem[data-builtin=rail]>.thumb.badge img{width:100%;height:100%;object-fit:contain}
 .editor .editName label{scroll-margin:12px}
 @media(max-width:540px){
@@ -591,7 +592,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .quick button:nth-child(2) img{object-fit:contain}
 @media(max-width:440px){nav button{padding:10px 6px;font-size:13px;gap:4px}nav button svg{width:16px}}
 @media(max-width:374px){nav button svg{display:none}.quick img,.quick .badge{width:46px;height:46px}}
-</style><meta name="fiszka-build" content="8857bd963867b3"><style>
+</style><meta name="fiszka-build" content="2f22ec04dfbe84"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:26px auto;scroll-margin-top:16px}
@@ -1628,7 +1629,7 @@ function centerQuestion(sheet){
  window.scrollBy({top:rect.top-(viewport?.offsetTop??0)-top,behavior:'instant'})
 }
 function start(q,cards=q.cards){
- if(!cards.length)return alert('Ten dział jest pusty. W Bibliotece wybierz „Edytuj”, żeby dodać pytania.')
+ if(!cards.length)return alert('Ten dział jest pusty. W Bibliotece wybierz ikonę ołówka przy kursie, żeby dodać pytania.')
  if(game&&!game.finished&&(game.index||game.picked.length||game.hint||game.checked)&&!confirm('Rozpocząć nową próbę? Zastąpi ona niedokończony quiz.'))return
  game={q,cards,index:0,picked:[],results:[],points:0,checked:false,hint:false,finished:false}
  mobileStore?.checkpoint(true)
@@ -1750,7 +1751,7 @@ function library(){
  <div id="emptyFavorites" hidden class="muted">Wybierz „Wszystkie” i zaznacz gwiazdkę przy kursie, aby dodać go do ulubionych.</div><div id="courseList">`+Object.values(builtIns).join('')+available.map(q=>{
  const i=mine.indexOf(q)
  const picture=quizCover(q)
- return `<div class="panel listitem" data-quiz-index="${i}">${picture?`<img alt="" src="${picture}">`:`<div class="thumb badge">${icon('book',33)}</div>`}<div class="grow"><h2>${esc(q.name)}</h2><small>${count(q.cards.length)}</small>${mobileStore?mobileStore.shareControl(i):''}</div><div class="flex"><button class="btn" onclick="removeQuiz(${i})">Usuń</button><button class="btn outline" onclick="edit(mine[${i}])">${icon('edit',16)}Edytuj</button><button class="btn primary" onclick="start(mine[${i}])">Rozpocznij ${icon('arrow',17)}</button></div></div>`
+ return `<div class="panel listitem" data-quiz-index="${i}">${picture?`<img alt="" src="${picture}">`:`<div class="thumb badge">${icon('book',33)}</div>`}<div class="grow"><h2>${esc(q.name)}</h2><small>${count(q.cards.length)}</small>${mobileStore?mobileStore.shareControl(i):''}</div><div class="flex"><button class="btn" onclick="removeQuiz(${i})">Usuń</button><button class="btn primary" onclick="start(mine[${i}])">Rozpocznij ${icon('arrow',17)}</button></div></div>`
  }).join('')+'</div>'
  const entries=[...app.querySelectorAll('.panel.listitem')]
  const byKey=new Map(keys.map((key,i)=>[key,entries[i]]))
@@ -1782,11 +1783,21 @@ function library(){
   })
  }
  entries.forEach((entry,i)=>{
+  const actions=entry.querySelector(':scope > .flex')
+  const name=entry.querySelector('h2').textContent
+  const {builtin,quizIndex}=entry.dataset
+  const pencil=document.createElement('button')
+  pencil.className='btn outline editQuiz'+(builtin?' editBuiltin':'')
+  pencil.title='Edytuj'
+  pencil.setAttribute('aria-label','Edytuj quiz „'+name+'”')
+  pencil.innerHTML=icon('edit',20)
+  pencil.onclick=builtin?()=>editBuiltin(builtin):()=>edit(mine[quizIndex])
+  actions.querySelector('.primary').before(pencil)
   const star=document.createElement('button')
   star.className='favorite'
   star.innerHTML=icon('star',23)
-  star.setAttribute('aria-label','Ulubione · '+entry.querySelector('h2').textContent)
-  entry.querySelector(':scope > .flex').before(star)
+  star.setAttribute('aria-label','Ulubione · '+name)
+  actions.before(star)
   star.onclick=()=>{
    const key=keys[i]
    if(favorites.has(key))favorites.delete(key)
@@ -1871,12 +1882,6 @@ async function restoreBuiltin(key){
 function builtinControls(entry,key){
  const q=edition(key)
  entry.dataset.builtin=key
- const group=entry.querySelector(':scope > .flex')
- const button=document.createElement('button')
- button.className='btn outline editBuiltin'
- button.innerHTML=icon('edit',16)+'Edytuj'
- button.onclick=()=>editBuiltin(key)
- group.prepend(button)
  if(!q)return
  const details=entry.querySelector('.grow')
  details.querySelector('h2').textContent=q.name
@@ -2539,6 +2544,9 @@ async function shareQuiz(q){
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.14.1',date:'23 grudnia 2026',changes:[
+  'W Bibliotece przy każdym quizie zobaczysz samą ikonę ołówka. Wybierz ją, aby edytować pytania i odpowiedzi.'
+ ]},
  {version:'1.14.0',date:'23 grudnia 2026',changes:[
   'W kursach włoskiego, hiszpańskiego i angielskiego znajdziesz 164 zwroty z polskimi tłumaczeniami. Rozwiń temat, wyszukaj zwrot lub posłuchaj wymowy, jeśli urządzenie udostępnia odpowiedni głos.',
   'Przycisk „Quiz” przy każdym temacie uruchamia pytania z tego działu. Jeśli masz prywatną wersję kursu, quiz uwzględni Twoje zmiany.'
