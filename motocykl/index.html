@@ -362,7 +362,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .quick button:nth-child(2) img{object-fit:contain}
 @media(max-width:440px){nav button{padding:10px 6px;font-size:13px;gap:4px}nav button svg{width:16px}}
 @media(max-width:374px){nav button svg{display:none}.quick img,.quick .badge{width:46px;height:46px}}
-</style><meta name="fiszka-build" content="d4cb848fed417e"><style>
+</style><meta name="fiszka-build" content="73d206ee627a6d"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:26px auto;scroll-margin-top:16px}
@@ -1062,7 +1062,8 @@ function repeatErrors(){start(game.q,game.cards.filter((_,i)=>!game.results[i].r
 function scores(){
  app.innerHTML='<h1>Wyniki</h1>'+(historyList.length?historyList.map(r=>`<div class="panel row"><div class="grow"><h2>${esc(r.name)}</h2><small>${esc(r.date)}</small></div><b>${r.points} / ${r.total} pkt</b></div>`).join(''):'<div class="panel center"><h2>Tu zobaczysz swoje wyniki</h2><p class="muted">Ukończ quiz, aby zapisać pierwszy wynik.</p><br><button class="btn primary" onclick="go(\'play\')">Rozwiązuj</button></div>')
 }
-let onlyFavorites=false
+// Prefer favorites on first launch. Keep manual filter changes for this session.
+let onlyFavorites=true
 function library(){
  const builtIns={rail:railEntry(),ranks:rankEntry(),car:carEntry(),moto:motorEntry(),italy:languageEntry('it'),spain:languageEntry('es')}
  const available=quizzes()
@@ -1547,6 +1548,9 @@ async function shareQuiz(q){
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.9.1',date:'23 grudnia 2026',changes:[
+  'Jeśli masz kursy oznaczone gwiazdką, Fiszka po uruchomieniu otwiera „Ulubione”. Bez ulubionych kursów otwiera „Wszystkie”.'
+ ]},
  {version:'1.9.0',date:'23 grudnia 2026',changes:[
   'Fiszka otwiera Bibliotekę. Wybierz „Wznów”, aby wrócić do przerwanego quizu, lub „Powtórz”, aby ponownie rozwiązać ostatni ukończony quiz.',
   'Gwiazdka przy kursie dodaje go do listy „Ulubione” na tym urządzeniu.',
