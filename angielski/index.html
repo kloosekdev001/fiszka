@@ -374,6 +374,24 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 }
 @media(max-width:380px){#changeOrder svg,.courseToolbar .courseFilters svg{display:none}}
 
+.sheet .action{scroll-margin-block:10px}
+@media(max-width:800px){
+ .sheet.compact{padding:8px}
+ .sheet.compact .question{padding:10px 3px 3px}
+ .sheet.compact h1{font-size:clamp(18px,5.3vw,21px)}
+ .sheet.compact .itlabel{margin-bottom:4px}
+ .sheet.compact .sub{margin:6px 0 9px}
+ .sheet.compact .answers{gap:6px}
+ .sheet.compact .answers.short{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sheet.compact .option{min-height:44px;padding:5px 8px;gap:8px;line-height:1.3}
+ .sheet.compact .action{height:46px;margin-top:10px}
+ .sheet.compact .photo{min-height:0;max-height:var(--photo-limit,490px)}
+ .sheet.compact .photo img{padding:4px;object-fit:contain}
+}
+@media(max-width:800px) and (max-height:600px){
+ .sheet.compact .option{padding:3px 6px;gap:6px;line-height:1.25;font-size:14px}
+ .sheet.compact .answers{gap:5px}
+}
 .libraryTop{gap:10px}
 .libraryTop button{font-size:14px;min-height:44px;color:#a13812}
 .courseFilters{display:flex;gap:4px;background:#eeeae4;border-radius:14px;width:fit-content;padding:4px}
@@ -400,7 +418,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .quick button:nth-child(2) img{object-fit:contain}
 @media(max-width:440px){nav button{padding:10px 6px;font-size:13px;gap:4px}nav button svg{width:16px}}
 @media(max-width:374px){nav button svg{display:none}.quick img,.quick .badge{width:46px;height:46px}}
-</style><meta name="fiszka-build" content="83dd1b98cc025c"><style>
+</style><meta name="fiszka-build" content="d733ec6f092b42"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:26px auto;scroll-margin-top:16px}
@@ -1126,7 +1144,7 @@ function go(next,showResult=false){
  if(dirty&&!confirm('Opuścić edytor i odrzucić niezapisane zmiany?'))return
  if(courseLanguage(game?.q))synth?.cancel()
  app.classList.toggle('itgame',!!(game?.q.moto||game?.q.ranks||courseLanguage(game?.q))&&next==='play'&&!game.finished)
- dirty=false;mode=next;header();window.scrollTo(0,0)
+ dirty=false;mode=next;header()
  if(next==='play'){if(!game||game.finished&&!showResult)quickStart();else render()}
  if(next==='library')library()
  if(next==='rail')railway()
@@ -1139,6 +1157,24 @@ function go(next,showResult=false){
  if(next==='scores')scores()
  if(next==='create')edit()
  mobileStore?.view()
+ const sheet=next==='play'&&app.querySelector('.sheet')
+ if(sheet)centerQuestion(sheet)
+ else window.scrollTo(0,0)
+}
+function centerQuestion(sheet){
+ const viewport=window.visualViewport
+ const height=viewport?.height??window.innerHeight
+ const available=height-16
+ if(sheet.offsetHeight>available&&matchMedia('(max-width:800px)').matches){
+  sheet.classList.add('compact')
+  const photo=sheet.querySelector('.photo')
+  const excess=sheet.offsetHeight-available
+  if(photo&&excess>0)sheet.style.setProperty('--photo-limit',Math.max(112,photo.offsetHeight-excess)+'px')
+ }
+ const rect=sheet.getBoundingClientRect()
+ // Keep the beginning readable when even the compact card needs scrolling.
+ const top=Math.max(0,(height-rect.height)/2)
+ window.scrollBy({top:rect.top-(viewport?.offsetTop??0)-top,behavior:'instant'})
 }
 function start(q,cards=q.cards){
  if(game&&!game.finished&&(game.index||game.picked.length||game.hint||game.checked)&&!confirm('Rozpocząć nową próbę? Zastąpi ona niedokończony quiz.'))return
@@ -1162,7 +1198,7 @@ function render(){
  ${c.img?`<button class="photo ${art[c.img]&&!g.q.moto&&!g.q.ranks?'cover':''}" onclick="enlarge()" aria-label="Powiększ ilustrację"><img src="${imageSrc(c)}" alt="Ilustracja do pytania"><span class="zoom">${icon('expand',21)}</span></button>`:''}
  <section class="question">${c.topic?`<p class="itlabel">${esc(c.topic)}</p>`:''}<h1>${esc(c.prompt)}</h1>
  <div class="flex sub">${c.multi?icon('box',17)+'Zaznacz wszystkie poprawne odpowiedzi':icon('radio',17)+'Wybierz jedną odpowiedź'}</div>
- <div class="answers ${c.multi?'multi':''}">${c.answers.map((a,i)=>`<button type="button" class="option" onclick="pick(${i})"><span class="letter">${answerLabels(c)[i]}</span>${esc(a.text)}<span class="marker"></span></button>`).join('')}</div>
+ <div class="answers ${c.multi?'multi':''} ${wide&&c.answers.every(a=>a.text.length<=8)?'short':''}">${c.answers.map((a,i)=>`<button type="button" class="option" onclick="pick(${i})"><span class="letter">${answerLabels(c)[i]}</span>${esc(a.text)}<span class="marker"></span></button>`).join('')}</div>
  <div id="msg" role="status"></div><div class="error" role="alert"></div>
  <button class="action btn primary" onclick="check()"></button></section></div></div>
  <div class="row foot"><div>${g.q.moto||g.q.ranks||courseLanguage(g.q)?`<button onclick="go(courseHome(game.q))">${icon('layers')} Zmień temat</button>`:''}${g.q.rail?`<button onclick="go('rail')">${icon('layers')} Zmień dział</button>`:''}${c.hint&&!g.checked?`<button onclick="hint()" id="hint">${icon('bulb')} Podpowiedź</button>`:''}</div>${!g.checked?`<button onclick="skip()">Pomiń pytanie ${icon('skip',19)}</button>`:''}</div><div class="tip" id="tip"></div>${railFooter(c)}`
@@ -1201,7 +1237,7 @@ function pick(i){
 function check(){
  const g=game,c=g.cards[g.index]
  if(g.checked)return advance()
- if(!g.picked.length){$('.error').textContent='Najpierw zaznacz odpowiedź.';return}
+ if(!g.picked.length){$('.error').textContent='Najpierw zaznacz odpowiedź.';$('.action').scrollIntoView({block:'nearest'});return}
  const right=g.picked.length===c.key.length&&c.key.every(id=>g.picked.includes(id))
  g.results.push({right,picks:g.picked});g.checked=true
  if(right)g.points++
@@ -1758,6 +1794,9 @@ async function shareQuiz(q){
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.10.1',date:'23 grudnia 2026',changes:[
+  'Po rozpoczęciu lub wznowieniu quizu i po zmianie pytania Fiszka wyśrodkowuje kartę z odpowiedziami i przyciskiem sprawdzania. Na małych ekranach w razie potrzeby zmniejsza odstępy.'
+ ]},
  {version:'1.10.0',date:'23 grudnia 2026',changes:[
   'Wybierz „Kolejność”, przeciągnij kursy za uchwyty i zapisz układ. Listy „Wszystkie” i „Ulubione” mają niezależną kolejność.',
   '„Angielski w podróży” to teraz pełny kurs z 48 pytaniami w 8 tematach. Wybierz temat, wylosuj 8 pytań lub przejdź cały kurs. Wymowa jest dostępna na urządzeniach z angielskim głosem.',
