@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Fiszka",
   "short_name": "Fiszka",
-  "description": "Quizy i fiszki po polsku, również bez połączenia z internetem.",
+  "description": "Fiszka to autorska aplikacja do nauki i powtórek, którą stworzył Kloosek. Rozwiązuj gotowe quizy lub twórz własne z obrazkami. Możesz ćwiczyć także offline.",
   "lang": "pl",
   "start_url": "./telefon/",
   "scope": "./",

@@ -1,6 +1,21 @@
 <!doctype html>
 <html lang="pl"><head><base href="../"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fiszka – Prawo jazdy A i A2</title>
+<title>Fiszka – Prawo jazdy A i A2</title><meta name="author" content="Kloosek">
+<meta name="description" content="Fiszka to autorska aplikacja do nauki i powtórek, którą stworzył Kloosek. Rozwiązuj gotowe quizy lub twórz własne z obrazkami. Możesz ćwiczyć także offline.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Fiszka · Kloosek">
+<meta property="og:description" content="Fiszka to autorska aplikacja do nauki i powtórek, którą stworzył Kloosek. Rozwiązuj gotowe quizy lub twórz własne z obrazkami. Możesz ćwiczyć także offline.">
+<meta property="og:image" content="https://kloosekdev001.github.io/fiszka/icon-512.png">
+<meta property="og:image:alt" content="Ikona aplikacji Fiszka">
+<meta name="theme-color" content="#fffefa">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fiszka">
+<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+
 <!-- Inter: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 Copyright (c) <dates>, <Copyright Holder> (<URL|email>),
 with Reserved Font Name <Reserved Font Name>.
@@ -278,20 +293,52 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .carBanner .primary:hover{background:#124a79}
 @media(min-width:541px) and (max-width:800px){.carBanner p{max-width:43%}.carBanner img{height:67%}}
 
+.rankBanner,.rankThumb,.rankcard .photo,.quick button:nth-child(7) img{background:#e2ece4}
+.rankBanner{justify-content:space-between}
+.rankBanner p{max-width:440px;color:#365249;line-height:1.55}
+.rankArt{display:flex;align-items:center;justify-content:center;width:40%;flex:none;isolation:isolate}
+.rankArt img{width:26%;height:auto;object-fit:contain;filter:drop-shadow(1px 5px 4px #17211535)}
+.rankArt img:first-child{transform:rotate(-17deg) translate(5%,3%)}
+.rankArt img:nth-child(2){z-index:1;transform:translateY(-4%)}
+.rankArt img:last-child{transform:rotate(17deg) translate(-5%,3%)}
+.rankThumb{display:grid;place-items:center}
+.rankThumb .rankArt{width:100%}
+.rankHeading{margin:26px 0 14px}
+.rankChoices img,.rankPair{width:51px;height:62px;object-fit:contain;flex:none}
+.rankPair{display:flex;align-items:center}
+.rankPair img{width:50%;height:auto}
+.rankChoices .module:last-child{grid-column:1/-1}
+.rankTable{background:white;border:1px solid var(--line);border-radius:16px;margin:10px 0;padding:0 18px}
+.rankTable summary,.rankTable~.railnote summary{cursor:pointer;font-weight:650;padding:16px 0}
+.rankTable h3{margin:8px 0;font-size:15px;color:#385748}
+.rankTable>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(126px,44%),1fr));gap:8px;margin-bottom:20px}
+.rankTable figure{margin:0;border-radius:12px;background:#f4f4ef;padding:12px 4px;text-align:center}
+.rankTable img{width:74px;height:148px}
+.rankTable figcaption{font-size:14px;line-height:1.3;overflow-wrap:anywhere;margin-top:5px}
+.rankTable .btn{margin-bottom:18px}
+.rankTable~.railnote a{display:inline-block;padding:6px 0}
+.rankcard .photo img{padding:10px;max-height:490px;margin:auto}
+.rankcard .option{line-height:1.25}
+.quick button:nth-child(7) img{object-fit:contain;padding:3px}
+@media(max-width:540px){
+.rankBanner p{max-width:62%}
+.rankBanner .rankArt{position:absolute;right:3%;width:35%;top:29%}
+.rankChoices .module{gap:9px;padding:12px 10px;font-size:15px}
+.rankTable{padding:0 12px}
+.rankcard .question{padding:12px 3px 4px}
+.rankcard .itlabel{margin-bottom:6px}
+.rankcard .photo{height:clamp(156px,23vh,225px)}
+.rankcard .photo img{padding:3px}
+.rankcard .option{padding:7px;gap:8px}
+}
+
 .quick{margin:22px 0}
 .quick .grow{min-width:0;overflow-wrap:anywhere}
 .quick img,.quick .badge{width:63px;height:58px;object-fit:cover;border-radius:12px;flex-shrink:0}
 .quick button:nth-child(2) img{object-fit:contain}
 @media(max-width:440px){nav button{padding:10px 6px;font-size:13px;gap:4px}nav button svg{width:16px}}
 @media(max-width:374px){nav button svg{display:none}.quick img,.quick .badge{width:46px;height:46px}}
-</style><meta name="theme-color" content="#fffefa">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Fiszka">
-<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
-<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
-<link rel="icon" href="icon-192.png">
-<meta name="fiszka-build" content="57c8b3921ef56b"><style>
+</style><meta name="fiszka-build" content="0cbaaf2a092153"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:0 auto 26px}
@@ -409,13 +456,16 @@ header{padding-top:env(safe-area-inset-top)}
 .appLinkBody{padding:22px}
 #appLinkTitle{padding-right:36px;font-size:23px}
 #closeAppLink{width:44px;height:44px;background:#f3f0eb}
-#appLinkDialog img{display:block;width:min(205px,100%);height:auto;margin:8px auto 12px;image-rendering:pixelated}
+#appLinkDialog img{display:block;width:min(164px,100%);height:auto;margin:8px auto 12px;image-rendering:pixelated}
 #appLinkDialog p{margin:8px 0 0;font-size:14px}
+#appLinkDialog .includeDescription{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:38px}
+.includeDescription input{margin:0}
 #appLinkDialog #appUrl{display:block;margin-top:5px;font-size:16px;letter-spacing:normal;resize:none;overflow-wrap:anywhere;line-height:1.35}
 #copyAppLink{position:static;width:100%;margin:12px 0 4px;min-height:46px;background:#262624;border-radius:12px}
 #copyAppLink:hover{background:#41413f}
 #copyNote{color:#145539}
 #copyNote:empty{display:none}
+@media(max-height:740px){.appLinkBody{padding:16px}.appLinkBody h2+p{display:none}#appLinkDialog img{margin:4px auto}#appLinkDialog #appUrl{padding:7px 9px;line-height:1.25}#appLinkDialog{max-height:92vh;max-height:92dvh}}
 @media(max-width:365px){
  #shareRow{margin:0 10px}
  #shareRow button{font-size:13px;gap:5px}
@@ -480,7 +530,7 @@ const logo=`<svg width="42" height="44" viewBox="0 0 44 44" aria-hidden="true"><
 const $=s=>document.querySelector(s),app=$('#app'),modal=$('#zoom')
 const esc=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const uid=()=>crypto.randomUUID?.()||Date.now()+'-'+Math.random()
-const art={B3:'B3.webp',B4:'B4.webp',A7:'A7.webp',B20:'B20.webp',A15:'A15.webp',B25:'B25.webp',B36:'B36.webp',B2:'B2.webp',D1:'D1.webp',B21:'B21.webp',B35:'B35.webp',C2:'C2.webp',C12:'C12.webp',droga1:'droga1.webp',droga2:'droga2.webp',droga3:'droga3.webp',droga4:'droga4.webp',droga5:'droga5.webp',droga6:'droga6.webp',droga7:'droga7.webp',droga8:'droga8.webp',auto:'auto.webp',moto:'moto.webp',london:'london.webp',sevilla:'sevilla.webp',fuji:'fuji.webp',giza:'giza.webp',rome:'rome.webp',rio:'rio.webp'}
+const art={B3:'B3.webp',B4:'B4.webp',A7:'A7.webp',B20:'B20.webp',A15:'A15.webp',B25:'B25.webp',B36:'B36.webp',B2:'B2.webp',D1:'D1.webp',B21:'B21.webp',B35:'B35.webp',C2:'C2.webp',C12:'C12.webp',droga1:'droga1.webp',droga2:'droga2.webp',droga3:'droga3.webp',droga4:'droga4.webp',droga5:'droga5.webp',droga6:'droga6.webp',droga7:'droga7.webp',droga8:'droga8.webp',rn01:'rn01.webp',rn02:'rn02.webp',rn03:'rn03.webp',rn04:'rn04.webp',rn05:'rn05.webp',rn06:'rn06.webp',rn07:'rn07.webp',rn08:'rn08.webp',rn09:'rn09.webp',rn10:'rn10.webp',rn11:'rn11.webp',rn12:'rn12.webp',rn13:'rn13.webp',rn14:'rn14.webp',rn15:'rn15.webp',rn16:'rn16.webp',rn17:'rn17.webp',rn18:'rn18.webp',rn19:'rn19.webp',rn20:'rn20.webp',rn21:'rn21.webp',rn22:'rn22.webp',rp01:'rp01.webp',rp02:'rp02.webp',rp03:'rp03.webp',rp04:'rp04.webp',rp05:'rp05.webp',rp06:'rp06.webp',rp07:'rp07.webp',rp08:'rp08.webp',rp09:'rp09.webp',rp10:'rp10.webp',rp11:'rp11.webp',rp12:'rp12.webp',rp13:'rp13.webp',rp14:'rp14.webp',rp15:'rp15.webp',rp16:'rp16.webp',rp17:'rp17.webp',rs01:'rs01.webp',rs02:'rs02.webp',rs03:'rs03.webp',rs04:'rs04.webp',rs05:'rs05.webp',rs06:'rs06.webp',rs07:'rs07.webp',rs08:'rs08.webp',rs09:'rs09.webp',rs10:'rs10.webp',rs11:'rs11.webp',rs12:'rs12.webp',rs13:'rs13.webp',rs14:'rs14.webp',rs15:'rs15.webp',rs16:'rs16.webp',rs17:'rs17.webp',rs18:'rs18.webp',rs19:'rs19.webp',rw01:'rw01.webp',rw02:'rw02.webp',rw03:'rw03.webp',rw04:'rw04.webp',rw05:'rw05.webp',rw06:'rw06.webp',rw07:'rw07.webp',rw08:'rw08.webp',rw09:'rw09.webp',rw10:'rw10.webp',rw11:'rw11.webp',rw12:'rw12.webp',rw13:'rw13.webp',rw14:'rw14.webp',rw15:'rw15.webp',rw16:'rw16.webp',rw17:'rw17.webp',rw18:'rw18.webp',rw19:'rw19.webp',rw20:'rw20.webp',rw21:'rw21.webp',rw22:'rw22.webp',rw23:'rw23.webp',auto:'auto.webp',moto:'moto.webp',london:'london.webp',sevilla:'sevilla.webp',fuji:'fuji.webp',giza:'giza.webp',rome:'rome.webp',rio:'rio.webp'}
 function card(prompt,img,options,key,hint,info){
  const answers=options.split('|').map((text,i)=>({text,id:i+1}))
  return {id:uid(),prompt,img,answers,key,multi:key.length>1,hint,info}
@@ -561,7 +611,7 @@ for(const course of Object.values(languages)){
 }
 // Preserve the Italian flag used by saved attempts and earlier course files.
 function courseLanguage(q){return q?.language==='es'?'es':q?.italian?'it':''}
-function courseHome(q){return q.rail?'rail':q.moto==='B'?'car':q.moto?'moto':languages[courseLanguage(q)]?.menu||'library'}
+function courseHome(q){return q.ranks?'ranks':q.rail?'rail':q.moto==='B'?'car':q.moto?'moto':languages[courseLanguage(q)]?.menu||'library'}
 function languageQuiz(lang,topic=-1){
  const course=languages[lang]
  const name=topic===-1?course.title:course.name+' · '+(topic===-2?'trening':course.topics[topic].title)
@@ -659,6 +709,184 @@ function motorMenu(cat=motorCategory){
  </details></div>`
 }
 
+// Kolejność rosnąca. Pierwsze 22 wiersze wojskowe odpowiadają sobie parami.
+const rankSets={
+ w:{title:'Wojska Lądowe i Siły Powietrzne',cover:'rw18',groups:[
+ ['Szeregowi',
+  ['szeregowy','Brak oznak stopnia. Sam guzik nie oznacza stopnia.'],
+  ['starszy szeregowy','Jedna srebrna belka bez obramowania.'],
+  ['starszy szeregowy specjalista','Jedna srebrna belka z czerwonymi krawędziami.']],
+ ['Podoficerowie młodsi',
+  ['kapral','Dwie srebrne belki.'],
+  ['starszy kapral','Trzy srebrne belki.'],
+  ['plutonowy','Cztery srebrne belki.'],
+  ['sierżant','Srebrne obszycie i jedna krokiewka w kształcie litery V.'],
+  ['starszy sierżant','Srebrne obszycie i dwie krokiewki.'],
+  ['młodszy chorąży','Jedna gwiazdka nad krokiewką i srebrne obszycie.']],
+ ['Podoficerowie starsi',
+  ['chorąży','Jedna gwiazdka i obszycie bez krokiewki.'],
+  ['starszy chorąży','Dwie gwiazdki i srebrne obszycie. U podporucznika nie ma obszycia.'],
+  ['starszy chorąży sztabowy','Cztery gwiazdki i srebrne obszycie. U kapitana nie ma obszycia.']],
+ ['Oficerowie młodsi',
+  ['podporucznik','Dwie gwiazdki bez obszycia i belek.'],
+  ['porucznik','Trzy gwiazdki bez obszycia i belek.'],
+  ['kapitan','Cztery gwiazdki bez obszycia i belek.']],
+ ['Oficerowie starsi',
+  ['major','Jedna gwiazdka nad dwiema belkami.'],
+  ['podpułkownik','Dwie gwiazdki nad dwiema belkami.'],
+  ['pułkownik','Trzy gwiazdki nad dwiema belkami.']],
+ ['Generałowie',
+  ['generał brygady','Jedna gwiazdka nad wężykiem generalskim.'],
+  ['generał dywizji','Dwie gwiazdki nad wężykiem generalskim.'],
+  ['generał broni','Trzy gwiazdki nad wężykiem generalskim.'],
+  ['generał','Cztery gwiazdki nad wężykiem generalskim.']],
+ ['Najwyższy stopień wojskowy',
+  ['Marszałek Polski','Dwie skrzyżowane buławy nad wężykiem. To najwyższy stopień wojskowy w Polsce.']]
+ ]},
+ n:{title:'Marynarka Wojenna',cover:'rn15',groups:[
+ ['Szeregowi',
+  ['marynarz','Brak oznak stopnia na naramienniku.'],
+  ['starszy marynarz','Jedna złota belka bez obramowania.'],
+  ['starszy marynarz specjalista','Jedna złota belka z czerwonymi krawędziami.']],
+ ['Podoficerowie młodsi',
+  ['mat','Dwie złote belki.'],
+  ['starszy mat','Trzy złote belki.'],
+  ['bosmanmat','Cztery złote belki.'],
+  ['bosman','Jedna złota krokiewka w kształcie litery V.'],
+  ['starszy bosman','Dwie złote krokiewki.'],
+  ['młodszy chorąży marynarki','Krokiewka z łukiem w środku, bez belek nad nią.']],
+ ['Podoficerowie starsi',
+  ['chorąży marynarki','Jedna belka nad krokiewką z łukiem.'],
+  ['starszy chorąży marynarki','Dwie belki nad krokiewką z łukiem.'],
+  ['starszy chorąży sztabowy marynarki','Cztery belki nad krokiewką z łukiem.']],
+ ['Oficerowie młodsi',
+  ['podporucznik marynarki','Dwa jednakowe paski. Górny tworzy pętlę.'],
+  ['porucznik marynarki','Trzy jednakowe paski. Górny tworzy pętlę.'],
+  ['kapitan marynarki','Cztery jednakowe paski. Górny tworzy pętlę.']],
+ ['Oficerowie starsi',
+  ['komandor podporucznik','Nad szerokim pasem jest jeden węższy pasek z pętlą.'],
+  ['komandor porucznik','Nad szerokim pasem są dwa węższe paski. Górny tworzy pętlę.'],
+  ['komandor','Nad szerokim pasem są trzy węższe paski. Górny tworzy pętlę.']],
+ ['Admirałowie',
+  ['kontradmirał','Jeden pasek z pętlą nad wężykiem admiralskim.'],
+  ['wiceadmirał','Dwa paski nad wężykiem admiralskim. Górny tworzy pętlę.'],
+  ['admirał floty','Trzy paski nad wężykiem admiralskim. Górny tworzy pętlę.'],
+  ['admirał','Cztery paski nad wężykiem admiralskim. Górny tworzy pętlę.']]
+ ]},
+ p:{title:'Policja',cover:'rp08',groups:[
+ ['Szeregowi',
+  ['posterunkowy','Brak oznak stopnia na naramienniku.'],
+  ['starszy posterunkowy','Jedna pozioma srebrna belka.']],
+ ['Podoficerowie',
+  ['sierżant Policji','Jedna srebrna krokiewka.'],
+  ['starszy sierżant Policji','Dwie srebrne krokiewki.'],
+  ['sierżant sztabowy Policji','Trzy srebrne krokiewki.']],
+ ['Aspiranci',
+  ['młodszy aspirant Policji','Jedna gwiazdka na pionowej linii.'],
+  ['aspirant Policji','Dwie gwiazdki na pionowej linii.'],
+  ['starszy aspirant Policji','Trzy gwiazdki na pionowej linii.'],
+  ['aspirant sztabowy Policji','Cztery gwiazdki na pionowej linii.']],
+ ['Oficerowie młodsi',
+  ['podkomisarz Policji','Dwie gwiazdki bez pionowej linii i belek.'],
+  ['komisarz Policji','Trzy gwiazdki bez pionowej linii i belek.'],
+  ['nadkomisarz Policji','Cztery gwiazdki bez pionowej linii i belek.']],
+ ['Oficerowie starsi',
+  ['podinspektor Policji','Jedna gwiazdka nad dwiema belkami.'],
+  ['młodszy inspektor Policji','Dwie gwiazdki nad dwiema belkami.'],
+  ['inspektor Policji','Trzy gwiazdki nad dwiema belkami.']],
+ ['Generałowie',
+  ['nadinspektor Policji','Jedna gwiazdka nad wężykiem generalskim.'],
+  ['generalny inspektor Policji','Dwie gwiazdki nad wężykiem generalskim.']]
+ ]},
+ s:{title:'Państwowa Straż Pożarna',cover:'rs10',groups:[
+ ['Szeregowi',
+  ['strażak','Brak oznak stopnia na pochewce.'],
+  ['starszy strażak','Jedna złota belka.']],
+ ['Podoficerowie',
+  ['sekcyjny','Dwie złote belki.'],
+  ['starszy sekcyjny','Trzy złote belki.'],
+  ['młodszy ogniomistrz','Cztery złote belki.'],
+  ['ogniomistrz','Złote obramowanie z jedną krokiewką w środku.'],
+  ['starszy ogniomistrz','Złote obramowanie z dwiema krokiewkami w środku.']],
+ ['Aspiranci',
+  ['młodszy aspirant','W obramowaniu jest jedna gwiazdka nad krokiewką.'],
+  ['aspirant','W obramowaniu jest jedna gwiazdka bez krokiewki.'],
+  ['starszy aspirant','Dwie gwiazdki w złotym obramowaniu.'],
+  ['aspirant sztabowy','Trzy gwiazdki w złotym obramowaniu.']],
+ ['Oficerowie',
+  ['młodszy kapitan','Dwie gwiazdki bez obramowania i belek.'],
+  ['kapitan','Trzy gwiazdki bez obramowania i belek.'],
+  ['starszy kapitan','Cztery gwiazdki bez obramowania i belek.'],
+  ['młodszy brygadier','Jedna gwiazdka nad dwiema belkami.'],
+  ['brygadier','Dwie gwiazdki nad dwiema belkami.'],
+  ['starszy brygadier','Trzy gwiazdki nad dwiema belkami.'],
+  ['nadbrygadier','Jedna gwiazdka nad wężykiem.'],
+  ['generał brygadier','Dwie gwiazdki nad wężykiem.']]
+ ]}
+}
+for(const [id,set] of Object.entries(rankSets)){
+ set.rows=set.groups.flatMap(([group,...rows])=>rows.map(([name,detail])=>({group,name,detail})))
+ set.rows.forEach((row,i)=>row.img='r'+id+String(i+1).padStart(2,'0'))
+}
+const rankIds=Object.keys(rankSets)
+function rankCard(id,i,pair=false){
+ const set=rankSets[id],row=set.rows[i]
+ const other=id==='w'?rankSets.n:id==='n'?rankSets.w:null
+ const target=pair?other:set
+ const rows=target.rows,correct=rows[i]
+ const near=rows.slice(Math.max(0,i-3),i+4).filter(r=>r!==correct)
+ const answers=shuffled([correct,...shuffled(near).slice(0,3)]).map(r=>r.name)
+ const prompt=pair?'Który stopień '+(id==='w'?'w Marynarce Wojennej':'w Wojskach Lądowych')+' odpowiada stopniowi „'+row.name+'”?':'Jaki to stopień?'
+ const equivalent=other?.rows[i]
+ const info=row.name+' — '+row.detail+(equivalent?' Odpowiednik '+(id==='w'?'w Marynarce Wojennej':'w Wojskach Lądowych')+' to '+equivalent.name+'.':'')
+ return {...card(prompt,row.img,answers.join('|'),[answers.indexOf(correct.name)+1],'',info),topic:set.title}
+}
+function rankQuiz(id){
+ const set=rankSets[id]
+ const title=set?.title||(id==='pairs'?'Odpowiedniki wojskowe':'Trening mieszany')
+ const cards=id==='pairs'?['w','n'].flatMap(k=>rankSets.n.rows.map((_,i)=>rankCard(k,i,true))):
+  id==='mix'?rankIds.flatMap(k=>shuffled(rankSets[k].rows.map((_,i)=>i)).slice(0,3).map(i=>rankCard(k,i))):
+  set.rows.map((_,i)=>rankCard(id,i))
+ return {id:'ranks-'+id,name:'Stopnie · '+title,ranks:true,cards:shuffled(cards)}
+}
+function rankStart(id){start(rankQuiz(id))}
+
+const rankSources=[
+ ['Stopnie wojskowe · art. 135','2022/655/text/U/D20220655Lj'],
+ ['Oznaki wojskowe · zał. 11, rys. 1–8','2022/1237/text/O/D20221237'],
+ ['Kolory oznak specjalistów · zmiana z 2024 r.','2024/64/text/O/D20240064'],
+ ['Stopnie policyjne · art. 47','1990/179/text/U/D19900179Lj'],
+ ['Dystynkcje Policji · zał. 2, część I','2022/1176/text/O/D20221176'],
+ ['Stopnie PSP · art. 50','1991/400/text/U/D19910400Lj'],
+ ['Oznaki PSP · załącznik, część I.1, rys. 2','2023/2530/text/O/D20232530']
+]
+function rankArt(){
+ return `<span class="rankArt" aria-hidden="true">${['rw18','rn14','rp08'].map(k=>`<img src="${art[k]}" alt="">`).join('')}</span>`
+}
+function rankEntry(){
+ return `<div class="panel listitem"><span class="thumb rankThumb">${rankArt()}</span><div class="grow"><h2>Stopnie służbowe</h2><small>Wojsko, Policja i PSP · 81 oznak</small></div><div class="flex"><button class="btn primary" onclick="go('ranks')">Wybierz formację ${icon('arrow',17)}</button></div></div>`
+}
+function rankTable(id){
+ const set=rankSets[id]
+ return `<details class="rankTable"><summary>${set.title}</summary>${set.groups.map(([group])=>`<h3>${group}</h3><div>${set.rows.filter(row=>row.group===group).map(row=>`<figure><img alt="${row.detail}" src="${art[row.img]}"><figcaption>${row.name}</figcaption></figure>`).join('')}</div>`).join('')}<button class="btn dark" onclick="rankStart('${id}')">Rozwiąż quiz · ${count(set.rows.length)}</button></details>`
+}
+function rankMenu(){
+ app.innerHTML=`<div class="railTop"><button onclick="go('library')">‹ &nbsp; Biblioteka</button><small>Polska · Wojsko, Policja i PSP</small></div>
+ ${game?.q.ranks&&!game.finished?`<section class="resume row"><div class="grow"><strong>${esc(game.q.name)}</strong><small>Pytanie ${game.index+1} z ${game.cards.length} · ${game.points} pkt</small></div><button class="btn dark" onclick="go('play')">Kontynuuj ${icon('arrow',16)}</button></section>`:''}
+ <section class="banner rankBanner"><div><h1>Stopnie służbowe</h1>
+ <p>Rozpoznaj stopień po oznace na naramienniku. W treningu mieszanym dostaniesz po trzy pytania z każdego działu.</p>
+ <button class="btn primary" onclick="rankStart('mix')">Losuj 12 pytań ${icon('arrow',18)}</button></div>${rankArt()}</section>
+ <h2 class="rankHeading">Wybierz formację</h2>
+ <div class="modules rankChoices">${rankIds.map(id=>rankSets[id]).map((set,i)=>`<button class="module" onclick="rankStart('${rankIds[i]}')"><img src="${art[set.cover]}" alt=""><span class="grow">${set.title}<small>${count(set.rows.length)}</small></span>${icon('arrow',18)}</button>`).join('')}
+ <button class="module" onclick="rankStart('pairs')"><span class="rankPair"><img src="${art.rw04}" alt=""><img src="${art.rn04}" alt=""></span><span class="grow">Odpowiedniki stopni wojskowych<small>44 pytania · Wojska Lądowe ↔ Marynarka Wojenna</small></span>${icon('arrow',18)}</button></div>
+ <h2 class="rankHeading">Tablice stopni</h2><p class="muted">Rozwiń dział, aby porównać oznaki od najniższego stopnia do najwyższego.</p>
+ ${rankIds.map(rankTable).join('')}
+ <div class="railnote">Wojska Lądowe i Siły Powietrzne mają ten sam układ oznak. Pokazujemy je na zielonym naramienniku Wojsk Lądowych. Te same nazwy stopni obowiązują też w Wojskach Specjalnych i Wojskach Obrony Terytorialnej. Marynarka Wojenna ma własne nazwy i oznaki. Marszałek Polski to najwyższy stopień w całym wojsku.
+ <details><summary>Źródła i zakres quizu</summary>
+ <p>Rysunki są uproszczone. Pokazują wybrane wzory naramienników i pochewek. Dział strażacki obejmuje Państwową Straż Pożarną. Dokumenty PDF wymagają internetu.</p>
+ ${rankSources.map(([title,path])=>`<a class="source" href="https://api.sejm.gov.pl/eli/acts/DU/${path}.pdf" target="_blank" rel="noopener">${title}</a>`).join('<br>')}</details></div>`
+}
+
 function read(key){try{return JSON.parse(localStorage.getItem('fiszka-'+key))||[]}catch{return []}}
 function save(key,data){try{localStorage.setItem('fiszka-'+key,JSON.stringify(data));return true}catch{return false}}
 let mobileStore
@@ -666,7 +894,7 @@ let mine=read('quizzes'),historyList=read('scores'),mode='play',game,draft,dirty
 const quizzes=()=>[...mine,...samples]
 const count=n=>n===1?'1 pytanie':n+' '+(n%10>=2&&n%10<=4&&!(n%100>=12&&n%100<=14)?'pytania':'pytań')
 function header(){
- const section=['rail','italy','spain','moto','car','files','create'].includes(mode)?'library':mode
+ const section=['rail','italy','spain','moto','car','ranks','files','create'].includes(mode)?'library':mode
  const items=[['play','book','Rozwiązuj'],['library','layers','Biblioteka'],['scores','chart','Wyniki']]
  $('#bar').innerHTML=`<button class="brand" onclick="go('library')">${logo}Fiszka</button><nav aria-label="Nawigacja główna">${items.map(([m,i,t])=>`<button ${section===m?'class="active" aria-current="page"':''} onclick="go('${m}')">${icon(i)}${t}</button>`).join('')}</nav><button class="btn dark" onclick="go('create')">${icon('plus')} Utwórz quiz</button>`
 }
@@ -682,22 +910,24 @@ function quickStart(){
   ['Prawo jazdy A2',10,art.moto,()=>ride(-2,'A2')],
   ['Włoski w podróży',8,art.rome,()=>travel(-2,'it')],
   ['Hiszpański w podróży',8,art.sevilla,()=>travel(-2,'es')],
+  ['Stopnie służbowe',12,art.rw18,()=>rankStart('mix')],
   ...quizzes().map(q=>[q.name,q.cards.length,quizCover(q),()=>start(q)])
  ]
  app.innerHTML=`<h1>Wybierz quiz</h1><p class="muted">Zacznij trening lub rozwiąż własny quiz. Gdy przerwiesz, zakładka „Rozwiązuj” przywróci bieżące pytanie.</p>
- <div class="modules quick">${choices.map(([name,total,photo],i)=>`<button class="module">${photo?`<img alt="" src="${photo}">`:`<span class="badge">${icon('book')}</span>`}<span class="grow">${esc(name)}<small>${i<6?'Losuj · ':''}${count(total)}</small></span>${icon('arrow',18)}</button>`).join('')}</div>
+ <div class="modules quick">${choices.map(([name,total,photo],i)=>`<button class="module">${photo?`<img alt="" src="${photo}">`:`<span class="badge">${icon('book')}</span>`}<span class="grow">${esc(name)}<small>${i<7?'Losuj · ':''}${count(total)}</small></span>${icon('arrow',18)}</button>`).join('')}</div>
  <button class="btn outline" onclick="go('library')">${icon('layers',18)} Pełne kursy i tematy</button>`
  app.querySelectorAll('.quick button').forEach((el,i)=>el.onclick=choices[i][3])
 }
 function go(next,showResult=false){
  if(dirty&&!confirm('Opuścić edytor i odrzucić niezapisane zmiany?'))return
  if(courseLanguage(game?.q))synth?.cancel()
- app.classList.toggle('itgame',!!(game?.q.moto||courseLanguage(game?.q))&&next==='play'&&!game.finished)
+ app.classList.toggle('itgame',!!(game?.q.moto||game?.q.ranks||courseLanguage(game?.q))&&next==='play'&&!game.finished)
  dirty=false;mode=next;header();window.scrollTo(0,0)
  if(next==='play'){if(!game||game.finished&&!showResult)quickStart();else render()}
  if(next==='library')library()
  if(next==='rail')railway()
  if(next==='moto')motorMenu()
+ if(next==='ranks')rankMenu()
  if(next==='car')motorMenu('B')
  if(next==='italy')languageMenu('it')
  if(next==='spain')languageMenu('es')
@@ -723,14 +953,14 @@ function render(){
  app.innerHTML=`<div class="row"><button class="topic" title="Zmień quiz" onclick="go(courseHome(game.q))"><div class="badge">${g.q.id==='ang'||g.q.moto?`<img style="width:100%;height:100%;object-fit:cover;border-radius:inherit" alt="" src="${g.q.moto==='B'?art.auto:g.q.moto?art.moto:art.london}">`:icon(g.q.id==='geo'?'globe':'layers',24)}</div><span>${esc(g.q.moto&&g.q.name.startsWith('Prawo jazdy '+g.q.moto+' · '+c.topic)?'Prawo jazdy '+g.q.moto:g.q.name)}</span>${icon('down',18,'#77746e')}</button>
  <div class="flex stats"><span><span class="hide">Pytanie </span><strong>${g.index+1}</strong> z ${n}</span><strong class="flex score">${icon('cup',21,'#e95221')}${g.points} pkt</strong></div></div>
  <div class="track ${n>30?'many':''}">${n>30?`<i class="done" style="width:${100*(g.index+1)/n}%"></i>`:g.cards.map((_,i)=>`<i class="${i<=g.index?'done':''}"></i>`).join('')}</div>
- <div class="stack ${c.img?'':'noimg'}"><div class="sheet ${g.q.rail?'rail':g.q.moto?'motocard itcard':courseLanguage(g.q)?'itcard':''} ${c.img?'':'noimg'} ${wide?'wide':''}">
- ${c.img?`<button class="photo ${art[c.img]&&!g.q.moto?'cover':''}" onclick="enlarge()" aria-label="Powiększ ilustrację"><img src="${imageSrc(c)}" alt="Ilustracja do pytania"><span class="zoom">${icon('expand',21)}</span></button>`:''}
+ <div class="stack ${c.img?'':'noimg'}"><div class="sheet ${g.q.rail?'rail':g.q.ranks?'motocard itcard rankcard':g.q.moto?'motocard itcard':courseLanguage(g.q)?'itcard':''} ${c.img?'':'noimg'} ${wide?'wide':''}">
+ ${c.img?`<button class="photo ${art[c.img]&&!g.q.moto&&!g.q.ranks?'cover':''}" onclick="enlarge()" aria-label="Powiększ ilustrację"><img src="${imageSrc(c)}" alt="Ilustracja do pytania"><span class="zoom">${icon('expand',21)}</span></button>`:''}
  <section class="question">${c.topic?`<p class="itlabel">${esc(c.topic)}</p>`:''}<h1>${esc(c.prompt)}</h1>
  <div class="flex sub">${c.multi?icon('box',17)+'Zaznacz wszystkie poprawne odpowiedzi':icon('radio',17)+'Wybierz jedną odpowiedź'}</div>
  <div class="answers ${c.multi?'multi':''}">${c.answers.map((a,i)=>`<button type="button" class="option" onclick="pick(${i})"><span class="letter">${answerLabels(c)[i]}</span>${esc(a.text)}<span class="marker"></span></button>`).join('')}</div>
  <div id="msg" role="status"></div><div class="error" role="alert"></div>
  <button class="action btn primary" onclick="check()"></button></section></div></div>
- <div class="row foot"><div>${g.q.moto||courseLanguage(g.q)?`<button onclick="go(courseHome(game.q))">${icon('layers')} Zmień temat</button>`:''}${g.q.rail?`<button onclick="go('rail')">${icon('layers')} Zmień dział</button>`:''}${c.hint&&!g.checked?`<button onclick="hint()" id="hint">${icon('bulb')} Podpowiedź</button>`:''}</div>${!g.checked?`<button onclick="skip()">Pomiń pytanie ${icon('skip',19)}</button>`:''}</div><div class="tip" id="tip"></div>${railFooter(c)}`
+ <div class="row foot"><div>${g.q.moto||g.q.ranks||courseLanguage(g.q)?`<button onclick="go(courseHome(game.q))">${icon('layers')} Zmień temat</button>`:''}${g.q.rail?`<button onclick="go('rail')">${icon('layers')} Zmień dział</button>`:''}${c.hint&&!g.checked?`<button onclick="hint()" id="hint">${icon('bulb')} Podpowiedź</button>`:''}</div>${!g.checked?`<button onclick="skip()">Pomiń pytanie ${icon('skip',19)}</button>`:''}</div><div class="tip" id="tip"></div>${railFooter(c)}`
  paint()
  if(g.hint&&!g.checked)showHint()
 }
@@ -752,7 +982,7 @@ function paint(){
  const right=g.results[g.index].right
  $('#msg').innerHTML=`<div class="feedback ${right?'good':'bad'}"><b>${right?'Brawo! +1 pkt':'Nie tym razem. '}</b>${phraseFeedback(c)} ${esc(c.info||(!right?'Poprawne odpowiedzi oznaczono znakiem ✓.':''))}</div>`
  if(c.phrase)voiceButton()
- if(!g.q.rail&&!g.q.moto&&!courseLanguage(g.q)){$('.foot').hidden=true;$('.foot').style.display='none'}else{$('.foot').lastElementChild.matches('button')&&$('.foot').lastElementChild.remove()}$('#tip').textContent=''
+ if(!g.q.rail&&!g.q.moto&&!g.q.ranks&&!courseLanguage(g.q)){$('.foot').hidden=true;$('.foot').style.display='none'}else{$('.foot').lastElementChild.matches('button')&&$('.foot').lastElementChild.remove()}$('#tip').textContent=''
  }
  $('.action').innerHTML=(g.checked?(g.index+1===g.cards.length?'Zobacz wynik':'Następne pytanie'):'Sprawdź odpowiedź')+icon('arrow',21)
 }
@@ -796,18 +1026,18 @@ document.addEventListener('keydown',e=>{
 })
 function review(c,r){
  const names=ids=>c.answers.filter(a=>ids.includes(a.id)).map(a=>esc(a.text)).join(', ')
- return `<div class="review">${(c.page||game.q.moto)&&c.img?`<img class="railPhoto" alt="Ilustracja pytania" src="${imageSrc(c)}">`:''}<b>${esc(c.prompt)}</b><p class="muted">Twój wybór — ${names(r.picks)||'pominięto'}</p><p style="color:var(--green)">Poprawnie — ${names(c.key)}</p>${c.page?reference(c):''}</div>`
+ return `<div class="review">${(c.page||game.q.moto||game.q.ranks)&&c.img?`<img class="railPhoto" alt="Ilustracja pytania" src="${imageSrc(c)}">`:''}<b>${game.q.ranks&&c.topic?esc(c.topic)+' · ':''}${esc(c.prompt)}</b><p class="muted">Twój wybór — ${names(r.picks)||'pominięto'}</p><p style="color:var(--green)">Poprawnie — ${names(c.key)}</p>${c.page?reference(c):''}</div>`
 }
 function summary(){
  const g=game,errors=g.cards.filter((_,i)=>!g.results[i].right)
- app.innerHTML=`<section class="panel center">${icon('cup',54,'#ec561e')}<h1>${g.points} z ${g.cards.length} pkt · ${Math.round(100*g.points/g.cards.length)}%</h1><h2>${esc(g.q.name)}</h2><p>${errors.length?'Do powtórki — '+count(errors.length):'Wszystkie odpowiedzi poprawne!'}</p><div class="flex">${errors.length?`<button class="btn primary" onclick="repeatErrors()">Powtórz błędy</button>`:''}<button class="btn dark" onclick="start(game.q)">Zagraj ponownie</button><button class="btn outline" onclick="go(courseHome(game.q))">${g.q.rail?'Wybierz dział':g.q.moto||courseLanguage(g.q)?'Wybierz temat':'Biblioteka'}</button></div>${storageWarning?'<p class="error">Nie udało się trwale zapisać wyniku.</p>':''}</section>${errors.length?`<section class="panel"><h2>Błędy i pominięte pytania</h2>${g.cards.map((c,i)=>g.results[i].right?'':review(c,g.results[i])).join('')}</section>`:''}`
+ app.innerHTML=`<section class="panel center">${icon('cup',54,'#ec561e')}<h1>${g.points} z ${g.cards.length} pkt · ${Math.round(100*g.points/g.cards.length)}%</h1><h2>${esc(g.q.name)}</h2><p>${errors.length?'Do powtórki — '+count(errors.length):'Wszystkie odpowiedzi poprawne!'}</p><div class="flex">${errors.length?`<button class="btn primary" onclick="repeatErrors()">Powtórz błędy</button>`:''}<button class="btn dark" onclick="start(game.q)">Zagraj ponownie</button><button class="btn outline" onclick="go(courseHome(game.q))">${g.q.rail?'Wybierz dział':g.q.moto||g.q.ranks||courseLanguage(g.q)?'Wybierz temat':'Biblioteka'}</button></div>${storageWarning?'<p class="error">Nie udało się trwale zapisać wyniku.</p>':''}</section>${errors.length?`<section class="panel"><h2>Błędy i pominięte pytania</h2>${g.cards.map((c,i)=>g.results[i].right?'':review(c,g.results[i])).join('')}</section>`:''}`
 }
 function repeatErrors(){start(game.q,game.cards.filter((_,i)=>!game.results[i].right))}
 function scores(){
  app.innerHTML='<h1>Wyniki</h1>'+(historyList.length?historyList.map(r=>`<div class="panel row"><div class="grow"><h2>${esc(r.name)}</h2><small>${esc(r.date)}</small></div><b>${r.points} / ${r.total} pkt</b></div>`).join(''):'<div class="panel center"><h2>Tu zobaczysz swoje wyniki</h2><p class="muted">Ukończ quiz, aby zapisać pierwszy wynik.</p><br><button class="btn primary" onclick="go(\'play\')">Rozwiązuj</button></div>')
 }
 function library(){
- app.innerHTML='<h1>Biblioteka</h1><p class="muted">Wybierz kurs lub temat. Tu możesz też tworzyć i edytować własne quizy.</p>'+railEntry()+carEntry()+motorEntry()+languageEntry('it')+languageEntry('es')+quizzes().map((q,i)=>{
+ app.innerHTML='<h1>Biblioteka</h1><p class="muted">Wybierz kurs lub temat. Tu możesz też tworzyć i edytować własne quizy.</p>'+railEntry()+rankEntry()+carEntry()+motorEntry()+languageEntry('it')+languageEntry('es')+quizzes().map((q,i)=>{
  const picture=quizCover(q)
  return `<div class="panel listitem">${picture?`<img alt="" src="${picture}">`:`<div class="thumb badge">${icon('book',33)}</div>`}<div class="grow"><h2>${esc(q.name)}</h2><small>${count(q.cards.length)}${samples.includes(q)?' · Przykład':''}</small>${!samples.includes(q)&&mobileStore?mobileStore.shareControl(i):''}</div><div class="flex">${!samples.includes(q)?`<button class="btn" onclick="removeQuiz(${i})">Usuń</button>`:''}<button class="btn outline" onclick="edit(quizzes()[${i}])">${icon('edit',16)}${samples.includes(q)?'Edytuj kopię':'Edytuj'}</button><button class="btn primary" onclick="start(quizzes()[${i}])">Rozpocznij ${icon('arrow',17)}</button></div></div>`
  }).join('')
@@ -912,7 +1142,7 @@ async function saveDraft(){
 }
 window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue=true}})
 function initialView(){
- const routes={samochod:'car',motocykl:'moto',hiszpanski:'spain',wloski:'italy',kolej:'rail'}
+ const routes={stopnie:'ranks',samochod:'car',motocykl:'moto',hiszpanski:'spain',wloski:'italy',kolej:'rail'}
  const key=location.hash.slice(1)
  if(key==='semafory'&&!game)return train(0)
  const path=location.pathname.split('/').at(-2)
@@ -1083,6 +1313,7 @@ enableOffline()
 
 // Only the public installation page is shared, even from shortcuts or previews.
 const installationUrl='https://kloosekdev001.github.io/fiszka/telefon/'
+const appDescription=document.querySelector('meta[name="description"]').content
 const shareRow=document.createElement('div')
 shareRow.id='shareRow'
 shareRow.innerHTML=`
@@ -1103,19 +1334,31 @@ appLinkDialog.setAttribute('aria-labelledby','appLinkTitle')
 appLinkDialog.innerHTML=`<div class="appLinkBody">
  <button id="closeAppLink" type="button" aria-label="Zamknij okno udostępniania">${icon('x',20)}</button>
  <h2 id="appLinkTitle">Udostępnij Fiszkę</h2>
- <p class="muted">Zeskanuj kod aparatem telefonu lub wyślij znajomym link do instalacji.</p>
+ <p class="muted">Zeskanuj kod aparatem telefonu lub skopiuj wiadomość dla znajomych.</p>
  <img src="data:image/png;base64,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" alt="Kod QR do instalacji Fiszki" width="205" height="205">
- <label for="appUrl">Link do aplikacji</label>
- <textarea id="appUrl" rows="2" readonly spellcheck="false">${installationUrl}</textarea>
- <button type="button" id="copyAppLink" class="btn dark" autofocus>Kopiuj link</button>
+ <label class="includeDescription"><input type="checkbox" id="withDescription" checked>Dołącz opis i podpis autora</label>
+ <textarea id="appUrl" aria-label="Wiadomość z linkiem do aplikacji" rows="2" readonly spellcheck="false">${installationUrl}</textarea>
+ <button type="button" id="copyAppLink" class="btn dark" autofocus>Kopiuj opis i link</button>
  <p id="copyNote" role="status"></p>
  <p class="muted">Na iPhonie otwórz link w Safari, a na Androidzie w Chrome.</p>
  </div>`
 document.body.append(appLinkDialog)
 const appUrl=$('#appUrl'),copyNote=$('#copyNote')
+const withDescription=$('#withDescription')
+function updateAppMessage(){
+ appUrl.value=withDescription.checked?appDescription+'\n\n'+installationUrl:installationUrl
+ $('#copyAppLink').textContent=withDescription.checked?'Kopiuj opis i link':'Kopiuj sam link'
+ appUrl.style.height='auto'
+ appUrl.style.height=(appUrl.scrollHeight+2)+'px'
+ copyNote.textContent=''
+}
+withDescription.onchange=updateAppMessage
 function showInstallationLink(message=''){
- copyNote.textContent=message
+ withDescription.checked=true
  if(!appLinkDialog.open)appLinkDialog.showModal()
+ updateAppMessage()
+ appLinkDialog.scrollTop=0
+ copyNote.textContent=message
 }
 appLinkDialog.onclick=event=>{if(event.target===appLinkDialog)appLinkDialog.close()}
 appLinkDialog.onkeydown=event=>event.stopPropagation()
@@ -1123,18 +1366,18 @@ $('#closeAppLink').onclick=()=>appLinkDialog.close()
 appUrl.onclick=()=>appUrl.select()
 $('#copyAppLink').onclick=async()=>{
  try{
-  await navigator.clipboard.writeText(installationUrl)
-  copyNote.textContent='Link skopiowany. Możesz go wkleić do wiadomości.'
+  await navigator.clipboard.writeText(appUrl.value)
+  copyNote.textContent=withDescription.checked?'Opis i link skopiowane.':'Link skopiowany.'
  }catch{
   appUrl.focus()
   appUrl.select()
-  appUrl.setSelectionRange(0,installationUrl.length)
-  copyNote.textContent='Skopiuj zaznaczony link ręcznie z menu urządzenia.'
+  appUrl.setSelectionRange(0,appUrl.value.length)
+  copyNote.textContent='Skopiuj zaznaczony tekst ręcznie z menu urządzenia.'
  }
 }
 shareRow.querySelector('#showAppLink').onclick=()=>showInstallationLink()
 shareRow.querySelector('#shareApp').onclick=async()=>{
- const data={title:'Fiszka',text:'Wypróbuj Fiszkę! Otwórz link w Safari na iPhonie lub w Chrome na Androidzie, aby zainstalować aplikację.',url:installationUrl}
+ const data={title:'Fiszka · Kloosek',text:appDescription,url:installationUrl}
  try{
   if(!navigator.share||(navigator.canShare&&!navigator.canShare(data)))return showInstallationLink()
   await navigator.share(data)
@@ -1223,6 +1466,11 @@ async function shareQuiz(q){
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.8.0',date:'23 grudnia 2026',changes:[
+  'Nowy kurs „Stopnie służbowe” obejmuje 81 oznak wojska, Policji i Państwowej Straży Pożarnej. Porównaj je na tablicach lub rozwiąż quiz wybranej formacji.',
+  'Wylosuj 12 pytań z czterech działów albo sprawdź znajomość 22 par odpowiedników stopni w Wojskach Lądowych i Marynarce Wojennej.',
+  '„Udostępnij aplikację” dołącza opis Fiszki i podpis autora Kloosek. Możesz też skopiować sam link.'
+ ]},
  {version:'1.7.0',date:'23 grudnia 2026',changes:[
   'Nowy kurs „Prawo jazdy B” zawiera 96 pytań w 12 tematach. Przećwicz pierwszeństwo na schematach skrzyżowań, rozpoznaj znaki lub wylosuj 12 pytań.',
   '„Rozwiązuj” wznawia rozpoczęty quiz. Jeśli nie masz rozpoczętej próby, wybierasz trening lub quiz. „Biblioteka” zawiera pełne kursy, tematy i narzędzia do zarządzania quizami.'
@@ -1416,7 +1664,7 @@ function progressView(){
 // Portable files use a single table of embedded images, shared by all questions.
 const maxFileSize=64*1024*1024
 function availableCourses(){
- return [...quizzes(),languageQuiz('it'),languageQuiz('es'),motorQuiz('A'),motorQuiz('A2'),motorQuiz('B'),
+ return [...quizzes(),languageQuiz('it'),languageQuiz('es'),motorQuiz('A'),motorQuiz('A2'),motorQuiz('B'),...[...rankIds,'pairs'].map(rankQuiz),
   {name:'Sygnalizacja kolejowa Ie-1',rail:true,cards:bank},...units]
 }
 async function embedImage(key){
@@ -1438,7 +1686,7 @@ async function portableFile(selected){
  const backup=!selected
  const images=new Map()
  function pack(q){
-  return {name:q.name,rail:!!q.rail,italian:!!q.italian,moto:q.moto,language:courseLanguage(q)||undefined,cards:q.cards.map(c=>{
+  return {name:q.name,rail:!!q.rail,ranks:!!q.ranks,italian:!!q.italian,moto:q.moto,language:courseLanguage(q)||undefined,cards:q.cards.map(c=>{
    if(c.img&&!images.has(c.img))images.set(c.img,images.size)
    const position=id=>c.answers.findIndex(a=>a.id===id)
    return {prompt:c.prompt,img:c.img?images.get(c.img):null,answers:c.answers.map(a=>a.text),
@@ -1495,7 +1743,7 @@ function unpackCourse(q,images){
   if(item.topic!==undefined)c.topic=field(item.topic,200)
   return c
  })
- return {id:uid(),name:field(q.name,200),rail:q.rail===true,moto:['A','A2','B'].includes(q.moto)?q.moto:undefined,italian:q.italian===true,language:q.language==='es'?'es':undefined,cards}
+ return {id:uid(),name:field(q.name,200),rail:q.rail===true,ranks:q.ranks===true,moto:['A','A2','B'].includes(q.moto)?q.moto:undefined,italian:q.italian===true,language:q.language==='es'?'es':undefined,cards}
 }
 function unpackSession(s,images){
  const q=unpackCourse(s.course,images)
@@ -1609,7 +1857,7 @@ async function prepareFile(button,q){
  finally{button.disabled=false;if(q)select.disabled=false}
 }
 function sameCourse(a,b){
- if(a.moto!==b.moto||a.name!==b.name||a.cards.length!==b.cards.length||courseLanguage(a)!==courseLanguage(b)||!!a.rail!==!!b.rail)return false
+ if(a.moto!==b.moto||a.name!==b.name||a.cards.length!==b.cards.length||courseLanguage(a)!==courseLanguage(b)||!!a.ranks!==!!b.ranks||!!a.rail!==!!b.rail)return false
  return a.cards.every((c,i)=>{
   const other=b.cards[i]
   return ['prompt','img','hint','info','topic','phrase','page','ref'].every(k=>c[k]===other[k])&&

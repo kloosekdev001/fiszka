@@ -6,6 +6,16 @@ Pytania w kursach „Prawo jazdy A i A2” oraz „Prawo jazdy B” są autorski
 
 Podstawę pytań o uprawnienia, ruch drogowy i egzamin stanowią [ustawa o kierujących pojazdami](https://api.sejm.gov.pl/eli/acts/DU/2011/151/text/U/D20110151Lj.pdf), [Prawo o ruchu drogowym](https://api.sejm.gov.pl/eli/acts/DU/1997/602/text/U/D19970602Lj.pdf) i [rozporządzenie dotyczące egzaminowania](https://api.sejm.gov.pl/eli/acts/DU/2023/2659/text/O/D20232659.pdf) wraz ze zmianami z [2024 r.](https://api.sejm.gov.pl/eli/acts/DU/2024/56/text/O/D20240056.pdf) i [2025 r.](https://api.sejm.gov.pl/eli/acts/DU/2025/696/text/O/D20250696.pdf).
 
+Quiz „Stopnie służbowe” zawiera autorskie, uproszczone schematy naramienników i pochewek. Nazwy, kolejność i wygląd oznak opracowano na podstawie poniższych przepisów.
+
+- [Stopnie wojskowe · art. 135](https://api.sejm.gov.pl/eli/acts/DU/2022/655/text/U/D20220655Lj.pdf)
+- [Oznaki wojskowe · zał. 11, rys. 1–8](https://api.sejm.gov.pl/eli/acts/DU/2022/1237/text/O/D20221237.pdf)
+- [Kolory oznak specjalistów · zmiana z 2024 r.](https://api.sejm.gov.pl/eli/acts/DU/2024/64/text/O/D20240064.pdf)
+- [Stopnie policyjne · art. 47](https://api.sejm.gov.pl/eli/acts/DU/1990/179/text/U/D19900179Lj.pdf)
+- [Dystynkcje Policji · zał. 2, część I](https://api.sejm.gov.pl/eli/acts/DU/2022/1176/text/O/D20221176.pdf)
+- [Stopnie PSP · art. 50](https://api.sejm.gov.pl/eli/acts/DU/1991/400/text/U/D19910400Lj.pdf)
+- [Oznaki PSP · załącznik, część I.1, rys. 2](https://api.sejm.gov.pl/eli/acts/DU/2023/2530/text/O/D20232530.pdf)
+
 Krój pisma Inter jest udostępniony na licencji SIL Open Font License 1.1. Tekst licencji i informacja o autorstwie znajdują się w plikach HTML.
 
 Licencja MIT projektu nie nadaje dodatkowych praw do materiałów pochodzących od innych podmiotów.
