@@ -258,7 +258,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 <link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
-<meta name="fiszka-build" content="9093b95cb6a756"><style>
+<meta name="fiszka-build" content="84143545317f2f"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:0 auto 26px}
@@ -320,6 +320,36 @@ header{padding-top:env(safe-area-inset-top)}
  .resume small{font-size:12px}
  .transfers .panel{padding:18px}
  .transfers h1{font-size:26px}
+}
+</style>
+<style>
+#releaseFooter{text-align:center;padding:0 12px 24px;color:#68635e}
+#releaseFooter button{font-size:14px;min-height:44px;gap:14px;flex-wrap:wrap;font-weight:500}
+#releaseFooter b{display:flex;align-items:center;gap:6px;border-left:1px solid #d5d0c8;padding-left:14px;color:#aa3917;font-weight:620}
+#releaseHistory{width:min(480px,92vw);max-height:85vh;max-height:85dvh;overflow:auto;overscroll-behavior:contain;border-radius:22px;color:var(--ink);background:#fffefa}
+#releaseHistory::backdrop{background:#211b1766}
+.historyBody{padding:24px}
+#historyTitle{font-size:24px;padding-right:36px}
+#releaseHistory button{width:44px;height:44px;top:17px;right:14px;background:#f3f0eb}
+#releaseHistory section{margin-top:18px;border-top:1px solid var(--line);padding-top:18px}
+#releaseHistory h3{margin:0 0 2px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:18px}
+#releaseHistory h3 span{font-size:12px;border-radius:20px;padding:4px 10px;background:#ffede3;color:#a93611}
+#releaseHistory ul{margin:10px 0 0;padding-left:20px;font-size:15px;line-height:1.55}
+#releaseHistory li+li{margin-top:5px}
+#releaseHistory li::marker{color:var(--accent)}
+#releaseNotice{display:flex;align-items:center;gap:12px;width:min(1010px,92%);margin:18px auto 0;background:#e6f4eb;color:#145539;border:1px solid #c3e3d1;border-radius:17px;padding:12px 12px 12px 18px;font-size:15px}
+.releaseMark{display:grid;place-items:center;border-radius:50%;background:#16744a;color:white;width:34px;height:34px}
+#releaseNotice .grow{display:flex;gap:4px 16px;flex-wrap:wrap;align-items:center}
+.showChanges{border-bottom:1px solid currentColor;gap:5px}
+.dismissRelease{width:44px;height:44px;border-radius:50%}
+#releaseNotice button:hover{color:#0e432c;background:#d1ebdd}
+@media(max-width:800px){
+ #releaseNotice{max-width:590px;align-items:flex-start;padding:12px 6px 12px 14px;gap:10px;font-size:14px}
+ .releaseMark{width:26px;height:26px;margin-top:3px}
+ .releaseMark svg{width:17px}
+ .showChanges{padding:5px 0 2px}
+ .dismissRelease{margin-top:-6px}
+ .historyBody{padding:20px}
 }
 </style>
 </head>
@@ -814,6 +844,59 @@ retryCache.onclick=enableOffline
 window.addEventListener('online',()=>{if(stateLine.className==='failed')enableOffline()})
 enableOffline()
 
+// Add each release at the top. The offline build hash is independent.
+const releases=[
+ {version:'1.1.0',date:'23 grudnia 2026',changes:[
+  'Numer wersji znajdziesz na dole każdego ekranu.',
+  'Po aktualizacji Fiszka pokaże krótkie powiadomienie.',
+  'Historię zmian możesz otworzyć także bez internetu.'
+ ]},
+ {version:'1.0.0',date:'23 grudnia 2026',changes:[
+  'Quizy z sygnalizacji kolejowej, włoskiego, angielskiego i geografii.',
+  'Tworzenie, import i eksport własnych quizów z obrazkami.',
+  'Nauka offline, wznawianie quizu i kopie zapasowe wyników.'
+ ]}
+]
+const currentVersion=releases[0].version
+const releaseFooter=document.createElement('footer')
+releaseFooter.id='releaseFooter'
+releaseFooter.innerHTML=`<button aria-haspopup="dialog" aria-controls="releaseHistory">
+ <span>Fiszka ${currentVersion}</span><b>Historia zmian ${icon('arrow',15)}</b></button>`
+deviceLink.after(releaseFooter)
+const releaseHistory=document.createElement('dialog')
+releaseHistory.id='releaseHistory'
+releaseHistory.setAttribute('aria-labelledby','historyTitle')
+releaseHistory.innerHTML=`<div class="historyBody">
+ <h2 id="historyTitle">Historia zmian</h2>
+ <button aria-label="Zamknij historię zmian" autofocus>${icon('x',20)}</button>
+ ${releases.map((r,i)=>`<section>
+  <h3>Fiszka ${r.version}${i===0?'<span>Obecna wersja</span>':''}</h3>
+  <small>${r.date}</small>
+  <ul>${r.changes.map(line=>`<li>${esc(line)}</li>`).join('')}</ul>
+ </section>`).join('')}
+ </div>`
+releaseFooter.after(releaseHistory)
+releaseHistory.querySelector('button').onclick=()=>releaseHistory.close()
+releaseHistory.onclick=e=>{if(e.target===releaseHistory)releaseHistory.close()}
+// Do not send answer shortcuts to the quiz under the dialog.
+releaseHistory.onkeydown=e=>e.stopPropagation()
+const historyButton=releaseFooter.querySelector('button')
+historyButton.onclick=()=>releaseHistory.showModal()
+function announceRelease(){
+ const banner=document.createElement('aside')
+ banner.id='releaseNotice'
+ banner.innerHTML=`<div class="releaseMark">${icon('check',22)}</div>
+  <div class="grow"><p role="status">Fiszka została zaktualizowana do wersji <strong>${currentVersion}</strong>.</p>
+  <button class="showChanges" aria-haspopup="dialog" aria-controls="releaseHistory">Zobacz zmiany ${icon('arrow',16)}</button></div>
+  <button class="dismissRelease" aria-label="Zamknij powiadomienie">${icon('x',19)}</button>`
+ app.before(banner)
+ banner.querySelector('.dismissRelease').onclick=()=>banner.remove()
+ banner.querySelector('.showChanges').onclick=()=>{
+  releaseHistory.showModal()
+  releaseHistory.addEventListener('close',()=>banner.remove(),{once:true})
+ }
+}
+
 // The question set is written once. Each answer updates only the small cursor.
 let database,activeAttempt=false
 const notice=document.createElement('p')
@@ -851,11 +934,20 @@ async function loadData(){
  database=await openDatabase()
  database.onversionchange=()=>database.close()
  const data=await new Promise((resolve,reject)=>{
-  const tx=database.transaction('data','readonly')
+  const tx=database.transaction('data','readwrite')
   const store=tx.objectStore('data')
   const keys=['courses','scores','deck','cursor']
   const requests=keys.map(k=>store.get(k))
-  tx.oncomplete=()=>resolve(Object.fromEntries(keys.map((k,i)=>[k,requests[i].result])))
+  // Claim the announcement atomically across tabs. Version 1.0.0 always
+  // initialized courses, even when the learner created no quizzes.
+  const previous=store.get('release')
+  let updated=false
+  previous.onsuccess=()=>{
+   const seen=previous.result??(requests[0].result!==undefined?'1.0.0':null)
+   updated=releases.findIndex(r=>r.version===seen)>0
+   if(!seen||updated)store.put(releases[0].version,'release')
+  }
+  tx.oncomplete=()=>resolve({updated,...Object.fromEntries(keys.map((k,i)=>[k,requests[i].result]))})
   tx.onabort=reject
  })
  // Migrate earlier installations without removing the originals.
@@ -869,6 +961,7 @@ async function loadData(){
    activeAttempt=true
   }
  }
+ if(data.updated)announceRelease()
 }
 function cursor(g){
  return {id:g.attempt,index:g.index,picked:g.picked,results:g.results,points:g.points,checked:g.checked,hint:g.hint}
