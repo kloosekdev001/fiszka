@@ -487,6 +487,27 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .editReference{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;font-size:14px;margin-top:12px}
 .editReference button{color:#a82727;min-height:44px}
 .copyNotice{font-size:14px;color:var(--green);margin-top:12px}
+.restoreBuiltin{display:block;color:#9d3913;text-align:left;font-size:13px;padding:8px 0}
+.listitem[data-builtin]>.flex{gap:8px}
+.builtinInfo{margin:12px 0;font-size:14px;color:#625f59}
+.editor .editName:has(#partFilter){grid-template-columns:repeat(2,minmax(0,1fr))}
+.editor .editName label{min-width:0}
+.editCard[hidden]{display:none}
+.module:disabled,.railQuiz:disabled,.btn:disabled{opacity:.55;cursor:default}
+@media(max-width:800px){
+ .listitem[data-builtin]>.flex{width:100%}
+ .listitem[data-builtin] .btn{min-height:44px;font-size:13px;padding:9px 10px;gap:6px}
+ .listitem[data-builtin] .primary{flex:1}
+ .editor .editName:has(#partFilter){grid-template-columns:1fr}
+ .restoreBuiltin{min-height:44px}
+}
+
+.listitem[data-builtin=rail]>.thumb.badge{width:64px;height:64px}
+.listitem[data-builtin=rail]>.thumb.badge img{width:100%;height:100%;object-fit:contain}
+.editor .editName label{scroll-margin:12px}
+@media(max-width:540px){
+ .listitem[data-builtin=rail]>.thumb.badge{width:34px;height:56px}
+}
 
 .sheet .action{scroll-margin-block:10px}
 @media(max-width:800px){
@@ -532,7 +553,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .quick button:nth-child(2) img{object-fit:contain}
 @media(max-width:440px){nav button{padding:10px 6px;font-size:13px;gap:4px}nav button svg{width:16px}}
 @media(max-width:374px){nav button svg{display:none}.quick img,.quick .badge{width:46px;height:46px}}
-</style><meta name="fiszka-build" content="eda6a64a6e92a2"><style>
+</style><meta name="fiszka-build" content="97e21043c88296"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:26px auto;scroll-margin-top:16px}
@@ -773,8 +794,15 @@ function shuffled(array){
  for(let n=out.length-1;n>0;n--){const j=Math.floor(Math.random()*(n+1));[out[n],out[j]]=[out[j],out[n]]}
  return out
 }
+function railUnits(){
+ return units.map(g=>({...g,cards:partCards('rail',g.id,g.cards)}))
+}
+function railBase(){
+ return edition('rail')?railUnits().slice(0,-1).flatMap(g=>g.cards):baseSet
+}
 function train(i){
- let q=i<0?{id:'mix',rail:true,name:i===-1?'Trening Ie-1':'Ie-1 · zestaw podstawowy',cards:i===-1?shuffled(baseSet).slice(0,15):baseSet}:units[i]
+ const base=railBase()
+ const q=i<0?{id:'mix',rail:true,name:i===-1?'Trening Ie-1':'Ie-1 · zestaw podstawowy',cards:i===-1?shuffled(base).slice(0,15):base}:railUnits()[i]
  start({...q,cards:q.cards.map(c=>({...c,answers:shuffled(c.answers)}))})
 }
 function reference(c){
@@ -795,16 +823,17 @@ const railScene=`<svg viewBox="0 0 340 226" aria-hidden="true" class="railart">
 <circle cx="250" cy="43" r="15" fill="#48dc88"/><circle cx="250" cy="75" r="14" fill="#314549"/><circle cx="250" cy="106" r="14" fill="#314549"/>
 <path fill="url(#fade)" d="M0 0h340v226H0z"/></svg>`
 function railway(){
+ const privateQuiz=edition('rail'),size=railBase().length
  const thumbs=['r20a','r42a','r48d','r67a','r91d','r113b','r122a','r158a','r172a2','r188a','r202a','', 'r32a','r249b']
  app.innerHTML=`<div class="railTop"><button onclick="go('library')">‹ &nbsp; Biblioteka</button><small>PKP PLK · Ie-1</small></div>
  ${game?.q.rail&&!game.finished?`<section class="resume row"><div class="grow"><strong>${esc(game.q.name)}</strong><small>Pytanie ${game.index+1} z ${game.cards.length} · ${game.points} pkt</small></div><button class="btn dark" onclick="go('play')">Kontynuuj ${icon('arrow',16)}</button></section>`:''}
- <section class="banner railBanner">${railScene}<div><h1>Sygnalizacja kolejowa</h1>
- <p>${bank.length} pytań · ${units.length} działów<br>Ie-1 z 17.01.2026</p>
- <div class="flex wrap"><button class="btn primary" id="openSignals">${icon('book',18)} Poznaj semafory</button><button class="btn dark" onclick="train(-1)">Losuj 15 pytań ${icon('arrow',17)}</button></div></div></section>
- <div class="railIntro"><div><h2>Baza wiedzy</h2><p>Rozwiń dział, żeby się uczyć. Wybierz „Quiz”, żeby się sprawdzić.</p></div>
+ <section class="banner railBanner">${railScene}<div><h1>${esc(libraryName('rail'))}</h1>
+ <p>${count(privateQuiz?.cards.length??bank.length)} · ${units.length} działów<br>Ie-1 z 17.01.2026</p>
+ <div class="flex wrap"><button class="btn primary" id="openSignals">${icon('book',18)} Poznaj semafory</button><button class="btn dark" ${size?'':'disabled'} onclick="train(-1)">Losuj ${count(Math.min(15,size))} ${icon('arrow',17)}</button></div></div></section>
+ <div class="railIntro"><div><h2>Baza wiedzy</h2><p>${privateQuiz?'Tablice pokazują materiał z Ie-1. Przycisk „Quiz” otwiera Twoją wersję pytań.':'Rozwiń dział, żeby się uczyć. Wybierz „Quiz”, żeby się sprawdzić.'}</p></div>
  <input id="railSearch" type="search" aria-label="Szukaj w bazie wiedzy" placeholder="Szukaj, np. S 1, W 6a, stój" autocomplete="off"></div>
  <p id="railMatches" role="status"></p><div id="railGuide"></div>
- <div class="railAll"><button class="btn outline" onclick="train(-2)">Cały zestaw bez TSI OPE (${baseSet.length}) ${icon('arrow',17)}</button></div>
+ <div class="railAll"><button class="btn outline" ${size?'':'disabled'} onclick="train(-2)">Cały zestaw bez TSI OPE (${size}) ${icon('arrow',17)}</button></div>
  <div class="railnote">Materiał do nauki rozpoznawania znaków. Rysunki i znaczenia pochodzą z <a class="source" target="_blank" rel="noopener" href="${sourceURL}">Instrukcji sygnalizacji Ie-1 PKP PLK S.A. ↗</a>. Skróty odpowiedzi nie zastępują przepisów. Dział TSI OPE jest oddzielny ze względu na warunki stosowania podane na s. 236. Trening losowy go pomija.</div>`
  railGuide(thumbs)
 }
@@ -888,13 +917,14 @@ function railRow({c,code,title,variant,note,answers}){
 function railGuide(thumbs){
  const search=$('#railSearch'),list=$('#railGuide'),status=$('#railMatches')
  const sections=units.map((g,i)=>{
+  const total=partCards('rail',g.id,g.cards).length
   const root=document.createElement('section')
   root.className='railSection'
   root.innerHTML=`<details>
    <summary><span class="sampleArt">${thumbs[i]?`<img alt="" src="${railData.images[thumbs[i]]}">`:icon('book',26)}</span>
-    <span class="grow">${esc(g.name)}<small>${count(g.cards.length)} · ${esc(g.ref)}</small></span>${icon('down',18)}</summary>
+    <span class="grow">${esc(g.name)}<small>${count(total)} · ${esc(g.ref)}</small></span>${icon('down',18)}</summary>
    <div class="railContent"></div></details>
-   <button class="railQuiz" aria-label="Quiz — ${esc(g.name)}" onclick="train(${i})">Quiz ${icon('arrow',16)}</button>`
+   <button class="railQuiz" aria-label="Quiz — ${esc(g.name)}" ${total?'':'disabled'} onclick="train(${i})" >Quiz ${icon('arrow',16)}</button>`
   list.append(root)
   const details=root.querySelector('details'),content=root.querySelector('.railContent')
   // Keep the day and night views together without changing quiz order.
@@ -913,7 +943,7 @@ function railGuide(thumbs){
    if(!details.open||content.childElementCount)return
    content.innerHTML=`${hint?`<p class="railHint">${hint}</p>`:''}
     <ul class="railRows">${matches.map(railRow).join('')}</ul>
-    <div class="railActions"><button class="btn dark" onclick="train(${i})">Quiz z całego działu · ${count(g.cards.length)} ${icon('arrow',16)}</button>
+    <div class="railActions"><button class="btn dark" ${total?'':'disabled'} onclick="train(${i})" >Quiz z całego działu · ${count(total)} ${icon('arrow',16)}</button>
      <button class="railFold">Zwiń dział</button></div>`
    content.querySelector('.railFold').onclick=()=>{
     details.open=false
@@ -971,10 +1001,15 @@ for(const course of Object.values(languages)){
 // Preserve the Italian flag used by saved attempts and earlier course files.
 function courseLanguage(q){return ['en','es','it'].includes(q?.language)?q.language:q?.italian?'it':''}
 function courseHome(q){return q.ranks?'ranks':q.rail?'rail':q.moto==='B'?'car':q.moto?'moto':languages[courseLanguage(q)]?.menu||'library'}
-function languageQuiz(lang,topic=-1){
+function languageGroups(lang){
  const course=languages[lang]
- const name=topic===-1?course.title:course.name+' · '+(topic===-2?'trening':course.topics[topic].title)
- const cards=topic===-1?course.groups.flat():topic===-2?shuffled(course.groups.map(group=>shuffled(group)[0])):course.groups[topic]
+ return course.groups.map((group,i)=>partCards(languageKeys[lang],lang+i,group))
+}
+function languageQuiz(lang,topic=-1){
+ const course=languages[lang],groups=languageGroups(lang)
+ const title=libraryName(languageKeys[lang])
+ const name=topic===-1?title:(edition(languageKeys[lang])?title:course.name)+' · '+(topic===-2?'trening':course.topics[topic].title)
+ const cards=topic===-1?groups.flat():topic===-2?shuffled(groups.filter(g=>g.length).map(group=>shuffled(group)[0])):groups[topic]
  return {name,id:course.id,italian:lang==='it',language:lang,cards}
 }
 function travel(topic,lang='it'){
@@ -986,14 +1021,14 @@ function languageEntry(lang){
  return `<div class="panel listitem"><img src="${art[course.photo]}" alt=""><div class="grow"><h2>${course.title}</h2><small>${count(course.groups.flat().length)} · ${course.groups.length} tematów · poziom podstawowy</small></div><div class="flex"><button class="btn primary" onclick="go('${course.menu}')">Wybierz temat ${icon('arrow',17)}</button></div></div>`
 }
 function languageMenu(lang){
- const course=languages[lang],n=course.topics.length
+ const course=languages[lang],groups=languageGroups(lang),n=groups.filter(g=>g.length).length
  app.innerHTML=`<div class="railTop"><button onclick="go('library')">‹ &nbsp; Biblioteka</button><small>Język ${course.adjective} · poziom podstawowy</small></div>
  <section class="banner itbanner ${lang}banner"><img src="${art[course.photo]}" alt="${course.alt}"><div>
- <div class="flag"></div><h1>${course.title}</h1>
- <p>${count(course.groups.flat().length)} · ${n} sytuacji w podróży</p>
+ <div class="flag"></div><h1>${esc(libraryName(languageKeys[lang]))}</h1>
+ <p>${count(groups.flat().length)} · ${countTopics(n)}</p>
  <div class="flex wrap"><button class="btn primary" onclick="travel(-1,'${lang}')">Zacznij cały quiz ${icon('arrow')}</button><button class="btn dark" onclick="travel(-2,'${lang}')">Losuj ${count(n)}</button></div></div></section>
- <div class="row wrap" style="margin:26px 0 14px"><h2>Wybierz temat</h2><small>Po ${count(course.groups[0].length)}</small></div>
- <div class="modules">${course.topics.map((topic,i)=>`<button class="module" onclick="travel(${i},'${lang}')"><span class="badge itnumber">${String(i+1).padStart(2,'0')}</span><div class="grow">${esc(topic.title)}<small>${esc(topic.subtitle)}</small></div>${icon('arrow',18)}</button>`).join('')}</div>
+ <div class="row wrap" style="margin:26px 0 14px"><h2>Wybierz temat</h2><small>${edition(languageKeys[lang])?'Wersja prywatna':'Po '+count(course.groups[0].length)}</small></div>
+ <div class="modules">${course.topics.map((topic,i)=>`<button class="module" ${!groups[i].length?'disabled':''} onclick="travel(${i},'${lang}')"><span class="badge itnumber">${String(i+1).padStart(2,'0')}</span><div class="grow">${esc(topic.title)}<small>${edition(languageKeys[lang])?count(groups[i].length)+' · ':''}${esc(topic.subtitle)}</small></div>${icon('arrow',18)}</button>`).join('')}</div>
  <div class="railnote">Po sprawdzeniu odpowiedzi zobaczysz ${course.adjective} zwrot z objaśnieniem. Jeśli przeglądarka udostępnia ${course.adjective} głos, możesz też posłuchać wymowy.</div>`
 }
 const synth=window.speechSynthesis
@@ -1033,10 +1068,14 @@ for(const group of [...motorTopics,...carTopics]){
 }
 let motorCategory='A'
 const motorGroups=cat=>cat==='B'?carTopics:motorTopics.filter(group=>!['A','A2'].includes(group.id)||group.id===cat)
+function drivingGroups(cat){
+ return motorGroups(cat).map(g=>({...g,cards:partCards(drivingKey(cat),cat+'-'+g.id,g.cards)}))
+}
 function motorQuiz(cat,topic=-1){
- const groups=motorGroups(cat)
- const name='Prawo jazdy '+cat+(topic===-1?'':' · '+(topic===-2?'trening':groups[topic].title))
- const cards=topic===-1?groups.flatMap(g=>g.cards):topic===-2?shuffled(groups.map(g=>shuffled(g.cards)[0])):groups[topic].cards
+ const groups=drivingGroups(cat)
+ const title=edition(drivingKey(cat))?libraryName(drivingKey(cat))+(cat==='B'?'':' · '+cat):'Prawo jazdy '+cat
+ const name=title+(topic===-1?'':' · '+(topic===-2?'trening':groups[topic].title))
+ const cards=topic===-1?groups.flatMap(g=>g.cards):topic===-2?shuffled(groups.filter(g=>g.cards.length).map(g=>shuffled(g.cards)[0])):groups[topic].cards
  return {name,id:'moto'+cat,moto:cat,cards}
 }
 function ride(topic,cat=motorCategory){
@@ -1052,17 +1091,18 @@ function carEntry(){
 function motorMenu(cat=motorCategory){
  const car=cat==='B'
  if(!car)motorCategory=cat
- const groups=motorGroups(cat)
+ const groups=drivingGroups(cat),privateQuiz=edition(drivingKey(cat))
+ const total=groups.reduce((n,g)=>n+g.cards.length,0),topics=groups.filter(g=>g.cards.length).length
  app.innerHTML=`<div class="railTop"><button onclick="go('library')">‹ &nbsp; Biblioteka</button><small>${car?'Samochody osobowe':'Motocykle'} · Polska</small></div>
  ${game?.q.moto===cat&&!game.finished?`<section class="resume row"><div class="grow"><strong>${esc(game.q.name)}</strong><small>Pytanie ${game.index+1} z ${game.cards.length} · ${game.points} pkt</small></div><button class="btn dark" onclick="go('play')">Kontynuuj ${icon('arrow',16)}</button></section>`:''}
  <section class="banner motorBanner ${car?'carBanner':''}"><img src="${car?art.auto:art.moto}" alt=""><div>
- <h1>Prawo jazdy ${cat}</h1>
- ${car?`<p>Znaki, pierwszeństwo i praktyka<br>96 pytań · 12 tematów</p>`:`<div class="category" role="group" aria-label="Wybierz kategorię prawa jazdy">${['A','A2'].map(k=>`<button aria-pressed="${cat===k}" onclick="motorMenu('${k}');document.querySelector('.category [aria-pressed=true]').focus({preventScroll:true})">Kat. ${k}</button>`).join('')}</div>
- <p>${cat==='A'?'Bez limitu mocy · jednoślady':'Do 35 kW i 0,2 kW/kg · jednoślady'}<br>80 pytań · 10 tematów</p>`}
- <div class="flex wrap"><button class="btn primary" onclick="ride(-1,'${cat}')">Zacznij kurs ${icon('arrow',18)}</button><button class="btn dark" onclick="ride(-2,'${cat}')">Losuj ${count(groups.length)}</button></div></div></section>
- <div class="row wrap" style="margin:26px 0 14px"><h2>Wybierz temat</h2><small>Po 8 pytań</small></div>
- <div class="modules">${groups.map((group,i)=>`<button class="module" onclick="ride(${i},'${cat}')"><span class="badge itnumber">${String(i+1).padStart(2,'0')}</span><div class="grow">${esc(group.title)}<small>${esc(group.subtitle)}</small></div>${icon('arrow',18)}</button>`).join('')}</div>
- <div class="railnote">${car?'Stuknij ilustrację, aby powiększyć znak lub schemat skrzyżowania.':'Pierwszy temat zależy od kategorii. Pozostałe 72 pytania są wspólne.'} Losowanie wybiera po jednym pytaniu z każdego tematu. Za pełną odpowiedź otrzymasz 1 punkt.<br>To autorski materiał do nauki. Nie jest oficjalną bazą pytań ani symulacją egzaminu WORD.
+ <h1>${privateQuiz?esc(privateQuiz.name):'Prawo jazdy '+cat}</h1>
+ ${car?`<p>Znaki, pierwszeństwo i praktyka<br>${count(total)} · ${countTopics(topics)}</p>`:`<div class="category" role="group" aria-label="Wybierz kategorię prawa jazdy">${['A','A2'].map(k=>`<button aria-pressed="${cat===k}" onclick="motorMenu('${k}');document.querySelector('.category [aria-pressed=true]').focus({preventScroll:true})">Kat. ${k}</button>`).join('')}</div>
+ <p>${cat==='A'?'Bez limitu mocy · jednoślady':'Do 35 kW i 0,2 kW/kg · jednoślady'}<br>${count(total)} · ${countTopics(topics)}</p>`}
+ <div class="flex wrap"><button class="btn primary" ${!total?'disabled':''} onclick="ride(-1,'${cat}')">Zacznij kurs ${icon('arrow',18)}</button><button class="btn dark" ${!total?'disabled':''} onclick="ride(-2,'${cat}')">Losuj ${count(topics)}</button></div></div></section>
+ <div class="row wrap" style="margin:26px 0 14px"><h2>Wybierz temat</h2><small>${privateQuiz?'Wersja prywatna':'Po 8 pytań'}</small></div>
+ <div class="modules">${groups.map((group,i)=>`<button class="module" ${!group.cards.length?'disabled':''} onclick="ride(${i},'${cat}')"><span class="badge itnumber">${String(i+1).padStart(2,'0')}</span><div class="grow">${esc(group.title)}<small>${privateQuiz?count(group.cards.length):esc(group.subtitle)}</small></div>${icon('arrow',18)}</button>`).join('')}</div>
+ <div class="railnote">${privateQuiz?'Zmienione pytania są zapisane na tym urządzeniu.':car?'Stuknij ilustrację, aby powiększyć znak lub schemat skrzyżowania.':'Pierwszy temat zależy od kategorii. Pozostałe 72 pytania są wspólne.'} Losowanie wybiera po jednym pytaniu z każdego tematu. Za pełną odpowiedź otrzymasz 1 punkt.<br>To autorski materiał do nauki. Nie jest oficjalną bazą pytań ani symulacją egzaminu WORD.
  <details><summary>Przepisy i źródła ilustracji</summary>
  <p>Stan na 23 grudnia 2026 r. Otwarcie dokumentów PDF wymaga internetu.</p>
  ${[['Ustawa o kierujących pojazdami','2011/151/text/U/D20110151Lj'],['Prawo o ruchu drogowym (PoRD)','1997/602/text/U/D19970602Lj'],['Znaki i sygnały drogowe · ilustracje ze stron 41–44','2019/2310/text/O/D20192310'],['Egzaminowanie · § 13, § 19 i załącznik nr 1','2023/2659/text/O/D20232659'],['Zmiana przepisów egzaminacyjnych z 2024 r.','2024/56/text/O/D20240056'],['Zmiana zadań na placu z 2025 r.','2025/696/text/O/D20250696']].map(([label,path])=>`<a class="source" href="https://api.sejm.gov.pl/eli/acts/DU/${path}.pdf" target="_blank" rel="noopener">${label}</a>`).join('<br>')}
@@ -1201,9 +1241,22 @@ function rankCard(id,i,pair=false){
  const info=row.name+' — '+row.detail+(equivalent?' Odpowiednik '+(id==='w'?'w Marynarce Wojennej':'w Wojskach Lądowych')+' to '+equivalent.name+'.':'')
  return {...card(prompt,row.img,answers.join('|'),[answers.indexOf(correct.name)+1],'',info),topic:set.title}
 }
+function rankCount(id){
+ const q=edition('ranks')
+ return q?q.cards.filter(c=>c.part===id).length:id==='pairs'?2*rankSets.n.rows.length:rankSets[id].rows.length
+}
+function mixedRankCount(){
+ return rankIds.reduce((n,id)=>n+Math.min(3,rankCount(id)),0)
+}
 function rankQuiz(id){
  const set=rankSets[id]
  const title=set?.title||(id==='pairs'?'Odpowiedniki wojskowe':'Trening mieszany')
+ const q=edition('ranks')
+ if(q){
+  const pool=part=>partCards('ranks',part).map(c=>({...c,answers:shuffled(c.answers)}))
+  const cards=id==='mix'?rankIds.flatMap(part=>shuffled(pool(part)).slice(0,3)):pool(id)
+  return {id:'ranks-'+id,name:q.name+' · '+title,ranks:true,cards:shuffled(cards)}
+ }
  const cards=id==='pairs'?['w','n'].flatMap(k=>rankSets.n.rows.map((_,i)=>rankCard(k,i,true))):
   id==='mix'?rankIds.flatMap(k=>shuffled(rankSets[k].rows.map((_,i)=>i)).slice(0,3).map(i=>rankCard(k,i))):
   set.rows.map((_,i)=>rankCard(id,i))
@@ -1228,17 +1281,17 @@ function rankEntry(){
 }
 function rankTable(id){
  const set=rankSets[id]
- return `<details class="rankTable"><summary>${set.title}</summary>${set.groups.map(([group])=>`<h3>${group}</h3><div>${set.rows.filter(row=>row.group===group).map(row=>`<figure><img alt="${row.detail}" src="${art[row.img]}"><figcaption>${row.name}</figcaption></figure>`).join('')}</div>`).join('')}<button class="btn dark" onclick="rankStart('${id}')">Rozwiąż quiz · ${count(set.rows.length)}</button></details>`
+ return `<details class="rankTable"><summary>${set.title}</summary>${set.groups.map(([group])=>`<h3>${group}</h3><div>${set.rows.filter(row=>row.group===group).map(row=>`<figure><img alt="${row.detail}" src="${art[row.img]}"><figcaption>${row.name}</figcaption></figure>`).join('')}</div>`).join('')}<button class="btn dark" ${!rankCount(id)?'disabled':''} onclick="rankStart('${id}')">Rozwiąż quiz · ${count(rankCount(id))}</button></details>`
 }
 function rankMenu(){
  app.innerHTML=`<div class="railTop"><button onclick="go('library')">‹ &nbsp; Biblioteka</button><small>Polska · Wojsko, Policja i PSP</small></div>
  ${game?.q.ranks&&!game.finished?`<section class="resume row"><div class="grow"><strong>${esc(game.q.name)}</strong><small>Pytanie ${game.index+1} z ${game.cards.length} · ${game.points} pkt</small></div><button class="btn dark" onclick="go('play')">Kontynuuj ${icon('arrow',16)}</button></section>`:''}
- <section class="banner rankBanner"><div><h1>Stopnie służbowe</h1>
- <p>Rozpoznaj stopień po oznace na naramienniku. W treningu mieszanym dostaniesz po trzy pytania z każdego działu.</p>
- <button class="btn primary" onclick="rankStart('mix')">Losuj 12 pytań ${icon('arrow',18)}</button></div>${rankArt()}</section>
+ <section class="banner rankBanner"><div><h1>${esc(libraryName('ranks'))}</h1>
+ <p>Rozpoznaj stopień po oznace na naramienniku. W treningu mieszanym dostaniesz do trzech pytań z każdego działu.</p>
+ <button class="btn primary" ${!mixedRankCount()?'disabled':''} onclick="rankStart('mix')">Losuj ${count(mixedRankCount())} ${icon('arrow',18)}</button></div>${rankArt()}</section>
  <h2 class="rankHeading">Wybierz formację</h2>
- <div class="modules rankChoices">${rankIds.map(id=>rankSets[id]).map((set,i)=>`<button class="module" onclick="rankStart('${rankIds[i]}')"><img src="${art[set.cover]}" alt=""><span class="grow">${set.title}<small>${count(set.rows.length)}</small></span>${icon('arrow',18)}</button>`).join('')}
- <button class="module" onclick="rankStart('pairs')"><span class="rankPair"><img src="${art.rw04}" alt=""><img src="${art.rn04}" alt=""></span><span class="grow">Odpowiedniki stopni wojskowych<small>44 pytania · Wojska Lądowe ↔ Marynarka Wojenna</small></span>${icon('arrow',18)}</button></div>
+ <div class="modules rankChoices">${rankIds.map(id=>rankSets[id]).map((set,i)=>`<button class="module" ${!rankCount(rankIds[i])?'disabled':''} onclick="rankStart('${rankIds[i]}')"><img src="${art[set.cover]}" alt=""><span class="grow">${set.title}<small>${count(rankCount(rankIds[i]))}</small></span>${icon('arrow',18)}</button>`).join('')}
+ <button class="module" ${!rankCount('pairs')?'disabled':''} onclick="rankStart('pairs')"><span class="rankPair"><img src="${art.rw04}" alt=""><img src="${art.rn04}" alt=""></span><span class="grow">Odpowiedniki stopni wojskowych<small>${count(rankCount('pairs'))} · Wojska Lądowe ↔ Marynarka Wojenna</small></span>${icon('arrow',18)}</button></div>
  <h2 class="rankHeading">Tablice stopni</h2><p class="muted">Rozwiń dział, aby porównać oznaki od najniższego stopnia do najwyższego.</p>
  ${rankIds.map(rankTable).join('')}
  <div class="railnote">Wojska Lądowe i Siły Powietrzne mają ten sam układ oznak. Pokazujemy je na zielonym naramienniku Wojsk Lądowych. Te same nazwy stopni obowiązują też w Wojskach Specjalnych i Wojskach Obrony Terytorialnej. Marynarka Wojenna ma własne nazwy i oznaki. Marszałek Polski to najwyższy stopień w całym wojsku.
@@ -1382,19 +1435,16 @@ function quizCover(q){
  return q.cover?art[q.cover]:photo?imageSrc(photo):''
 }
 function quickStart(){
+ const drive=cat=>[edition(drivingKey(cat))?libraryName(drivingKey(cat))+(cat==='B'?'':' · '+cat):'Prawo jazdy '+cat,drivingGroups(cat).filter(g=>g.cards.length).length,cat==='B'?art.auto:art.moto,()=>ride(-2,cat)]
+ const language=lang=>[libraryName(languageKeys[lang]),languageGroups(lang).filter(g=>g.length).length,art[languages[lang].photo],()=>travel(-2,lang)]
  const choices=[
-  ['Prawo jazdy B',12,art.auto,()=>ride(-2,'B')],
-  ['Sygnalizacja kolejowa',15,railData.images.r20a,()=>train(-1)],
-  ['Prawo jazdy A',10,art.moto,()=>ride(-2,'A')],
-  ['Prawo jazdy A2',10,art.moto,()=>ride(-2,'A2')],
-  ['Włoski w podróży',8,art.rome,()=>travel(-2,'it')],
-  ['Hiszpański w podróży',8,art.sevilla,()=>travel(-2,'es')],
-  ['Stopnie służbowe',12,art.rw18,()=>rankStart('mix')],
-  ['Angielski w podróży',8,art.london,()=>travel(-2,'en')],
-  ...mine.map(q=>[q.name,q.cards.length,quizCover(q),()=>start(q)])
+  drive('B'),[libraryName('rail'),Math.min(15,railBase().length),railData.images.r20a,()=>train(-1)],
+  drive('A'),drive('A2'),language('it'),language('es'),
+  [libraryName('ranks'),mixedRankCount(),art.rw18,()=>rankStart('mix')],language('en'),
+  ...mine.filter(q=>!q.builtin).map(q=>[q.name,q.cards.length,quizCover(q),()=>start(q)])
  ]
  app.innerHTML=`<h1>Wybierz quiz</h1><p class="muted">Zacznij trening lub rozwiąż własny quiz. Gdy przerwiesz, zakładka „Rozwiązuj” przywróci bieżące pytanie.</p>
- <div class="modules quick">${choices.map(([name,total,photo],i)=>`<button class="module">${photo?`<img alt="" src="${photo}">`:`<span class="badge">${icon('book')}</span>`}<span class="grow">${esc(name)}<small>${i<8?'Losuj · ':''}${count(total)}</small></span>${icon('arrow',18)}</button>`).join('')}</div>
+ <div class="modules quick">${choices.map(([name,total,photo],i)=>`<button class="module" ${total?'':'disabled'}>${photo?`<img alt="" src="${photo}">`:`<span class="badge">${icon('book')}</span>`}<span class="grow">${esc(name)}<small>${i<8?'Losuj · ':''}${count(total)}</small></span>${icon('arrow',18)}</button>`).join('')}</div>
  <button class="btn outline" onclick="go('library')">${icon('layers',18)} Pełne kursy i tematy</button>`
  app.querySelectorAll('.quick button').forEach((el,i)=>el.onclick=choices[i][3])
 }
@@ -1437,6 +1487,7 @@ function centerQuestion(sheet){
  window.scrollBy({top:rect.top-(viewport?.offsetTop??0)-top,behavior:'instant'})
 }
 function start(q,cards=q.cards){
+ if(!cards.length)return alert('Ten dział jest pusty. W Bibliotece wybierz „Edytuj”, żeby dodać pytania.')
  if(game&&!game.finished&&(game.index||game.picked.length||game.hint||game.checked)&&!confirm('Rozpocząć nową próbę? Zastąpi ona niedokończony quiz.'))return
  game={q,cards,index:0,picked:[],results:[],points:0,checked:false,hint:false,finished:false}
  mobileStore?.checkpoint(true)
@@ -1545,7 +1596,7 @@ let onlyFavorites=true
 function library(){
  // Keep the previous English quiz key so its star survives the upgrade.
  const builtIns={rail:railEntry(),ranks:rankEntry(),car:carEntry(),moto:motorEntry(),'quiz-ang':languageEntry('en'),italy:languageEntry('it'),spain:languageEntry('es')}
- const available=mine
+ const available=mine.filter(q=>!q.builtin)
  const keys=[...Object.keys(builtIns),...available.map(q=>'quiz-'+q.id)]
  const saved=read('favorites')
  const favorites=new Set(Array.isArray(saved)?saved.filter(key=>keys.includes(key)):[])
@@ -1555,12 +1606,14 @@ function library(){
   <button id="allCourses">Wszystkie · ${keys.length}</button>
   <button id="favoriteCourses">${icon('star',18)} Ulubione · <span></span></button>
  </div><button id="changeOrder" aria-haspopup="dialog">${icon('order',18)} Kolejność</button></div>
- <div id="emptyFavorites" hidden class="muted">Wybierz „Wszystkie” i zaznacz gwiazdkę przy kursie, aby dodać go do ulubionych.</div><div id="courseList">`+Object.values(builtIns).join('')+available.map((q,i)=>{
+ <div id="emptyFavorites" hidden class="muted">Wybierz „Wszystkie” i zaznacz gwiazdkę przy kursie, aby dodać go do ulubionych.</div><div id="courseList">`+Object.values(builtIns).join('')+available.map(q=>{
+ const i=mine.indexOf(q)
  const picture=quizCover(q)
  return `<div class="panel listitem" data-quiz-index="${i}">${picture?`<img alt="" src="${picture}">`:`<div class="thumb badge">${icon('book',33)}</div>`}<div class="grow"><h2>${esc(q.name)}</h2><small>${count(q.cards.length)}</small>${mobileStore?mobileStore.shareControl(i):''}</div><div class="flex"><button class="btn" onclick="removeQuiz(${i})">Usuń</button><button class="btn outline" onclick="edit(mine[${i}])">${icon('edit',16)}Edytuj</button><button class="btn primary" onclick="start(mine[${i}])">Rozpocznij ${icon('arrow',17)}</button></div></div>`
  }).join('')+'</div>'
  const entries=[...app.querySelectorAll('.panel.listitem')]
  const byKey=new Map(keys.map((key,i)=>[key,entries[i]]))
+ for(const key of Object.keys(builtIns))builtinControls(byKey.get(key),key)
  const list=$('#courseList'),reorder=$('#changeOrder')
  const ordered=()=>sortedCourseKeys(keys,onlyFavorites)
  reorder.onclick=()=>{
@@ -1617,9 +1670,97 @@ async function removeQuiz(i){
  if(Array.isArray(favorites))save('favorites',favorites.filter(k=>k!=='quiz-'+mine[i].id))
  mine=list;go('library')
 }
+// The library key is permanent. A private edition has its own id and a snapshot
+// of the questions. Topic ids are independent of the order of the library.
+function countTopics(n){
+ return n+' '+(n===1?'temat':n>=2&&n<=4?'tematy':'tematów')
+}
+const languageKeys={en:'quiz-ang',it:'italy',es:'spain'}
+const drivingKey=cat=>cat==='B'?'car':'moto'
+function drivingParts(categories){
+ return categories.flatMap(cat=>motorGroups(cat).map(g=>({
+  id:cat+'-'+g.id,title:'Kat. '+cat+' · '+g.title,topic:g.title,cards:g.cards
+ })))
+}
+const builtins={
+ rail:{name:'Sygnalizacja kolejowa',rail:true,parts:units.map(g=>({id:g.id,title:g.name,cards:g.cards}))},
+ ranks:{name:'Stopnie służbowe',ranks:true,parts:[...rankIds,'pairs'].map(id=>({
+  id,title:rankSets[id]?.title||'Odpowiedniki stopni wojskowych',
+  get cards(){return rankQuiz(id).cards}
+ }))},
+ car:{name:'Prawo jazdy B',moto:'B',parts:drivingParts(['B'])},
+ moto:{name:'Prawo jazdy A i A2',parts:drivingParts(['A','A2'])}
+}
+for(const [lang,key] of Object.entries(languageKeys)){
+ const course=languages[lang]
+ builtins[key]={name:course.title,language:lang,italian:lang==='it',
+  parts:course.topics.map(({title},i)=>({id:lang+i,title,topic:title,cards:course.groups[i]}))}
+}
+const edition=key=>mine.find(q=>q.builtin===key)
+const libraryName=key=>edition(key)?.name||builtins[key].name
+function partCards(key,id,original){
+ const q=edition(key)
+ return q?q.cards.filter(c=>c.part===id):original
+}
+function editBuiltin(key){
+ const saved=edition(key)
+ if(saved)return edit(saved)
+ const {parts,...props}=builtins[key]
+ const cards=parts.flatMap(part=>part.cards.map(c=>({...c,id:uid(),part:part.id})))
+ edit({...props,builtin:key,id:uid(),cards})
+}
+function openLibraryItem(key){
+ go('library')
+ app.querySelector('[data-builtin="'+key+'"]')?.scrollIntoView({block:'nearest'})
+}
+async function restoreBuiltin(key){
+ const q=edition(key)
+ if(!q||savingQuiz)return
+ if(!confirm('Przywrócić oryginalny kurs „'+builtins[key].name+'”? Usuniesz wszystkie prywatne zmiany w tym kursie. Wyniki i rozpoczęta próba zostaną zachowane.'))return
+ const list=mine.filter(item=>item!==q)
+ savingQuiz=true
+ app.inert=true
+ let saved
+ try{saved=await saveCourses(list)}
+ finally{savingQuiz=false;app.inert=false}
+ if(!saved)return alert('Nie udało się przywrócić kursu. Twoje zmiany są nadal zapisane.')
+ mine=list
+ openLibraryItem(key)
+}
+function builtinControls(entry,key){
+ const q=edition(key)
+ entry.dataset.builtin=key
+ const group=entry.querySelector(':scope > .flex')
+ const button=document.createElement('button')
+ button.className='btn outline editBuiltin'
+ button.innerHTML=icon('edit',16)+'Edytuj'
+ button.onclick=()=>editBuiltin(key)
+ group.prepend(button)
+ if(!q)return
+ const details=entry.querySelector('.grow')
+ details.querySelector('h2').textContent=q.name
+ details.querySelector('small').textContent='Wersja prywatna · '+count(q.cards.length)
+ if(mobileStore)details.insertAdjacentHTML('beforeend',mobileStore.shareControl(mine.indexOf(q)))
+ const restore=document.createElement('button')
+ restore.className='restoreBuiltin'
+ restore.textContent='Przywróć wersję oryginalną'
+ restore.onclick=()=>restoreBuiltin(key)
+ details.append(restore)
+}
+function partOptions(q,selected){
+ return builtins[q.builtin].parts.map(p=>`<option value="${p.id}" ${p.id===selected?'selected':''}>${esc(p.title)}</option>`).join('')
+}
+function changePart(c,id){
+ const part=builtins[draft.builtin].parts.find(p=>p.id===id)
+ c.part=id
+ if(part.topic)c.topic=part.topic
+ if(draft.ranks)c.topic=part.title
+ dirty=true
+}
+
 function availableCourses(){
- return [...mine,languageQuiz('en'),languageQuiz('it'),languageQuiz('es'),motorQuiz('A'),motorQuiz('A2'),motorQuiz('B'),...[...rankIds,'pairs'].map(rankQuiz),
-  {name:'Sygnalizacja kolejowa Ie-1',rail:true,cards:bank},...units]
+ return [...mine.filter(q=>!q.builtin),languageQuiz('en'),languageQuiz('it'),languageQuiz('es'),motorQuiz('A'),motorQuiz('A2'),motorQuiz('B'),...[...rankIds,'pairs'].map(rankQuiz),
+  {name:edition('rail')?.name||'Sygnalizacja kolejowa Ie-1',rail:true,cards:edition('rail')?.cards||bank},...railUnits()].filter(q=>q.cards.length)
 }
 function blank(){return card('','','|||',[],'','')}
 let pending=0,savingQuiz=false,expandedCard=-1,removedCard=null
@@ -1629,6 +1770,7 @@ function edit(q,copy=false){
  removedCard=null
  draft=q?structuredClone(q):{id:uid(),name:'',cards:[blank()]}
  if(copy){
+  delete draft.builtin
   draft.id=uid()
   const name=draft.name.slice(0,175)
   draft.name=name+' · kopia'
@@ -1637,9 +1779,11 @@ function edit(q,copy=false){
  app.innerHTML=`<section class="editor">
   <h1>${!q?'Utwórz quiz':copy?'Własna kopia quizu':'Edytuj quiz'}</h1>
   ${copy?'<p class="muted">Zapiszesz osobny quiz w Bibliotece. Oryginał pozostanie bez zmian.</p>':''}
+  ${draft.builtin?`<p class="builtinInfo">Zapiszesz prywatną wersję kursu. Oryginał przywrócisz w Bibliotece.${draft.rail||draft.ranks?' Tablice do nauki pozostaną bez zmian.':''}</p>`:''}
   <div class="panel editName">
    ${!q?'<label>Zacznij od<select id="copyCourse"><option value="">Pusty quiz</option></select></label>':''}
-   <label>Nazwa quizu<input id="name" maxlength="200" placeholder="np. Znaki drogowe" value="${esc(draft.name)}" oninput="draft.name=this.value;dirty=true"></label>
+   <label>Nazwa quizu<input id="name" maxlength="${draft.builtin?110:200}" placeholder="np. Znaki drogowe" value="${esc(draft.name)}" oninput="draft.name=this.value;dirty=true"></label>
+   ${draft.builtin?`<label>Dział<select id="partFilter"><option value="">Wszystkie działy</option>${partOptions(draft)}</select></label>`:''}
   </div>
   <div class="editTools"><h2>Pytania <span id="questionCount"></span></h2>
    <input type="search" id="findCard" aria-label="Szukaj w pytaniach i odpowiedziach" placeholder="Szukaj pytania lub odpowiedzi" autocomplete="off"></div>
@@ -1663,6 +1807,12 @@ function edit(q,copy=false){
    if((dirty||pending)&&!confirm('Zastąpić niezapisane zmiany kopią wybranego quizu?')){select.value='';return}
    edit(courses[Number(select.value)],true)
   }
+ }
+ if(draft.builtin)$('#partFilter').onchange=()=>{
+  $('#findCard').value=''
+  showCard(-1)
+  filterCards()
+  $('#partFilter').closest('label').scrollIntoView({block:'start'})
  }
  $('#findCard').oninput=()=>{showCard(-1);filterCards()}
  drawList(draft.cards.length===1?0:-1)
@@ -1690,14 +1840,15 @@ function drawList(active){
  showCard(active)
 }
 function filterCards(){
+ const part=$('#partFilter')?.value
  const term=$('#findCard').value.toLowerCase().trim()
  let visible=0
  draft.cards.forEach((c,i)=>{
-  const match=!term||[String(i+1),c.prompt,c.topic,c.phrase,c.info,c.hint,...c.answers.map(a=>a.text)].some(t=>t?.toLowerCase().includes(term))
+  const match=(!part||c.part===part)&&(!term||[String(i+1),c.prompt,c.topic,c.phrase,c.info,c.hint,...c.answers.map(a=>a.text)].some(t=>t?.toLowerCase().includes(term)))
   $('#card'+i).hidden=!match
   if(match)visible++
  })
- $('#questionCount').textContent=term?visible+' / '+draft.cards.length:draft.cards.length
+ $('#questionCount').textContent=term||part?visible+' / '+draft.cards.length:draft.cards.length
  $('#noCards').textContent=visible?'':term?'Brak wyników. Spróbuj innego hasła.':'Dodaj pytanie lub cofnij usunięcie.'
 }
 function toggleCard(i){
@@ -1730,6 +1881,7 @@ function showCard(i){
   <button onclick="insertCard(${i})">${icon('copy',17)} Klonuj pytanie</button>
   <button onclick="deleteCard(${i})">${icon('x',16)} Usuń pytanie</button>
  </div>
+ ${draft.builtin?`<label>Dział pytania<select onchange="changePart(draft.cards[${i}],this.value)">${partOptions(draft,c.part)}</select></label>`:''}
  <label>Treść pytania<textarea class="editPrompt" rows="2" maxlength="1000" oninput="draft.cards[${i}].prompt=this.value" placeholder="Co przedstawia ilustracja?">${esc(c.prompt)}</textarea></label>
  <div class="flex upload">
  ${c.img?`<img alt="Podgląd" src="${imageSrc(c)}">`:'<small class="grow">Obrazek (opcjonalnie)</small>'}
@@ -1744,7 +1896,7 @@ function showCard(i){
  ${c.answers.map((a,j)=>`<div class="flex editanswer">
  <input aria-label="Poprawna odpowiedź ${'ABCDEFGH'[j]}" type="${c.multi?'checkbox':'radio'}" name="key${i}" ${c.key.includes(a.id)?'checked':''} onchange="setKey(${i},${j},this.checked)">
  <span class="letter">${'ABCDEFGH'[j]}</span><textarea rows="${a.text.length>25?2:1}" maxlength="500" aria-label="Odpowiedź ${'ABCDEFGH'[j]}" placeholder="Odpowiedź ${'ABCDEFGH'[j]}" oninput="draft.cards[${i}].answers[${j}].text=this.value">${esc(a.text)}</textarea></div>`).join('')}
- ${c.topic||courseLanguage(draft)||draft.moto||draft.ranks?`<label>Temat (opcjonalnie)<input maxlength="200" value="${esc(c.topic)}" oninput="optionalCardField(${i},'topic',this.value)"></label>`:''}
+ ${!draft.builtin&&(c.topic||courseLanguage(draft)||draft.moto||draft.ranks)?`<label>Temat (opcjonalnie)<input maxlength="200" value="${esc(c.topic)}" oninput="optionalCardField(${i},'topic',this.value)"></label>`:''}
  ${c.phrase||courseLanguage(draft)?`<label>Zwrot do odsłuchania (opcjonalnie)<input maxlength="1000" value="${esc(c.phrase)}" oninput="optionalCardField(${i},'phrase',this.value)"></label>`:''}
  <label>Podpowiedź (opcjonalnie)<input maxlength="1000" value="${esc(c.hint)}" oninput="draft.cards[${i}].hint=this.value"></label>
  <label>Wyjaśnienie po sprawdzeniu (opcjonalnie)<textarea rows="2" maxlength="3000" oninput="draft.cards[${i}].info=this.value">${esc(c.info)}</textarea></label>
@@ -1774,6 +1926,11 @@ function insertCard(source){
  const i=clone?source+1:draft.cards.length
  const c=clone?structuredClone(draft.cards[source]):blank()
  if(clone)c.id=uid()
+ if(draft.builtin){
+  const filter=$('#partFilter')
+  if(!clone)changePart(c,filter.value||draft.cards[expandedCard]?.part||builtins[draft.builtin].parts[0].id)
+  if(filter.value&&filter.value!==c.part)filter.value=c.part
+ }
  draft.cards.splice(i,0,c)
  dirty=true
  $('.editor .error').textContent=''
@@ -1800,7 +1957,9 @@ function deleteCard(i){
  $('#undoQuestion span').textContent='Usunięto pytanie '+(i+1)+'.'
  $('#undoQuestion').hidden=false
  drawList(-1)
- if(draft.cards.length)scrollCard(Math.min(i,draft.cards.length-1))
+ const visible=[...app.querySelectorAll('.editCard:not([hidden])')]
+ const target=visible.find(el=>Number(el.id.slice(4))>=i)||visible.at(-1)
+ if(target)scrollCard(Number(target.id.slice(4)))
 }
 function undoCard(){
  if(!removedCard)return
@@ -1808,6 +1967,7 @@ function undoCard(){
  const i=next?draft.cards.indexOf(next):removedCard.i
  draft.cards.splice(i,0,card)
  removedCard=null
+ if($('#partFilter')?.value)$('#partFilter').value=card.part
  $('#undoQuestion').hidden=true
  $('.editor .error').textContent=''
  drawList(i)
@@ -1855,6 +2015,7 @@ async function saveDraft(){
  function invalid(message,i){
   if(i!==undefined){
    $('#findCard').value=''
+   if(draft.builtin)$('#partFilter').value=''
    filterCards()
    showCard(i)
    scrollCard(i)
@@ -1879,7 +2040,9 @@ async function saveDraft(){
  try{saved=await saveCourses(list)}
  finally{savingQuiz=false;app.inert=false}
  if(!saved)return invalid('Nie można zapisać quizu. Sprawdź wolne miejsce i dostęp do pamięci przeglądarki.')
- mine=list;dirty=false;onlyFavorites=false;go('library')
+ mine=list;dirty=false
+ if(draft.builtin)return openLibraryItem(draft.builtin)
+ onlyFavorites=false;go('library')
  app.querySelector(`[data-quiz-index="${Math.max(0,index)}"]`)?.scrollIntoView({block:'nearest'})
 }
 
@@ -1922,7 +2085,7 @@ app.after(deviceLink)
 function dailyItem(){
  const now=new Date()
  const day=Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/86400000)
- const list=[languageQuiz('en'),languageQuiz('it'),{name:'Sygnalizacja kolejowa',rail:true,cards:baseSet},languageQuiz('es')]
+ const list=[languageQuiz('en'),languageQuiz('it'),{name:'Sygnalizacja kolejowa',rail:true,cards:railBase()},languageQuiz('es')].filter(q=>q.cards.length)
  const q=list[day%list.length],c=q.cards[Math.floor(day/list.length)%q.cards.length]
  return {id:'daily',name:'Fiszka dnia · '+q.name,rail:q.rail,italian:q.italian,language:q.language,cards:[c],subject:q.name}
 }
@@ -2235,6 +2398,10 @@ async function shareQuiz(q){
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.13.0',date:'23 grudnia 2026',changes:[
+  'W Bibliotece wybierz „Edytuj” przy wbudowanym kursie. Po zapisie Twoja wersja zachowa miejsce i gwiazdkę oryginału. Pytania możesz filtrować według działu.',
+  'Wybierz „Przywróć wersję oryginalną”, aby usunąć własne zmiany w tym kursie. Wyniki i rozpoczęta próba pozostaną zachowane.'
+ ]},
  {version:'1.12.0',date:'23 grudnia 2026',changes:[
   'W Bibliotece wybierz „Edytuj” przy własnym quizie. Możesz wyszukać pytanie, sklonować je z obrazkiem i odpowiedziami, dodać nowe lub cofnąć ostatnie usunięcie.',
   'Wybierz „Utwórz quiz”, żeby zacząć od pustego zestawu lub kopii gotowego kursu. Zmiany w kopii nie wpływają na oryginał.'
@@ -2509,10 +2676,11 @@ async function portableFile(selected){
  const backup=!selected
  const images=new Map()
  function pack(q){
-  return {name:q.name,rail:!!q.rail,ranks:!!q.ranks,italian:!!q.italian,moto:q.moto,language:courseLanguage(q)||undefined,cards:q.cards.map(c=>{
+  const builtin=backup?q.builtin:undefined
+  return {name:q.name,builtin,rail:!!q.rail,ranks:!!q.ranks,italian:!!q.italian,moto:q.moto,language:courseLanguage(q)||undefined,cards:q.cards.map(c=>{
    if(c.img&&!images.has(c.img))images.set(c.img,images.size)
    const position=id=>c.answers.findIndex(a=>a.id===id)
-   return {prompt:c.prompt,img:c.img?images.get(c.img):null,answers:c.answers.map(a=>a.text),
+   return {prompt:c.prompt,part:builtin?c.part:undefined,img:c.img?images.get(c.img):null,answers:c.answers.map(a=>a.text),
     key:c.key.map(position),hint:c.hint,info:c.info,topic:c.topic,phrase:c.phrase,page:c.page,ref:c.ref}
   })}
  }
@@ -2593,7 +2761,20 @@ async function unpackFile(file){
  ensure(f.format==='Fiszka'&&f.version===1&&['course','backup'].includes(f.kind))
  ensure(Array.isArray(f.images)&&Array.isArray(f.courses))
  for(let i=0;i<f.images.length;i+=6)await Promise.all(f.images.slice(i,i+6).map(validateImage))
- const courses=f.courses.map(q=>unpackCourse(q,f.images))
+ const courses=f.courses.map(q=>{
+  const course=unpackCourse(q,f.images)
+  // A shared quiz is always independent. Only a backup can restore a library slot.
+  if(f.kind==='backup'&&q.builtin!==undefined){
+   ensure(typeof q.builtin==='string'&&Object.hasOwn(builtins,q.builtin))
+   const ids=new Set(builtins[q.builtin].parts.map(p=>p.id))
+   course.builtin=q.builtin
+   course.cards.forEach((card,i)=>{
+    ensure(ids.has(q.cards[i].part))
+    card.part=q.cards[i].part
+   })
+  }
+  return course
+ })
  if(f.kind==='course'){ensure(courses.length===1);return {courses,scores:[],backup:false}}
  ensure(Array.isArray(f.scores))
  const scores=f.scores.map(r=>{
@@ -2680,10 +2861,11 @@ async function prepareFile(button,q){
  finally{button.disabled=false;if(q)select.disabled=false}
 }
 function sameCourse(a,b){
+ if(a.builtin!==b.builtin)return false
  if(a.moto!==b.moto||a.name!==b.name||a.cards.length!==b.cards.length||courseLanguage(a)!==courseLanguage(b)||!!a.ranks!==!!b.ranks||!!a.rail!==!!b.rail)return false
  return a.cards.every((c,i)=>{
   const other=b.cards[i]
-  return ['prompt','img','hint','info','topic','phrase','page','ref'].every(k=>c[k]===other[k])&&
+  return (!a.builtin||c.part===other.part)&&['prompt','img','hint','info','topic','phrase','page','ref'].every(k=>c[k]===other[k])&&
    c.answers.length===other.answers.length&&c.answers.every((v,j)=>v.text===other.answers[j].text&&c.key.includes(v.id)===other.key.includes(other.answers[j].id))
  })
 }
@@ -2694,10 +2876,15 @@ async function previewImport(input,file){
  output.textContent='Sprawdzam plik…'
  try{
   const data=await unpackFile(file)
-  const additions=[]
+  const additions=[],conflicts=[]
   for(const q of data.courses){
    const all=[...mine,...additions]
    if(all.some(c=>sameCourse(c,q)))continue
+   if(q.builtin){
+    if(edition(q.builtin))conflicts.push(q)
+    else if(!additions.some(c=>c.builtin===q.builtin))additions.push(q)
+    continue
+   }
    const name=q.name
    for(let i=2;all.some(c=>c.name===q.name);i++)q.name=name.slice(0,180)+' ('+i+')'
    additions.push(q)
@@ -2705,21 +2892,26 @@ async function previewImport(input,file){
   const scoreKey=r=>r.id||JSON.stringify([r.date,r.name,r.points,r.total])
   const seen=new Set(historyList.map(scoreKey))
   const scores=data.scores.filter(r=>!seen.has(scoreKey(r)))
-  if(!additions.length&&!scores.length&&!data.session){
+  if(!additions.length&&!conflicts.length&&!scores.length&&!data.session){
    output.textContent=data.courses.length||data.scores.length?'Te dane są już w Fiszce. Niczego nie zmieniono.':'Ta kopia jest pusta.'
    return
   }
   const s=data.session
   output.innerHTML=`<strong>${data.backup?'Kopia nauki':'Quiz do dodania'}</strong>
-   ${additions.map(q=>`<p>${esc(q.name)} · ${count(q.cards.length)}</p>`).join('')}
+   ${additions.map(q=>`<p>${esc(q.name)} · ${count(q.cards.length)}${q.builtin?' · wersja prywatna':''}</p>`).join('')}
+   ${conflicts.map((q,i)=>`<label><input type="checkbox" class="replaceEdition" value="${i}"> Zastąp prywatną wersję „${esc(edition(q.builtin).name)}” wersją z kopii zapasowej.</label>`).join('')}
    ${data.backup?`<p>Nowe wyniki · ${scores.length}</p>`:''}
    ${s?`<p>Przywrócisz „${esc(s.q.name)}” od pytania ${s.index+1} z ${s.cards.length}.${activeAttempt?' Ta próba zastąpi obecną.':''}</p>`:''}
-   <p>Zachowasz dotychczasowe kursy i wyniki.</p>
+   <p>Zachowasz ${conflicts.length?'pozostałe':'dotychczasowe'} kursy i wyniki.</p>
    <div class="flex wrap"><button class="btn primary confirmImport">${data.backup?'Przywróć kopię':'Dodaj quiz'}</button>
    <button class="btn cancelImport">Anuluj</button></div><div class="error"></div>`
   output.querySelector('.cancelImport').onclick=()=>output.replaceChildren()
   output.querySelector('.confirmImport').onclick=async()=>{
-   const courses=[...additions,...mine],combined=[...historyList,...scores]
+   const replacements=new Map([...output.querySelectorAll('.replaceEdition:checked')].map(el=>{
+    const q=conflicts[Number(el.value)]
+    return [q.builtin,q]
+   }))
+   const courses=[...additions,...mine.map(q=>replacements.get(q.builtin)||q)],combined=[...historyList,...scores]
    const changes={courses,scores:combined}
    if(s)Object.assign(changes,{deck:deck(s),cursor:cursor(s)})
    document.body.inert=true
@@ -2728,7 +2920,7 @@ async function previewImport(input,file){
     mine=courses;historyList=combined
     if(additions.length)onlyFavorites=false
     if(s){game=s;activeAttempt=true}
-    go(s?'play':additions.length?'library':'scores')
+    go(s?'play':additions.length||replacements.size?'library':'scores')
     const message=document.createElement('div')
     message.className='importNotice'
     message.setAttribute('role','status')
