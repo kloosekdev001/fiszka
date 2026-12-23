@@ -198,6 +198,8 @@ h2{font-size:21px;letter-spacing:-.035em}
 .grow{flex:1;min-width:0}
 .muted,small{font-size:14px;color:var(--muted)}
 .outline{border:1px solid var(--line);background:#fff}
+#backTop{text-align:center;padding:0 12px 24px}
+#backTop .btn{min-height:44px;color:#a13812}
 .center{text-align:center;padding:46px 22px}
 .center h1{margin:18px auto}
 .center .flex{margin-top:22px;justify-content:center;flex-wrap:wrap}
@@ -362,7 +364,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .quick button:nth-child(2) img{object-fit:contain}
 @media(max-width:440px){nav button{padding:10px 6px;font-size:13px;gap:4px}nav button svg{width:16px}}
 @media(max-width:374px){nav button svg{display:none}.quick img,.quick .badge{width:46px;height:46px}}
-</style><meta name="fiszka-build" content="73d206ee627a6d"><style>
+</style><meta name="fiszka-build" content="823f602ee77353"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:26px auto;scroll-margin-top:16px}
@@ -533,7 +535,12 @@ header{padding-top:env(safe-area-inset-top)}
 </style>
 </head>
 <body><header><div class="bar" id="bar"></div></header>
-<main id="app"></main><dialog id="zoom"><button aria-label="Zamknij"></button><img alt="Powiększona ilustracja pytania"></dialog>
+<main id="app"></main>
+<div id="backTop" hidden><button type="button" class="btn outline">
+ <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M12 20V8m-6 6 6-6 6 6"/></svg>
+ Wróć na górę
+</button></div>
+<dialog id="zoom"><button aria-label="Zamknij"></button><img alt="Powiększona ilustracja pytania"></dialog>
 <script>
 const paths={
 star:'M12 2l3.05 6.28L22 9.3l-5.03 4.86L18.16 21 12 17.76 5.84 21l1.19-6.84L2 9.3l6.95-1.02Z',
@@ -554,6 +561,20 @@ image:'M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2M3 17l6-6 5 5 3-3 4 4M14 8
 const icon=(name,size=20,color='currentColor')=>`<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="${name==='chart'?2.6:1.9}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[name]}"/></svg>`
 const logo=`<svg width="42" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="7" width="26" height="33" rx="6" fill="#ffae7a" transform="rotate(-13 17 23)"/><rect x="12" y="4" width="28" height="35" rx="7" fill="#f35a26" stroke="#fffefa" stroke-width="2" transform="rotate(10 26 21)"/><path fill="white" d="M27 11Q26 20 35 23Q26 22 24 32Q24 23 16 20Q25 21 27 11"/></svg>`
 const $=s=>document.querySelector(s),app=$('#app'),modal=$('#zoom')
+const backTop=$('#backTop')
+backTop.querySelector('button').onclick=()=>{
+ $('#bar .brand').focus({preventScroll:true})
+ window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+}
+function updateBackTop(){
+ const page=document.documentElement
+ // Ignore the button itself when checking whether the page needs scrolling.
+ backTop.hidden=page.scrollHeight-backTop.offsetHeight<=page.clientHeight+1
+}
+if('ResizeObserver' in window){
+ new ResizeObserver(()=>requestAnimationFrame(updateBackTop)).observe(document.body)
+ window.addEventListener('resize',updateBackTop)
+}else backTop.hidden=false
 const esc=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const uid=()=>crypto.randomUUID?.()||Date.now()+'-'+Math.random()
 const art={B3:'B3.webp',B4:'B4.webp',A7:'A7.webp',B20:'B20.webp',A15:'A15.webp',B25:'B25.webp',B36:'B36.webp',B2:'B2.webp',D1:'D1.webp',B21:'B21.webp',B35:'B35.webp',C2:'C2.webp',C12:'C12.webp',droga1:'droga1.webp',droga2:'droga2.webp',droga3:'droga3.webp',droga4:'droga4.webp',droga5:'droga5.webp',droga6:'droga6.webp',droga7:'droga7.webp',droga8:'droga8.webp',rn01:'rn01.webp',rn02:'rn02.webp',rn03:'rn03.webp',rn04:'rn04.webp',rn05:'rn05.webp',rn06:'rn06.webp',rn07:'rn07.webp',rn08:'rn08.webp',rn09:'rn09.webp',rn10:'rn10.webp',rn11:'rn11.webp',rn12:'rn12.webp',rn13:'rn13.webp',rn14:'rn14.webp',rn15:'rn15.webp',rn16:'rn16.webp',rn17:'rn17.webp',rn18:'rn18.webp',rn19:'rn19.webp',rn20:'rn20.webp',rn21:'rn21.webp',rn22:'rn22.webp',rp01:'rp01.webp',rp02:'rp02.webp',rp03:'rp03.webp',rp04:'rp04.webp',rp05:'rp05.webp',rp06:'rp06.webp',rp07:'rp07.webp',rp08:'rp08.webp',rp09:'rp09.webp',rp10:'rp10.webp',rp11:'rp11.webp',rp12:'rp12.webp',rp13:'rp13.webp',rp14:'rp14.webp',rp15:'rp15.webp',rp16:'rp16.webp',rp17:'rp17.webp',rs01:'rs01.webp',rs02:'rs02.webp',rs03:'rs03.webp',rs04:'rs04.webp',rs05:'rs05.webp',rs06:'rs06.webp',rs07:'rs07.webp',rs08:'rs08.webp',rs09:'rs09.webp',rs10:'rs10.webp',rs11:'rs11.webp',rs12:'rs12.webp',rs13:'rs13.webp',rs14:'rs14.webp',rs15:'rs15.webp',rs16:'rs16.webp',rs17:'rs17.webp',rs18:'rs18.webp',rs19:'rs19.webp',rw01:'rw01.webp',rw02:'rw02.webp',rw03:'rw03.webp',rw04:'rw04.webp',rw05:'rw05.webp',rw06:'rw06.webp',rw07:'rw07.webp',rw08:'rw08.webp',rw09:'rw09.webp',rw10:'rw10.webp',rw11:'rw11.webp',rw12:'rw12.webp',rw13:'rw13.webp',rw14:'rw14.webp',rw15:'rw15.webp',rw16:'rw16.webp',rw17:'rw17.webp',rw18:'rw18.webp',rw19:'rw19.webp',rw20:'rw20.webp',rw21:'rw21.webp',rw22:'rw22.webp',rw23:'rw23.webp',auto:'auto.webp',moto:'moto.webp',london:'london.webp',sevilla:'sevilla.webp',fuji:'fuji.webp',giza:'giza.webp',rome:'rome.webp',rio:'rio.webp'}
@@ -1548,6 +1569,9 @@ async function shareQuiz(q){
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.9.2',date:'23 grudnia 2026',changes:[
+  'Przycisk „Wróć na górę” na końcu długich ekranów przenosi do początku strony i zachowuje zaznaczone odpowiedzi.'
+ ]},
  {version:'1.9.1',date:'23 grudnia 2026',changes:[
   'Jeśli masz kursy oznaczone gwiazdką, Fiszka po uruchomieniu otwiera „Ulubione”. Bez ulubionych kursów otwiera „Wszystkie”.'
  ]},
@@ -1604,7 +1628,7 @@ releaseFooter.id='releaseFooter'
 releaseFooter.innerHTML=`<button aria-haspopup="dialog" aria-controls="releaseHistory">
  <span>Fiszka ${currentVersion} · Autor — <strong>${esc(document.querySelector('meta[name="author"]').content)}</strong></span>
  <b>Historia zmian ${icon('arrow',15)}</b></button>`
-deviceLink.after(releaseFooter)
+backTop.after(releaseFooter)
 const releaseHistory=document.createElement('dialog')
 releaseHistory.id='releaseHistory'
 releaseHistory.setAttribute('aria-labelledby','historyTitle')
