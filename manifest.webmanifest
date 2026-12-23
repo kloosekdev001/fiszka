@@ -41,6 +41,18 @@
       ]
     },
     {
+      "name": "Angielski w podróży",
+      "url": "./angielski/",
+      "short_name": "Angielski",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
       "name": "Włoski w podróży",
       "url": "./wloski/",
       "short_name": "Włoski",

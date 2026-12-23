@@ -1,7 +1,7 @@
-const VERSION='ff2c7bad33f08b'
+const VERSION='83dd1b98cc025c'
 const PREFIX='fiszka-offline-'
 const CACHE=PREFIX+VERSION
-const pages=['','kolej/','wloski/','hiszpanski/','motocykl/','samochod/','stopnie/','telefon/']
+const pages=['','kolej/','angielski/','wloski/','hiszpanski/','motocykl/','samochod/','stopnie/','telefon/']
 const files=['manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png']
 const url=path=>new URL(path,self.registration.scope).href
 const complete=url('offline-ready')
