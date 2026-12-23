@@ -528,6 +528,15 @@
       "few": "{n} zwroty",
       "many": "{n} zwrotów",
       "other": "{n} zwrotu"
-    }
+    },
+    "chemistryTitle": "Chemia",
+    "chemistrySchool": "Szkoła podstawowa · klasy 7–8",
+    "chemistryGrade": "Klasa",
+    "chemistryBoth": "Obie klasy",
+    "chemistryGuide": "Rozwiń dział, by przeczytać objaśnienia. Przycisk „Ćwicz” otwiera pytania do wybranego zagadnienia.",
+    "chemistryFind": "Szukaj, np. gęstość, H2O, pH",
+    "chemistryEmpty": "W tym dziale nie ma jeszcze materiałów do nauki.",
+    "chemistryRelease": "Nowy kurs „Chemia” dla klas 7–8 zawiera 12 działów, 48 zagadnień i 96 pytań z wyjaśnieniami.",
+    "chemistryFeatures": "Wybierz klasę lub obie klasy, wyszukaj wzór chemiczny i powiększ schemat. Możesz ćwiczyć pojedyncze zagadnienie, cały dział lub po jednym losowym pytaniu z każdego działu."
   }
 }
