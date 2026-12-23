@@ -16,6 +16,8 @@ Quiz „Stopnie służbowe” zawiera autorskie, uproszczone schematy naramienni
 - [Stopnie PSP · art. 50](https://api.sejm.gov.pl/eli/acts/DU/1991/400/text/U/D19910400Lj.pdf)
 - [Oznaki PSP · załącznik, część I.1, rys. 2](https://api.sejm.gov.pl/eli/acts/DU/2023/2530/text/O/D20232530.pdf)
 
+Kurs „Wędkarstwo” zawiera autorskie schematy i uproszczone ilustracje ośmiu gatunków ryb. Zasady dotyczące karty wędkarskiej, zezwolenia i rejestru połowów opisano na podstawie [art. 7 ustawy o rybactwie śródlądowym](https://api.sejm.gov.pl/eli/acts/DU/2022/883/text.html#arti_7). Przed wyjazdem należy sprawdzić aktualne przepisy i warunki zezwolenia na wybraną wodę.
+
 Krój pisma Inter jest udostępniony na licencji SIL Open Font License 1.1. Tekst licencji i informacja o autorstwie znajdują się w plikach HTML.
 
 Licencja MIT projektu nie nadaje dodatkowych praw do materiałów pochodzących od innych podmiotów.
