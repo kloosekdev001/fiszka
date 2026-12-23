@@ -256,6 +256,61 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 @media(max-width:800px){.modules{grid-template-columns:1fr}.banner{padding:26px 19px}.banner .flex{max-width:245px}.railart{height:80%;bottom:0;top:auto;right:-34px}.banner p{max-width:216px}.rail .photo{height:26vh;min-height:172px}.rail .photo img{padding:13px 12%}.rail .question{padding:15px 5px 5px}.rail .option{font-size:14px;gap:9px}.rail h1{font-size:21px}.module{font-size:15px}.banner .btn{font-size:13px}.railnote{text-align:left}.railTop{margin-bottom:10px}}
 @media(max-width:540px){.railart{height:auto;width:57%;right:-6%;bottom:0}.banner p{font-size:13px}.banner{padding:20px 14px}.banner h1{font-size:24px}.banner .btn{padding:10px;font-size:12px}.rail .letter{width:25px;height:25px}.rail .marker{width:17px;height:17px}.rail .option{padding:7px 10px}}
 @media(max-width:380px){.railart{width:49%}}
+.railIntro{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:26px 0 15px}
+.railIntro p,#railMatches{font-size:14px;color:#625f59;margin-top:3px}
+#railSearch{max-width:320px;font-size:16px;border-radius:14px}
+#railMatches:not(:empty){margin-bottom:14px}
+.railSection{position:relative;background:white;border:1px solid var(--line);border-radius:16px;margin:10px 0}
+.railSection details{scroll-margin:12px}
+.railSection summary{display:flex;list-style:none;align-items:center;gap:16px;padding:12px 118px 12px 16px;cursor:pointer;font-size:17px;font-weight:650;line-height:1.28;min-height:84px;border-radius:16px}
+.railSection summary::-webkit-details-marker{display:none}
+.railSection summary:hover,.railSection details[open] summary{background:#fffbf6;color:#973610}
+.railSection summary:focus-visible{outline:3px solid #ffa780}
+.railSection summary small{display:block;font-weight:480;margin-top:5px;font-size:13px}
+.railSection summary>svg{transition:transform .15s}
+.railSection details[open] summary>svg{transform:rotate(180deg)}
+.railQuiz{position:absolute;top:20px;right:16px;min-height:44px;background:var(--peach);color:#943609;border-radius:12px;padding:0 14px}
+.railQuiz:hover{background:#ffdaba}
+.railContent{border-top:1px solid var(--line)}
+.railHint{margin:14px 18px;font-size:14px;color:#685035}
+.railRows{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;padding:0;margin:0;background:var(--line)}
+.railRow{display:flex;align-items:center;gap:18px;background:white;padding:18px;overflow-wrap:anywhere}
+.railRow:last-child:nth-child(odd){grid-column:1/-1}
+.railZoom{position:relative;width:116px;height:146px;flex:none;border-radius:12px;border:1px solid #edeae4;padding:7px;cursor:zoom-in}
+.railZoom img{height:100%;width:100%;object-fit:contain}
+.railZoom svg{position:absolute;right:3px;bottom:3px;border-radius:6px;box-shadow:0 1px 5px #0001;background:#ffffffed;padding:3px;box-sizing:content-box}
+.railZoom:hover{border-color:var(--accent)}
+.railCode{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-bottom:6px;font-size:13px;color:#645e55}
+.railCode b{font-size:16px;background:#ffecd9;color:#943609;border-radius:8px;padding:3px 9px}
+.railRow h3{margin:0;font-size:16px;line-height:1.34}
+.railRow p,.railRow ul{font-size:14px;line-height:1.45;margin:6px 0 0;color:#57554f;font-weight:450}
+.railRow ul{padding-left:17px;color:#16594b;font-weight:600}
+.railRow .source{display:inline-block;font-size:13px;margin-top:9px}
+.railActions{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;padding:14px 18px;border-top:1px solid var(--line)}
+.railFold{min-height:44px;color:#973610}
+.railAll{text-align:center;margin:20px auto}
+@media(max-width:900px){
+ .railRows{grid-template-columns:1fr}
+ .railIntro{display:block}
+ #railSearch{margin-top:12px;max-width:none}
+ .railBanner .flex{max-width:220px}
+}
+@media(max-width:540px){
+ .railIntro{margin-top:20px}
+ .railSection summary{font-size:15px;gap:8px;padding:12px 80px 12px 8px;min-height:76px}
+ .railSection summary small{font-size:12px}
+ .railSection .sampleArt{width:37px;height:50px}
+ .railSection .sampleArt img{width:35px;height:48px}
+ .railQuiz{right:8px;top:16px;font-size:14px;padding:0 8px;gap:4px}
+ .railHint{margin:12px;font-size:13px}
+ .railRow{gap:12px;padding:14px 11px}
+ .railZoom{width:26vw;height:133px}
+ .railCode b,.railRow h3{font-size:15px}
+ .railActions{flex-direction:column;padding:12px 8px 4px}
+ .railActions .btn{min-height:44px;padding:10px 8px}
+ .railBanner .flex{max-width:168px}
+ .railBanner .btn{font-size:13px;min-height:44px}
+}
 
 .itbanner{background:#ffead5;min-height:235px}
 .itbanner img{position:absolute;height:100%;width:52%;object-fit:cover;object-position:50% 46%;right:0;top:0;z-index:-1;mask-image:linear-gradient(to right,transparent,#000 38%)}
@@ -418,7 +473,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .quick button:nth-child(2) img{object-fit:contain}
 @media(max-width:440px){nav button{padding:10px 6px;font-size:13px;gap:4px}nav button svg{width:16px}}
 @media(max-width:374px){nav button svg{display:none}.quick img,.quick .badge{width:46px;height:46px}}
-</style><meta name="fiszka-build" content="d733ec6f092b42"><style>
+</style><meta name="fiszka-build" content="bc30ef40f5cec7"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:26px auto;scroll-margin-top:16px}
@@ -682,20 +737,163 @@ const railScene=`<svg viewBox="0 0 340 226" aria-hidden="true" class="railart">
 function railway(){
  const thumbs=['r20a','r42a','r48d','r67a','r91d','r113b','r122a','r158a','r172a2','r188a','r202a','', 'r32a','r249b']
  app.innerHTML=`<div class="railTop"><button onclick="go('library')">‹ &nbsp; Biblioteka</button><small>PKP PLK · Ie-1</small></div>
- <section class="banner">${railScene}<div><h1>Sygnalizacja kolejowa</h1>
- <p>${bank.length} pytań · ${units.length} działów · wydanie od 17.01.2026</p>
- <div class="flex wrap"><button class="btn primary" onclick="train(-1)">Losuj 15 pytań ${icon('arrow')}</button><button class="btn dark" onclick="train(0)">Zacznij od semaforów</button></div></div></section>
- <div class="row wrap" style="margin:26px 0 14px"><h2>Wybierz dział</h2><button class="muted" onclick="train(-2)">Cały zestaw bez TSI OPE (${baseSet.length}) ${icon('arrow',17)}</button></div>
- <div class="modules">${units.map((g,i)=>`<button class="module" onclick="train(${i})"><span class="sampleArt">${thumbs[i]?`<img alt="" src="${railData.images[thumbs[i]]}">`:icon('book',26)}</span><div class="grow">${g.name}<small>${count(g.cards.length)} · ${g.ref}</small></div>${icon('arrow',18)}</button>`).join('')}</div>
+ ${game?.q.rail&&!game.finished?`<section class="resume row"><div class="grow"><strong>${esc(game.q.name)}</strong><small>Pytanie ${game.index+1} z ${game.cards.length} · ${game.points} pkt</small></div><button class="btn dark" onclick="go('play')">Kontynuuj ${icon('arrow',16)}</button></section>`:''}
+ <section class="banner railBanner">${railScene}<div><h1>Sygnalizacja kolejowa</h1>
+ <p>${bank.length} pytań · ${units.length} działów<br>Ie-1 z 17.01.2026</p>
+ <div class="flex wrap"><button class="btn primary" id="openSignals">${icon('book',18)} Poznaj semafory</button><button class="btn dark" onclick="train(-1)">Losuj 15 pytań ${icon('arrow',17)}</button></div></div></section>
+ <div class="railIntro"><div><h2>Baza wiedzy</h2><p>Rozwiń dział, żeby się uczyć. Wybierz „Quiz”, żeby się sprawdzić.</p></div>
+ <input id="railSearch" type="search" aria-label="Szukaj w bazie wiedzy" placeholder="Szukaj, np. S 1, W 6a, stój" autocomplete="off"></div>
+ <p id="railMatches" role="status"></p><div id="railGuide"></div>
+ <div class="railAll"><button class="btn outline" onclick="train(-2)">Cały zestaw bez TSI OPE (${baseSet.length}) ${icon('arrow',17)}</button></div>
  <div class="railnote">Materiał do nauki rozpoznawania znaków. Rysunki i znaczenia pochodzą z <a class="source" target="_blank" rel="noopener" href="${sourceURL}">Instrukcji sygnalizacji Ie-1 PKP PLK S.A. ↗</a>. Skróty odpowiedzi nie zastępują przepisów. Dział TSI OPE jest oddzielny ze względu na warunki stosowania podane na s. 236. Trening losowy go pomija.</div>`
+ railGuide(thumbs)
 }
 function railEntry(){
- return `<div class="panel listitem"><span class="thumb badge" style="background:white"><img style="object-fit:contain" src="${railData.images.r20a}" alt=""></span><div class="grow"><h2>Sygnalizacja kolejowa</h2><small>Ie-1 PKP PLK · ${count(bank.length)} · ${units.length} działów</small></div><div class="flex"><button class="btn primary" onclick="go('rail')">Wybierz dział ${icon('arrow',17)}</button></div></div>`
+ return `<div class="panel listitem"><span class="thumb badge" style="background:white"><img style="object-fit:contain" src="${railData.images.r20a}" alt=""></span><div class="grow"><h2>Sygnalizacja kolejowa</h2><small>Ie-1 PKP PLK · ${count(bank.length)} · ${units.length} działów</small></div><div class="flex"><button class="btn primary" onclick="go('rail')">Baza wiedzy i quizy ${icon('arrow',17)}</button></div></div>`
 }
 function railFooter(c){
  if(!c.page)return ''
  const tsi=c.ref==='Załącznik nr 6'
  return `<div class="railnote">${tsi?'Załącznik nr 6 · wzory TSI OPE. Warunki stosowania opisano na s. 236. ':''}${c.page<=45||[102,197].includes(c.page)?'Na rysunkach ukośne kreski wokół światła oznaczają miganie. ':''}Materiał do nauki · PKP PLK S.A. · ${reference(c)}</div>`
+}
+// Additional cues for entries whose meaning alone does not describe the signal.
+const railCues={
+ 'Tb 4':'Z przodu jedno lub dwa białe światła, z tyłu czerwone. Dotyczy pojazdów pomocniczych, które nie kursują na zasadach ustalonych dla pociągów.',
+ 'Rm 1':'Ruch poziomy i jednocześnie dwa długie tony.',
+ 'Rm 2':'Ruch pionowy i jednocześnie jeden długi ton.',
+ 'Rm 3':'Powolny ruch po łuku w górę i w dół oraz kilka przeciągłych tonów.',
+ 'Rm 4':'Zataczanie okręgu i powtarzane serie trzech krótkich tonów.',
+ 'Rm 5':'Dwa ruchy poziome, potem ruch pionowo w górę i szybko w dół. Jednocześnie dwa długie tony i jeden krótki.',
+ 'Rm 6':'W dzień kilkakrotne zbliżenie do siebie wyciągniętych rąk, nocą przerywane białe światło latarki. Jednocześnie dwa krótkie tony gwizdkiem.',
+ 'Rp 14':'Gest połączony ze słowem „Odjazd”.',
+ 'D 3':'Kilka serii po trzy krótkie tony, jeden po drugim.',
+ 'Rp 1':'Jeden długi ton urządzenia ostrzegającego pojazdu kolejowego.',
+ 'Rp 4':'Jeden krótki ton lokomotywy przy współdziałaniu z drużyną konduktorską.',
+ 'Rp 5':'Trzy długie tony lokomotywy szybko jeden po drugim przy współdziałaniu z drużyną konduktorską.',
+ 'Rp 6':'Jeden długi ton lokomotywy, potem jeden krótki przy współdziałaniu z drużyną konduktorską.',
+ 'Rp 7':'Dwa długie tony lokomotywy przy współdziałaniu z drużyną konduktorską.',
+ 'Rp 8':'Dwa krótkie tony lokomotywy ciągnącej dla popychającej.',
+ 'Rp 9':'Jeden krótki i jeden długi ton lokomotywy ciągnącej dla popychającej.',
+ 'Rp 10':'Cztery krótkie tony lokomotywy ciągnącej dla popychającej.',
+ 'Rp 11':'Przed odjazdem pociągu pasażerskiego drużyna konduktorska daje jeden długi ton gwizdkiem.',
+ 'Rp 13':'Kierownik pociągu przekazuje maszyniście meldunek z numerem pociągu słownie lub przez urządzenia łączności.',
+ 'A 1':'Sygnałowi towarzyszą powtarzane serie jednego długiego i trzech krótkich dźwięków.',
+ 'A 1r':'W radiołączności powtarzają się serie trzech krótkich tonów o różnych częstotliwościach.',
+ 'A 2':'Kilkakrotnie powtarzana seria jednego długiego i dwóch krótkich dźwięków.',
+ 'A 3':'Ton modulowany przez 3 minuty (10 s dźwięku, 1 s przerwy) i trzykrotny komunikat o alarmie powietrznym.',
+ 'A 4':'Ton ciągły przez 3 minuty i trzykrotny komunikat o odwołaniu alarmu powietrznego.',
+ 'A 6':'Maszynista potwierdza odebranie A 5 tonem modulowanym przez 3 minuty (10 s dźwięku, 1 s przerwy).',
+ 'A 7':'Ton przerywany przez 3 minuty (10 s dźwięku, 15 s przerwy) i trzykrotny komunikat o skażeniach.',
+ 'A 8':'Ton ciągły przez 3 minuty i trzykrotny komunikat o odwołaniu alarmu o skażeniach.'
+}
+const railVariants={
+ r12a:'Kształtowy · dzień',r12b:'Kształtowy · noc',r13a:'Kształtowy · dzień',r13b:'Kształtowy · noc',r14a:'Kształtowy · dzień',r14b:'Kształtowy · noc',
+ r35a:'Dzień',r35b:'Noc',r36a:'Dzień',r36b:'Noc',r37a:'Dzień',r37b:'Noc',r37c:'Dzień',r37d:'Noc',r38a:'Dzień',r38b:'Noc',
+ r44a:'Dzień',r44b:'Noc',r45a:'Dzień',r45b:'Noc',r46a:'Semafor do manewrów',r46b:'Semafor do manewrów',
+ r60a:'Dzień',r60b:'Noc',r61b:'Dzień',r61a:'Noc',r71a:'Dzień',r71c:'Noc',r107a:'Dzień',r107b:'Noc'
+}
+const railAppearance={
+ r12a:'Ramię poziomo na prawo od masztu.',r12b:'Jedno czerwone światło.',
+ r13a:'Ramię wzniesione pod kątem 45° na prawo od masztu.',r13b:'Jedno zielone światło.',
+ r14a:'Dwa ramiona wzniesione pod kątem 45° na prawo od masztu.',r14b:'Dwa światła w pionie. Na górze zielone, na dole pomarańczowe.',
+ r107a:'Niebiesko-żółta chorągiewka.',r107b:'Migające białe światło latarki ręcznej.'
+}
+function railNormalize(text){
+ return text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ł','l').replace(/\s+/g,' ').trim()
+}
+function railLesson(c){
+ const correct=c.answers.filter(a=>c.key.includes(a.id)).map(a=>a.text)
+ const answer=correct[0]
+ // Recognition cards repeat the caption in the feedback. Rules have independent explanations.
+ const rule=!c.info.startsWith(answer+'.')
+ const split=rule?-1:answer.indexOf(' · ')
+ const code=split<0?'':answer.slice(0,split)
+ const title=rule?c.prompt:split<0?answer:answer.slice(split+3)
+ const variant=rule?'':railVariants[c.img]||''
+ const note=rule?c.info:railAppearance[c.img]||railCues[code]||c.info.slice(answer.length+1).trim()
+ const search=railNormalize([title,variant,note,...correct,c.prompt].join(' '))
+ return {c,code,title,variant,note,answers:rule?correct:[],search}
+}
+function railRow({c,code,title,variant,note,answers}){
+ const caption=[code,variant,title].filter(Boolean).join(' · ')
+ return `<li class="railRow">
+  ${c.img?`<button class="railZoom" aria-label="Powiększ ilustrację — ${esc(caption)}"><img loading="lazy" src="${imageSrc(c)}" alt="${esc(caption)}">${icon('expand',16)}</button>`:''}
+  <div>${code?`<div class="railCode"><b>${esc(code)}</b>${esc(variant)}</div>`:''}
+   <h3>${esc(title)}</h3>
+   ${answers.length?`<ul>${answers.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`:''}
+   ${note?`<p>${esc(note)}</p>`:''}
+   ${reference(c)}
+  </div></li>`
+}
+function railGuide(thumbs){
+ const search=$('#railSearch'),list=$('#railGuide'),status=$('#railMatches')
+ const sections=units.map((g,i)=>{
+  const root=document.createElement('section')
+  root.className='railSection'
+  root.innerHTML=`<details>
+   <summary><span class="sampleArt">${thumbs[i]?`<img alt="" src="${railData.images[thumbs[i]]}">`:icon('book',26)}</span>
+    <span class="grow">${esc(g.name)}<small>${count(g.cards.length)} · ${esc(g.ref)}</small></span>${icon('down',18)}</summary>
+   <div class="railContent"></div></details>
+   <button class="railQuiz" aria-label="Quiz — ${esc(g.name)}" onclick="train(${i})">Quiz ${icon('arrow',16)}</button>`
+  list.append(root)
+  const details=root.querySelector('details'),content=root.querySelector('.railContent')
+  // Keep the day and night views together without changing quiz order.
+  const byCode=new Map()
+  for(const card of g.cards){
+   const row=railLesson(card)
+   const key=row.code||card.id
+   if(!byCode.has(key))byCode.set(key,[])
+   byCode.get(key).push(row)
+  }
+  const rows=[...byCode.values()].flat()
+  let matches=rows
+  const hint=g.ref==='Załącznik nr 6'?`Wzory TSI OPE mają odrębne warunki stosowania. Sprawdź ${reference({ref:g.ref,page:236})}.`:
+   g.cards.some(c=>c.page<=45||[102,197].includes(c.page))?'Ukośne kreski wokół światła oznaczają miganie.':''
+  function show(){
+   if(!details.open||content.childElementCount)return
+   content.innerHTML=`${hint?`<p class="railHint">${hint}</p>`:''}
+    <ul class="railRows">${matches.map(railRow).join('')}</ul>
+    <div class="railActions"><button class="btn dark" onclick="train(${i})">Quiz z całego działu · ${count(g.cards.length)} ${icon('arrow',16)}</button>
+     <button class="railFold">Zwiń dział</button></div>`
+   content.querySelector('.railFold').onclick=()=>{
+    details.open=false
+    details.querySelector('summary').focus({preventScroll:true})
+    details.scrollIntoView({block:'start'})
+   }
+  }
+  details.ontoggle=show
+  const groupName=railNormalize(g.name)
+  const codes=rows.map(row=>railNormalize(row.code).replaceAll(' ',''))
+  return {root,details,filter(query,exact){
+   const code=query.replaceAll(' ','')
+   matches=exact?rows.filter((row,j)=>codes[j]===code):groupName.includes(query)?rows:rows.filter(row=>row.search.includes(query))
+   content.replaceChildren()
+   root.hidden=!matches.length
+   details.open=!!query&&!!matches.length
+   show()
+   return matches.length
+  },codes}
+ })
+ search.oninput=()=>{
+  const query=railNormalize(search.value)
+  const exact=query&&sections.some(s=>s.codes.includes(query.replaceAll(' ','')))
+  const total=sections.reduce((n,s)=>n+s.filter(query,exact),0)
+  status.textContent=!query?'':total?`Znaleziono ${total} z ${bank.length} pozycji`:'Brak wyników. Spróbuj innego oznaczenia lub słowa.'
+ }
+ $('#openSignals').onclick=()=>{
+  if(search.value){search.value='';search.oninput()}
+  const first=sections[0].details
+  first.open=true
+  first.querySelector('summary').focus({preventScroll:true})
+  first.scrollIntoView({block:'start'})
+ }
+ list.onclick=e=>{
+  const button=e.target.closest('.railZoom')
+  if(button){
+   const img=button.querySelector('img')
+   enlarge(img.src,img.alt)
+  }
+ }
 }
 
 const languages={
@@ -1256,7 +1454,10 @@ function advance(){
  mobileStore?.checkpoint()
  go('play',g.finished)
 }
-function enlarge(){modal.querySelector('img').src=imageSrc(game.cards[game.index]);modal.showModal()}
+function enlarge(src=imageSrc(game.cards[game.index]),alt='Powiększona ilustracja pytania'){
+ const img=modal.querySelector('img')
+ img.src=src;img.alt=alt;modal.showModal()
+}
 modal.querySelector('button').innerHTML=icon('x')
 modal.onclick=()=>modal.close()
 document.addEventListener('keydown',e=>{
@@ -1794,6 +1995,9 @@ async function shareQuiz(q){
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.11.0',date:'23 grudnia 2026',changes:[
+  'Sygnalizacja kolejowa ma teraz bazę wiedzy. Rozwiń jeden z 14 działów, powiększ rysunek lub wyszukaj sygnał po oznaczeniu albo opisie. Z każdej tablicy możesz przejść do quizu z tego działu.'
+ ]},
  {version:'1.10.1',date:'23 grudnia 2026',changes:[
   'Po rozpoczęciu lub wznowieniu quizu i po zmianie pytania Fiszka wyśrodkowuje kartę z odpowiedziami i przyciskiem sprawdzania. Na małych ekranach w razie potrzeby zmniejsza odstępy.'
  ]},
