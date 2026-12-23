@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Fiszka",
   "short_name": "Fiszka",
-  "description": "Fiszka to autorska aplikacja do nauki i powtórek, którą stworzył Kloosek. Działa w przeglądarce bez logowania. Gotowe i własne quizy możesz rozwiązywać także offline.\n\nMożesz dodać ikonę Fiszki do ekranu głównego telefonu lub na pulpit komputera. Instalacja nie wymaga specjalnych uprawnień.",
+  "description": "Fiszka to autorska aplikacja do nauki i powtórek, którą stworzył Kloosek. Działa w przeglądarce bez logowania. Gotowe i własne quizy możesz rozwiązywać także offline.\n\nOtwórz link w Chrome (Android) lub w Safari (iPhone). Możesz dodać ikonę Fiszki do ekranu głównego telefonu lub na pulpit komputera. Instalacja nie wymaga specjalnych uprawnień.",
   "lang": "pl",
   "start_url": "./telefon/",
   "scope": "./",

@@ -3,13 +3,13 @@
 <title>Fiszka – Stopnie służbowe</title><meta name="author" content="Kloosek">
 <meta name="description" content="Fiszka to autorska aplikacja do nauki i powtórek, którą stworzył Kloosek. Działa w przeglądarce bez logowania. Gotowe i własne quizy możesz rozwiązywać także offline.
 
-Możesz dodać ikonę Fiszki do ekranu głównego telefonu lub na pulpit komputera. Instalacja nie wymaga specjalnych uprawnień.">
+Otwórz link w Chrome (Android) lub w Safari (iPhone). Możesz dodać ikonę Fiszki do ekranu głównego telefonu lub na pulpit komputera. Instalacja nie wymaga specjalnych uprawnień.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:title" content="Fiszka · Kloosek">
 <meta property="og:description" content="Fiszka to autorska aplikacja do nauki i powtórek, którą stworzył Kloosek. Działa w przeglądarce bez logowania. Gotowe i własne quizy możesz rozwiązywać także offline.
 
-Możesz dodać ikonę Fiszki do ekranu głównego telefonu lub na pulpit komputera. Instalacja nie wymaga specjalnych uprawnień.">
+Otwórz link w Chrome (Android) lub w Safari (iPhone). Możesz dodać ikonę Fiszki do ekranu głównego telefonu lub na pulpit komputera. Instalacja nie wymaga specjalnych uprawnień.">
 <meta property="og:image" content="https://kloosekdev001.github.io/fiszka/icon-512.png">
 <meta property="og:image:alt" content="Ikona aplikacji Fiszka">
 <meta name="theme-color" content="#fffefa">
@@ -364,7 +364,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .quick button:nth-child(2) img{object-fit:contain}
 @media(max-width:440px){nav button{padding:10px 6px;font-size:13px;gap:4px}nav button svg{width:16px}}
 @media(max-width:374px){nav button svg{display:none}.quick img,.quick .badge{width:46px;height:46px}}
-</style><meta name="fiszka-build" content="823f602ee77353"><style>
+</style><meta name="fiszka-build" content="ff2c7bad33f08b"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:26px auto;scroll-margin-top:16px}
@@ -382,6 +382,9 @@ header{padding-top:env(safe-area-inset-top)}
 #phone details[open] summary svg{transform:rotate(180deg)}
 #phone .guide{padding:0 20px 20px;max-width:785px;font-size:14px}
 #phone .guide p{margin:9px 0}
+#howTo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px 18px}
+#howTo>div{border-top:1px solid var(--line)}
+#howTo>div>p:first-child{color:#a13812}
 #phone .guide button{margin:6px 0}
 #deviceLink{display:flex;margin:0 auto 30px;padding:12px;font-size:14px;color:#68635e}
 .daily{display:flex;gap:16px;align-items:center;background:#ffead5;border-radius:18px;padding:20px 22px}
@@ -482,6 +485,9 @@ header{padding-top:env(safe-area-inset-top)}
 #appLinkDialog::backdrop{background:#211b1766}
 .appLinkBody{padding:22px}
 #appLinkTitle{padding-right:36px;font-size:23px}
+.sharePlatforms{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0 6px}
+.sharePlatforms>div{padding:9px;border-radius:10px;background:#f4f1eb;font-size:13px;line-height:1.35;overflow-wrap:anywhere}
+.sharePlatforms strong{display:block;color:#9e3714;margin-bottom:4px}
 #closeAppLink{width:44px;height:44px;background:#f3f0eb}
 #appLinkDialog img{display:block;width:min(164px,100%);height:auto;margin:8px auto 12px;image-rendering:pixelated}
 #appLinkDialog p{margin:8px 0 0;font-size:14px}
@@ -492,7 +498,7 @@ header{padding-top:env(safe-area-inset-top)}
 #copyAppLink:hover{background:#41413f}
 #copyNote{color:#145539}
 #copyNote:empty{display:none}
-@media(max-height:840px){.appLinkBody{padding:16px}.appLinkBody h2+p{display:none}#appLinkDialog img{margin:4px auto;width:123px}#appLinkDialog #appUrl{padding:7px 9px;line-height:1.25;max-height:max(135px,calc(92dvh - 325px))}#appLinkDialog{max-height:92vh;max-height:92dvh}}
+@media(max-height:840px){.appLinkBody{padding:16px}#appLinkDialog img{margin:4px auto;width:123px}#appLinkDialog #appUrl{padding:7px 9px;line-height:1.25;max-height:max(120px,calc(92dvh - 405px))}#appLinkDialog{max-height:92vh;max-height:92dvh}}
 @media(max-width:365px){
  #shareRow{margin:0 10px}
  #shareRow button{font-size:13px;gap:5px}
@@ -1253,12 +1259,13 @@ const appMode=matchMedia('(display-mode: standalone)').matches||navigator.standa
 const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)
 const android=navigator.userAgentData?.platform==='Android'||/Android/i.test(navigator.userAgent)
 const iosHow='<p><b>iPhone · Safari</b></p><p>Otwórz tę stronę w Safari. Wybierz <b>Udostępnij</b> (kwadrat ze strzałką w górę), następnie <b>Do ekranu początkowego</b>. Jeśli widzisz przełącznik „Otwórz jako aplikację internetową”, włącz go. Stuknij <b>Dodaj</b>.</p>'
-const androidHow='<p><b>Instalacja w Chrome</b></p><ol><li>Otwórz tę stronę w Chrome na Androidzie.</li><li>W menu <b>⋮</b> wybierz <b>Dodaj do ekranu głównego</b> lub <b>Zainstaluj aplikację</b>.</li><li>Potwierdź przyciskiem <b>Zainstaluj</b>.</li></ol><p>Jeśli widzisz tylko opcję „Utwórz skrót”, możesz otwierać stronę ze skrótu.</p>'
+const androidHow='<p><b>Android · Chrome</b></p><p>Otwórz tę stronę w Chrome. W menu <b>⋮</b> wybierz <b>Dodaj do ekranu głównego</b> lub <b>Zainstaluj aplikację</b>. Potwierdź instalację. Jeśli widzisz tylko opcję „Utwórz skrót”, możesz dodać skrót do strony.</p>'
 const androidTips='<p>Przytrzymaj ikonę Fiszki na ekranie głównym. Jeśli Twój telefon obsługuje skróty aplikacji, zobaczysz skróty do fiszki dnia i wybranych kursów.</p>'
-const setupTitle=android?'Fiszka na Androidzie':appMode?'Fiszka na telefonie':'Dodaj ikonę na ekranie głównym'
+const setupTitle='Instalacja · Android i iPhone'
 phonePanel.innerHTML=`<div class="setupBox"><details id="setup"><summary><img src="icon-180.png" alt=""><div class="grow"><strong>${setupTitle}</strong><small id="localState" role="status">Przygotowuję tryb offline…</small></div>${icon('down',18)}</summary>
  <div class="guide">
- <div id="howTo">${appMode?(android?androidTips:''):android?androidHow:ios?iosHow:androidHow+iosHow}</div>
+ <div id="howTo"><div>${androidHow}</div><div>${iosHow}</div></div>
+ <div id="phoneTips">${appMode&&android?androidTips:''}</div>
  <p>Przy pierwszym uruchomieniu z ikony pozostań online, aż pojawi się <b>Gotowa offline</b>. Następnie możesz rozwiązywać wszystkie quizy bez internetu.</p>
  <p class="muted">Dane są przechowywane na tym urządzeniu. Usunięcie danych witryny może skasować quizy i wyniki. Linki do PDF oraz niektóre głosy wymagają internetu.</p>
  <p id="cacheIssue" class="error" hidden></p><button class="btn outline" hidden id="retryCache">Spróbuj ponownie</button></div>
@@ -1349,8 +1356,7 @@ window.addEventListener('appinstalled',()=>{
  installEvent=null
  updateInstallBar()
  setup.open=false
- phonePanel.querySelector('summary strong').textContent=android?'Fiszka na Androidzie':'Fiszka na telefonie'
- phonePanel.querySelector('#howTo').innerHTML=android?androidTips:''
+ if(android)phonePanel.querySelector('#phoneTips').innerHTML=androidTips
  installMessage('Fiszka została zainstalowana. Otwórz ją z ikony na ekranie głównym.')
 })
 function cacheState(state){
@@ -1437,13 +1443,15 @@ appLinkDialog.setAttribute('aria-labelledby','appLinkTitle')
 appLinkDialog.innerHTML=`<div class="appLinkBody">
  <button id="closeAppLink" type="button" aria-label="Zamknij okno udostępniania">${icon('x',20)}</button>
  <h2 id="appLinkTitle">Udostępnij Fiszkę</h2>
- <p class="muted">Zeskanuj kod aparatem telefonu lub skopiuj wiadomość dla znajomych.</p>
+ <div class="sharePlatforms">
+  <div><strong>Android · Chrome</strong>Menu ⋮ → Dodaj do ekranu głównego</div>
+  <div><strong>iPhone · Safari</strong>Udostępnij → Do ekranu początkowego</div>
+ </div>
  <img src="data:image/png;base64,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" alt="Kod QR do instalacji Fiszki" width="205" height="205">
  <label class="includeDescription"><input type="checkbox" id="withDescription" checked>Dołącz opis i podpis autora</label>
  <textarea id="appUrl" aria-label="Wiadomość z linkiem do aplikacji" rows="2" readonly spellcheck="false">${installationUrl}</textarea>
  <button type="button" id="copyAppLink" class="btn dark" autofocus>Kopiuj opis i link</button>
  <p id="copyNote" role="status"></p>
- <p class="muted">Na iPhonie otwórz link w Safari, a na Androidzie w Chrome.</p>
  </div>`
 document.body.append(appLinkDialog)
 const appUrl=$('#appUrl'),copyNote=$('#copyNote')
@@ -1453,6 +1461,8 @@ function updateAppMessage(){
  $('#copyAppLink').textContent=withDescription.checked?'Kopiuj opis i link':'Kopiuj sam link'
  appUrl.style.height='auto'
  appUrl.style.height=(appUrl.scrollHeight+2)+'px'
+ appUrl.setSelectionRange(0,0)
+ appUrl.scrollTop=0
  copyNote.textContent=''
 }
 withDescription.onchange=updateAppMessage
@@ -1569,6 +1579,9 @@ async function shareQuiz(q){
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.9.3',date:'23 grudnia 2026',changes:[
+  'W oknie z kodem QR i instrukcji instalacji znajdziesz wskazówki dla Androida i iPhone’a. Wiadomość z linkiem podpowiada, w której przeglądarce go otworzyć.'
+ ]},
  {version:'1.9.2',date:'23 grudnia 2026',changes:[
   'Przycisk „Wróć na górę” na końcu długich ekranów przenosi do początku strony i zachowuje zaznaczone odpowiedzi.'
  ]},
