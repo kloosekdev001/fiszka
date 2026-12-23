@@ -18,6 +18,12 @@ Quiz „Stopnie służbowe” zawiera autorskie, uproszczone schematy naramienni
 
 Kurs „Wędkarstwo” zawiera autorskie schematy i uproszczone ilustracje ośmiu gatunków ryb. Zasady dotyczące karty wędkarskiej, zezwolenia i rejestru połowów opisano na podstawie [art. 7 ustawy o rybactwie śródlądowym](https://api.sejm.gov.pl/eli/acts/DU/2022/883/text.html#arti_7). Przed wyjazdem należy sprawdzić aktualne przepisy i warunki zezwolenia na wybraną wodę.
 
+Kurs „Myślistwo” zawiera autorskie ilustracje 12 gatunków oraz uproszczone schematy tropów, poroża i rogu. Ilustracje przedstawiają przykładowe osobniki. Wygląd zwierząt zmienia się z wiekiem i porą roku. Kurs wprowadza w tematykę łowiecką i nie zastępuje wymaganego szkolenia ani egzaminu.
+
+- [Prawo łowieckie, w szczególności art. 1–3, 8, 8a, 23, 26, 42, 42aa, 42ab, 42b i 46](https://api.sejm.gov.pl/eli/acts/DU/1995/713/text/U/D19950713Lj.pdf)
+- [Lista gatunków zwierząt łownych](https://api.sejm.gov.pl/eli/acts/DU/2023/2454/text.html) wraz ze [zmianą obowiązującą od 2 stycznia 2026 r.](https://api.sejm.gov.pl/eli/acts/DU/2025/1286/text/O/D20251286.pdf)
+- [Okresy polowań na zwierzęta łowne, w tym całoroczna ochrona łosia w § 1 ust. 5](https://api.sejm.gov.pl/eli/acts/DU/2023/99/text.html)
+
 Krój pisma Inter jest udostępniony na licencji SIL Open Font License 1.1. Tekst licencji i informacja o autorstwie znajdują się w plikach HTML.
 
 Licencja MIT projektu nie nadaje dodatkowych praw do materiałów pochodzących od innych podmiotów.
