@@ -63,6 +63,18 @@
           "type": "image/png"
         }
       ]
+    },
+    {
+      "name": "Hiszpański w podróży",
+      "url": "./hiszpanski/",
+      "short_name": "Hiszpański",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ],
   "categories": [
