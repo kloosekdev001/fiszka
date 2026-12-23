@@ -8,7 +8,7 @@
     "createCourse": "Create course",
     "drivingLicence": "Driving licence",
     "chooseQuiz": "Choose a quiz",
-    "quickGuide": "Start a practice session or take your own quiz. If you take a break, select “Practice” to return to your current question.",
+    "quickGuide": "Start a practice session or choose your own course. Switch between quiz and flashcards as you go.",
     "randomShort": "Random ·",
     "fullCourses": "All courses and topics",
     "discardDraft": "Leave the editor and discard your unsaved changes?",
@@ -378,7 +378,7 @@
     "storageWarning": "Could not save data on this device. Check available space and site storage permissions. Back up your data before closing Fiszka.",
     "files": "Courses and backup",
     "importCourse": "Import course",
-    "recent": "Last quiz",
+    "recent": "Last session",
     "completed": "· Completed",
     "resume": "Resume",
     "repeat": "Try again",
@@ -591,6 +591,19 @@
     },
     "ptLife": "Elements in living things · 18",
     "ptRole": "Biological role",
-    "ptDone": "You knew every card!"
+    "ptDone": "You knew every card!",
+    "practiceMode": "Practice mode",
+    "practiceScope": "Study material",
+    "wholeCourse": "Entire course",
+    "selfRating": "Flashcards · self-rating",
+    "accuracy": "Correct",
+    "oldResults": "Results from before 2.5.0 are kept in your history. Earlier versions didn’t record how you answered, so these results are excluded from the mode totals.",
+    "earlier": "Earlier result",
+    "giveName": "Name the element",
+    "giveSymbol": "Give the element symbol",
+    "scoredOnce": "This question was already scored in the quiz. Review the card or continue.",
+    "switchRelease": "Flashcards are now available for all quizzes, including your own. Switch modes without losing your place or changing the order.",
+    "ratingsRelease": "Quiz results and flashcard ratings are tracked separately. Repeat only your quiz mistakes or only difficult flashcards.",
+    "correctCount": "Correct"
   }
 }

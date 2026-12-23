@@ -8,7 +8,7 @@
     "createCourse": "Utwórz kurs",
     "drivingLicence": "Prawo jazdy",
     "chooseQuiz": "Wybierz quiz",
-    "quickGuide": "Zacznij trening lub rozwiąż własny quiz. Gdy przerwiesz, zakładka „Rozwiązuj” przywróci bieżące pytanie.",
+    "quickGuide": "Rozpocznij trening lub wybierz własny kurs. Podczas nauki możesz przełączać się między quizem a fiszkami.",
     "randomShort": "Losuj ·",
     "fullCourses": "Pełne kursy i tematy",
     "discardDraft": "Opuścić edytor i odrzucić niezapisane zmiany?",
@@ -378,7 +378,7 @@
     "storageWarning": "Nie udało się zapisać danych na urządzeniu. Sprawdź wolne miejsce i dostęp do pamięci witryny. Przed zamknięciem Fiszki zapisz kopię w Plikach.",
     "files": "Kursy i kopia zapasowa",
     "importCourse": "Wczytaj kurs",
-    "recent": "Ostatni quiz",
+    "recent": "Ostatnia nauka",
     "completed": "· Ukończono",
     "resume": "Wznów",
     "repeat": "Powtórz",
@@ -601,6 +601,19 @@
     },
     "ptLife": "Pierwiastki w organizmach · 18",
     "ptRole": "Rola w organizmie",
-    "ptDone": "Wszystkie fiszki opanowane!"
+    "ptDone": "Wszystkie fiszki opanowane!",
+    "practiceMode": "Tryb nauki",
+    "practiceScope": "Zakres nauki",
+    "wholeCourse": "Cały kurs",
+    "selfRating": "Fiszki · samoocena",
+    "accuracy": "Poprawnie",
+    "oldResults": "Wyniki sprzed wersji 2.5.0 są widoczne w historii. Nie wliczamy ich do statystyk trybów, bo starsze wersje nie zapisywały rodzaju odpowiedzi.",
+    "earlier": "Wcześniejszy wynik",
+    "giveName": "Podaj nazwę pierwiastka",
+    "giveSymbol": "Podaj symbol pierwiastka",
+    "scoredOnce": "Odpowiedź została już oceniona w quizie. Możesz obejrzeć fiszkę lub przejść dalej.",
+    "switchRelease": "Fiszki są dostępne we wszystkich quizach, także własnych. Przełączaj tryb bez zmiany pytania i kolejności.",
+    "ratingsRelease": "Wyniki quizów i samooceny fiszek są liczone osobno. Po zakończeniu możesz powtórzyć błędy z quizu lub same trudne fiszki.",
+    "correctCount": "Poprawne"
   }
 }
