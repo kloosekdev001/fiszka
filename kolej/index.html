@@ -258,7 +258,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 <link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
-<meta name="fiszka-build" content="84143545317f2f"><style>
+<meta name="fiszka-build" content="c3d9318f131466"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:0 auto 26px}
@@ -351,6 +351,18 @@ header{padding-top:env(safe-area-inset-top)}
  .dismissRelease{margin-top:-6px}
  .historyBody{padding:20px}
 }
+</style>
+<style>
+#phone .setupBox{border:1px solid var(--line);border-radius:18px;background:white;margin-bottom:16px;overflow:hidden}
+#phone .setupBox details{border:0;margin:0}
+#phone .guide ol{margin:8px 0;padding-left:22px}
+#phone .guide li{padding-left:3px;margin:6px 0}
+#phone .guide li::marker{font-weight:700;color:#b43e17}
+#installBar{margin:0 15px 12px}
+#installNow,#installHelp{width:100%;min-height:44px;font-size:15px}
+#installHelp{background:#fff1e7;color:#a43610;border-radius:12px}
+#installHelp:hover{background:#ffe5d4}
+#installResult{margin:0 16px 14px;font-size:14px;color:#514e49}
 </style>
 </head>
 <body><header><div class="bar" id="bar"></div></header>
@@ -727,16 +739,22 @@ phonePanel.id='phone'
 phonePanel.hidden=true
 const appMode=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true
 const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)
+const android=navigator.userAgentData?.platform==='Android'||/Android/i.test(navigator.userAgent)
 const isPhonePath=location.pathname.endsWith('/telefon/')
 const iosHow='<p><b>iPhone · Safari</b></p><p>Otwórz tę stronę w Safari. Wybierz <b>Udostępnij</b> (kwadrat ze strzałką w górę), następnie <b>Do ekranu początkowego</b>. Jeśli widzisz przełącznik „Otwórz jako aplikację internetową”, włącz go. Stuknij <b>Dodaj</b>.</p>'
-const androidHow='<p><b>Android · Chrome</b></p><p>Otwórz tę stronę w Chrome. W menu <b>⋮</b> wybierz <b>Dodaj do ekranu głównego</b>, a następnie <b>Zainstaluj</b>. Jeśli dostępny jest tylko skrót, możesz otwierać przez niego stronę.</p>'
-phonePanel.innerHTML=`<details id="setup"><summary><img src="icon-180.png" alt=""><div class="grow"><strong>${appMode?'Fiszka na telefonie':'Dodaj ikonę na ekranie głównym'}</strong><small id="localState" role="status">Przygotowuję tryb offline…</small></div>${icon('down',18)}</summary>
- <div class="guide"><button class="btn dark" hidden id="installNow">Zainstaluj Fiszkę</button>
- <div id="howTo">${appMode?'':ios?iosHow+androidHow:androidHow+iosHow}</div>
+const androidHow='<p><b>Instalacja w Chrome</b></p><ol><li>Otwórz tę stronę w Chrome na Androidzie.</li><li>W menu <b>⋮</b> wybierz <b>Dodaj do ekranu głównego</b> lub <b>Zainstaluj aplikację</b>.</li><li>Potwierdź przyciskiem <b>Zainstaluj</b>.</li></ol><p>Jeśli widzisz tylko opcję „Utwórz skrót”, możesz otwierać stronę ze skrótu.</p>'
+const androidTips='<p>Przytrzymaj ikonę Fiszki na ekranie głównym. Jeśli Twój telefon obsługuje skróty aplikacji, zobaczysz fiszkę dnia, włoski i sygnalizację kolejową.</p>'
+const setupTitle=android?'Fiszka na Androidzie':appMode?'Fiszka na telefonie':'Dodaj ikonę na ekranie głównym'
+phonePanel.innerHTML=`<div class="setupBox"><details id="setup"><summary><img src="icon-180.png" alt=""><div class="grow"><strong>${setupTitle}</strong><small id="localState" role="status">Przygotowuję tryb offline…</small></div>${icon('down',18)}</summary>
+ <div class="guide">
+ <div id="howTo">${appMode?(android?androidTips:''):android?androidHow:ios?iosHow:androidHow+iosHow}</div>
  <p>Przy pierwszym uruchomieniu z ikony pozostań online, aż pojawi się <b>Gotowa offline</b>. Następnie możesz rozwiązywać wszystkie quizy bez internetu.</p>
  <p class="muted">Dane są przechowywane na tym urządzeniu. Usunięcie danych witryny może skasować quizy i wyniki. Linki do PDF oraz niektóre głosy włoskie wymagają internetu.</p>
  <p id="cacheIssue" class="error" hidden></p><button class="btn outline" hidden id="retryCache">Spróbuj ponownie</button></div>
- </details><div class="daily"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 0Q17 14 31 16Q17 18 16 32Q14 18 0 16Q14 14 16 0"/></svg><div class="dailyText"><h2>Fiszka dnia</h2><small id="dailyTitle"></small></div><button class="btn dark" id="dailyOpen">Rozwiąż</button></div>`
+ </details>
+ <div id="installBar" hidden><button class="btn dark" hidden id="installNow">${icon('plus',17)}Zainstaluj Fiszkę</button>
+ <button id="installHelp" aria-controls="setup" aria-expanded="false">Jak zainstalować?</button></div>
+ <p hidden role="status" id="installResult"></p></div><div class="daily"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 0Q17 14 31 16Q17 18 16 32Q14 18 0 16Q14 14 16 0"/></svg><div class="dailyText"><h2>Fiszka dnia</h2><small id="dailyTitle"></small></div><button class="btn dark" id="dailyOpen">Rozwiąż</button></div>`
 const deviceLink=document.createElement('button')
 deviceLink.id='deviceLink'
 deviceLink.innerHTML=icon('layers',17)+'Fiszka na telefonie'
@@ -764,24 +782,58 @@ const stateLine=phonePanel.querySelector('#localState')
 const installNow=phonePanel.querySelector('#installNow')
 const retryCache=phonePanel.querySelector('#retryCache')
 const issue=phonePanel.querySelector('#cacheIssue')
-let installEvent
+const setup=phonePanel.querySelector('#setup')
+const installBar=phonePanel.querySelector('#installBar')
+const installHelp=phonePanel.querySelector('#installHelp')
+const installResult=phonePanel.querySelector('#installResult')
+let installEvent,installed=appMode,installing=false
+function updateInstallBar(){
+ installBar.hidden=installed||installing||(!android&&!installEvent)
+ installNow.hidden=!installEvent
+ installHelp.hidden=!!installEvent
+ installHelp.textContent=setup.open?'Ukryj instrukcję':'Jak zainstalować?'
+ installHelp.setAttribute('aria-expanded',String(setup.open))
+}
+setup.ontoggle=updateInstallBar
+installHelp.onclick=()=>{setup.open=!setup.open}
+updateInstallBar()
 window.addEventListener('beforeinstallprompt',event=>{
- if(appMode)return
+ if(installed||ios)return
  event.preventDefault()
  installEvent=event
- installNow.hidden=false
+ installResult.hidden=true
+ updateInstallBar()
 })
+function installMessage(message){
+ installResult.textContent=message
+ installResult.hidden=false
+}
 installNow.onclick=async()=>{
- if(!installEvent)return
+ if(!installEvent||installing)return
  const prompt=installEvent
  installEvent=null
- installNow.hidden=true
- await prompt.prompt()
+ installing=true
+ updateInstallBar()
+ try{
+  await prompt.prompt()
+  const choice=await prompt.userChoice
+  if(!installed&&choice?.outcome==='accepted')installMessage('Instalacja rozpoczęta. Poczekaj na ikonę Fiszki.')
+  else if(!installed)setup.open=true
+ }catch{
+  if(!installed){setup.open=true;installMessage('Skorzystaj z menu przeglądarki, aby dodać Fiszkę.')}
+ }finally{
+  installing=false
+  updateInstallBar()
+ }
 }
 window.addEventListener('appinstalled',()=>{
- installNow.hidden=true
- phonePanel.querySelector('summary strong').textContent='Fiszka na telefonie'
- phonePanel.querySelector('#howTo').hidden=true
+ installed=true
+ installEvent=null
+ updateInstallBar()
+ setup.open=false
+ phonePanel.querySelector('summary strong').textContent=android?'Fiszka na Androidzie':'Fiszka na telefonie'
+ phonePanel.querySelector('#howTo').innerHTML=android?androidTips:''
+ installMessage('Fiszka została zainstalowana. Otwórz ją z ikony na ekranie głównym.')
 })
 function cacheState(state){
  stateLine.className=state
@@ -846,6 +898,11 @@ enableOffline()
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.2.0',date:'23 grudnia 2026',changes:[
+  'Na Androidzie w zakładce „Moje quizy” znajdziesz przycisk instalacji lub instrukcję dla Chrome.',
+  'Wskazówki dotyczące zapisywania kopii i przenoszenia nauki są dopasowane do urządzenia.',
+  'Skróty do quizów na Androidzie mają krótsze nazwy i ikony.'
+ ]},
  {version:'1.1.0',date:'23 grudnia 2026',changes:[
   'Numer wersji znajdziesz na dole każdego ekranu.',
   'Po aktualizacji Fiszka pokaże krótkie powiadomienie.',
@@ -995,7 +1052,7 @@ async function openFiszka(){
   if(location.pathname.endsWith('/wloski/')||location.hash==='#wloski')go('italy')
   else if(location.pathname.endsWith('/kolej/')||location.hash==='#kolej')go('rail')
   else go('play')
- }else if(isPhonePath||appMode&&!location.hash)go('library')
+ }else if(isPhonePath||(appMode||android)&&!location.hash&&location.pathname===new URL('.',document.baseURI).pathname)go('library')
  else if(location.hash==='#semafory')checkpoint(true)
  if(daily&&game.q.id!=='daily')start(dailyItem())
 }
@@ -1135,7 +1192,7 @@ function filesView(){
  app.innerHTML=`<section class="editor transfers">
   <button class="backLink" onclick="go('library')">‹ Moje quizy</button>
   <h1>Kursy i kopia zapasowa</h1>
-  <p class="muted">Dane są zapisane na tym urządzeniu. Plik możesz zachować w iCloud Drive lub przenieść na inny telefon.</p>
+  <p class="muted">Dane są zapisane na tym urządzeniu. ${android?'Kopię możesz zapisać w folderze Pobrane lub na Dysku Google. Aby przenieść naukę z iPhone’a, wybierz poniżej plik kopii z Fiszki.':ios?'Plik możesz zachować w iCloud Drive lub przenieść na inny telefon.':'Zapisz kopię, aby przenieść naukę na inne urządzenie.'}</p>
   <section class="panel"><h2>Kopia nauki</h2>
    <p>Własne kursy z obrazkami (${mine.length}), historia wyników (${historyList.length})${activeAttempt?' i niedokończony quiz „'+esc(game.q.name)+'”':''}.</p>
    <button id="backup" class="btn dark">Utwórz kopię</button>
@@ -1150,7 +1207,7 @@ function filesView(){
   <section class="panel"><h2>Import kursu lub kopii</h2>
    <p>Wybierz plik JSON utworzony w Fiszce. Przed zapisem zobaczysz jego zawartość.</p>
    <button class="btn outline" id="importButton">${icon('plus',18)} Wybierz plik</button>
-   <input type="file" id="inputFile" hidden accept=".json,application/json">
+   <input type="file" id="inputFile" hidden ${android?'':'accept=".json,application/json"'}>
    <div class="output" role="status"></div>
   </section>
  </section>`
@@ -1164,6 +1221,11 @@ function filesView(){
   if(file)previewImport(input,file)
   input.value=''
  }
+}
+function fileInstructions(canShare){
+ if(android)return canShare?'Wybierz „Pobierz plik”, aby zapisać go w Pobranych, lub „Udostępnij” i wybierz Dysk Google.':'Wybierz „Pobierz plik”. Znajdziesz go w folderze Pobrane. Z aplikacji Pliki możesz przesłać go na Dysk Google.'
+ if(ios)return canShare?'Na iPhonie wybierz „Udostępnij” → „Zachowaj w Plikach” → „iCloud Drive”.':'Po pobraniu na iPhonie otwórz Pliki → Pobrane. Przytrzymaj plik, wybierz „Przenieś” i wskaż iCloud Drive.'
+ return 'Zapisz plik na urządzeniu lub przenieś go na inny komputer albo telefon.'
 }
 async function prepareFile(button,q){
  const output=button.nextElementSibling
@@ -1180,7 +1242,7 @@ async function prepareFile(button,q){
   let canShare=false
   try{canShare=navigator.share&&navigator.canShare?.({files:[file]})}catch{}
   output.innerHTML=`<strong>${esc(file.name)}</strong> · ${Math.ceil(file.size/1024).toLocaleString('pl-PL')} KB
-   <p>${canShare?'Na iPhonie wybierz „Udostępnij” → „Zachowaj w Plikach” → „iCloud Drive”.':'Po pobraniu na iPhonie otwórz Pliki → Pobrane. Przytrzymaj plik, wybierz „Przenieś” i wskaż iCloud Drive.'}</p>
+   <p>${fileInstructions(canShare)}</p>
    <div class="flex wrap">${canShare?'<button class="btn primary shareFile">Udostępnij</button>':''}<button class="btn outline downloadFile">Pobierz plik</button></div><div class="error"></div>`
   if(canShare)output.querySelector('.shareFile').onclick=async()=>{
    try{await navigator.share({files:[file]})}
