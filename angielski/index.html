@@ -429,6 +429,65 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 }
 @media(max-width:380px){#changeOrder svg,.courseToolbar .courseFilters svg{display:none}}
 
+.editor .editName{display:grid;gap:14px;margin-top:16px}
+.editor input:not([type=radio],[type=checkbox]),.editor textarea,.editor select{font-size:16px}
+.editor textarea{resize:vertical;display:block}
+.editor input,.editor textarea,.editor select{scroll-margin-bottom:116px}
+.editor>p{margin-top:6px}
+.editTools{display:flex;align-items:center;justify-content:space-between;margin:24px 0 12px;gap:12px}
+#findCard{max-width:350px}
+#questionCount,.questionNumber{display:inline-grid;place-items:center;min-width:32px;min-height:32px;background:#f4f2ee;color:#615f59;border-radius:10px;font-size:14px;padding:2px 6px;font-weight:650}
+#questionCount{background:var(--peach);color:#953412;vertical-align:middle;margin-left:4px;letter-spacing:0}
+.editCard{border:1px solid var(--line);border-radius:17px;background:white;margin:10px 0}
+.cardHead{width:100%;text-align:left;gap:14px;padding:15px 19px;border-radius:16px;scroll-margin-top:12px}
+.cardHead img{width:52px;height:54px;object-fit:contain}
+.cardHead strong,.cardHead small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cardHead strong{font-size:16px}
+.cardHead small{font-weight:480;margin-top:2px}
+.cardHead[aria-expanded=true]{background:#fff6ed;color:#85320f;border-radius:16px 16px 0 0}
+.cardHead[aria-expanded=true] .questionNumber{background:#a73b14;color:white}
+.cardHead[aria-expanded=true] svg{transform:rotate(180deg)}
+.editBody{padding:0 20px 18px}
+.editBody>label{margin-top:14px}
+.editOperations{display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid var(--line)}
+.editOperations button,.editBar button{min-height:44px}
+.editOperations button{font-size:14px;color:#90330f;gap:6px}
+.editOperations button+button{color:#a82727}
+.editDone{text-align:right;margin-top:12px}
+.editBar{position:sticky;bottom:0;z-index:2;background:#fffefa;border:1px solid var(--line);border-radius:16px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px #39220b09;margin:16px 0 10px}
+.editBar .error:not(:empty){margin:0 0 10px}
+.editButtons,#undoQuestion:not([hidden]){display:flex;align-items:center;gap:8px;justify-content:space-between}
+.editButtons button:first-child{margin-right:auto}
+#undoQuestion:not([hidden]){font-size:14px;margin:-6px 0 8px;border-bottom:1px solid var(--line)}
+#undoQuestion button{color:#953412;font-weight:680}
+.editor .editanswer input:first-child{margin:0;flex:none}
+@media(max-width:600px){
+ .editTools{display:grid;grid-template-columns:1fr;gap:8px}
+ #findCard{max-width:none}
+ .editBody{padding:0 12px 12px}
+ .editBody .upload{padding:10px}
+ .editBody .upload img{width:100%;height:100px}
+ .editBody .upload .btn{padding:8px;min-height:44px;font-size:13px}
+ .editBody .fields{gap:9px}
+ .editOperations button{font-size:13px;gap:4px}
+ .cardHead{gap:9px;padding:12px}
+ .cardHead img{width:38px;height:46px}
+ .cardHead strong{font-size:15px}
+ .cardHead small{font-size:13px}
+ .editBar{padding:7px 6px calc(7px + env(safe-area-inset-bottom))}
+ .editButtons{gap:4px}
+ .editButtons .btn{padding:8px;font-size:13px;gap:4px}
+}
+@media(max-width:374px){
+ .editOperations svg,.editButtons svg{display:none}
+ .editButtons .btn{padding:6px}
+}
+.editor .editBody textarea{field-sizing:content;min-height:72px;max-height:240px}
+.editor .editanswer textarea{min-height:48px}
+.editReference{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;font-size:14px;margin-top:12px}
+.editReference button{color:#a82727;min-height:44px}
+.copyNotice{font-size:14px;color:var(--green);margin-top:12px}
+
 .sheet .action{scroll-margin-block:10px}
 @media(max-width:800px){
  .sheet.compact{padding:8px}
@@ -473,7 +532,7 @@ dialog button{position:absolute;right:12px;top:12px;background:white;border-radi
 .quick button:nth-child(2) img{object-fit:contain}
 @media(max-width:440px){nav button{padding:10px 6px;font-size:13px;gap:4px}nav button svg{width:16px}}
 @media(max-width:374px){nav button svg{display:none}.quick img,.quick .badge{width:46px;height:46px}}
-</style><meta name="fiszka-build" content="bc30ef40f5cec7"><style>
+</style><meta name="fiszka-build" content="eda6a64a6e92a2"><style>
 body{padding-bottom:env(safe-area-inset-bottom)}
 header{padding-top:env(safe-area-inset-top)}
 #phone{margin:26px auto;scroll-margin-top:16px}
@@ -663,6 +722,7 @@ header{padding-top:env(safe-area-inset-top)}
 <dialog id="zoom"><button aria-label="Zamknij"></button><img alt="Powiększona ilustracja pytania"></dialog>
 <script>
 const paths={
+copy:'M9 9h12v12H9z M5 15H3V3h12v2',
 grip:'M5 6h14M5 12h14M5 18h14',
 order:'M9 6h12M9 12h9M9 18h6M3 6h.1M3 12h.1M3 18h.1',
 star:'M12 2l3.05 6.28L22 9.3l-5.03 4.86L18.16 21 12 17.76 5.84 21l1.19-6.84L2 9.3l6.95-1.02Z',
@@ -1339,9 +1399,11 @@ function quickStart(){
  app.querySelectorAll('.quick button').forEach((el,i)=>el.onclick=choices[i][3])
 }
 function go(next,showResult=false){
+ if(savingQuiz)return
  if(dirty&&!confirm('Opuścić edytor i odrzucić niezapisane zmiany?'))return
  if(courseLanguage(game?.q))synth?.cancel()
  app.classList.toggle('itgame',!!(game?.q.moto||game?.q.ranks||courseLanguage(game?.q))&&next==='play'&&!game.finished)
+ if(mode==='create'){draft=null;removedCard=null}
  dirty=false;mode=next;header()
  if(next==='play'){if(!game||game.finished&&!showResult)quickStart();else render()}
  if(next==='library')library()
@@ -1495,7 +1557,7 @@ function library(){
  </div><button id="changeOrder" aria-haspopup="dialog">${icon('order',18)} Kolejność</button></div>
  <div id="emptyFavorites" hidden class="muted">Wybierz „Wszystkie” i zaznacz gwiazdkę przy kursie, aby dodać go do ulubionych.</div><div id="courseList">`+Object.values(builtIns).join('')+available.map((q,i)=>{
  const picture=quizCover(q)
- return `<div class="panel listitem">${picture?`<img alt="" src="${picture}">`:`<div class="thumb badge">${icon('book',33)}</div>`}<div class="grow"><h2>${esc(q.name)}</h2><small>${count(q.cards.length)}</small>${mobileStore?mobileStore.shareControl(i):''}</div><div class="flex"><button class="btn" onclick="removeQuiz(${i})">Usuń</button><button class="btn outline" onclick="edit(mine[${i}])">${icon('edit',16)}Edytuj</button><button class="btn primary" onclick="start(mine[${i}])">Rozpocznij ${icon('arrow',17)}</button></div></div>`
+ return `<div class="panel listitem" data-quiz-index="${i}">${picture?`<img alt="" src="${picture}">`:`<div class="thumb badge">${icon('book',33)}</div>`}<div class="grow"><h2>${esc(q.name)}</h2><small>${count(q.cards.length)}</small>${mobileStore?mobileStore.shareControl(i):''}</div><div class="flex"><button class="btn" onclick="removeQuiz(${i})">Usuń</button><button class="btn outline" onclick="edit(mine[${i}])">${icon('edit',16)}Edytuj</button><button class="btn primary" onclick="start(mine[${i}])">Rozpocznij ${icon('arrow',17)}</button></div></div>`
  }).join('')+'</div>'
  const entries=[...app.querySelectorAll('.panel.listitem')]
  const byKey=new Map(keys.map((key,i)=>[key,entries[i]]))
@@ -1555,24 +1617,125 @@ async function removeQuiz(i){
  if(Array.isArray(favorites))save('favorites',favorites.filter(k=>k!=='quiz-'+mine[i].id))
  mine=list;go('library')
 }
-function blank(){return card('','','|||',[],'','')}
-let pending=0
-function edit(q){
- mode='create';header()
- draft=q?structuredClone(q):{id:uid(),name:'',cards:[blank()]}
- drawEditor();scrollTo(0,0)
+function availableCourses(){
+ return [...mine,languageQuiz('en'),languageQuiz('it'),languageQuiz('es'),motorQuiz('A'),motorQuiz('A2'),motorQuiz('B'),...[...rankIds,'pairs'].map(rankQuiz),
+  {name:'Sygnalizacja kolejowa Ie-1',rail:true,cards:bank},...units]
 }
-function drawEditor(){
- app.innerHTML=`<section class="editor"><h1>${mine.some(q=>q.id===draft.id)?'Edytuj quiz':'Utwórz quiz'}</h1>
- <div class="panel"><label>Nazwa quizu<input id="name" maxlength="100" placeholder="np. Znaki drogowe" value="${esc(draft.name)}" oninput="draft.name=this.value"></label></div>
- ${draft.cards.map((c,i)=>`<section class="panel" id="card${i}">
- <div class="row"><h2>Pytanie ${i+1}</h2>${draft.cards.length>1?`<button onclick="deleteCard(${i})">${icon('x',16)} Usuń pytanie</button>`:''}</div><br>
- <label>Treść pytania<input maxlength="400" value="${esc(c.prompt)}" oninput="draft.cards[${i}].prompt=this.value" placeholder="Co przedstawia ilustracja?"></label>
+function blank(){return card('','','|||',[],'','')}
+let pending=0,savingQuiz=false,expandedCard=-1,removedCard=null
+function edit(q,copy=false){
+ mode='create';header()
+ dirty=copy
+ removedCard=null
+ draft=q?structuredClone(q):{id:uid(),name:'',cards:[blank()]}
+ if(copy){
+  draft.id=uid()
+  const name=draft.name.slice(0,175)
+  draft.name=name+' · kopia'
+  for(let n=2;mine.some(item=>item.name===draft.name);n++)draft.name=name+' · kopia '+n
+ }
+ app.innerHTML=`<section class="editor">
+  <h1>${!q?'Utwórz quiz':copy?'Własna kopia quizu':'Edytuj quiz'}</h1>
+  ${copy?'<p class="muted">Zapiszesz osobny quiz w Bibliotece. Oryginał pozostanie bez zmian.</p>':''}
+  <div class="panel editName">
+   ${!q?'<label>Zacznij od<select id="copyCourse"><option value="">Pusty quiz</option></select></label>':''}
+   <label>Nazwa quizu<input id="name" maxlength="200" placeholder="np. Znaki drogowe" value="${esc(draft.name)}" oninput="draft.name=this.value;dirty=true"></label>
+  </div>
+  <div class="editTools"><h2>Pytania <span id="questionCount"></span></h2>
+   <input type="search" id="findCard" aria-label="Szukaj w pytaniach i odpowiedziach" placeholder="Szukaj pytania lub odpowiedzi" autocomplete="off"></div>
+  <div id="questionList"></div>
+  <div class="editBar">
+   <div class="error" role="alert"></div>
+   <div id="undoQuestion" hidden><span role="status"></span><button onclick="undoCard()">Cofnij</button></div>
+   <div class="editButtons">
+    <button class="btn outline" onclick="insertCard()">${icon('plus',18)} Dodaj pytanie</button>
+    <button class="btn" onclick="go('library')">Anuluj</button>
+    <button class="btn primary" onclick="saveDraft()">Zapisz quiz</button>
+   </div>
+  </div>
+  <small>Quizy i wyniki zapisują się tylko w tej przeglądarce.</small>
+ </section>`
+ if(!q){
+  const courses=availableCourses(),select=$('#copyCourse')
+  courses.forEach((item,i)=>select.add(new Option('Kopia · '+item.name+' ('+item.cards.length+')',i)))
+  select.onchange=()=>{
+   if(!select.value)return
+   if((dirty||pending)&&!confirm('Zastąpić niezapisane zmiany kopią wybranego quizu?')){select.value='';return}
+   edit(courses[Number(select.value)],true)
+  }
+ }
+ $('#findCard').oninput=()=>{showCard(-1);filterCards()}
+ drawList(draft.cards.length===1?0:-1)
+ mobileStore?.view()
+ scrollTo(0,0)
+}
+function answerSummary(c){
+ const key=c.answers.filter(a=>c.key.includes(a.id)).map(a=>a.text).join(', ')
+ return c.answers.length+' odp.'+(key?' · '+key:' · Wskaż poprawną odpowiedź')
+}
+function cardSummary(i){
+ const c=draft.cards[i]
+ return `<span class="questionNumber">${i+1}</span>${c.img?`<img loading="lazy" src="${imageSrc(c)}" alt="">`:''}
+ <span class="grow"><strong>${esc(c.prompt.trim()||'Nowe pytanie')}</strong>
+ <small>${esc(answerSummary(c))}</small></span>${icon('down',18)}`
+}
+function drawList(active){
+ expandedCard=-1
+ $('#findCard').value=''
+ $('#findCard').hidden=draft.cards.length<2
+ $('#questionList').innerHTML=draft.cards.map((c,i)=>`<section class="editCard" id="card${i}">
+  <button class="cardHead" aria-expanded="false" onclick="toggleCard(${i})">${cardSummary(i)}</button>
+ </section>`).join('')+'<p class="muted" id="noCards"></p>'
+ filterCards()
+ showCard(active)
+}
+function filterCards(){
+ const term=$('#findCard').value.toLowerCase().trim()
+ let visible=0
+ draft.cards.forEach((c,i)=>{
+  const match=!term||[String(i+1),c.prompt,c.topic,c.phrase,c.info,c.hint,...c.answers.map(a=>a.text)].some(t=>t?.toLowerCase().includes(term))
+  $('#card'+i).hidden=!match
+  if(match)visible++
+ })
+ $('#questionCount').textContent=term?visible+' / '+draft.cards.length:draft.cards.length
+ $('#noCards').textContent=visible?'':term?'Brak wyników. Spróbuj innego hasła.':'Dodaj pytanie lub cofnij usunięcie.'
+}
+function toggleCard(i){
+ if(expandedCard===i){
+  showCard(-1)
+  filterCards()
+ }else{
+  showCard(i)
+  scrollCard(i)
+ }
+}
+function scrollCard(i){
+ const head=$('#card'+i+' .cardHead')
+ head.focus({preventScroll:true})
+ head.scrollIntoView({block:'start'})
+}
+function showCard(i){
+ if(expandedCard>=0){
+  const section=$('#card'+expandedCard),head=section.querySelector('.cardHead')
+  section.querySelector('.editBody').remove()
+  head.setAttribute('aria-expanded','false')
+  head.innerHTML=cardSummary(expandedCard)
+ }
+ expandedCard=i
+ if(i<0)return
+ const c=draft.cards[i],section=$('#card'+i)
+ section.querySelector('.cardHead').setAttribute('aria-expanded','true')
+ section.insertAdjacentHTML('beforeend',`<div class="editBody">
+ <div class="editOperations">
+  <button onclick="insertCard(${i})">${icon('copy',17)} Klonuj pytanie</button>
+  <button onclick="deleteCard(${i})">${icon('x',16)} Usuń pytanie</button>
+ </div>
+ <label>Treść pytania<textarea class="editPrompt" rows="2" maxlength="1000" oninput="draft.cards[${i}].prompt=this.value" placeholder="Co przedstawia ilustracja?">${esc(c.prompt)}</textarea></label>
  <div class="flex upload">
  ${c.img?`<img alt="Podgląd" src="${imageSrc(c)}">`:'<small class="grow">Obrazek (opcjonalnie)</small>'}
  <button class="btn outline" onclick="$('#file${i}').click()">${icon('image')}${c.img?'Zmień obrazek':'Dodaj obrazek'}</button>
  <input hidden type="file" id="file${i}" accept="image/png,image/jpeg,image/webp" onchange="upload(this,${i})">
- ${c.img?`<button class="btn" onclick="draft.cards[${i}].img='';refresh()">Usuń</button>`:''}</div>
+ ${c.img?`<button class="btn" onclick="draft.cards[${i}].img='';refresh()" aria-label="Usuń obrazek">Usuń</button>`:''}</div>
  <div class="fields">
  <label>Rodzaj wyboru<select onchange="changeType(${i},this.value)">
  <option value="one">Jednokrotny</option><option value="many" ${c.multi?'selected':''}>Wielokrotny</option></select></label>
@@ -1580,21 +1743,80 @@ function drawEditor(){
  <p class="muted">${c.multi?'Zaznacz co najmniej dwie poprawne odpowiedzi.':'Zaznacz jedną poprawną odpowiedź.'}</p>
  ${c.answers.map((a,j)=>`<div class="flex editanswer">
  <input aria-label="Poprawna odpowiedź ${'ABCDEFGH'[j]}" type="${c.multi?'checkbox':'radio'}" name="key${i}" ${c.key.includes(a.id)?'checked':''} onchange="setKey(${i},${j},this.checked)">
- <span class="letter">${'ABCDEFGH'[j]}</span><input maxlength="180" aria-label="Odpowiedź ${'ABCDEFGH'[j]}" placeholder="Odpowiedź ${'ABCDEFGH'[j]}" value="${esc(a.text)}" oninput="draft.cards[${i}].answers[${j}].text=this.value"></div>`).join('')}
- <label>Podpowiedź (opcjonalnie)<input maxlength="300" value="${esc(c.hint)}" oninput="draft.cards[${i}].hint=this.value"></label><br>
- <label>Wyjaśnienie po sprawdzeniu (opcjonalnie)<textarea rows="2" maxlength="600" oninput="draft.cards[${i}].info=this.value">${esc(c.info)}</textarea></label>
- </section>`).join('')}
- <div class="error" role="alert"></div><br>
- <div class="row wrap"><button class="btn outline" onclick="draft.cards.push(blank());refresh();document.querySelectorAll('.panel:last-of-type input')[0]?.focus()">${icon('plus')}Dodaj pytanie</button>
- <div class="flex"><button class="btn" onclick="go('library')">Anuluj</button><button class="btn primary" onclick="saveDraft()">Zapisz quiz</button></div></div>
- <br><small>Quizy i wyniki zapisują się tylko w tej przeglądarce.</small></section>`
- app.querySelector('.editor').oninput=()=>dirty=true
+ <span class="letter">${'ABCDEFGH'[j]}</span><textarea rows="${a.text.length>25?2:1}" maxlength="500" aria-label="Odpowiedź ${'ABCDEFGH'[j]}" placeholder="Odpowiedź ${'ABCDEFGH'[j]}" oninput="draft.cards[${i}].answers[${j}].text=this.value">${esc(a.text)}</textarea></div>`).join('')}
+ ${c.topic||courseLanguage(draft)||draft.moto||draft.ranks?`<label>Temat (opcjonalnie)<input maxlength="200" value="${esc(c.topic)}" oninput="optionalCardField(${i},'topic',this.value)"></label>`:''}
+ ${c.phrase||courseLanguage(draft)?`<label>Zwrot do odsłuchania (opcjonalnie)<input maxlength="1000" value="${esc(c.phrase)}" oninput="optionalCardField(${i},'phrase',this.value)"></label>`:''}
+ <label>Podpowiedź (opcjonalnie)<input maxlength="1000" value="${esc(c.hint)}" oninput="draft.cards[${i}].hint=this.value"></label>
+ <label>Wyjaśnienie po sprawdzeniu (opcjonalnie)<textarea rows="2" maxlength="3000" oninput="draft.cards[${i}].info=this.value">${esc(c.info)}</textarea></label>
+ ${c.page?`<div class="editReference">${reference(c)}<button onclick="delete draft.cards[${i}].page;delete draft.cards[${i}].ref;refresh()">Usuń odnośnik</button></div>`:''}
+ <div class="editDone"><button class="btn outline" onclick="toggleCard(${i});$('#card${i}').scrollIntoView({block:'nearest'})">Zwiń pytanie</button></div>
+ </div>`)
+ section.querySelector('.editBody').oninput=()=>{
+  dirty=true
+  section.querySelector('.copyNotice')?.remove()
+  $('.editor .error').textContent=''
+  const head=section.querySelector('.cardHead')
+  head.querySelector('strong').textContent=c.prompt.trim()||'Nowe pytanie'
+  head.querySelector('small').textContent=answerSummary(c)
+ }
 }
-function refresh(){dirty=true;drawEditor()}
-function deleteCard(i){if(confirm('Usunąć to pytanie?')){draft.cards.splice(i,1);refresh()}}
+function optionalCardField(i,field,value){
+ if(value.trim())draft.cards[i][field]=value
+ else delete draft.cards[i][field]
+}
+function refresh(){
+ dirty=true
+ showCard(expandedCard)
+}
+function insertCard(source){
+ if(pending)return alert('Poczekaj na wczytanie ilustracji.')
+ const clone=source!==undefined
+ const i=clone?source+1:draft.cards.length
+ const c=clone?structuredClone(draft.cards[source]):blank()
+ if(clone)c.id=uid()
+ draft.cards.splice(i,0,c)
+ dirty=true
+ $('.editor .error').textContent=''
+ drawList(i)
+ scrollCard(i)
+ const prompt=$('#card'+i+' .editPrompt')
+ prompt.focus({preventScroll:true})
+ if(clone){
+  const notice=document.createElement('p')
+  notice.className='copyNotice'
+  notice.setAttribute('role','status')
+  notice.textContent='Kopia pytania '+(source+1)+'. Możesz teraz zmienić jej treść.'
+  prompt.closest('label').before(notice)
+  prompt.select()
+ }
+}
+function deleteCard(i){
+ if(pending)return alert('Poczekaj na wczytanie ilustracji.')
+ if(!confirm('Usunąć pytanie '+(i+1)+' razem z odpowiedziami i ilustracją?'))return
+ const [card]=draft.cards.splice(i,1)
+ removedCard={card,next:draft.cards[i],i}
+ dirty=true
+ $('.editor .error').textContent=''
+ $('#undoQuestion span').textContent='Usunięto pytanie '+(i+1)+'.'
+ $('#undoQuestion').hidden=false
+ drawList(-1)
+ if(draft.cards.length)scrollCard(Math.min(i,draft.cards.length-1))
+}
+function undoCard(){
+ if(!removedCard)return
+ const {card,next}=removedCard
+ const i=next?draft.cards.indexOf(next):removedCard.i
+ draft.cards.splice(i,0,card)
+ removedCard=null
+ $('#undoQuestion').hidden=true
+ $('.editor .error').textContent=''
+ drawList(i)
+ scrollCard(i)
+}
 function setKey(i,j,checked){
  const c=draft.cards[i],id=c.answers[j].id
  c.key=c.multi?(checked?[...c.key,id]:c.key.filter(k=>k!==id)):[id]
+ $('#card'+i+' .cardHead small').textContent=answerSummary(c)
  dirty=true
 }
 function changeType(i,v){
@@ -1621,28 +1843,46 @@ async function upload(input,i){
  canvas.width=Math.max(1,Math.round(pic.width*ratio));canvas.height=Math.max(1,Math.round(pic.height*ratio))
  canvas.getContext('2d').drawImage(pic,0,0,canvas.width,canvas.height);pic.close()
  c.img=canvas.toDataURL('image/webp',.84)
- if(mode==='create'&&draft.cards.includes(c))refresh()
+ if(mode==='create'&&draft.cards.includes(c)){
+  if(expandedCard===i)refresh()
+  else $('#card'+i+' .cardHead').innerHTML=cardSummary(i)
+ }
  }catch{alert('Wybierz prawidłowy obraz JPG, PNG lub WebP o wielkości do 20 MB.')}
  finally{pending--}
 }
 async function saveDraft(){
- function invalid(message,target){
- const el=$('.error');el.textContent=message
- if(target)target.prepend(el)
- el.scrollIntoView({block:'center'})
+ if(savingQuiz)return
+ function invalid(message,i){
+  if(i!==undefined){
+   $('#findCard').value=''
+   filterCards()
+   showCard(i)
+   scrollCard(i)
+  }
+  $('.editor .error').textContent=(i===undefined?'':'Pytanie '+(i+1)+'. ')+message
  }
  if(pending)return invalid('Poczekaj na wczytanie ilustracji.')
- if(!draft.name.trim())return invalid('Nadaj nazwę quizowi.',$('.panel'))
+ if(!draft.name.trim()){$('#name').focus();return invalid('Nadaj nazwę quizowi.')}
+ if(!draft.cards.length)return invalid('Dodaj przynajmniej jedno pytanie.')
  for(const [i,c] of draft.cards.entries()){
- const el=$('#card'+i),texts=c.answers.map(a=>a.text.trim().toLocaleLowerCase('pl'))
- if(!c.prompt.trim()||texts.includes(''))return invalid('Uzupełnij pytanie i wszystkie odpowiedzi.',el)
- if(new Set(texts).size!==texts.length)return invalid('Każda odpowiedź musi mieć inną treść.',el)
- if(c.multi?c.key.length<2:c.key.length!==1)return invalid(c.multi?'Zaznacz przynajmniej dwie poprawne odpowiedzi.':'Zaznacz jedną poprawną odpowiedź.',el)
+  const texts=c.answers.map(a=>a.text.trim().toLocaleLowerCase('pl'))
+  if(!c.prompt.trim()||texts.includes(''))return invalid('Uzupełnij pytanie i wszystkie odpowiedzi.',i)
+  if(new Set(texts).size!==texts.length)return invalid('Każda odpowiedź musi mieć inną treść.',i)
+  if(c.multi?c.key.length<2:c.key.length!==1)return invalid(c.multi?'Zaznacz przynajmniej dwie poprawne odpowiedzi.':'Zaznacz jedną poprawną odpowiedź.',i)
  }
- const list=[draft,...mine.filter(q=>q.id!==draft.id)]
- if(!await saveCourses(list))return invalid('Brak miejsca lub dostęp do pamięci jest zablokowany. Sprawdź ustawienia przeglądarki lub zmniejsz liczbę obrazów.')
+ const list=mine.slice(),index=list.findIndex(q=>q.id===draft.id)
+ if(index<0)list.unshift(draft)
+ else list[index]=draft
+ savingQuiz=true
+ app.inert=true
+ let saved
+ try{saved=await saveCourses(list)}
+ finally{savingQuiz=false;app.inert=false}
+ if(!saved)return invalid('Nie można zapisać quizu. Sprawdź wolne miejsce i dostęp do pamięci przeglądarki.')
  mine=list;dirty=false;onlyFavorites=false;go('library')
+ app.querySelector(`[data-quiz-index="${Math.max(0,index)}"]`)?.scrollIntoView({block:'nearest'})
 }
+
 window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue=true}})
 function initialView(){
  const routes={angielski:'england',stopnie:'ranks',samochod:'car',motocykl:'moto',hiszpanski:'spain',wloski:'italy',kolej:'rail'}
@@ -1995,6 +2235,10 @@ async function shareQuiz(q){
 
 // Add each release at the top. The offline build hash is independent.
 const releases=[
+ {version:'1.12.0',date:'23 grudnia 2026',changes:[
+  'W Bibliotece wybierz „Edytuj” przy własnym quizie. Możesz wyszukać pytanie, sklonować je z obrazkiem i odpowiedziami, dodać nowe lub cofnąć ostatnie usunięcie.',
+  'Wybierz „Utwórz quiz”, żeby zacząć od pustego zestawu lub kopii gotowego kursu. Zmiany w kopii nie wpływają na oryginał.'
+ ]},
  {version:'1.11.0',date:'23 grudnia 2026',changes:[
   'Sygnalizacja kolejowa ma teraz bazę wiedzy. Rozwiń jeden z 14 działów, powiększ rysunek lub wyszukaj sygnał po oznaczeniu albo opisie. Z każdej tablicy możesz przejść do quizu z tego działu.'
  ]},
@@ -2246,10 +2490,6 @@ function progressView(){
 
 // Portable files use a single table of embedded images, shared by all questions.
 const maxFileSize=64*1024*1024
-function availableCourses(){
- return [...mine,languageQuiz('en'),languageQuiz('it'),languageQuiz('es'),motorQuiz('A'),motorQuiz('A2'),motorQuiz('B'),...[...rankIds,'pairs'].map(rankQuiz),
-  {name:'Sygnalizacja kolejowa Ie-1',rail:true,cards:bank},...units]
-}
 async function embedImage(key){
  if(key.startsWith('data:image/'))return key
  const url=art[key]||railData.images[key]
