@@ -450,6 +450,7 @@
     "travelEnglish": "English for travel",
     "travelSpanish": "Spanish for travel",
     "travelItalian": "Italian for travel",
+    "languageMenuFix": "The language list closes when you select a language, tap outside the list or press Escape.",
     "languageFeature": "Choose the interface language at the top of the screen. Fiszka remembers it on this device.",
     "languageScope": "Switching languages keeps your course content, questions and results intact. Both languages work offline.",
     "languageTemporary": "Could not save your language. Your choice applies until you close this page.",

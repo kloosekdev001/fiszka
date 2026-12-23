@@ -450,6 +450,7 @@
     "travelEnglish": "Angielski w podróży",
     "travelSpanish": "Hiszpański w podróży",
     "travelItalian": "Włoski w podróży",
+    "languageMenuFix": "Lista języków zamyka się po wybraniu języka, stuknięciu poza listą lub naciśnięciu klawisza Esc.",
     "languageFeature": "W górnej części ekranu wybierz język interfejsu. Fiszka zapamięta wybór na tym urządzeniu.",
     "languageScope": "Zmiana języka nie zmienia treści kursów, pytań ani wyników. Oba języki działają offline.",
     "languageTemporary": "Nie udało się zapisać języka. Wybór będzie obowiązywał do zamknięcia strony.",
