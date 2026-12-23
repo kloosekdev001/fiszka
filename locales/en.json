@@ -529,6 +529,12 @@
     "chemistryFind": "Search, e.g. gęstość, H2O, pH",
     "chemistryEmpty": "No study entries in this topic yet.",
     "chemistryRelease": "The new Chemistry course for grades 7–8 has 12 topics, 48 study entries and 96 questions with explanations in Polish.",
-    "chemistryFeatures": "Select one or both grades, search for a formula and enlarge diagrams. Practice a single entry, a whole topic or one random question per topic."
+    "chemistryFeatures": "Select one or both grades, search for a formula and enlarge diagrams. Practice a single entry, a whole topic or one random question per topic.",
+    "biologyTitle": "Biology",
+    "biologySchool": "Primary school · grades 5–8",
+    "biologyAll": "All grades",
+    "biologyFind": "Search, e.g. płazy, krew, DNA",
+    "biologyRelease": "Biology for grades 5–8 has 16 topics, 64 study entries and 128 questions with explanations in Polish.",
+    "biologyFeatures": "Select a grade or review the entire course. Eight diagrams illustrate topics including cell structure, circulation and inheritance."
   }
 }

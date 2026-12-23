@@ -537,6 +537,12 @@
     "chemistryFind": "Szukaj, np. gęstość, H2O, pH",
     "chemistryEmpty": "W tym dziale nie ma jeszcze materiałów do nauki.",
     "chemistryRelease": "Nowy kurs „Chemia” dla klas 7–8 zawiera 12 działów, 48 zagadnień i 96 pytań z wyjaśnieniami.",
-    "chemistryFeatures": "Wybierz klasę lub obie klasy, wyszukaj wzór chemiczny i powiększ schemat. Możesz ćwiczyć pojedyncze zagadnienie, cały dział lub po jednym losowym pytaniu z każdego działu."
+    "chemistryFeatures": "Wybierz klasę lub obie klasy, wyszukaj wzór chemiczny i powiększ schemat. Możesz ćwiczyć pojedyncze zagadnienie, cały dział lub po jednym losowym pytaniu z każdego działu.",
+    "biologyTitle": "Biologia",
+    "biologySchool": "Szkoła podstawowa · klasy 5–8",
+    "biologyAll": "Wszystkie",
+    "biologyFind": "Szukaj, np. płazy, krew, DNA",
+    "biologyRelease": "Biologia dla klas 5–8 zawiera 16 działów, 64 zagadnienia i 128 pytań z wyjaśnieniami.",
+    "biologyFeatures": "Wybierz klasę lub powtórz cały materiał. Na ośmiu schematach poznasz m.in. budowę komórki, obiegi krwi i dziedziczenie cech."
   }
 }
