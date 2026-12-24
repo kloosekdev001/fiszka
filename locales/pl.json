@@ -1,6 +1,13 @@
 {
   "name": "Polski",
   "messages": {
+    "enBasicTitle": "Angielski od podstaw",
+    "enWordTitle": "Angielski · 2000 słów",
+    "esBasicTitle": "Hiszpański od podstaw",
+    "esWordTitle": "Hiszpański · 2000 słów",
+    "frequencyGuide": "Zestawy 1–12 są tematyczne. Dalej kolejność zależy od przybliżonej częstości użycia. Wybrane hasła pogrupowano i przetłumaczono na polski. Dane o częstości słów pochodzą z projektu",
+    "languageBasicsRelease": "Angielski i hiszpański od podstaw. W każdym kursie 54 lekcje, 108 ćwiczeń z wyjaśnieniami i tłumaczenie zdań w obu kierunkach.",
+    "languageWordsRelease": "Po 2000 częstych słów angielskich i hiszpańskich z polskimi znaczeniami. Ucz się po 5, 10 lub 20 słów.",
     "itBasicTitle": "Włoski od podstaw",
     "itWordTitle": "Włoski · 2000 słów",
     "itBasicSummary": "6 etapów · 54 lekcje · 108 ćwiczeń",

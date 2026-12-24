@@ -1,6 +1,13 @@
 {
   "name": "English",
   "messages": {
+    "enBasicTitle": "English basics",
+    "enWordTitle": "English · 2,000 words",
+    "esBasicTitle": "Spanish basics",
+    "esWordTitle": "Spanish · 2,000 words",
+    "frequencyGuide": "The first 12 sets are thematic. Later sets follow approximate frequency. The word lists have been selected, grouped and translated into Polish using frequency data from",
+    "languageBasicsRelease": "English and Spanish basics. Each course has 54 lessons, 108 exercises with explanations in Polish and two-way sentence translation.",
+    "languageWordsRelease": "2,000 common words each in English and Spanish with Polish meanings. Practise 5, 10 or 20 words at a time.",
     "itBasicTitle": "Italian basics",
     "itWordTitle": "Italian · 2,000 words",
     "itBasicSummary": "6 stages · 54 lessons · 108 exercises",

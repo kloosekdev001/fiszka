@@ -17,7 +17,11 @@ Filtr kategorii działa zarówno dla całej biblioteki, jak i dla ulubionych. Wy
 
 Wybierz kierunek na pasku obok ikon fiszek i quizu. Zmiana działa od bieżącej karty. Odwrócona karta pokazuje najpierw wszystkie poprawne odpowiedzi, a po odkryciu pytanie i ewentualny obrazek. Przy odpowiedzi takiej jak „tak” lub „nie” łatwiej uczyć się od strony pytania. W układzie okresowym możesz też wybrać na początku parę nazwa–symbol lub nazwa–liczba atomowa w obu kierunkach.
 
-W kursach językowych kierunek określają kody języków. Na przykład PL → IT oznacza, że widzisz polski tekst i przypominasz sobie włoski odpowiednik. W kursie „Włoski od podstaw” opcja **Luki** pozwala przećwiczyć jedną formę w zdaniu. Otwórz **Plan nauki**, aby zobaczyć sześć etapów od rodzaju i liczby po czasy. Każdy dział obejmuje sześć ćwiczeń.
+W kursach językowych kierunek określają kody języków. Na przykład PL → IT oznacza, że widzisz polski tekst i przypominasz sobie włoski odpowiednik. W kursach „Angielski od podstaw”, „Hiszpański od podstaw” i „Włoski od podstaw” opcja **Luki** pozwala przećwiczyć jedną formę w zdaniu. Otwórz **Plan nauki**, aby zobaczyć sześć etapów od rodzaju i liczby po czasy. Każdy dział obejmuje sześć ćwiczeń.
+
+## Słownictwo angielskie i hiszpańskie
+
+W kategorii **Języki obce** znajdziesz po 100 zestawów każdego języka. Zestawy 1–12 obejmują codzienne tematy, m.in. rodzinę, podróże i zakupy. Kolejne zestawy zawierają słowa uporządkowane w przybliżeniu od częstszych do rzadszych. Wybierz 5, 10 lub 20 kart i kierunek PL → EN, EN → PL, PL → ES lub ES → PL. Wyszukiwarka obejmuje wszystkie zestawy otwartego kursu. [Jak dobrano słowa i na jakiej licencji je udostępniono](ZRODLA.md#słownictwo-angielskie-i-hiszpańskie).
 
 ## Zgłaszanie problemu
 
