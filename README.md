@@ -9,6 +9,16 @@ Fiszka to aplikacja do nauki z materiałów, quizów i fiszek. Jej autorem jest 
 - [Sprawdzanie plików kursów bez uruchamiania Fiszki](tools/sprawdz_kurs.py)
 - [Źródła materiałów](ZRODLA.md)
 
+## Zmiana przeglądarki
+
+Wybierz **☰ → Otwórz w innej przeglądarce**. Na iPhonie i iPadzie możesz spróbować otworzyć Fiszkę w Safari lub Chrome, a na Androidzie w Chrome. Skrót jest też dostępny w instrukcji instalacji i przy problemach z uruchomieniem rozpoznawania mowy. Fiszka nie zmienia domyślnej przeglądarki urządzenia.
+
+Bezpośrednie otwarcie zależy od systemu, zainstalowanych aplikacji i zgody przeglądarki. Jeśli skrót nie zadziała, wybierz **Kopiuj adres**, uruchom wybraną przeglądarkę i wklej adres w pasku u góry lub na dole ekranu. Przy pierwszym otwarciu w nowej przeglądarce potrzebne jest połączenie z internetem.
+
+Zaznacz **Pytaj przy uruchamianiu Fiszki**, jeśli chcesz widzieć wybór przy kolejnych uruchomieniach biblioteki w tej przeglądarce. Wyłączysz go w tym samym oknie. Przycisk **Zostań tutaj** zamyka okno bez przechodzenia do innej aplikacji.
+
+Link prowadzi do publicznej biblioteki lub do instrukcji instalacji. Własne kursy i wyniki są zapisane lokalnie. Aby je przenieść, w dotychczasowej przeglądarce wybierz **☰ → Kursy i kopia zapasowa → Utwórz kopię**. W nowej przeglądarce otwórz tę samą sekcję i zaimportuj plik kopii.
+
 ## Organizacja biblioteki
 
 Filtr kategorii działa zarówno dla całej biblioteki, jak i dla ulubionych. Wybierz folder z plusem, żeby dodać kategorię, zmienić jej nazwę lub ją usunąć. Wybierz nazwę kategorii na karcie kursu, aby przenieść go do innej grupy. Usunięcie kategorii zachowuje kursy i ich postępy. Pełna kopia zapasowa obejmuje kategorie i przypisania.
