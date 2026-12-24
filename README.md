@@ -9,6 +9,15 @@ Fiszka to aplikacja do nauki z materiałów, quizów i fiszek. Jej autorem jest 
 - [Sprawdzanie plików kursów bez uruchamiania Fiszki](tools/sprawdz_kurs.py)
 - [Źródła materiałów](ZRODLA.md)
 
+## Zaproszenie do kursu
+
+Wybierz **☰ → Udostępnij aplikację** i wskaż kurs w polu **Co chcesz udostępnić?**. Gdy otworzysz okno z kursu wbudowanego, Fiszka od razu zaznaczy ten kurs. Możesz też wybrać ogólną instrukcję instalacji.
+
+- Wybierz **Udostępnij**, jeśli przeglądarka obsługuje systemowe udostępnianie, albo skopiuj zaproszenie. Odznacz **Dołącz instrukcję, opis i podpis autora**, aby wysłać sam adres.
+- W **☰ → Kod QR i link** możesz wybrać ten sam cel i pokazać kod drugiej osobie.
+- Link otwiera ekran kursu. Odbiorca może rozpocząć naukę w przeglądarce bez instalacji. Przykładowe zaproszenia prowadzą do kursów [Włoski w podróży](https://kloosekdev001.github.io/fiszka/wloski/), [Włoski od podstaw](https://kloosekdev001.github.io/fiszka/wloski/?kurs=podstawy) oraz [Włoski · 2000 słów](https://kloosekdev001.github.io/fiszka/wloski/?kurs=2000).
+- Linki dotyczą kursów wbudowanych. Wyniki i prywatne zmiany zostają u nadawcy. Jeśli chcesz przekazać własny materiał, wybierz go w grupie **Moje kursy i zmiany · plik**, a następnie wybierz **Przygotuj plik kursu**. Odbiorca może wczytać plik przez **☰ → Wczytaj kurs**.
+
 ## Eksport wszystkich kursów
 
 1. W Fiszce 2.17.0 lub nowszej wybierz **☰ → Kursy i kopia zapasowa → Eksport wszystkich kursów**.
