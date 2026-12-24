@@ -27,3 +27,13 @@ Kurs „Myślistwo” zawiera autorskie ilustracje 12 gatunków oraz uproszczone
 Krój pisma Inter jest udostępniony na licencji SIL Open Font License 1.1. Tekst licencji i informacja o autorstwie znajdują się w plikach HTML.
 
 Licencja MIT projektu nie nadaje dodatkowych praw do materiałów pochodzących od innych podmiotów.
+
+## Włoski od podstaw i Włoski · 2000 słów
+
+Kurs podstaw obejmuje osiem działów po trzy lekcje. Każda lekcja zawiera regułę, przykłady z tłumaczeniem i dwa ćwiczenia. Materiał powstał na potrzeby Fiszki. Obejmuje m.in. rodzajniki, zgodę rodzaju i liczby, zaimki, przyimki z rodzajnikami oraz różnicę między *li*, *gli* i *lì*.
+
+Dobór słownictwa opiera się na [Il Nuovo vocabolario di base della lingua italiana](https://www.internazionale.it/opinione/tullio-de-mauro/2016/12/23/il-nuovo-vocabolario-di-base-della-lingua-italiana) Tullia De Mauro z 2016 roku. Autor uwzględnił częstość i rozkład użyć w różnych typach tekstu, w tym w języku mówionym. Grupa podstawowa pokrywała około 86% wystąpień w badanym materiale. Ta liczba dotyczy korpusu użytego w badaniu. Nie określa, jaką część rozmowy zrozumie osoba po przerobieniu kursu.
+
+Do odczytu listy wykorzystano [transkrypcję aleconf](https://github.com/aleconf/vocabolario_italiano_di_base) i wybrano rekordy z oznaczeniem `parola fondamentale`. Zbiór zawiera 2002 pozycje i 1980 różnych pisowni. W hasłach *sito* i *sospetto* połączono użycie rzeczownikowe i przymiotnikowe na jednej karcie. W pozostałych przypadkach różne role lub znaczenia rozróżnia kontekst, np. *dovere* i *il dovere*. Powstało 2000 fiszek. Polskie objaśnienia, przykłady oraz podział na zestawy przygotowano dla Fiszki. Niektóre hasła potoczne i wulgarne opatrzono oznaczeniami rejestru.
+
+Numer zestawu określa kolejność nauki. Zestawy 1–20 wprowadzają słowa tematycznie, np. rodzinę, czas i zakupy. Kolejne grupują materiał głównie według części mowy i alfabetycznie. Pozycja słowa w kursie nie wyznacza jego miejsca w rankingu częstości. Nazwy części mowy są orientacyjne, ponieważ jedno słowo może mieć wiele funkcji.
