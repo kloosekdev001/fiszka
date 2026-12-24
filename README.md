@@ -47,12 +47,13 @@ We własnym kursie wybierz **Język fiszek i ćwiczeń głosowych**. Wpisz po po
 
 **Menu → Mowa i wymowa** pozwala dobrać głos i wariant języka, ustawić tempo, włączyć automatyczny odczyt oraz przetestować lektora i mikrofon. Urządzenie decyduje, jakie głosy udostępnia. Akcent wskazuje język rozpoznawania i preferowany wariant lektora. Przy ręcznym wyborze lektora usłyszysz wybrany głos. Ustawienia są zapisywane lokalnie na urządzeniu.
 
-W ustawieniach **Mowa i wymowa** są dwa osobne testy.
+W ustawieniach **Mowa i wymowa** możesz wykonać trzy niezależne testy.
 
-1. Wybierz **Sprawdź dźwięk** i mów przez kilka sekund. Pasek pokazuje sygnał z mikrofonu. Pomiar odbywa się na urządzeniu, zatrzymuje się po pięciu sekundach i nie zapisuje dźwięku.
+1. Wybierz **Sprawdź dźwięk**. Jeśli przeglądarka udostępniła mikrofon i czeka na dodatkowe stuknięcie, wybierz **Uruchom pomiar**. Gdy pojawi się pasek, mów przez kilka sekund. Pomiar odbywa się na urządzeniu, zatrzymuje się po pięciu sekundach i nie zapisuje dźwięku. Po 15 sekundach oczekiwania na dostęp Fiszka kończy próbę. Brak odpowiedzi nie przesądza o odmowie.
 2. Wybierz **Mów** i wypowiedz wyświetlony przykład w języku kursu. Zrób pauzę lub wybierz **Zakończ**. Przycisk **Anuluj** przerywa próbę bez wyniku. Jeśli przeglądarka nie potwierdzi uruchomienia rozpoznawania, po 12 sekundach zobaczysz komunikat nad przyciskiem.
+3. W sekcji **Dyktowanie z klawiatury** stuknij pole tekstowe, wybierz język kursu na klawiaturze i stuknij jej mikrofon. Podyktuj wyświetlony przykład. Fiszka porówna tekst z przykładem bez zapisywania go. Możesz również wpisać tekst ręcznie. Ten test działa niezależnie od rozpoznawania mowy przez stronę.
 
-Jeżeli pierwszy test wykrywa dźwięk, a drugi nie zwraca słów, sprawdź dostępność rozpoznawania mowy i połączenie z internetem. Spróbuj otworzyć Fiszkę bezpośrednio w przeglądarce. Jeżeli pierwszy test zgłasza brak dostępu, sprawdź uprawnienia mikrofonu w ustawieniach witryny oraz systemu. Przeglądarka może zapamiętać wcześniejszą decyzję.
+Jeśli na iPhonie przeglądarki nie ma na liście aplikacji z dostępem do mikrofonu, sprawdź uprawnienia dla samej witryny. Otwórz Fiszkę w Safari i wybierz **menu strony → … → Ustawienia witryny → Mikrofon**, jeśli ta opcja jest dostępna. Wybierz **Pytaj** i ponów pierwszy test. Działający pomiar dźwięku nie gwarantuje, że przeglądarka udostępnia rozpoznawanie słów. Gdy drugi test się nie powiedzie, wybierz **Użyj klawiatury**.
 
 Fiszka korzysta z Web Speech API przeglądarki. Nie potrzebujesz konta, płatnej usługi ani klucza API. Opcja **Tylko lokalne głosy lektora** ogranicza syntezę mowy do głosów oznaczonych przez przeglądarkę jako lokalne. Głos sieciowy może przekazać odczytywany tekst dostawcy. Rozpoznawanie mowy jest osobną funkcją. Wymaga uprawnień, a przeglądarka może wysyłać dźwięk do swojego dostawcy. Fiszka nie przechowuje nagrań ani transkrypcji. Zapisywane są postępy i wyniki. Gdy przeglądarka nie obsługuje rozpoznawania lub brakuje połączenia, możesz nadal uczyć się na fiszkach i w quizach.
 
