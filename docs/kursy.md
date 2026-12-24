@@ -71,7 +71,7 @@ plik
 | `courses[0].name` | Niepusta nazwa. Dla zgodności z edytorem używaj do 200 znaków. Importer dopuszcza 300. |
 | `lessons`, `cards` | Obie tablice muszą istnieć. Jedna może być pusta. Przy pustej tablicy kart potrzebujesz dostępnej bazy wiedzy. |
 | `studyDisabled` | Opcjonalne `true` ukrywa bazę wiedzy. Wymaga przynajmniej jednej karty. |
-| `language` | Opcjonalne `"en"`, `"it"` lub `"es"` włącza obsługę wymowy tego języka. Odsłuch zależy od głosów dostępnych na urządzeniu. Język interfejsu jest osobnym ustawieniem. |
+| `language` | Opcjonalne `"en"`, `"it"` lub `"es"` włącza obsługę wymowy tego języka i kierunki tłumaczenia na fiszkach. Odsłuch zależy od głosów dostępnych na urządzeniu. Język interfejsu jest osobnym ustawieniem. |
 
 ### Zagadnienie w lessons
 
@@ -140,3 +140,10 @@ W Windows możesz użyć `py -3` zamiast `python`. Kod wyjścia 0 oznacza popraw
 - Stały kurs wbudowany wymaga nowej kompilacji PWA. To repozytorium publikuje wynik kompilacji. W projekcie źródłowym nadaj stały klucz w `builtins.js`, zdefiniuj działy i ich pytania, dodaj materiał do katalogu wiedzy oraz połącz karty z identyfikatorami lekcji. Zarejestruj widok nauki, uruchamianie quizu, wpis w `library()`, kategorię w `categories.js` i tłumaczenia w `locales/`. Dodaj grafiki do kompilacji i zasobów offline. Wygeneruj wydanie przez `build.py`, sprawdź je offline i opublikuj razem strony, `sw.js` oraz pakiety zasobów o tym samym identyfikatorze wydania. Zachowuj klucze dotychczasowych kursów i działów ze względu na ulubione i prywatne edycje.
 
 Kod importera w opublikowanym `index.html` znajdziesz po nazwach funkcji `unpackFile`, `unpackCourse`, `validateImage` i `previewImport`. Eksport realizuje `portableFile`, a widok fiszki powstaje w `flashContent`.
+
+
+## Projektowanie fiszek dwukierunkowych
+
+Każda karta obsługuje oba kierunki bez powielania pytań w pliku. Zwykła fiszka pokazuje `prompt` i obrazek, a po odwróceniu poprawne odpowiedzi z `answers` wskazane przez `key`. W przeciwnym kierunku wszystkie poprawne odpowiedzi widać razem, a pytanie, ilustrację i wyjaśnienie dopiero po odsłonięciu. Stosuj samodzielne, jednoznaczne odpowiedzi. Samo „tak” może pasować do wielu pytań.
+
+Dla kursu z `language` użyj polskiego zwrotu w `prompt` i obcego odpowiednika w poprawnej odpowiedzi. Przykładowo przy `language` równym `it` wpisz „książka” i „il libro”. Jeżeli zaczynasz od obcego słowa, powtórz je w polu `phrase` i podaj polskie znaczenie w poprawnej odpowiedzi. Wybór kierunku zmienia widok fiszki. Quiz zachowuje treść i klucz odpowiedzi z pliku.

@@ -30,7 +30,7 @@ Licencja MIT projektu nie nadaje dodatkowych praw do materiałów pochodzących 
 
 ## Włoski od podstaw i Włoski · 2000 słów
 
-Kurs podstaw obejmuje osiem działów po trzy lekcje. Każda lekcja zawiera regułę, przykłady z tłumaczeniem i dwa ćwiczenia. Materiał powstał na potrzeby Fiszki. Obejmuje m.in. rodzajniki, zgodę rodzaju i liczby, zaimki, przyimki z rodzajnikami oraz różnicę między *li*, *gli* i *lì*.
+Kurs podstaw obejmuje sześć etapów i 18 działów po trzy lekcje. Po rodzaju i liczbie, zaimkach i przyimkach wprowadza kolejno presente, passato prossimo, imperfetto i futuro semplice. Każda lekcja zawiera regułę, przykłady z tłumaczeniem i dwa ćwiczenia. Materiał powstał na potrzeby Fiszki. Obejmuje m.in. rodzajniki, zgodę rodzaju i liczby, zaimki, przyimki z rodzajnikami oraz różnicę między *li*, *gli* i *lì*.
 
 Dobór słownictwa opiera się na [Il Nuovo vocabolario di base della lingua italiana](https://www.internazionale.it/opinione/tullio-de-mauro/2016/12/23/il-nuovo-vocabolario-di-base-della-lingua-italiana) Tullia De Mauro z 2016 roku. Autor uwzględnił częstość i rozkład użyć w różnych typach tekstu, w tym w języku mówionym. Grupa podstawowa pokrywała około 86% wystąpień w badanym materiale. Ta liczba dotyczy korpusu użytego w badaniu. Nie określa, jaką część rozmowy zrozumie osoba po przerobieniu kursu.
 
