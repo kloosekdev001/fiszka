@@ -1,6 +1,8 @@
 {
   "name": "Polski",
   "messages": {
+    "shareCurrent": "Udostępnij ten kurs",
+    "shareCurrentRelease": "Ikona obok strzałki powrotu pozwala udostępnić kurs bez wychodzenia z nauki, quizu lub fiszek.",
     "inviteRelease": "W zaproszeniu do Fiszki możesz teraz wybrać kurs. Link i kod QR otworzą go od razu. Własne kursy możesz wysłać z tego samego okna jako plik.",
     "inviteTarget": "Co chcesz udostępnić?",
     "inviteApp": "Fiszka · instrukcja instalacji",

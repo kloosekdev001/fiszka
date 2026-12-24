@@ -1,6 +1,8 @@
 {
   "name": "English",
   "messages": {
+    "shareCurrent": "Share this course",
+    "shareCurrentRelease": "Use the share icon beside the back arrow to share your course while studying, taking a quiz or practising with flashcards.",
     "inviteRelease": "Choose a course when sharing Fiszka. The link and QR code open it directly. You can also send your own courses as files from the same window.",
     "inviteTarget": "What would you like to share?",
     "inviteApp": "Fiszka · installation guide",

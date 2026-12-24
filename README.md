@@ -11,6 +11,8 @@ Fiszka to aplikacja do nauki z materiałów, quizów i fiszek. Jej autorem jest 
 
 ## Zaproszenie do kursu
 
+W kursie stuknij **ikonę udostępniania obok strzałki powrotu**. Jest dostępna także na pasku quizu, fiszek i ćwiczeń głosowych. Otwiera zaproszenie do całego kursu wbudowanego lub przygotowuje plik całego kursu własnego. Możesz zamknąć okno i kontynuować naukę od tego samego pytania.
+
 Wybierz **☰ → Udostępnij aplikację** i wskaż kurs w polu **Co chcesz udostępnić?**. Gdy otworzysz okno z kursu wbudowanego, Fiszka od razu zaznaczy ten kurs. Możesz też wybrać ogólną instrukcję instalacji.
 
 - Wybierz **Udostępnij**, jeśli przeglądarka obsługuje systemowe udostępnianie, albo skopiuj zaproszenie. Odznacz **Dołącz instrukcję, opis i podpis autora**, aby wysłać sam adres.
