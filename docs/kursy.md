@@ -147,3 +147,9 @@ Kod importera w opublikowanym `index.html` znajdziesz po nazwach funkcji `unpack
 Każda karta obsługuje oba kierunki bez powielania pytań w pliku. Zwykła fiszka pokazuje `prompt` i obrazek, a po odwróceniu poprawne odpowiedzi z `answers` wskazane przez `key`. W przeciwnym kierunku wszystkie poprawne odpowiedzi widać razem, a pytanie, ilustrację i wyjaśnienie dopiero po odsłonięciu. Stosuj samodzielne, jednoznaczne odpowiedzi. Samo „tak” może pasować do wielu pytań.
 
 Dla kursu z `language` użyj polskiego zwrotu w `prompt` i obcego odpowiednika w poprawnej odpowiedzi. Przykładowo przy `language` równym `it` wpisz „książka” i „il libro”. Jeżeli zaczynasz od obcego słowa, powtórz je w polu `phrase` i podaj polskie znaczenie w poprawnej odpowiedzi. Wybór kierunku zmienia widok fiszki. Quiz zachowuje treść i klucz odpowiedzi z pliku.
+
+## Ćwiczenia głosowe od wersji 2.14.0
+
+Kurs z polem `language` równym `en`, `es` lub `it` udostępnia też ćwiczenia **Powtórz** i **Przetłumacz**. Nie trzeba dodawać plików audio. Zapisuj dokładnie to, co użytkownik ma powiedzieć, razem z wymaganym rodzajnikiem. Wyjaśnienia i wskazówki umieszczaj w `info`. Każdy poprawny wariant tłumaczenia na język obcy zapisuj jako osobną poprawną odpowiedź. Ucząc się głosowo, wystarczy wypowiedzieć jeden z wariantów. W quizie wielokrotnego wyboru nadal trzeba wskazać wszystkie poprawne odpowiedzi.
+
+Rozpoznawanie pomija wielkość liter i typową interpunkcję, zachowuje jednak litery ze znakami diakrytycznymi. Przykładowo „¡Sí!” odpowiada „sí”, ale „si” to inne słowo. Nie ma automatycznej oceny synonimów ani akcentu. Obsługa mikrofonu zależy od przeglądarki.

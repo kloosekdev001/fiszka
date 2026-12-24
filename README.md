@@ -13,6 +13,16 @@ Fiszka to aplikacja do nauki z materiałów, quizów i fiszek. Jej autorem jest 
 
 Filtr kategorii działa zarówno dla całej biblioteki, jak i dla ulubionych. Wybierz folder z plusem, żeby dodać kategorię, zmienić jej nazwę lub ją usunąć. Wybierz nazwę kategorii na karcie kursu, aby przenieść go do innej grupy. Usunięcie kategorii zachowuje kursy i ich postępy. Pełna kopia zapasowa obejmuje kategorie i przypisania.
 
+## Nauka głosowa
+
+Wybierz ikonę mikrofonu przy kursie angielskim, hiszpańskim lub włoskim. W trybie **Powtórz** przeczytaj zwrot na głos. Jeśli na urządzeniu jest odpowiedni głos, możesz go najpierw odsłuchać. W trybie **Przetłumacz** zobaczysz polski tekst. Stuknij **Mów** i podaj odpowiedź w języku kursu. Jeśli karta zawiera kilka wariantów, wystarczy jeden z nich. Liczy się zgodność rozpoznanego tekstu z odpowiedzią z kursu. Inne poprawne tłumaczenia mogą wymagać dodania do karty. Wynik nie mierzy jakości akcentu.
+
+We własnym kursie wybierz **Język fiszek i ćwiczeń głosowych**. Wpisz po polsku pytanie, a w poprawnej odpowiedzi podaj tłumaczenie. Jeśli zaczynasz od zwrotu obcojęzycznego, powtórz go w polu wymowy i podaj polskie znaczenie jako odpowiedź.
+
+**Menu → Mowa i wymowa** pozwala dobrać głos i wariant języka, ustawić tempo, włączyć automatyczny odczyt oraz przetestować lektora i mikrofon. Urządzenie decyduje, jakie głosy udostępnia. Akcent wskazuje język rozpoznawania i preferowany wariant lektora. Przy ręcznym wyborze lektora usłyszysz wybrany głos. Ustawienia są zapisywane lokalnie na urządzeniu.
+
+Fiszka korzysta z Web Speech API przeglądarki. Nie potrzebujesz konta, płatnej usługi ani klucza API. Opcja **Tylko lokalne głosy lektora** ogranicza syntezę mowy do głosów oznaczonych przez przeglądarkę jako lokalne. Głos sieciowy może przekazać odczytywany tekst dostawcy. Rozpoznawanie mowy jest osobną funkcją. Wymaga uprawnień, a przeglądarka może wysyłać dźwięk do swojego dostawcy. Fiszka nie przechowuje nagrań ani transkrypcji. Zapisywane są postępy i wyniki. Gdy przeglądarka nie obsługuje rozpoznawania lub brakuje połączenia, możesz nadal uczyć się na fiszkach i w quizach.
+
 ## Kierunek nauki na fiszkach
 
 Wybierz kierunek na pasku obok ikon fiszek i quizu. Zmiana działa od bieżącej karty. Odwrócona karta pokazuje najpierw wszystkie poprawne odpowiedzi, a po odkryciu pytanie i ewentualny obrazek. Przy odpowiedzi takiej jak „tak” lub „nie” łatwiej uczyć się od strony pytania. W układzie okresowym możesz też wybrać na początku parę nazwa–symbol lub nazwa–liczba atomowa w obu kierunkach.
