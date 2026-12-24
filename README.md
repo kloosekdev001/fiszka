@@ -15,7 +15,13 @@ Filtr kategorii działa zarówno dla całej biblioteki, jak i dla ulubionych. Wy
 
 ## Nauka głosowa
 
-Wybierz ikonę mikrofonu przy kursie angielskim, hiszpańskim lub włoskim. W trybie **Powtórz** przeczytaj zwrot na głos. Jeśli na urządzeniu jest odpowiedni głos, możesz go najpierw odsłuchać. W trybie **Przetłumacz** zobaczysz polski tekst. Stuknij **Mów** i podaj odpowiedź w języku kursu. Jeśli karta zawiera kilka wariantów, wystarczy jeden z nich. Liczy się zgodność rozpoznanego tekstu z odpowiedzią z kursu. Inne poprawne tłumaczenia mogą wymagać dodania do karty. Wynik nie mierzy jakości akcentu.
+Wybierz ikonę mikrofonu przy kursie angielskim, hiszpańskim lub włoskim. W trybie **Powtórz** przeczytaj zwrot na głos. Jeśli na urządzeniu jest odpowiedni głos, możesz go najpierw odsłuchać. W trybie **Przetłumacz** zobaczysz polski tekst. Odpowiedz w języku kursu na jeden z trzech sposobów.
+
+- **Pisanie** — stuknij pole „Wpisz lub podyktuj odpowiedź”, wpisz tekst i wybierz **Sprawdź** lub naciśnij Enter. Działa również bez internetu.
+- **Dyktowanie z klawiatury** — stuknij to samo pole, wybierz na klawiaturze język kursu, a następnie stuknij mikrofon klawiatury. Przejrzyj tekst i wybierz **Sprawdź**. Na iPhonie dyktowanie można włączyć w Ustawienia → Ogólne → Klawiatura → Włącz dyktowanie. Dostępność, język i przetwarzanie dyktowania zależą od systemu oraz klawiatury.
+- **Rozpoznawanie w przeglądarce** — stuknij przycisk **Mów** na karcie. Jeśli przeglądarka nie odpowiada, możesz od razu przejść do pola tekstowego. Stuknięcie pola kończy nasłuchiwanie w przeglądarce.
+
+Fiszka sprawdza tekst na urządzeniu. W historii i kopii zapasowej zachowuje wynik bez treści wpisanej odpowiedzi. Jeśli karta zawiera kilka wariantów, wystarczy jeden z nich. Liczy się zgodność tekstu z odpowiedzią z kursu. Inne poprawne tłumaczenia mogą wymagać dodania do karty. Wynik nie mierzy jakości akcentu.
 
 We własnym kursie wybierz **Język fiszek i ćwiczeń głosowych**. Wpisz po polsku pytanie, a w poprawnej odpowiedzi podaj tłumaczenie. Jeśli zaczynasz od zwrotu obcojęzycznego, powtórz go w polu wymowy i podaj polskie znaczenie jako odpowiedź.
 
