@@ -1,0 +1,53 @@
+{
+  "format": "Fiszka",
+  "version": 2,
+  "kind": "course",
+  "category": "Nauka",
+  "images": [],
+  "courses": [
+    {
+      "name": "Astronomia na start",
+      "lessons": [
+        {
+          "title": "Planety skaliste",
+          "topic": "Układ Słoneczny",
+          "text": "Merkury, Wenus, Ziemia i Mars mają skalistą powierzchnię. Są to cztery planety położone najbliżej Słońca.",
+          "img": null
+        },
+        {
+          "title": "Pierścienie Saturna",
+          "topic": "Układ Słoneczny",
+          "text": "Pierścienie Saturna składają się głównie z fragmentów lodu wodnego. Oprócz lodu zawierają też pył i materiał skalny.",
+          "img": null
+        }
+      ],
+      "cards": [
+        {
+          "prompt": "Która planeta leży najbliżej Słońca?",
+          "answers": ["Wenus", "Merkury", "Ziemia", "Mars"],
+          "key": [1],
+          "lesson": 0,
+          "info": "Merkury obiega Słońce po orbicie położonej bliżej niego niż orbity pozostałych planet.",
+          "img": null
+        },
+        {
+          "prompt": "Które z tych planet są skaliste?",
+          "answers": ["Mars", "Saturn", "Ziemia", "Jowisz"],
+          "key": [0, 2],
+          "lesson": 0,
+          "hint": "Pomyśl o czterech planetach najbliższych Słońcu.",
+          "info": "Mars i Ziemia mają skalistą powierzchnię. Saturn i Jowisz to gazowe olbrzymy.",
+          "img": null
+        },
+        {
+          "prompt": "Z czego głównie składają się pierścienie Saturna?",
+          "answers": ["Z gazowego wodoru", "Z ciekłego metanu", "Z żelaza", "Z lodu wodnego"],
+          "key": [3],
+          "lesson": 1,
+          "info": "Większość cząstek tworzących pierścienie to fragmenty lodu wodnego.",
+          "img": null
+        }
+      ]
+    }
+  ]
+}
