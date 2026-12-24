@@ -9,6 +9,16 @@ Fiszka to aplikacja do nauki z materiałów, quizów i fiszek. Jej autorem jest 
 - [Sprawdzanie plików kursów bez uruchamiania Fiszki](tools/sprawdz_kurs.py)
 - [Źródła materiałów](ZRODLA.md)
 
+## Eksport wszystkich kursów
+
+1. W Fiszce 2.17.0 lub nowszej wybierz **☰ → Kursy i kopia zapasowa → Eksport wszystkich kursów**.
+2. Jeśli przenosisz naukę na inne urządzenie, możesz zaznaczyć **Dołącz wyniki i rozpoczętą naukę**. Domyślnie te dane pozostają na urządzeniu.
+3. Wybierz **Przygotuj jedną paczkę**, a następnie **Pobierz plik** lub **Udostępnij**, jeśli przeglądarka obsługuje wysyłanie plików.
+
+Paczka zawiera wszystkie kursy wbudowane i własne wraz z prywatnymi zmianami, kategoriami, pytaniami, odpowiedziami i obrazkami. Zawiera też ukryte materiały do nauki. Pamiętaj o tym przed udostępnieniem pliku. Limit wynosi 64 MB.
+
+Na drugim urządzeniu otwórz **Kursy i kopia zapasowa → Import kursu, paczki lub kopii → Wybierz plik**. Sprawdź podgląd i wybierz **Wczytaj paczkę**. Fiszka pomija identyczne kursy i zachowuje aktualne oryginały wbudowane. Jeśli masz dwie różne prywatne wersje tego samego kursu wbudowanego, możesz zdecydować, czy zastąpić lokalną wersję.
+
 ## Zmiana przeglądarki
 
 Wybierz **☰ → Otwórz w innej przeglądarce**. Na iPhonie i iPadzie możesz spróbować otworzyć Fiszkę w Safari lub Chrome, a na Androidzie w Chrome. Skrót jest też dostępny w instrukcji instalacji i przy problemach z uruchomieniem rozpoznawania mowy. Fiszka nie zmienia domyślnej przeglądarki urządzenia.

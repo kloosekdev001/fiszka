@@ -1,6 +1,6 @@
 # Kursy Fiszki z pliku JSON
 
-Ten przewodnik opisuje format wymiany **Fiszka v2** w aplikacji 2.10.0. Plik można wygenerować modelem językowym, napisać w edytorze tekstu albo zbudować skryptem. Jeden plik zawiera jeden kurs. Pytania służą jednocześnie do quizu i do fiszek.
+Ten przewodnik opisuje tworzenie pojedynczego kursu w formacie wymiany **Fiszka v2**. Plik można wygenerować modelem językowym, napisać w edytorze tekstu albo zbudować skryptem. Pytania służą jednocześnie do quizu i do fiszek. Eksport całej biblioteki opisano w sekcji [Import, kopie i kursy wbudowane](#import-kopie-i-kursy-wbudowane).
 
 ## Najkrótsza droga od materiału do kursu
 
@@ -135,7 +135,9 @@ W Windows możesz użyć `py -3` zamiast `python`. Kod wyjścia 0 oznacza popraw
 ## Import, kopie i kursy wbudowane
 
 - `kind: "course"` tworzy niezależny kurs użytkownika. Przy imporcie identyczna treść jest pomijana. Różne kursy o tej samej nazwie dostają kolejny numer. Zmiana samej kategorii odbywa się w bibliotece.
-- Eksport pojedynczego kursu pomija prywatną organizację biblioteki. Pole `category` można dodać w pliku autorskim. Pełna kopia `kind: "backup"` zawiera także wyniki, ewentualną próbę i katalog kategorii. Do generowania kursu wybierz `kind: "course"`.
+- Eksport pojedynczego kursu pomija prywatną organizację biblioteki. Pole `category` można dodać w pliku autorskim. Kopia nauki (`kind: "backup"`) zawiera własne kursy, prywatne edycje, wyniki, ewentualną próbę i katalog kategorii.
+- Od wersji 2.17.0 [eksport wszystkich kursów](../README.md#eksport-wszystkich-kursów) tworzy plik JSON o polach `version: 2` i `kind: "library"`. Tablica `courses` zawiera kursy własne i po jednej wersji każdego kursu wbudowanego. Wszystkie korzystają ze wspólnej tablicy `images`. Materiały ukryte w kursie również trafiają do pliku. Pole `categories.courses` odpowiada kolejności kursów. Domyślnie `progress` ma wartość `false`, `scores` jest puste, a `session` jest pominięte. Po włączeniu eksportu postępów `session.owner` może wskazywać indeks kursu własnego.
+- Pole `builtin` identyfikuje kurs wbudowany. Jeśli użytkownik zmienił ten kurs, do paczki trafia jego prywatna wersja. Oryginał oznaczony `original: true` jest pomijany podczas importu, aby zachować aktualizacje wbudowanych treści i lokalne zmiany. Zastąpienie innej prywatnej wersji wymaga zaznaczenia opcji w podglądzie. Limit pliku wynosi 64 MiB łącznie z obrazkami po zakodowaniu. Walidator i prompt powyżej dotyczą pojedynczego kursu.
 - Żeby udostępnić gotowy kurs w repozytorium, dodaj sprawdzony plik np. w `docs/kursy/` oraz link do pobrania. Po imporcie kurs jest lokalny i pozostaje dostępny po aktualizacji aplikacji.
 - Stały kurs wbudowany wymaga nowej kompilacji PWA. To repozytorium publikuje wynik kompilacji. W projekcie źródłowym nadaj stały klucz w `builtins.js`, zdefiniuj działy i ich pytania, dodaj materiał do katalogu wiedzy oraz połącz karty z identyfikatorami lekcji. Zarejestruj widok nauki, uruchamianie quizu, wpis w `library()`, kategorię w `categories.js` i tłumaczenia w `locales/`. Dodaj grafiki do kompilacji i zasobów offline. Wygeneruj wydanie przez `build.py`, sprawdź je offline i opublikuj razem strony, `sw.js` oraz pakiety zasobów o tym samym identyfikatorze wydania. Zachowuj klucze dotychczasowych kursów i działów ze względu na ulubione i prywatne edycje.
 
