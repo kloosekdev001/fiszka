@@ -1239,6 +1239,9 @@
     "coachQuestion": "W ćwiczeniu oceniasz cztery zadania po dwa punkty. Za samodzielne wykonanie przyznajesz 2, po podpowiedzi 1, za błąd 0. Uczeń zdobywa 2, 2, 1, 2. Trzecie zadanie wymagało samodzielnej reakcji na zagrożenie. Jak przekażesz wynik?",
     "coachExample": "„Masz siedem punktów. Trzy zadania wykonałeś samodzielnie. Przy trzecim potrzebna była pomoc, a tam samodzielna decyzja jest konieczna. Przećwiczymy ten element na innej karcie i sprawdzimy go ponownie”. To przykładowa ocena szkoleniowa.",
     "thumbDate": "27 grudnia 2026",
-    "thumbUpdate": "Na liście kursów i w Ulubionych kursy włoskiego, hiszpańskiego i angielskiego mają nowe miniaturki. Otwarta książka oznacza kurs od podstaw, a stos fiszek oznacza kurs „2000 słów”."
+    "thumbUpdate": "Na liście kursów i w Ulubionych kursy włoskiego, hiszpańskiego i angielskiego mają nowe miniaturki. Otwarta książka oznacza kurs od podstaw, a stos fiszek oznacza kurs „2000 słów”.",
+    "groupListDate": "27 grudnia 2026",
+    "groupListUpdate": "Na liście „Wszystkie” kursy są zebrane w alfabetyczne sekcje. Stuknij nazwę kategorii, aby ją zwinąć lub rozwinąć. W każdej kategorii możesz ustawić kolejność kursów. Ulubione zachowują własną kolejność.",
+    "groupOrderHelp": "Zmieniaj kolejność w obrębie kategorii. Przeciągnij kurs za uchwyt lub wybierz go i stuknij docelowe miejsce w tej samej kategorii."
   }
 }

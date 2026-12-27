@@ -1229,6 +1229,9 @@
     "coachQuestion": "Four tasks are worth two points each. Independent work earns 2, prompted work 1 and an error 0. The student scores 2, 2, 1, 2. Task three required an independent response to danger. How do you give feedback?",
     "coachExample": "“You earned seven points. Three tasks were independent. You needed help on task three, where an independent decision is essential. We will practise with a different case and check again.” This is a sample training assessment.",
     "thumbDate": "27 December 2026",
-    "thumbUpdate": "New thumbnails in All courses and Favorites distinguish the Italian, Spanish and English courses. Look for an open book for the basics and a stack of flashcards for 2,000 words."
+    "thumbUpdate": "New thumbnails in All courses and Favorites distinguish the Italian, Spanish and English courses. Look for an open book for the basics and a stack of flashcards for 2,000 words.",
+    "groupListDate": "27 December 2026",
+    "groupListUpdate": "All courses are grouped into alphabetical sections. Tap a category name to collapse or expand it. You can reorder courses within each category. Favorites keep their own order.",
+    "groupOrderHelp": "Reorder courses within each category. Drag a course by its handle or select it and tap its new position in the same category."
   }
 }
