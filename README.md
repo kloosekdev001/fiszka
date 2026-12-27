@@ -20,16 +20,30 @@ Wybierz **☰ → Udostępnij aplikację** i wskaż kurs w polu **Co chcesz udos
 - Link otwiera ekran kursu. Odbiorca może rozpocząć naukę w przeglądarce bez instalacji. Przykładowe zaproszenia prowadzą do kursów [Włoski w podróży](https://kloosekdev001.github.io/fiszka/wloski/), [Włoski od podstaw](https://kloosekdev001.github.io/fiszka/wloski/?kurs=podstawy) oraz [Włoski · 2000 słów](https://kloosekdev001.github.io/fiszka/wloski/?kurs=2000).
 - Linki dotyczą kursów wbudowanych. Wyniki i prywatne zmiany zostają u nadawcy. Jeśli chcesz przekazać własny materiał, wybierz go w grupie **Moje kursy i zmiany · plik**, a następnie wybierz **Przygotuj plik kursu**. Odbiorca może wczytać plik przez **☰ → Wczytaj kurs**.
 
-## Prawo jazdy na motocykl
+## Prawo jazdy w Polsce
 
-Wybierz [kategorię A](https://kloosekdev001.github.io/fiszka/motocykl/?kat=A) lub [kategorię A2](https://kloosekdev001.github.io/fiszka/motocykl/?kat=A2). Obie ścieżki mają po 20 działów i 160 pytań. Każda zawiera 16 pytań właściwych dla kategorii i 144 wspólne. Zaproszenie wysłane z kursu otwiera wybraną kategorię.
+- [Kategoria B](https://kloosekdev001.github.io/fiszka/samochod/) obejmuje 192 pytania w 24 działach.
+- [Kategoria A](https://kloosekdev001.github.io/fiszka/motocykl/?kat=A) i [kategoria A2](https://kloosekdev001.github.io/fiszka/motocykl/?kat=A2) mają po 176 pytań w 22 działach. Każda zawiera 16 pytań właściwych dla kategorii i 160 wspólnych. Zaproszenie wysłane z kursu otwiera wybraną kategorię.
 
-- Rozwiń temat i przeczytaj osiem krótkich lekcji. Przećwicz dział w quizie lub na fiszkach. **Losuj 20 pytań** wybiera po jednym pytaniu z każdego działu.
-- W dziale **Skrzyżowania na rysunkach** jesteś motocyklistą A. Dotknij rysunku, aby go powiększyć.
-- Po jeździe z instruktorem zaznacz wykonane ćwiczenia na liście zadań na placu. Odhaczenia są zapamiętywane tylko w tej przeglądarce, osobno dla A i A2. Kopia kursów ich nie obejmuje.
-- W **Kalkulatorze limitów A2** sprawdź np. motocykl o mocy 35 kW i masie własnej 174 kg. Zmień masę na 175 kg i porównaj wyniki. Kalkulator sprawdza jedynie limity liczbowe. Ocenę konkretnego pojazdu oprzyj na jego dokumentacji.
+### Skrzyżowania krok po kroku
 
-Kurs jest autorskim materiałem do nauki. Pytania nie pochodzą z oficjalnej bazy egzaminacyjnej WORD. [Zobacz źródła](ZRODLA.md).
+W każdym z trzech kursów wybierz **Skrzyżowania krok po kroku**. Kierujesz pojazdem A od dołu rysunku. Na początek porównaj sytuacje 5 i 6 z trzema pojazdami. Następnie sprawdź, co zmienia przebieg grubej linii na tabliczce w sytuacjach 11 i 12. W przykładach 23 i 24 poszukaj różnicy w oznakowaniu ronda.
+
+1. Ustal, czy ruchem kieruje uprawniona osoba. Sprawdź sygnały, znaki i tabliczki. Odróżnij włączanie się do ruchu od wjazdu na skrzyżowanie.
+2. Prześledź kierunki ruchu. Patrząc z miejsca każdego kierującego, sprawdź jego prawą stronę. Uwzględnij lewoskręt, tramwaje, pieszych i rowerzystów.
+3. Wybierz **Pokaż rozwiązanie**. Kolor pokazuje planowany tor omawianego pojazdu. Przechodź do kolejnych kroków i sprawdź wniosek. W przykładzie 9 zobaczysz, dlaczego czasem możliwych jest kilka kolejności.
+4. W quizie po sprawdzeniu odpowiedzi i na odwrocie fiszki użyj **Zobacz krok po kroku**, aby wrócić do objaśnienia bez przerywania nauki.
+
+Schematy są uproszczone. Zakładamy, że pojazdy zbliżają się jednocześnie, jeśli opis nie podaje inaczej. Zawsze upewnij się, że inni faktycznie ustępują, tor jest wolny, a za skrzyżowaniem jest miejsce.
+
+### Ćwiczenia
+
+- Rozwiń temat i przeczytaj osiem krótkich lekcji. Przećwicz dział w quizie lub na fiszkach. Przycisk **Losuj** na ekranie kursu wybiera po jednym pytaniu z każdego działu.
+- Po jeździe z instruktorem zaznacz wykonane ćwiczenia. Odhaczenia są zapamiętywane w tej przeglądarce osobno dla B, A i A2. Kopia kursów ich nie obejmuje.
+- W kalkulatorze DMC dla B wpisz 2750 kg dla auta i 750 kg dla przyczepy. Zmień drugą liczbę na 760 i sprawdź, dlaczego zmienił się wymagany zakres uprawnień.
+- W kalkulatorze A2 sprawdź motocykl o mocy 35 kW i masie własnej 174 kg. Zmień masę na 175 kg i porównaj wyniki.
+
+Kalkulatory weryfikują wybrane limity liczbowe. Sprawdź również dokumentację pojazdów i warunki techniczne. Kursy są autorskimi materiałami do nauki. Pytania nie pochodzą z oficjalnej bazy egzaminacyjnej WORD. [Zobacz źródła](ZRODLA.md).
 
 ## Eksport wszystkich kursów
 
