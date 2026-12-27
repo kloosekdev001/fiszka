@@ -20,7 +20,13 @@ Quiz „Stopnie służbowe” zawiera autorskie, uproszczone schematy naramienni
 - [Stopnie PSP · art. 50](https://api.sejm.gov.pl/eli/acts/DU/1991/400/text/U/D19910400Lj.pdf)
 - [Oznaki PSP · załącznik, część I.1, rys. 2](https://api.sejm.gov.pl/eli/acts/DU/2023/2530/text/O/D20232530.pdf)
 
-Kurs „Wędkarstwo” zawiera autorskie schematy i uproszczone ilustracje ośmiu gatunków ryb. Zasady dotyczące karty wędkarskiej, zezwolenia i rejestru połowów opisano na podstawie [art. 7 ustawy o rybactwie śródlądowym](https://api.sejm.gov.pl/eli/acts/DU/2022/883/text.html#arti_7). Przed wyjazdem należy sprawdzić aktualne przepisy i warunki zezwolenia na wybraną wodę.
+**Wędkarstwo · 2.21.0**. Stan na 27 grudnia 2026 r. Ilustracje 16 gatunków i schemat pomiaru to uproszczone opracowania autorskie. Przykładowe zezwolenia i test próbny służą do nauki. Liczba pytań i dobór zadań są decyzją autora kursu. Sprawdź regulamin swojej komisji, uchwały dotyczące łowiska i aktualne zezwolenie.
+
+- [Ustawa o rybactwie śródlądowym](https://api.sejm.gov.pl/eli/acts/DU/1985/91/text/U/D19850091Lj.pdf) · art. 2, 4b, 7–17, 20, 23, 25 i 27a–27c
+- [Rozporządzenie z 12 lipca 2023 r.](https://api.sejm.gov.pl/eli/acts/DU/2023/1373/text/O/D20231373.pdf) · § 2–8, 14 i 15. Tabela zawiera wymiary i podstawowe okresy dla ryb z § 6–7. Dodatkowe wiersze z brakiem wpisu są przykładami. Tabela nie rozstrzyga o prawie do połowu.
+- [Ochrona gatunkowa zwierząt](https://api.sejm.gov.pl/eli/acts/DU/2022/2380/text/O/D20222380.pdf) · § 6 i załączniki 1–2. [Dni wolne od pracy](https://api.sejm.gov.pl/eli/acts/DU/1951/28/text/U/D19510028Lj.pdf) · art. 1
+- [Rejestracja jednostek](https://api.sejm.gov.pl/eli/acts/DU/2018/1137/text/U/D20181137Lj.pdf) · art. 3. [Żegluga śródlądowa](https://api.sejm.gov.pl/eli/acts/DU/2001/43/text/U/D20010043Lj.pdf) · art. 37a
+- [Rybołówstwo morskie](https://api.sejm.gov.pl/eli/acts/DU/2015/222/text/U/D20150222Lj.pdf) · art. 90 i 92. [Nowelizacja](https://api.sejm.gov.pl/eli/acts/DU/2026/1755/text/O/D20261755.pdf) · art. 1 pkt 36–37 i art. 18, przepisy o aplikacji od 5 stycznia 2027 r. [Bieżące wytyczne GIRM](https://www.gov.pl/web/girm/rybolowstwo-rekreacyjne)
 
 Kurs „Myślistwo” zawiera autorskie ilustracje 12 gatunków oraz uproszczone schematy tropów, poroża i rogu. Ilustracje przedstawiają przykładowe osobniki. Wygląd zwierząt zmienia się z wiekiem i porą roku. Kurs wprowadza w tematykę łowiecką i nie zastępuje wymaganego szkolenia ani egzaminu.
 

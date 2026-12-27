@@ -45,6 +45,17 @@ Schematy są uproszczone. Zakładamy, że pojazdy zbliżają się jednocześnie,
 
 Kalkulatory weryfikują wybrane limity liczbowe. Sprawdź również dokumentację pojazdów i warunki techniczne. Kursy są autorskimi materiałami do nauki. Pytania nie pochodzą z oficjalnej bazy egzaminacyjnej WORD. [Zobacz źródła](ZRODLA.md).
 
+## Wędkarstwo · przygotowanie do egzaminu na kartę
+
+[Otwórz kurs](https://kloosekdev001.github.io/fiszka/wedkarstwo/). Od wersji 2.21.0 oryginał zawiera 28 działów, 112 zagadnień i 224 pytania.
+
+1. Wybierz **Krok po kroku**. Sprawdź, gdzie zdawać egzamin, jakie dokumenty przygotować i jak uzyskać zezwolenie na wybraną wodę.
+2. W **Wymiarach i okresach ochronnych** wybierz miętusa i wpisz 28 cm. Porównaj wyniki dla Odry od ujścia Warty do granicy z wodami morskimi oraz pozostałych wód. Porównanie sprawdza jedynie krajowy próg długości.
+3. Przećwicz rozpoznawanie 16 gatunków i rozwiąż zadania z fikcyjnymi zezwoleniami. Przy odpowiedzi ustnej uzasadnij decyzję o miejscu, metodzie i postępowaniu z rybą.
+4. Wybierz **Test próbny**. W oryginalnym kursie losuje 25 pytań, w tym 4 obrazkowe z atlasu. Po zakończeniu przejrzyj omówienia i powtórz błędy.
+
+Test ma charakter szkoleniowy. Formę i warunki zaliczenia potwierdź u komisji. Przed połowem sprawdź [przepisy](ZRODLA.md), bieżące zakazy i swoje zezwolenie. Własne edycje zachowują zapisany materiał i mogą mieć inny zakres.
+
 ## Eksport wszystkich kursów
 
 1. W Fiszce 2.17.0 lub nowszej wybierz **☰ → Kursy i kopia zapasowa → Eksport wszystkich kursów**.
