@@ -115,3 +115,31 @@ Autorski kurs dla uczniów szkoły średniej inspirowany tematyką polskiego PO 
 - [Policja](https://policja.pl/)
 
 Sygnały dotyczą alarmowania ludności w Polsce. W sprawie aktualnych procedur należy sprawdzić obowiązujące przepisy i lokalne komunikaty, a w szkole również jej plan ewakuacji. Podczas zdarzenia stosuj się do poleceń służb i dyspozytora. Ćwiczenia w aplikacji służą nauce teorii. Praktyczne umiejętności pierwszej pomocy wymagają treningu z instruktorem i sprzętem ćwiczebnym.
+
+## Pielęgniarstwo i opieka nad pacjentem
+
+Autorskie opracowanie edukacyjne dla osób uczących się podstaw pielęgniarstwa i opieki nad dorosłym pacjentem. Przypadki i przykładowe pomiary są fikcyjne. Wartości przykładowe i bilans płynów nie służą do samodzielnego dobierania leczenia. W Polsce zakres czynności zależy od uprawnień, kwalifikacji, aktualnego stanu prawnego i lokalnych procedur. Student ćwiczy pod nadzorem. W przypadku nagłego zagrożenia życia należy natychmiast wezwać pomoc.
+
+### Dalsza lektura
+
+Poniższe odnośniki prowadzą do instytucji i wytycznych tematycznych. Wytyczne zagraniczne są materiałem uzupełniającym. Przy stosowaniu zawodowym należy sprawdzić aktualną wersję właściwych zaleceń i procedur.
+
+- [Rzecznik Praw Pacjenta](https://www.gov.pl/web/rpp)
+- [Ustawa o zawodach pielęgniarki i położnej](https://eli.gov.pl/eli/DU/2011/1039/ogl)
+- [AHRQ · TeamSTEPPS, komunikacja w zespole](https://www.ahrq.gov/teamstepps-program/index.html)
+- [WHO · Higiena rąk w opiece zdrowotnej](https://www.who.int/publications/i/item/9789241597906)
+- [CDC · Zapobieganie zakażeniom związanym z cewnikiem](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html)
+- [CDC · Bezpieczeństwo dostępów naczyniowych](https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/summary-recommendations.html)
+- [Polskie Towarzystwo Diabetologiczne](https://ptdiab.pl/)
+- [Polska Rada Resuscytacji](https://www.prc.krakow.pl/)
+- [NICE CG138 · Doświadczenie pacjenta i indywidualna opieka](https://www.nice.org.uk/guidance/cg138)
+- [NICE CG50 · Pogorszenie stanu dorosłego pacjenta](https://www.nice.org.uk/guidance/cg50)
+- [NICE NG249 · Zapobieganie upadkom](https://www.nice.org.uk/guidance/ng249)
+- [NICE CG179 · Odleżyny](https://www.nice.org.uk/guidance/cg179)
+- [NICE CG32 · Żywienie dorosłych](https://www.nice.org.uk/guidance/cg32)
+- [NICE CG174 · Ocena gospodarki płynowej w szpitalu](https://www.nice.org.uk/guidance/cg174)
+- [NICE NG5 · Bezpieczeństwo stosowania leków](https://www.nice.org.uk/guidance/ng5)
+- [NICE NG180 · Opieka okołooperacyjna](https://www.nice.org.uk/guidance/ng180)
+- [NICE CG103 · Majaczenie](https://www.nice.org.uk/guidance/cg103)
+- [NICE NG236 · Rehabilitacja po udarze](https://www.nice.org.uk/guidance/ng236)
+- [NICE NG142 · Organizacja opieki u kresu życia](https://www.nice.org.uk/guidance/ng142)

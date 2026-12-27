@@ -1,0 +1,3136 @@
+{
+  "format": "Fiszka",
+  "version": 2,
+  "kind": "course",
+  "category": "Nauka",
+  "images": [],
+  "courses": [
+    {
+      "name": "Pielęgniarstwo i opieka nad pacjentem",
+      "lessons": [
+        {
+          "title": "Zanim dotkniesz pacjenta",
+          "text": "Przedstaw się, podaj swoją rolę i sprawdź tożsamość. Na oddziale poproś o podanie imienia, nazwiska i daty urodzenia. Porównaj co najmniej dwa identyfikatory z opaską i dokumentacją według procedury. Numer łóżka może się zmienić.\n\nDwie osoby mają to samo nazwisko, jedna słabo słyszy. Zadbaj o możliwość odpowiedzi, np. na piśmie. Przy rozbieżności wstrzymaj planową czynność i wyjaśnij ją z zespołem. U osoby bez kontaktu stosuj procedurę identyfikacji placówki.",
+          "source": "Do dalszej nauki · Rzecznik Praw Pacjenta",
+          "img": null,
+          "topic": "Rola pielęgniarki i prawa pacjenta"
+        },
+        {
+          "title": "Zgoda podczas pielęgnacji",
+          "text": "Wyjaśnij po co, jak i jak długo będzie przebiegać czynność. Zapytaj o zgodę i ustal sygnał przerwania. Zgoda na pobyt w szpitalu nie przesądza o zgodzie na każdą kolejną czynność ani udział osoby uczącej się.\n\nŚwiadomy pacjent prosi, by przerwać mycie. Osłoń go, zapytaj o powód i zaproponuj zmianę pory lub sposobu. Uszanuj decyzję, przekaż odmowę i jej znaczenie zespołowi. W razie wątpliwości co do zdolności decydowania poproś o ocenę osoby uprawnionej.",
+          "source": "Do dalszej nauki · Rzecznik Praw Pacjenta",
+          "img": null,
+          "topic": "Rola pielęgniarki i prawa pacjenta"
+        },
+        {
+          "title": "Prywatność w sali wieloosobowej",
+          "text": "Zamknij drzwi, rozstaw parawan, odsłaniaj tylko pielęgnowaną okolicę. Spytaj, kto może zostać. Parawan zasłania widok, ale rozmowę o rozpoznaniu mogą słyszeć sąsiedzi. Wybierz dyskretne miejsce.\n\nKtoś telefonuje i przedstawia się jako córka. Przed przekazaniem informacji trzeba sprawdzić tożsamość, uprawnienie do informacji i zakres własnych kompetencji. Skorzystaj z procedury placówki. Do ćwiczeń wybieraj fikcyjne przypadki bez zdjęć i danych chorych.",
+          "source": "Do dalszej nauki · Rzecznik Praw Pacjenta",
+          "img": null,
+          "topic": "Rola pielęgniarki i prawa pacjenta"
+        },
+        {
+          "title": "Granice odpowiedzialności",
+          "text": "Opiekun bliski wspiera codzienne czynności, obserwuje i zgłasza zmiany. Student działa w granicach szkolenia i nadzoru. Pielęgniarka ocenia potrzeby, planuje, realizuje i ocenia opiekę w granicach kwalifikacji, uprawnień i obowiązujących procedur.\n\nPacjent prosi o zwiększenie szybkości kroplówki, bo chce szybciej wrócić do domu. Nie zmieniaj ustawień na prośbę. Przekaż sprawę odpowiedzialnej pielęgniarce. Przy bólu, obrzęku lub duszności od razu zgłoś objawy. Teoria w aplikacji nie daje uprawnień zawodowych.",
+          "source": "Do dalszej nauki · Rzecznik Praw Pacjenta",
+          "img": null,
+          "topic": "Rola pielęgniarki i prawa pacjenta"
+        },
+        {
+          "title": "Stan wyjściowy",
+          "text": "Zapytaj, co pacjent robił sam przed chorobą, z czego korzystał i co dziś się zmieniło. Uwzględnij ruch, jedzenie, toaletę, komunikację, sen i wsparcie. Oddziel relację pacjenta od obserwacji i informacji od bliskich.\n\nWczoraj chory chodził z laską, dziś nie potrafi wstać. Ustal czas zmiany i objawy towarzyszące, zabezpiecz przed upadkiem i pilnie powiadom zespół. Nagła jednostronna słabość lub zaburzenia mowy wymagają natychmiastowej pomocy.",
+          "source": "Do dalszej nauki · NICE CG138 · Doświadczenie pacjenta i indywidualna opieka",
+          "img": null,
+          "topic": "Proces pielęgnowania od wywiadu do oceny"
+        },
+        {
+          "title": "Problem rzeczywisty i ryzyko",
+          "text": "Rozpoznanie medyczne nazywa chorobę. Rozpoznanie pielęgniarskie opisuje reakcję, potrzebę lub zagrożenie. Przy zapaleniu płuc pacjent może przerywać mycie przez duszność. Opisz problem, czynnik utrudniający czynność i obserwowane objawy.\n\nJeśli skóra jest nieuszkodzona, ale pacjent nie zmienia pozycji, zapisz ryzyko uszkodzenia od ucisku i zaplanuj odciążenie. Gdy pojawia się nieblednąca zmiana koloru, potrzebna jest ocena istniejącej zmiany oraz dalsza profilaktyka.",
+          "source": "Do dalszej nauki · NICE CG138 · Doświadczenie pacjenta i indywidualna opieka",
+          "img": null,
+          "topic": "Proces pielęgnowania od wywiadu do oceny"
+        },
+        {
+          "title": "Cel ustalony z pacjentem",
+          "text": "Zapytaj, co pacjent chciałby odzyskać w pierwszej kolejności. Ustal konkretną czynność, warunki bezpieczeństwa i termin. „Do kolacji sam umyje twarz na siedząco z przygotowanymi przyborami” pozwala ocenić wynik.\n\nJeśli chory wykonał tylko część zadania, ustal barierę. Przy zmęczeniu rozłóż czynność na etapy. Nowa duszność wymaga najpierw oceny stanu. Zapisz stopień pomocy i zmień plan wraz z pacjentem.",
+          "source": "Do dalszej nauki · NICE CG138 · Doświadczenie pacjenta i indywidualna opieka",
+          "img": null,
+          "topic": "Proces pielęgnowania od wywiadu do oceny"
+        },
+        {
+          "title": "Która potrzeba jest pierwsza",
+          "text": "Zanim wykonasz czynności planowe, sprawdź, czy pacjent reaguje i oddycha bez wyraźnego wysiłku. Nowe problemy z oddychaniem, krążeniem lub świadomością wymagają natychmiastowego wezwania pomocy. W placówce uruchom lokalny system alarmowy, w domu dzwoń na 112 lub 999.\n\nJedna osoba chce zmienić pościel, druga nagle mówi urywanymi słowami i sinieje. Wezwij pomoc do drugiej, pozostań przy niej i oceń oddech. Poproś współpracownika o wsparcie pierwszej. Po opanowaniu sytuacji wróć do odłożonych potrzeb.",
+          "source": "Do dalszej nauki · NICE CG138 · Doświadczenie pacjenta i indywidualna opieka",
+          "img": null,
+          "topic": "Proces pielęgnowania od wywiadu do oceny"
+        },
+        {
+          "title": "Pytanie otwarte i doprecyzowanie",
+          "text": "Zacznij od „Co dziś najbardziej przeszkadza?”. Daj czas na odpowiedź. Następnie ustal początek, przebieg, nasilenie, wpływ na funkcjonowanie i to, co pomaga. Podsumuj własnymi słowami i poproś o poprawienie błędów.\n\n„Kręci mi się w głowie” może oznaczać wirowanie albo uczucie omdlenia. Zapytaj, co dokładnie czuje pacjent i w jakiej pozycji. Zadbaj o bezpieczne podparcie. Nie wywołuj ponownie objawu przez wstawanie bez asekuracji.",
+          "source": "Do dalszej nauki · AHRQ · TeamSTEPPS, komunikacja w zespole",
+          "img": null,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru"
+        },
+        {
+          "title": "Afazja i niedosłuch",
+          "text": "Sprawdź, czy pacjent ma aparat słuchowy lub okulary. Ogranicz hałas, ustaw twarz w świetle. Używaj krótkich zdań i jednej informacji naraz. Trudność w mówieniu sama w sobie nie przesądza o zdolności rozumienia.\n\nPrzy znanej afazji wypróbuj wskazywanie obrazków i sprawdź, czy odpowiedzi tak lub nie są powtarzalne. Daj czas. Nagłe nowe zaburzenie mowy traktuj jak możliwy udar i natychmiast alarmuj. Zanotuj ostatnią chwilę bez objawów.",
+          "source": "Do dalszej nauki · AHRQ · TeamSTEPPS, komunikacja w zespole",
+          "img": null,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru"
+        },
+        {
+          "title": "Wpis, który pomaga następnej zmianie",
+          "text": "Zapisz datę i godzinę, konkretną obserwację z jednostką, wypowiedź pacjenta, podjęte działanie, osobę powiadomioną i efekt. Zamiast oceny „trudny” odnotuj zachowanie i podany przez pacjenta powód.\n\nO 10.00 pacjent podał ból 7/10 przy ruchu. Powiadomiono pielęgniarkę, ułożono wygodniej. O 10.20 ból przy ruchu 5/10. Przekazano utrzymywanie się bólu. Nigdy nie wpisuj z góry wykonania planowanej czynności.",
+          "source": "Do dalszej nauki · AHRQ · TeamSTEPPS, komunikacja w zespole",
+          "img": null,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru"
+        },
+        {
+          "title": "Meldunek SBAR",
+          "text": "S oznacza bieżącą sytuację, B istotne tło, A ocenę opartą na obserwacjach, R konkretną prośbę lub zalecenie. Przedstaw się i wskaż pacjenta oraz miejsce. W zagrożeniu wezwij pomoc od razu, nawet bez wszystkich danych.\n\nPrzykład z oddziału. „Potrzebuję pilnej pomocy w sali 4. Pacjent po operacji. Jest coraz bardziej senny, oddech spadł z 16 do 8 na minutę. Proszę przyjść natychmiast”. Upewnij się, że alarm odebrano. Przy braku reakcji wezwij kolejne wsparcie zgodnie z procedurą.",
+          "source": "Do dalszej nauki · AHRQ · TeamSTEPPS, komunikacja w zespole",
+          "img": null,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru"
+        },
+        {
+          "title": "Pięć momentów higieny rąk",
+          "text": "Wykonuj higienę rąk przed dotknięciem pacjenta, przed czystą lub aseptyczną czynnością, po ryzyku kontaktu z płynami ustrojowymi, po kontakcie z pacjentem i po kontakcie z jego otoczeniem. Rękawiczki nie zastępują higieny rąk.\n\nPo poprawieniu pościeli i dotknięciu barierki masz pomóc przy higienie jamy ustnej. Zatrzymaj się, wykonaj higienę rąk i dobierz czyste środki ochrony. Drobnoustroje można przenieść między okolicami ciała tej samej osoby.",
+          "source": "Do dalszej nauki · WHO · Higiena rąk w opiece zdrowotnej",
+          "img": null,
+          "topic": "Higiena rąk i zapobieganie zakażeniom"
+        },
+        {
+          "title": "Mycie czy dezynfekcja",
+          "text": "W opiece klinicznej przy widocznie czystych rękach zwykle stosuje się preparat alkoholowy. Zwilż wszystkie powierzchnie, także kciuki, opuszki i przestrzenie między palcami. Wcieraj do wyschnięcia, zwykle 20–30 sekund zgodnie z instrukcją preparatu.\n\nWidoczne zabrudzenie wymaga mycia wodą i mydłem. Cała procedura w opiece zdrowotnej trwa zwykle 40–60 sekund wraz ze spłukaniem i osuszeniem. Po kontakcie z podejrzewanymi drobnoustrojami przetrwalnikującymi stosuj zasady izolacji i mycie według procedury.",
+          "source": "Do dalszej nauki · WHO · Higiena rąk w opiece zdrowotnej",
+          "img": null,
+          "topic": "Higiena rąk i zapobieganie zakażeniom"
+        },
+        {
+          "title": "Rękawiczki i strefy czystości",
+          "text": "Przy ryzyku kontaktu z krwią, błonami śluzowymi lub wydalinami dobierz rękawiczki. Przy rozprysku potrzebna jest również odpowiednia ochrona twarzy i odzieży. Przygotuj sprzęt przed pracą, oddziel czyste przybory od zużytych.\n\nPo toalecie intymnej zdejmij rękawiczki, wykonaj higienę rąk i dopiero sięgnij po czyste wyposażenie. Jeśli dotknięto zabrudzoną rękawicą telefonu służbowego, wycofaj go z użycia do oczyszczenia i dezynfekcji zgodnie z instrukcją.",
+          "source": "Do dalszej nauki · WHO · Higiena rąk w opiece zdrowotnej",
+          "img": null,
+          "topic": "Higiena rąk i zapobieganie zakażeniom"
+        },
+        {
+          "title": "Zakłucie lub rozprysk",
+          "text": "Ostry sprzęt po użyciu trafia od razu do przeznaczonego pojemnika odpornego na przekłucie. Nie zakładaj ponownie osłonki na zużytą igłę. Przepełniony pojemnik wymień zgodnie z procedurą, bez dociskania zawartości.\n\nPo zakłuciu umyj miejsce wodą i mydłem, nie wyciskaj ani nie szoruj. Oko płucz obficie wodą lub solą fizjologiczną. Natychmiast zgłoś ekspozycję i uzyskaj pilną ocenę poekspozycyjną. Skuteczność części działań zależy od czasu. Nie czekaj na koniec dyżuru.",
+          "source": "Do dalszej nauki · WHO · Higiena rąk w opiece zdrowotnej",
+          "img": null,
+          "topic": "Higiena rąk i zapobieganie zakażeniom"
+        },
+        {
+          "title": "Oddech w spoczynku",
+          "text": "Obserwuj ruch klatki lub brzucha przez pełną minutę. Wdech i wydech to jeden cykl. Oceń rytm, głębokość, wysiłek i możliwość mówienia. U przytomnego dorosłego w spoczynku orientacyjnie spotyka się 12–20 oddechów na minutę.\n\nWzrost z 14 do 24 w spoczynku przy infekcji wymaga szybkiej oceny, nawet gdy chory nie zgłasza duszności. Przy sinieniu, wyczerpaniu lub zaburzeniu świadomości natychmiast alarmuj. U osoby bez reakcji oceniaj oddech najwyżej 10 sekund.",
+          "source": "Do dalszej nauki · NICE CG50 · Pogorszenie stanu dorosłego pacjenta",
+          "img": null,
+          "topic": "Parametry życiowe i błędy pomiaru"
+        },
+        {
+          "title": "Tętno i rytm",
+          "text": "U przytomnej osoby połóż opuszki palca wskazującego i środkowego po stronie kciuka na nadgarstku. Uciskaj lekko, oceń częstość, miarowość i siłę. Przy niemiarowości licz pełną minutę. Własne tętnienie kciuka może mylić.\n\nPo schodach tętno zwykle przyspiesza. Zanotuj aktywność. Nowy nierówny rytm w spoczynku zgłoś do oceny. Jeśli towarzyszą mu ból w klatce, omdlenie lub nasilona duszność, natychmiast wezwij pomoc.",
+          "source": "Do dalszej nauki · NICE CG50 · Pogorszenie stanu dorosłego pacjenta",
+          "img": null,
+          "topic": "Parametry życiowe i błędy pomiaru"
+        },
+        {
+          "title": "Ciśnienie na ramieniu",
+          "text": "Przed planowym pomiarem pozwól odpocząć około pięciu minut. Oprzyj plecy, stopy ustaw płasko, podeprzyj ramię na wysokości serca. Dobierz mankiet do obwodu ramienia, załóż na odsłoniętą skórę. Podczas pomiaru nie rozmawiaj.\n\nZbyt mały mankiet może zawyżyć wynik. Przy niespodziewanej wartości bez objawów sprawdź technikę i powtórz po odpoczynku, zapisz oba wyniki, ramię i pozycję. Przy bólu w klatce lub nowych objawach neurologicznych nie odkładaj wezwania pomocy dla kolejnych pomiarów.",
+          "source": "Do dalszej nauki · NICE CG50 · Pogorszenie stanu dorosłego pacjenta",
+          "img": null,
+          "topic": "Parametry życiowe i błędy pomiaru"
+        },
+        {
+          "title": "Saturacja i stan pacjenta",
+          "text": "Pulsoksymetr szacuje wysycenie hemoglobiny tlenem. Ogrzej zimną dłoń, ogranicz ruch, sprawdź ułożenie czujnika i stabilność sygnału. Zapisz SpO₂, tętno, objawy oraz czy chory oddycha powietrzem, czy otrzymuje tlen.\n\nPrawidłowo wyglądający odczyt nie wyklucza niewydolnej wentylacji. Po leku uspokajającym chory może bardzo wolno oddychać mimo dobrego wyniku na tlenie. Natychmiast alarmuj, jeśli trudno go wybudzić. Nie zmieniaj samodzielnie tlenoterapii.",
+          "source": "Do dalszej nauki · NICE CG50 · Pogorszenie stanu dorosłego pacjenta",
+          "img": null,
+          "topic": "Parametry życiowe i błędy pomiaru"
+        },
+        {
+          "title": "Temperatura i dreszcze",
+          "text": "Zapisz wynik z jednostką, porą, miejscem pomiaru i typem urządzenia. Porównuj odczyty wykonane tą samą metodą. Po gorącym napoju pomiar w ustach może być mylący. Przestrzegaj instrukcji termometru.\n\nStarsza osoba z poważnym zakażeniem może nie mieć gorączki. Oceń kontakt, oddychanie, kolor skóry i oddawanie moczu. Nowe splątanie z szybkim oddechem jest alarmujące także przy 36,5°C.",
+          "source": "Do dalszej nauki · NICE CG50 · Pogorszenie stanu dorosłego pacjenta",
+          "img": null,
+          "topic": "Temperatura, ból i pogorszenie stanu"
+        },
+        {
+          "title": "Ból i skala NRS",
+          "text": "W skali 0–10 zero oznacza brak bólu, a dziesięć najgorszy wyobrażalny ból. Zapytaj o miejsce, charakter, promieniowanie i początek. Oddziel ból w spoczynku od bólu przy ruchu. Ustal, jakiej czynności ból przeszkadza.\n\nW spoczynku chory ocenia ból na 2, przy kaszlu na 8. Zapisz oba wyniki i zgłoś ograniczenie kaszlu zespołowi. Po interwencji zgodnie z planem sprawdź efekt w podobnych warunkach i działania niepożądane.",
+          "source": "Do dalszej nauki · NICE CG50 · Pogorszenie stanu dorosłego pacjenta",
+          "img": null,
+          "topic": "Temperatura, ból i pogorszenie stanu"
+        },
+        {
+          "title": "Ból bez słów",
+          "text": "U osoby niemówiącej poszukaj sposobu samooceny, np. wskazania na obrazku. Obserwuj grymas, napięcie, zmianę zachowania i obronę części ciała. Zespół może użyć skali obserwacyjnej dostosowanej do pacjenta.\n\nPrzy obracaniu seniorka nagle odsuwa rękę opiekuna i jęczy. Przerwij, zapewnij bezpieczne ułożenie, zapytaj o ból i zgłoś zmianę. Sprawdź z zespołem możliwe źródło, zanim powtórzysz ruch.",
+          "source": "Do dalszej nauki · NICE CG50 · Pogorszenie stanu dorosłego pacjenta",
+          "img": null,
+          "topic": "Temperatura, ból i pogorszenie stanu"
+        },
+        {
+          "title": "Nagłe zagrożenie i sepsa",
+          "text": "Sepsa wiąże się z zagrażającą życiu dysfunkcją narządów w odpowiedzi na zakażenie. Podejrzewaj ciężkie pogorszenie przy nowym splątaniu, gwałtownie przyspieszonym oddechu, plamistej skórze lub znacznym ograniczeniu moczu. Nie czekaj na komplet objawów.\n\nPrzy podejrzeniu ciężkiego pogorszenia alarmuj natychmiast. W domu dzwoń na 112 lub 999, w placówce wezwij zespół. Jeśli dorosły nie reaguje, wezwij pomoc na głośniku i oceń oddech do 10 sekund. Przy braku prawidłowego oddechu rozpocznij RKO, poproś o AED i postępuj według dyspozytora.",
+          "source": "Do dalszej nauki · NICE CG50 · Pogorszenie stanu dorosłego pacjenta",
+          "img": null,
+          "topic": "Temperatura, ból i pogorszenie stanu"
+        },
+        {
+          "title": "Toaleta częściowa",
+          "text": "Przygotuj przybory i odpady w zasięgu ręki. Zadbaj o ciepło, prywatność, zgodę i bezpieczną temperaturę wody. Pozwól pacjentowi wykonać możliwą część mycia. Przechodź od czystszych okolic do bardziej zabrudzonych, zmieniając materiały.\n\nChory męczy się po umyciu twarzy. Zaproponuj odpoczynek i podziel toaletę na etapy. Przy nowej duszności przerwij i oceń pilność pomocy. Po zakończeniu osusz fałdy skóry, przykryj pacjenta i zostaw dzwonek w zasięgu.",
+          "source": "Do dalszej nauki · NICE CG138 · Doświadczenie pacjenta i indywidualna opieka",
+          "img": null,
+          "topic": "Codzienna higiena i komfort w łóżku"
+        },
+        {
+          "title": "Jama ustna i protezy",
+          "text": "Zapytaj o suchość, ból i trudność w połykaniu. Obejrzyj śluzówki, język i miejsca ucisku protezy. Pomagaj myć zęby miękką szczoteczką z pastą z fluorem zwykle dwa razy dziennie. Protezy czyść osobno i przechowuj według zaleceń.\n\nU osoby z zaburzeniami połykania stosuj uzgodniony plan higieny jamy ustnej. Unikaj wlewania wody i wymuszania płukania. Kaszel, zaleganie wydzieliny lub trudność z oddychaniem wymagają przerwania i oceny. Także pacjent bez żywienia doustnego potrzebuje higieny ust.",
+          "source": "Do dalszej nauki · NICE CG138 · Doświadczenie pacjenta i indywidualna opieka",
+          "img": null,
+          "topic": "Codzienna higiena i komfort w łóżku"
+        },
+        {
+          "title": "Higiena intymna i wilgoć",
+          "text": "Zapewnij dyskrecję, rękawiczki i oddzielne czyste materiały. Oczyszczaj delikatnie od okolicy ujścia cewki w stronę odbytu, zmieniając powierzchnię materiału. Unikaj tarcia. Po myciu osusz skórę przez przykładanie miękkiego ręcznika.\n\nPo zabrudzeniu stolcem szybko zmień materiał chłonny. Obejrzyj skórę i zastosuj ochronę barierową według planu. Rozlane podrażnienie w obszarze wilgoci może współistnieć z urazem od ucisku. Zgłoś ból i ubytki skóry.",
+          "source": "Do dalszej nauki · NICE CG138 · Doświadczenie pacjenta i indywidualna opieka",
+          "img": null,
+          "topic": "Codzienna higiena i komfort w łóżku"
+        },
+        {
+          "title": "Pościel i odpoczynek",
+          "text": "Przed zmianą pościeli sprawdź możliwość bezpiecznego obrotu oraz przebieg drenów i przewodów. Przy zależności ruchowej zapewnij pomoc i odpowiedni sprzęt. Zwijaj zabrudzoną pościel do środka bez trzepania. Wygładź fałdy.\n\nChory źle śpi. Zapytaj o ból, hałas, potrzebę toalety i temperaturę. Uzgodnij łączenie czynności, gdy jest to bezpieczne. Zachowaj niezbędne kontrole nocne i dostęp do przycisku wezwania.",
+          "source": "Do dalszej nauki · NICE CG138 · Doświadczenie pacjenta i indywidualna opieka",
+          "img": null,
+          "topic": "Codzienna higiena i komfort w łóżku"
+        },
+        {
+          "title": "Ocena przed wstaniem",
+          "text": "Sprawdź zalecenia dotyczące obciążania kończyn, ból, czujność i zdolność utrzymania tułowia. Przygotuj stabilne obuwie, pomoc do chodu i wolną drogę. Zablokuj koła łóżka i wózka. Zapewnij przewidzianą w planie asekurację.\n\nPo pierwszym siadzie pojawiają się mroczki. Zabezpiecz pacjenta przed zsunięciem, z pomocą wróć do dobrze tolerowanej pozycji i zgłoś objawy. Zmiana pozycji może obniżyć ciśnienie. Nie kontynuuj marszu, aby „rozchodzić” zawroty.",
+          "source": "Do dalszej nauki · NICE NG249 · Zapobieganie upadkom",
+          "img": null,
+          "topic": "Mobilizacja i zapobieganie upadkom"
+        },
+        {
+          "title": "Bezpieczne przemieszczanie",
+          "text": "Oceń, czy pacjent może aktywnie pomóc i wykonywać polecenia. Ustal, kto prowadzi ruch i kiedy się zatrzymacie. Przy dużej zależności potrzebny bywa podnośnik, sprzęt ślizgowy i przeszkolony zespół. Nie podciągaj za pachy ani ręce.\n\nPo udarze osłabiona ręka może ulec urazowi podczas pociągnięcia. Podeprzyj ją zgodnie z planem fizjoterapeuty. Jeśli pacjent nie utrzymuje ciężaru, zatrzymaj próbę ręcznego przenoszenia i poproś o dobranie bezpiecznej metody.",
+          "source": "Do dalszej nauki · NICE NG249 · Zapobieganie upadkom",
+          "img": null,
+          "topic": "Mobilizacja i zapobieganie upadkom"
+        },
+        {
+          "title": "Nocna droga do toalety",
+          "text": "Zapytaj o wcześniejsze upadki, parcie na mocz, zawroty i działanie leków. Przywróć okulary, zapewnij światło, stabilne obuwie, niski poziom łóżka i dostępny dzwonek. Zaproponuj pomoc przed zwykłą porą nocnego wstawania.\n\nOsoba splątana próbuje przejść nad barierką. Barierki mogą zwiększać ryzyko urazu lub zakleszczenia. Wezwij zespół, zapewnij nadzór i sprawdź potrzebę toalety, ból oraz przyczynę splątania. Ograniczenia wymagają indywidualnej oceny i podstawy prawnej.",
+          "source": "Do dalszej nauki · NICE NG249 · Zapobieganie upadkom",
+          "img": null,
+          "topic": "Mobilizacja i zapobieganie upadkom"
+        },
+        {
+          "title": "Po upadku",
+          "text": "Zanim pomożesz wstać, sprawdź bezpieczeństwo, reakcję, oddychanie, krwawienie i ból. Wezwij wsparcie. Przy podejrzeniu poważnego urazu nie przemieszczaj bez konieczności ratowania życia lub ochrony przed niebezpieczeństwem.\n\nUderzenie głową przy lekach przeciwkrzepliwych wymaga pilnej oceny medycznej nawet bez widocznej rany. Przy senności, wymiotach lub objawach neurologicznych natychmiast alarmuj. Zanotuj czas, okoliczności, objawy i działania. Zmień plan zapobiegania upadkom.",
+          "source": "Do dalszej nauki · NICE NG249 · Zapobieganie upadkom",
+          "img": null,
+          "topic": "Mobilizacja i zapobieganie upadkom"
+        },
+        {
+          "title": "Gdzie zaczyna się ucisk",
+          "text": "Ucisk i przesuwanie tkanek względem siebie mogą uszkadzać skórę i głębsze warstwy. W leżeniu na plecach sprawdź potylicę, łokcie, kość krzyżową i pięty. Na boku obejrzyj małżowinę uszną, biodro i kostki.\n\nŚlad może powstać także pod przewodem tlenowym lub maską. Obejrzyj skórę za uszami i na nosie. Zgłoś ucisk, poproś o ocenę dopasowania urządzenia. Nie zdejmuj samodzielnie potrzebnego sprzętu leczniczego.",
+          "source": "Do dalszej nauki · NICE CG179 · Odleżyny",
+          "img": null,
+          "topic": "Skóra, odleżyny i rany"
+        },
+        {
+          "title": "Wczesna zmiana skóry",
+          "text": "Utrzymujące się miejscowe zaczerwienienie, które nie blednie przy delikatnym ucisku na nieuszkodzoną skórę, wymaga odciążenia i oceny. Na ciemniejszej skórze porównuj kolor, ciepłotę, twardość i bolesność z sąsiednią okolicą.\n\nNa pięcie pojawiła się ciemnofioletowa plama bez przerwania skóry. Możliwe jest głębsze uszkodzenie. Odciąż miejsce, zgłoś je pilnie pielęgniarce i opisz zmianę. Nie masuj i nie czekaj na otwartą ranę.",
+          "source": "Do dalszej nauki · NICE CG179 · Odleżyny",
+          "img": null,
+          "topic": "Skóra, odleżyny i rany"
+        },
+        {
+          "title": "Plan odciążania",
+          "text": "Częstość zmiany pozycji dobierz z zespołem do ruchomości, stanu skóry, materaca, tolerancji i zaleceń. W planie uwzględnij odciążenie pięt przez odpowiednie podparcie podudzi, bez punktowego ucisku. Zapisuj pozycję i efekt.\n\nMaterac przeciwodleżynowy wspomaga rozkład nacisku. Nadal potrzebne są kontrole skóry i zmiany ułożenia. Gdy chory zsuwa się w łóżku, poproś o pomoc i właściwy sprzęt. Ciągnięcie po prześcieradle nasila tarcie.",
+          "source": "Do dalszej nauki · NICE CG179 · Odleżyny",
+          "img": null,
+          "topic": "Skóra, odleżyny i rany"
+        },
+        {
+          "title": "Opis rany i opatrunku",
+          "text": "Opisz lokalizację, czas zauważenia, ból, wygląd skóry wokół, przesiąkanie i rodzaj wydzieliny. Personel mierzy ranę ustaloną metodą. Nie odrywaj opatrunku tylko dla sprawdzenia i nie wkładaj niczego do rany.\n\nNarastający ból, szerzące się zaczerwienienie, obrzęk lub ropna wydzielina wymagają pilnego kontaktu z zespołem. Nowe splątanie, szybki oddech lub gwałtowne osłabienie oznaczają potrzebę natychmiastowej pomocy. Dobór opatrunku wymaga oceny rany.",
+          "source": "Do dalszej nauki · NICE CG179 · Odleżyny",
+          "img": null,
+          "topic": "Skóra, odleżyny i rany"
+        },
+        {
+          "title": "Ryzyko niedożywienia",
+          "text": "Zapytaj o niezamierzony spadek masy, zmniejszone porcje, trudności z kupowaniem, gryzieniem i połykaniem. Obrzęki mogą maskować utratę masy. Pacjent z nadwagą również może być niedożywiony. Zgłoś ryzyko do oceny przesiewowej.\n\nSpadek z 80 do 74 kg w ciągu trzech miesięcy to 6 kg. Podziel 6 przez wcześniejsze 80 i pomnóż przez 100. Wynik 7,5% wraz ze słabym apetytem wymaga oceny żywieniowej. Sam procent nie wyjaśnia przyczyny.",
+          "source": "Do dalszej nauki · NICE CG32 · Żywienie dorosłych",
+          "img": null,
+          "topic": "Żywienie i bezpieczne połykanie"
+        },
+        {
+          "title": "Przed pierwszym kęsem",
+          "text": "Sprawdź, czy pacjent może jeść doustnie, czy jest przytomny i jaka jest zalecona konsystencja. Zapewnij stabilną, możliwie wyprostowaną pozycję według planu. Sprawdź protezę, okulary i dostęp do przyborów. Nie karm osoby nadmiernie sennej.\n\nPo świeżym udarze chory prosi o łyk wody, ocena połykania jeszcze się nie odbyła. Wstrzymaj podawanie doustne także tabletek do czasu oceny przez przeszkolony personel. Zgłoś pragnienie i potrzebę ustalenia drogi podania leków.",
+          "source": "Do dalszej nauki · NICE CG32 · Żywienie dorosłych",
+          "img": null,
+          "topic": "Żywienie i bezpieczne połykanie"
+        },
+        {
+          "title": "Dysfagia i kaszel przy jedzeniu",
+          "text": "Dysfagia to trudność w połykaniu. Przy dozwolonym karmieniu podawaj małe porcje w tempie pacjenta. Zaczekaj na przełknięcie, obserwuj zaleganie pokarmu, kaszel i zmianę głosu na mokry. Zachłyśnięcie może wystąpić bez kaszlu. Konsystencję ustala zespół.\n\nGdy głos staje się bulgoczący, przerwij posiłek i oceń oddychanie. Utrzymaj bezpieczną pozycję i zgłoś problem do pilnej oceny. Nie próbuj przepychać pokarmu wodą. Niemożność mówienia, kaszlu i oddychania wymaga alarmu i pomocy przy zadławieniu.",
+          "source": "Do dalszej nauki · NICE CG32 · Żywienie dorosłych",
+          "img": null,
+          "topic": "Żywienie i bezpieczne połykanie"
+        },
+        {
+          "title": "Ile pacjent rzeczywiście zjadł",
+          "text": "Opisz część porcji i rodzaj produktu, np. połowa zupy, dwie łyżki mięsa, cały jogurt. Zapytaj o nudności, ból, smak i zmęczenie. Zgłoś utrzymujące się małe spożycie, żeby ustalić wsparcie z dietetykiem.\n\nPo wielu dniach niemal bez jedzenia gwałtowne zwiększenie podaży może spowodować groźne zaburzenia elektrolitowe. Przekaż zespołowi czas ograniczonego jedzenia. Powrót do żywienia może wymagać planu i kontroli badań.",
+          "source": "Do dalszej nauki · NICE CG32 · Żywienie dorosłych",
+          "img": null,
+          "topic": "Żywienie i bezpieczne połykanie"
+        },
+        {
+          "title": "Co wchodzi do bilansu",
+          "text": "Ustal przedział czasu i jednostkę, zwykle mililitry. Po stronie podaży wpisuj rzeczywiście przyjęte płyny doustne, dojelitowe i dożylne według karty. Sprawdź, czy wliczono płyn do leków i przepłukiwań. Nie licz tej samej porcji dwa razy.\n\nW kubku było 250 ml, zostało 80 ml i nic się nie rozlało. Wypito 170 ml. Gdy część wylano i nie wiadomo ile, opisz brak dokładnego pomiaru. Podanie kubka nie oznacza wypicia jego zawartości.",
+          "source": "Do dalszej nauki · NICE CG174 · Ocena gospodarki płynowej w szpitalu",
+          "img": null,
+          "topic": "Nawodnienie, bilans i obrzęki"
+        },
+        {
+          "title": "Podaż minus straty mierzalne",
+          "text": "Do wydalania zaliczaj zmierzony mocz, wymioty i odpływ z drenów według planu. Odejmij sumę strat mierzonych od sumy podaży w tym samym czasie. Skóra i oddech także powodują utratę wody, której prosty bilans zwykle nie obejmuje.\n\nW ciągu zmiany podano 900 ml doustnie i 500 ml dożylnie. Zmierzono 1000 ml moczu i 100 ml wymiotów. Podaż 1400 minus straty 1100 daje +300 ml. Z tego wyniku nie wyznaczaj samodzielnie ilości płynu do podania.",
+          "source": "Do dalszej nauki · NICE CG174 · Ocena gospodarki płynowej w szpitalu",
+          "img": null,
+          "topic": "Nawodnienie, bilans i obrzęki"
+        },
+        {
+          "title": "Odwodnienie i ograniczenia",
+          "text": "Obserwuj pragnienie, suchość ust, słabość, zawroty przy wstawaniu oraz zmianę ilości moczu. Pojedynczy objaw nie wystarcza do rozpoznania odwodnienia. Sprawdź też biegunkę, wymioty, gorączkę oraz stosowane leki.\n\nPacjent z chorobą serca ma zalecony limit płynów, skarży się na pragnienie. Sprawdź zapis spożycia i objawy, zapewnij bezpieczną pielęgnację ust, przekaż problem do oceny. Nie zmieniaj limitu na podstawie uniwersalnej normy.",
+          "source": "Do dalszej nauki · NICE CG174 · Ocena gospodarki płynowej w szpitalu",
+          "img": null,
+          "topic": "Nawodnienie, bilans i obrzęki"
+        },
+        {
+          "title": "Masa ciała i obrzęki",
+          "text": "Waż zgodnie z planem na tej samej wadze, o zbliżonej porze i w podobnym ubraniu, najlepiej rano po oddaniu moczu. Odnotuj obrzęki kostek lub okolicy krzyżowej, tolerancję wysiłku i duszność przy leżeniu.\n\nSzybki wzrost masy z nasileniem obrzęków zgłoś zgodnie z planem pilnego kontaktu. Nagła silna duszność w spoczynku wymaga natychmiastowej pomocy. Nie zmuszaj do leżenia płasko, jeśli nasila to duszność.",
+          "source": "Do dalszej nauki · NICE CG174 · Ocena gospodarki płynowej w szpitalu",
+          "img": null,
+          "topic": "Nawodnienie, bilans i obrzęki"
+        },
+        {
+          "title": "Oddawanie moczu",
+          "text": "Spytaj o zwykłą częstość, ból, parcie i uczucie niepełnego opróżnienia. Ustal porę ostatniego oddania moczu i zmierzoną ilość. Zapewnij intymność, bezpieczną pomoc w dojściu do toalety i czas.\n\nPo operacji pacjent wielokrotnie oddaje kilka kropli, skarży się na bolesne rozpieranie podbrzusza. Możliwe zatrzymanie moczu wymaga pilnej oceny. Nie uciskaj brzucha i nie próbuj rozwiązać problemu dużą porcją wody.",
+          "source": "Do dalszej nauki · CDC · Zapobieganie zakażeniom związanym z cewnikiem",
+          "img": null,
+          "topic": "Wydalanie i opieka nad cewnikiem"
+        },
+        {
+          "title": "Zamknięty układ moczowy",
+          "text": "Worek powinien znajdować się poniżej pęcherza i nad podłogą. Ułóż przewód bez zagięć i ciągnięcia. Utrzymuj układ zamknięty. Prowadź codzienną delikatną higienę zgodnie z planem. Zespół ocenia, czy cewnik jest nadal potrzebny.\n\nPo przeniesieniu na fotel mocz przestał spływać. Obejrzyj położenie worka i widoczny przebieg przewodu bez rozłączania. Brak odpływu, ból lub wyciek obok cewnika zgłoś pilnie. Nie przepłukuj ani nie wymieniaj go samodzielnie.",
+          "source": "Do dalszej nauki · CDC · Zapobieganie zakażeniom związanym z cewnikiem",
+          "img": null,
+          "topic": "Wydalanie i opieka nad cewnikiem"
+        },
+        {
+          "title": "Objawy zakażenia dróg moczowych",
+          "text": "Nowe pieczenie, częstomocz, ból podbrzusza lub boku i gorączka wymagają oceny. Sam zapach lub mętność moczu nie przesądzają o zakażeniu. Przy splątaniu szukaj z zespołem także innych przyczyn.\n\nJeśli zlecono posiew u pacjenta z cewnikiem, odpowiednio przeszkolony personel pobiera próbkę aseptycznie z przeznaczonego portu według procedury. Mocz zalegający w worku może dać mylący wynik posiewu.",
+          "source": "Do dalszej nauki · CDC · Zapobieganie zakażeniom związanym z cewnikiem",
+          "img": null,
+          "topic": "Wydalanie i opieka nad cewnikiem"
+        },
+        {
+          "title": "Wypróżnienia i zaparcie",
+          "text": "Zapisz ostatni stolec, zwykły rytm, konsystencję, wysiłek i ból. Opioidy i ograniczenie ruchu sprzyjają zaparciom. Ustal z zespołem bezpieczną aktywność, podaż płynów, dietę i ewentualne leczenie.\n\nPo dniach zaparcia wodniste podciekanie może omijać zalegający stolec. Zgłoś to przed podaniem środków przeciwbiegunkowych. Narastający silny ból, rozdęcie, wymioty i brak gazów wymagają natychmiastowej pomocy.",
+          "source": "Do dalszej nauki · CDC · Zapobieganie zakażeniom związanym z cewnikiem",
+          "img": null,
+          "topic": "Wydalanie i opieka nad cewnikiem"
+        },
+        {
+          "title": "Sprawdzenie zlecenia",
+          "text": "Uprawniony personel przed podaniem sprawdza tożsamość, aktualne zlecenie, lek, postać, dawkę, drogę, czas i alergie. Ocenia też wskazanie i wymagane pomiary. Po podaniu dokumentuje wykonanie i obserwuje efekt. W domu trzymaj aktualną listę preparatów.\n\nNa wypisie jest inna dawka niż na starej liście. Przed podaniem wyjaśnij rozbieżność z osobą odpowiedzialną za leczenie. Przy leku zależnym od czasu szukaj kontaktu pilnie. Nie łącz samodzielnie obu schematów.",
+          "source": "Do dalszej nauki · NICE NG5 · Bezpieczeństwo stosowania leków",
+          "img": null,
+          "topic": "Bezpieczeństwo leków"
+        },
+        {
+          "title": "Postać leku i połykanie",
+          "text": "Kruszenie preparatu o przedłużonym uwalnianiu może gwałtownie uwolnić dawkę. Zniszczenie otoczki dojelitowej zmienia miejsce uwalniania. Możliwość podziału, rozpuszczenia lub podania przez zgłębnik trzeba sprawdzić dla konkretnego preparatu.\n\nPacjent ma trudność z połykaniem dużej tabletki. Przerwij próbę, oceń bezpieczeństwo połykania i skontaktuj się z lekarzem lub farmaceutą w sprawie odpowiedniej postaci. Nie ukrywaj leku w jedzeniu bez wiedzy pacjenta.",
+          "source": "Do dalszej nauki · NICE NG5 · Bezpieczeństwo stosowania leków",
+          "img": null,
+          "topic": "Bezpieczeństwo leków"
+        },
+        {
+          "title": "Niepewne przyjęcie lub błąd",
+          "text": "Po wymiotach tuż po przyjęciu leku nie wiadomo, ile się wchłonęło. Zapisz nazwę, dawkę, czas podania i wystąpienia objawów. Uzyskaj instrukcję od personelu. Ponowienie dawki może spowodować przedawkowanie.\n\nPrzy podejrzeniu podania niewłaściwego leku od razu zapewnij ocenę pacjenta i zgłoś zdarzenie. W domu przy podejrzeniu groźnego zatrucia dzwoń na 112 lub 999, zachowaj opakowanie. Nie prowokuj wymiotów. Dokumentację uzupełnij po zabezpieczeniu chorego.",
+          "source": "Do dalszej nauki · NICE NG5 · Bezpieczeństwo stosowania leków",
+          "img": null,
+          "topic": "Bezpieczeństwo leków"
+        },
+        {
+          "title": "Reakcja po leku",
+          "text": "Spytaj o wcześniejsze reakcje i ich przebieg. Wpisz nazwę preparatu, czas i objawy zamiast samego „źle toleruje”. Nudności i nagły obrzęk języka wymagają różnej pilności. Nie przesądzaj mechanizmu reakcji bez oceny.\n\nNagła chrypka, obrzęk języka, duszność lub zasłabnięcie po leku mogą oznaczać anafilaksję nawet bez wysypki. Alarmuj natychmiast. Pomóż użyć przepisanego autowstrzykiwacza adrenaliny zgodnie z planem i instrukcją. Nie pozwól chodzić. Kontroluj oddech.",
+          "source": "Do dalszej nauki · NICE NG5 · Bezpieczeństwo stosowania leków",
+          "img": null,
+          "topic": "Bezpieczeństwo leków"
+        },
+        {
+          "title": "Obserwacja wkłucia obwodowego",
+          "text": "Obejrzyj widoczne miejsce wkłucia i skórę wokół. Zapytaj o ból, pieczenie i uczucie rozpierania. Porównaj obrzęk, temperaturę i kolor z drugą kończyną. Zwróć uwagę na przeciekanie lub wilgotny opatrunek.\n\nGdy w trakcie wlewu pojawia się obrzęk i pieczenie, natychmiast wezwij pielęgniarkę. Personel wstrzymuje podaż i wdraża procedurę odpowiednią dla substancji. Nie przepłukuj wkłucia, nie usuwaj go samodzielnie ani nie dobieraj okładu w ciemno.",
+          "source": "Do dalszej nauki · CDC · Bezpieczeństwo dostępów naczyniowych",
+          "img": null,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu"
+        },
+        {
+          "title": "Pompa alarmuje",
+          "text": "Spójrz najpierw na pacjenta. Czy jest przytomny, oddycha swobodnie i nie zgłasza bólu? Wezwij osobę odpowiedzialną za urządzenie i przekaż treść komunikatu. Nie wyciszaj trwale alarmu ani nie zmieniaj parametrów bez uprawnień.\n\nPompa sygnalizuje problem, jednocześnie chory stał się bardzo senny. Natychmiast alarmuj z powodu stanu pacjenta i oceń oddech. Druga osoba może odczytać komunikat. Rozwiązywanie problemu technicznego nie może opóźniać pomocy.",
+          "source": "Do dalszej nauki · CDC · Bezpieczeństwo dostępów naczyniowych",
+          "img": null,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu"
+        },
+        {
+          "title": "Dren pooperacyjny",
+          "text": "Przy zmianie pozycji upewnij się, że przewód nie jest naciągnięty ani przygnieciony. Obserwuj zamocowanie i zmiany w wyglądzie płynu. Personel mierzy odpływ według rodzaju drenu. Nie zaciskaj go ani nie wciskaj z powrotem.\n\nNagły przyrost świeżej krwi w zbiorniku z bladością i osłabieniem wymaga natychmiastowego alarmu. Także nagły brak odpływu z narastającym bólem wymaga pilnego zgłoszenia. Podaj czas, zmianę wyglądu i objawy pacjenta.",
+          "source": "Do dalszej nauki · CDC · Bezpieczeństwo dostępów naczyniowych",
+          "img": null,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu"
+        },
+        {
+          "title": "Żywienie przez zgłębnik",
+          "text": "Przed użyciem zgłębnika nosowo-żołądkowego przeszkolona osoba potwierdza jego położenie zgodnie z procedurą. Sama widoczna długość ani osłuchiwanie po wtłoczeniu powietrza nie wystarczają. Przestrzegaj planu ułożenia i nadzoru.\n\nPo wymiotach oznaczenie przy nosie przesunęło się. Wstrzymaj korzystanie ze zgłębnika do fachowego potwierdzenia położenia. Nie podawaj próbnie wody ani leków. Przy duszności podczas żywienia natychmiast wezwij pomoc.",
+          "source": "Do dalszej nauki · CDC · Bezpieczeństwo dostępów naczyniowych",
+          "img": null,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu"
+        },
+        {
+          "title": "Wiarygodność pomiaru glikemii",
+          "text": "Osoba przeszkolona sprawdza jednostki, zgodność i termin pasków oraz instrukcję glukometru. Przed pomiarem umyj i osusz dłonie. Resztki owoców na palcu mogą zawyżyć odczyt. Nakłuwacz jest osobisty.\n\nWynik wygląda nietypowo tuż po obieraniu pomarańczy. Jeśli pacjent jest stabilny, sprawdź czystość dłoni i powtórz pomiar zgodnie z instrukcją. Przy ciężkich objawach alarmuj bez czekania. Zapisz wynik z jednostką, porą i związkiem z posiłkiem.",
+          "source": "Do dalszej nauki · Polskie Towarzystwo Diabetologiczne",
+          "img": null,
+          "topic": "Cukrzyca i codzienna obserwacja"
+        },
+        {
+          "title": "Niedocukrzenie u przytomnego dorosłego",
+          "text": "Drżenie, poty, głód i zmiana zachowania mogą oznaczać hipoglikemię. U dorosłego z cukrzycą wynik poniżej 70 mg/dl, czyli 3,9 mmol/l, wymaga reakcji. Jeśli jest w pełnym kontakcie i bezpiecznie połyka, zwykle stosuje się 15 g szybko działającej glukozy według planu.\n\nSprawdź glikemię po 15 minutach. Gdy nadal jest niska i połykanie bezpieczne, powtórz zgodnie z planem. Przy braku poprawy szukaj pilnej pomocy. Przy zaburzeniach świadomości lub połykania nic doustnie, natychmiast alarmuj i kontroluj oddech.",
+          "source": "Do dalszej nauki · Polskie Towarzystwo Diabetologiczne",
+          "img": null,
+          "topic": "Cukrzyca i codzienna obserwacja"
+        },
+        {
+          "title": "Posiłek i leczenie",
+          "text": "Zapytaj, jaki jest indywidualny plan związany z posiłkiem i kontrolą cukru. Opóźniona taca po insulinie posiłkowej zwiększa ryzyko niedocukrzenia. Powiadom personel od razu i sprawdź z nim dostęp do odpowiedniego posiłku i pomiarów.\n\nWysoka glikemia z wymiotami, bólem brzucha, głębokim szybkim oddechem lub sennością może oznaczać ciężkie zaburzenia metaboliczne. Wezwij natychmiast pomoc. Nie próbuj obniżać cukru wysiłkiem ani wymyśloną dawką insuliny.",
+          "source": "Do dalszej nauki · Polskie Towarzystwo Diabetologiczne",
+          "img": null,
+          "topic": "Cukrzyca i codzienna obserwacja"
+        },
+        {
+          "title": "Stopa zagrożona urazem",
+          "text": "Codziennie obejrzyj podeszwy, pięty i przestrzenie między palcami. Użyj lusterka lub pomocy drugiej osoby. Sprawdź wnętrze buta i delikatnie osusz stopy. Osłabione czucie może ukryć ranę lub oparzenie od termoforu.\n\nNowy pęcherz lub rana wymaga szybkiego kontaktu z zespołem, nawet bez bólu. Gorąca, czerwona, obrzęknięta stopa wymaga pilnej oceny i unikania obciążania. Nie przekłuwaj pęcherza ani nie wycinaj samodzielnie modzeli.",
+          "source": "Do dalszej nauki · Polskie Towarzystwo Diabetologiczne",
+          "img": null,
+          "topic": "Cukrzyca i codzienna obserwacja"
+        },
+        {
+          "title": "Przygotowanie do zabiegu",
+          "text": "Sprawdź z zespołem zalecenia dotyczące ostatniego posiłku, płynów i leków, zwłaszcza przeciwkrzepliwych i przeciwcukrzycowych. Zależą od zabiegu i pacjenta. Nie odstawiaj samodzielnie przewlekłego leczenia.\n\nPacjent przyznaje, że niedawno wypił kawę z mlekiem. Zapisz co, ile i kiedy wypił, przekaż zespołowi anestezjologicznemu przed zabiegiem. Mleko zmienia ocenę zawartości napoju. O dalszym postępowaniu decyduje zespół.",
+          "source": "Do dalszej nauki · NICE NG180 · Opieka okołooperacyjna",
+          "img": null,
+          "topic": "Opieka przed operacją i po zabiegu"
+        },
+        {
+          "title": "Powrót ze znieczulenia",
+          "text": "Po przekazaniu sprawdź z zespołem plan obserwacji. Priorytety obejmują drożność dróg oddechowych, oddech, krążenie, poziom świadomości i krwawienie. Następnie oceń ból, nudności i komfort. Częstość kontroli wynika ze stanu i procedury.\n\nPacjent początkowo odpowiadał na pytania, a po leku przeciwbólowym trudno go dobudzić. Nie zakładaj, że po operacji to zwykły sen. Natychmiast alarmuj i oceniaj oddech. Podaj nazwę i czas podania leku, jeśli je znasz.",
+          "source": "Do dalszej nauki · NICE NG180 · Opieka okołooperacyjna",
+          "img": null,
+          "topic": "Opieka przed operacją i po zabiegu"
+        },
+        {
+          "title": "Zakrzepica i zatorowość",
+          "text": "Zabieg i unieruchomienie zwiększają ryzyko zakrzepicy. Realizuj plan dozwolonej mobilizacji i przepisanej profilaktyki. Nowy jednostronny obrzęk i ból łydki wymagają pilnego zgłoszenia. Nie masuj i nie prowokuj bólu testami.\n\nPo operacji nagła duszność, ból w klatce lub omdlenie mogą sugerować zatorowość płucną, nawet bez wcześniejszego bólu nogi. Natychmiast wezwij pomoc i ogranicz wysiłek. Nie wysyłaj chorego pieszo po pomoc.",
+          "source": "Do dalszej nauki · NICE NG180 · Opieka okołooperacyjna",
+          "img": null,
+          "topic": "Opieka przed operacją i po zabiegu"
+        },
+        {
+          "title": "Wypis z raną pooperacyjną",
+          "text": "Przed wypisem ustal zasady mycia, zmiany opatrunku, obciążania, kontroli i ewentualnego zdjęcia szwów. Poproś pacjenta, aby wskazał numer kontaktowy i objawy, z którymi powinien zgłosić się wcześniej.\n\nRana zaczyna się rozchodzić. Przerwij wysiłek i pilnie szukaj pomocy. Przy głębokim rozejściu, widocznych narządach lub dużym krwawieniu dzwoń na 112. Nie wciskaj tkanek do środka. Osłoń luźno jałowym materiałem i wykonuj polecenia dyspozytora.",
+          "source": "Do dalszej nauki · NICE NG180 · Opieka okołooperacyjna",
+          "img": null,
+          "topic": "Opieka przed operacją i po zabiegu"
+        },
+        {
+          "title": "Otępienie czy nagła zmiana",
+          "text": "Otępienie zwykle rozwija się stopniowo. Majaczenie pojawia się w ciągu godzin lub dni, uwaga i kontakt mogą się wahać. Oba stany mogą współistnieć. Zapytaj bliskich o typowe zachowanie oraz ostatni czas zwykłego kontaktu.\n\nOsoba z otępieniem zwykle rozpoznaje domowników, dziś nagle ich nie poznaje i nie skupia uwagi. Nowe splątanie wymaga natychmiastowej pomocy medycznej. Przekaż informacje o zmianach leków, infekcji, bólu, upadku i przyjmowaniu płynów.",
+          "source": "Do dalszej nauki · NICE CG103 · Majaczenie",
+          "img": null,
+          "topic": "Opieka geriatryczna i majaczenie"
+        },
+        {
+          "title": "Ciche pogorszenie",
+          "text": "Majaczenie może przebiegać z pobudzeniem albo ze spowolnieniem. Nagłe milczenie, senność, brak inicjatywy i trudność w utrzymaniu uwagi łatwo przeoczyć. Porównaj dzisiejszy kontakt z wcześniejszym, także przy posiłku.\n\nPacjent zwykle sam prosi o gazetę. Dziś zamyka oczy w połowie zdania i nie sięga po śniadanie. Sprawdź reakcję i oddech, natychmiast zgłoś pogorszenie. Wstrzymaj karmienie przy osłabionej czujności.",
+          "source": "Do dalszej nauki · NICE CG103 · Majaczenie",
+          "img": null,
+          "topic": "Opieka geriatryczna i majaczenie"
+        },
+        {
+          "title": "Wsparcie orientacji",
+          "text": "Przypominaj spokojnie, kim jesteś i gdzie pacjent się znajduje. Zadbaj o zegar, światło dzienne, okulary i aparat słuchowy. Ogranicz liczbę osób mówiących jednocześnie. Włącz bliskich za zgodą pacjenta.\n\nPacjent boi się, że ktoś ukradł mu rzeczy. Nazwij emocję i pomóż sprawdzić miejsce przechowywania. Nie potwierdzaj niezweryfikowanej historii i nie zawstydzaj. Zgłoszenie realnej utraty rzeczy trzeba przekazać zgodnie z procedurą.",
+          "source": "Do dalszej nauki · NICE CG103 · Majaczenie",
+          "img": null,
+          "topic": "Opieka geriatryczna i majaczenie"
+        },
+        {
+          "title": "Wiele leków i pogorszenie sprawności",
+          "text": "Zbierz listę leków na receptę, bez recepty, suplementów i preparatów doraźnych. Ustal, kto przygotowuje porcje i czy chory czyta etykiety. Różne nazwy handlowe mogą zawierać tę samą substancję.\n\nPo zmianie leczenia pojawiły się senność i upadki. Zapisz związek czasowy, objawy, możliwe urazy i przekaż listę do pilnego przeglądu przez zespół. Nie odstawiaj samodzielnie leków. Nagłe zaburzenia świadomości wymagają alarmu.",
+          "source": "Do dalszej nauki · NICE CG103 · Majaczenie",
+          "img": null,
+          "topic": "Opieka geriatryczna i majaczenie"
+        },
+        {
+          "title": "Powrót do czynności po udarze",
+          "text": "Rozłóż ubieranie na małe kroki. W stabilnym siadzie zgodnym z zaleceniami łatwiej zwykle ubrać najpierw słabszą rękę, a przy rozbieraniu zacząć od sprawniejszej. Podtrzymuj osłabioną kończynę, unikaj ciągnięcia. Dopasuj sposób do wskazówek terapeuty.\n\nChory potrafi włożyć rękaw, ale wolno zapina guziki. Zapytaj, przy którym etapie chce pomocy. Daj czas i zaproponuj ubranie z łatwym zapięciem. Zapisz faktyczny zakres wsparcia zamiast ogólnego „niesamodzielny”.",
+          "source": "Do dalszej nauki · NICE NG236 · Rehabilitacja po udarze",
+          "img": null,
+          "topic": "Opieka po udarze i w chorobach przewlekłych"
+        },
+        {
+          "title": "Pomijanie jednej strony",
+          "text": "Po udarze pacjent może nie zauważać części przestrzeni, talerza lub własnej kończyny. Sprawdź bezpieczeństwo otoczenia i dostępność dzwonka. Przekaż obserwację terapeucie. Przyczyną może być także zaburzenie widzenia.\n\nPrzy znanym pomijaniu po jednej stronie prowadź ćwiczenia kierowania uwagi według planu terapeuty. Do czasu poprawy rzeczy potrzebne do wezwania pomocy muszą być zauważalne i dostępne. Nagły nowy ubytek widzenia wymaga natychmiastowej pomocy.",
+          "source": "Do dalszej nauki · NICE NG236 · Rehabilitacja po udarze",
+          "img": null,
+          "topic": "Opieka po udarze i w chorobach przewlekłych"
+        },
+        {
+          "title": "Duszność przy codziennych czynnościach",
+          "text": "Zapytaj, jaki wysiłek chory zwykle toleruje. Rozłóż mycie i ubieranie na etapy w stabilnym siadzie, przygotuj przybory i przerwy. Wspieraj pozycję ułatwiającą oddychanie. Nowe nasilenie duszności wymaga oceny.\n\nDotąd pacjent odpoczywał po schodach, dziś nie może bez przerwy umyć twarzy. Zgłoś zmianę pilnie. Przy duszności w spoczynku, sinieniu lub niemożności wypowiedzenia zdania alarmuj natychmiast. Nie zwiększaj samodzielnie przepływu tlenu.",
+          "source": "Do dalszej nauki · NICE NG236 · Rehabilitacja po udarze",
+          "img": null,
+          "topic": "Opieka po udarze i w chorobach przewlekłych"
+        },
+        {
+          "title": "Bezpieczeństwo tlenu w domu",
+          "text": "Tlen ułatwia gwałtowne spalanie. Nie dopuszczaj do palenia, otwartego ognia ani iskier w pobliżu urządzenia. Przewody ułóż tak, by nie powodowały potknięć. Stosuj instrukcję dostawcy i zalecone ustawienia.\n\nDla koncentratora zasilanego z sieci ustal wcześniej plan na awarię prądu, kontakt z dostawcą i sposób użycia zaleconego zabezpieczenia. Gdy pacjent zależny od tlenu traci dostęp do terapii i nie ma bezpiecznej rezerwy, wezwij pilnie pomoc.",
+          "source": "Do dalszej nauki · NICE NG236 · Rehabilitacja po udarze",
+          "img": null,
+          "topic": "Opieka po udarze i w chorobach przewlekłych"
+        },
+        {
+          "title": "Co jest ważne dla pacjenta",
+          "text": "Opieka paliatywna łagodzi cierpienie fizyczne, psychiczne, społeczne i duchowe. Może towarzyszyć leczeniu choroby. Zapytaj o priorytety, np. czas na rozmowę z rodziną, możliwość snu lub mniejszy ból przy zmianie ułożenia.\n\nPacjent chce być przytomny podczas wizyty syna, ale obawia się bólu. Przekaż oba cele zespołowi i ustalcie plan obserwacji bólu oraz senności. Nie pomijaj samodzielnie leków, aby pacjent nie zasnął.",
+          "source": "Do dalszej nauki · NICE NG142 · Organizacja opieki u kresu życia",
+          "img": null,
+          "topic": "Komfort, opieka paliatywna i bliscy"
+        },
+        {
+          "title": "Suchość ust i mniejszy apetyt",
+          "text": "Przy zaawansowanej chorobie apetyt może spadać. Zapytaj o nudności, ból jamy ustnej, zaparcie i trudność w połykaniu. Zaoferuj małe preferowane porcje tylko przy dozwolonym i bezpiecznym połykaniu. Szanuj odmowę.\n\nRodzina boi się, że chory cierpi z pragnienia. Pokaż zaleconą pielęgnację ust i warg. Przy senności nie wlewaj płynu do ust. Omów z zespołem przyczyny, cele i możliwe korzyści oraz obciążenia dodatkowego nawodnienia.",
+          "source": "Do dalszej nauki · NICE NG142 · Organizacja opieki u kresu życia",
+          "img": null,
+          "topic": "Komfort, opieka paliatywna i bliscy"
+        },
+        {
+          "title": "Plan na zaostrzenie objawów",
+          "text": "Ustal z zespołem, z kim kontaktować się w dzień i w nocy, jakie objawy zgłaszać i jakie zalecenia wydano na wypadek nasilenia dolegliwości. Miej pod ręką aktualny plan oraz numery hospicjum i pomocy alarmowej.\n\nGdy ból narasta mimo uzgodnionego postępowania, skontaktuj się niezwłocznie z zespołem. Podaj czas, nasilenie, podjęte działania i efekt. W nagłym zagrożeniu stosuj uzgodniony plan ratunkowy, a gdy go brak lub sytuacja jest niejasna, dzwoń na 112 lub 999.",
+          "source": "Do dalszej nauki · NICE NG142 · Organizacja opieki u kresu życia",
+          "img": null,
+          "topic": "Komfort, opieka paliatywna i bliscy"
+        },
+        {
+          "title": "Rozmowa o lęku i obciążeniu opiekuna",
+          "text": "Na pytanie „Czy będę cierpieć?” nie obiecuj wyniku, którego nie znasz. Zapytaj, czego chory obawia się najbardziej, wysłuchaj i przekaż konkretne potrzeby zespołowi. Uszanuj ciszę i chęć obecności wybranej osoby.\n\nBliski nie śpi od kilku nocy i myli pory leków. Potraktuj to jako zagrożenie dla obojga. Zorganizuj zastępstwo, sprawdzenie leków przez osobę kompetentną i kontakt z zespołem w sprawie dodatkowej pomocy lub opieki wytchnieniowej.",
+          "source": "Do dalszej nauki · NICE NG142 · Organizacja opieki u kresu życia",
+          "img": null,
+          "topic": "Komfort, opieka paliatywna i bliscy"
+        },
+        {
+          "title": "Dom przed powrotem",
+          "text": "Przejdź z pacjentem w wyobraźni drogę od wejścia do łóżka i łazienki. Ustal liczbę schodów, szerokość przejścia, możliwość siadania, dostęp do telefonu i wsparcie nocą. Sprzęt dobieraj z zespołem do realnych warunków.\n\nPacjent przechodzi dziesięć metrów po płaskim, mieszka na piętrze bez windy. Przed wypisem ustal bezpieczny transport i plan pokonania bariery z zespołem. Sam wynik marszu po korytarzu nie potwierdza umiejętności wejścia po schodach.",
+          "source": "Do dalszej nauki · AHRQ · TeamSTEPPS, komunikacja w zespole",
+          "img": null,
+          "topic": "Wypis, edukacja i ciągłość opieki"
+        },
+        {
+          "title": "Sprawdzenie zrozumienia",
+          "text": "Przekaż kilka informacji prostym językiem. Zamiast pytać tylko „Czy wszystko jasne?”, poproś o opowiedzenie własnymi słowami, co pacjent zrobi w domu. Wyjaśnij, że sprawdzasz sposób przekazania instrukcji.\n\nPacjent mówi, że weźmie jednocześnie lek sprzed pobytu i jego nowy odpowiednik. Porównaj nazwy substancji z zatwierdzoną listą, wyjaśnij z zespołem możliwe powielenie i ponownie poproś o opis planu. Przekaż czytelną wersję pisemną.",
+          "source": "Do dalszej nauki · AHRQ · TeamSTEPPS, komunikacja w zespole",
+          "img": null,
+          "topic": "Wypis, edukacja i ciągłość opieki"
+        },
+        {
+          "title": "Kto przejmuje kolejne zadanie",
+          "text": "Zapisz, kto wykona następny opatrunek, kiedy odbędzie się kontrola, kto sprawdzi oczekujący wynik i skąd pacjent otrzyma sprzęt. Ustal, czy wskazana osoba jest dostępna, przeszkolona i zgadza się przejąć zadanie.\n\nWypis w piątek, pierwszy opatrunek w sobotę, poradnia zamknięta. Przed wyjściem potwierdź konkretny termin, miejsce lub wizytę domową i kontakt awaryjny. W razie luki wróć do osoby koordynującej wypis.",
+          "source": "Do dalszej nauki · AHRQ · TeamSTEPPS, komunikacja w zespole",
+          "img": null,
+          "topic": "Wypis, edukacja i ciągłość opieki"
+        },
+        {
+          "title": "Przypadek końcowy i ponowna ocena",
+          "text": "Pani Anna po udarze wróciła do domu. Zwykle je samodzielnie przy nadzorze. Dziś kaszle po łyku i ma mokry głos. Przerwij podawanie, oceń oddech, utrzymaj bezpieczną pozycję i pilnie zapewnij ocenę połykania. Przekaż, co i kiedy się zmieniło.\n\nPo chwili pojawia się nowa asymetria twarzy i osłabienie ręki. Natychmiast dzwoń na 112 lub 999. Podaj ostatni czas bez nowych objawów, obserwuj oddech i nie podawaj nic doustnie. Zmiana stanu wymaga zmiany priorytetu, nawet gdy poprzedni plan był prawidłowy.",
+          "source": "Do dalszej nauki · AHRQ · TeamSTEPPS, komunikacja w zespole",
+          "img": null,
+          "topic": "Wypis, edukacja i ciągłość opieki"
+        }
+      ],
+      "cards": [
+        {
+          "prompt": "Co pozwala potwierdzić tożsamość przed planową czynnością?",
+          "answers": [
+            "Dwa identyfikatory zgodne z dokumentacją",
+            "Nazwisko i numer sali",
+            "Rozpoznanie twarzy przez studenta",
+            "Nazwisko i zaplanowana na dziś czynność"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 0,
+          "topic": "Rola pielęgniarki i prawa pacjenta",
+          "info": "Przedstaw się, podaj swoją rolę i sprawdź tożsamość. Na oddziale poproś o podanie imienia, nazwiska i daty urodzenia. Porównaj co najmniej dwa identyfikatory z opaską i dokumentacją według procedury. Numer łóżka może się zmienić.",
+          "img": null
+        },
+        {
+          "prompt": "Data urodzenia na opasce różni się od podanej. Co dalej?",
+          "answers": [
+            "Uznaję opaskę za rozstrzygającą",
+            "Samodzielnie poprawiam datę na opasce",
+            "Wyjaśniam niezgodność przed czynnością",
+            "Sprawdzam tylko, czy zgadza się nazwisko"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 0,
+          "topic": "Rola pielęgniarki i prawa pacjenta",
+          "info": "Dwie osoby mają to samo nazwisko, jedna słabo słyszy. Zadbaj o możliwość odpowiedzi, np. na piśmie. Przy rozbieżności wstrzymaj planową czynność i wyjaśnij ją z zespołem. U osoby bez kontaktu stosuj procedurę identyfikacji placówki.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy warto ustalić sygnał przerwania czynności?",
+          "answers": [
+            "Dopiero po pierwszym proteście",
+            "Wyłącznie przy wypisie",
+            "Po umyciu twarzy, przed odsłonięciem reszty ciała",
+            "Przed rozpoczęciem po wyjaśnieniu przebiegu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 1,
+          "topic": "Rola pielęgniarki i prawa pacjenta",
+          "info": "Wyjaśnij po co, jak i jak długo będzie przebiegać czynność. Zapytaj o zgodę i ustal sygnał przerwania. Zgoda na pobyt w szpitalu nie przesądza o zgodzie na każdą kolejną czynność ani udział osoby uczącej się.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent przy myciu mówi „dość, boli”. Co najpierw?",
+          "answers": [
+            "Kończę całą toaletę zgodnie z planem",
+            "Przerywam, osłaniam i pytam o ból",
+            "Proszę rodzinę o przekonanie pacjenta",
+            "Uznaję odmowę wszystkich zabiegów"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 1,
+          "topic": "Rola pielęgniarki i prawa pacjenta",
+          "info": "Świadomy pacjent prosi, by przerwać mycie. Osłoń go, zapytaj o powód i zaproponuj zmianę pory lub sposobu. Uszanuj decyzję, przekaż odmowę i jej znaczenie zespołowi. W razie wątpliwości co do zdolności decydowania poproś o ocenę osoby uprawnionej.",
+          "img": null
+        },
+        {
+          "prompt": "Czego sam parawan nie zapewni?",
+          "answers": [
+            "Ograniczenia widoczności",
+            "Osłonięcia ciała od strony sali",
+            "Poufności rozmowy",
+            "Wizualnego oddzielenia łóżek"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 2,
+          "topic": "Rola pielęgniarki i prawa pacjenta",
+          "info": "Zamknij drzwi, rozstaw parawan, odsłaniaj tylko pielęgnowaną okolicę. Spytaj, kto może zostać. Parawan zasłania widok, ale rozmowę o rozpoznaniu mogą słyszeć sąsiedzi. Wybierz dyskretne miejsce.",
+          "img": null
+        },
+        {
+          "prompt": "Rozmówca zna datę urodzenia pacjenta i pyta o jego stan. Co zrobisz?",
+          "answers": [
+            "Sprawdzę uprawnienia według procedury",
+            "Podam przynajmniej wynik ostatniego badania",
+            "Zaufam znajomości daty",
+            "Podam informację, jeśli rozmówca zna nazwisko lekarza"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 2,
+          "topic": "Rola pielęgniarki i prawa pacjenta",
+          "info": "Ktoś telefonuje i przedstawia się jako córka. Przed przekazaniem informacji trzeba sprawdzić tożsamość, uprawnienie do informacji i zakres własnych kompetencji. Skorzystaj z procedury placówki. Do ćwiczeń wybieraj fikcyjne przypadki bez zdjęć i danych chorych.",
+          "img": null
+        },
+        {
+          "prompt": "Co zamyka kolejny cykl opieki pielęgniarskiej?",
+          "answers": [
+            "Samo wykonanie polecenia",
+            "Ocena efektu i aktualizacja planu",
+            "Uzgodnienie grafiku personelu",
+            "Ustalenie priorytetów na początku zmiany"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 3,
+          "topic": "Rola pielęgniarki i prawa pacjenta",
+          "info": "Opiekun bliski wspiera codzienne czynności, obserwuje i zgłasza zmiany. Student działa w granicach szkolenia i nadzoru. Pielęgniarka ocenia potrzeby, planuje, realizuje i ocenia opiekę w granicach kwalifikacji, uprawnień i obowiązujących procedur.",
+          "img": null
+        },
+        {
+          "prompt": "Student nie zna modelu pompy, którą miałby obsłużyć. Co robi?",
+          "answers": [
+            "Kopiuje ustawienie z sąsiedniej pompy",
+            "Szuka podobnego urządzenia i odtwarza ustawienia z pamięci",
+            "Ustawia tempo według życzenia pacjenta",
+            "Prosi opiekuna praktyk o bezpośredni nadzór"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 3,
+          "topic": "Rola pielęgniarki i prawa pacjenta",
+          "info": "Pacjent prosi o zwiększenie szybkości kroplówki, bo chce szybciej wrócić do domu. Nie zmieniaj ustawień na prośbę. Przekaż sprawę odpowiedzialnej pielęgniarce. Przy bólu, obrzęku lub duszności od razu zgłoś objawy. Teoria w aplikacji nie daje uprawnień zawodowych.",
+          "img": null
+        },
+        {
+          "prompt": "Co najlepiej mierzy utratę samodzielności?",
+          "answers": [
+            "Porównanie z osobą w tym samym wieku",
+            "Porównanie z własną sprawnością sprzed choroby",
+            "Liczba wizyt rodziny",
+            "Porównanie z poziomem aktywności innych chorych na sali"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 4,
+          "topic": "Proces pielęgnowania od wywiadu do oceny",
+          "info": "Zapytaj, co pacjent robił sam przed chorobą, z czego korzystał i co dziś się zmieniło. Uwzględnij ruch, jedzenie, toaletę, komunikację, sen i wsparcie. Oddziel relację pacjenta od obserwacji i informacji od bliskich.",
+          "img": null
+        },
+        {
+          "prompt": "Wczoraj pacjent chodził, dziś nagle nie utrzymuje się na nogach. Jaki priorytet?",
+          "answers": [
+            "Próba marszu bez podparcia",
+            "Zakup sprzętu do domu",
+            "Ustalenie długoterminowej rehabilitacji przed oceną przyczyny",
+            "Zabezpieczenie i pilna ocena zmiany"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 4,
+          "topic": "Proces pielęgnowania od wywiadu do oceny",
+          "info": "Wczoraj chory chodził z laską, dziś nie potrafi wstać. Ustal czas zmiany i objawy towarzyszące, zabezpiecz przed upadkiem i pilnie powiadom zespół. Nagła jednostronna słabość lub zaburzenia mowy wymagają natychmiastowej pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Który opis najwięcej mówi o potrzebach pielęgnacyjnych?",
+          "answers": [
+            "Przerywa mycie twarzy z powodu duszności",
+            "Zapalenie płuc",
+            "Pacjent z sali trzeciej",
+            "Rozpoznano infekcję układu oddechowego"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 5,
+          "topic": "Proces pielęgnowania od wywiadu do oceny",
+          "info": "Rozpoznanie medyczne nazywa chorobę. Rozpoznanie pielęgniarskie opisuje reakcję, potrzebę lub zagrożenie. Przy zapaleniu płuc pacjent może przerywać mycie przez duszność. Opisz problem, czynnik utrudniający czynność i obserwowane objawy.",
+          "img": null
+        },
+        {
+          "prompt": "Chory leży nieruchomo, skóra jest bez zmian. Jak ująć problem?",
+          "answers": [
+            "Potwierdzona głęboka odleżyna",
+            "Brak potrzeby profilaktyki",
+            "Ryzyko uszkodzenia skóry od ucisku",
+            "Zakażenie skóry"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 5,
+          "topic": "Proces pielęgnowania od wywiadu do oceny",
+          "info": "Jeśli skóra jest nieuszkodzona, ale pacjent nie zmienia pozycji, zapisz ryzyko uszkodzenia od ucisku i zaplanuj odciążenie. Gdy pojawia się nieblednąca zmiana koloru, potrzebna jest ocena istniejącej zmiany oraz dalsza profilaktyka.",
+          "img": null
+        },
+        {
+          "prompt": "Który zapis opisuje mierzalny efekt opieki?",
+          "answers": [
+            "Poprawa ogólna",
+            "Codziennie przygotować pacjentowi przybory do mycia",
+            "Zachęcanie do ruchu",
+            "Do wieczora sam umyje twarz w pozycji siedzącej"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 6,
+          "topic": "Proces pielęgnowania od wywiadu do oceny",
+          "info": "Zapytaj, co pacjent chciałby odzyskać w pierwszej kolejności. Ustal konkretną czynność, warunki bezpieczeństwa i termin. „Do kolacji sam umyje twarz na siedząco z przygotowanymi przyborami” pozwala ocenić wynik.",
+          "img": null
+        },
+        {
+          "prompt": "Cel osiągnięto częściowo, bo brakowało okularów. Co zmienić?",
+          "answers": [
+            "Zrezygnować z ćwiczenia niezależności",
+            "Udostępnić okulary i ponownie ocenić samodzielność",
+            "Oznaczyć cel jako całkowicie osiągnięty",
+            "Odnotować brak umiejętności i przejąć całą czynność"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 6,
+          "topic": "Proces pielęgnowania od wywiadu do oceny",
+          "info": "Jeśli chory wykonał tylko część zadania, ustal barierę. Przy zmęczeniu rozłóż czynność na etapy. Nowa duszność wymaga najpierw oceny stanu. Zapisz stopień pomocy i zmień plan wraz z pacjentem.",
+          "img": null
+        },
+        {
+          "prompt": "Co może natychmiast zmienić kolejność zaplanowanej opieki?",
+          "answers": [
+            "Godzina wydawania obiadu",
+            "Prośba o czystą piżamę",
+            "Nowe zaburzenie świadomości",
+            "Koniec odwiedzin"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 7,
+          "topic": "Proces pielęgnowania od wywiadu do oceny",
+          "info": "Zanim wykonasz czynności planowe, sprawdź, czy pacjent reaguje i oddycha bez wyraźnego wysiłku. Nowe problemy z oddychaniem, krążeniem lub świadomością wymagają natychmiastowego wezwania pomocy. W placówce uruchom lokalny system alarmowy, w domu dzwoń na 112 lub 999.",
+          "img": null
+        },
+        {
+          "prompt": "Chory sinieje i nie kończy zdania, obok ktoś czeka na pościel. Co pierwsze?",
+          "answers": [
+            "Alarm i ocena oddechu u chorego z dusznością",
+            "Dokończenie zmiany pościeli",
+            "Odszukanie poprzedniego wypisu",
+            "Sprawdzenie historii choroby przed wezwaniem wsparcia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 7,
+          "topic": "Proces pielęgnowania od wywiadu do oceny",
+          "info": "Jedna osoba chce zmienić pościel, druga nagle mówi urywanymi słowami i sinieje. Wezwij pomoc do drugiej, pozostań przy niej i oceń oddech. Poproś współpracownika o wsparcie pierwszej. Po opanowaniu sytuacji wróć do odłożonych potrzeb.",
+          "img": null
+        },
+        {
+          "prompt": "Które pytanie na początku rozmowy najmniej sugeruje odpowiedź?",
+          "answers": [
+            "Czy znów boli brzuch?",
+            "Czy to na pewno ze stresu?",
+            "Co zmieniło się od wczoraj?",
+            "Już panu lepiej, prawda?"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 8,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru",
+          "info": "Zacznij od „Co dziś najbardziej przeszkadza?”. Daj czas na odpowiedź. Następnie ustal początek, przebieg, nasilenie, wpływ na funkcjonowanie i to, co pomaga. Podsumuj własnymi słowami i poproś o poprawienie błędów.",
+          "img": null
+        },
+        {
+          "prompt": "Chory zgłasza zawroty przy wstawaniu. Jak doprecyzować objaw?",
+          "answers": [
+            "Pytam o odczucie i okoliczności w bezpiecznej pozycji",
+            "Proszę o szybkie ponowne wstanie",
+            "Pytam wyłącznie o ostatnią wartość ciśnienia",
+            "Pomijam, jeśli objaw minął"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 8,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru",
+          "info": "„Kręci mi się w głowie” może oznaczać wirowanie albo uczucie omdlenia. Zapytaj, co dokładnie czuje pacjent i w jakiej pozycji. Zadbaj o bezpieczne podparcie. Nie wywołuj ponownie objawu przez wstawanie bez asekuracji.",
+          "img": null
+        },
+        {
+          "prompt": "Jak ułatwić rozmowę pacjentowi z niedosłuchem?",
+          "answers": [
+            "Krzyczeć zza pleców",
+            "Ograniczyć hałas i pokazać twarz",
+            "Mówić szybciej",
+            "Rozmawiać wyłącznie z rodziną"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 9,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru",
+          "info": "Sprawdź, czy pacjent ma aparat słuchowy lub okulary. Ogranicz hałas, ustaw twarz w świetle. Używaj krótkich zdań i jednej informacji naraz. Trudność w mówieniu sama w sobie nie przesądza o zdolności rozumienia.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent mówił wyraźnie przy śniadaniu, teraz nagle nie znajduje słów. Co robisz?",
+          "answers": [
+            "Czekam na następną rozmowę",
+            "Ćwiczę wymowę przez godzinę",
+            "Sięgam po tablicę obrazkową i planuję ocenę na koniec zmiany",
+            "Alarmuję i ustalam ostatni czas bez objawów"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 9,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru",
+          "info": "Przy znanej afazji wypróbuj wskazywanie obrazków i sprawdź, czy odpowiedzi tak lub nie są powtarzalne. Daj czas. Nagłe nowe zaburzenie mowy traktuj jak możliwy udar i natychmiast alarmuj. Zanotuj ostatnią chwilę bez objawów.",
+          "img": null
+        },
+        {
+          "prompt": "Który zapis jest obserwacją bez etykietowania?",
+          "answers": [
+            "Odmówiła obiadu, zgłasza nudności",
+            "Pacjentka kapryśna",
+            "Nie chce współpracować z nikim",
+            "Przesadza z objawami"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 10,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru",
+          "info": "Zapisz datę i godzinę, konkretną obserwację z jednostką, wypowiedź pacjenta, podjęte działanie, osobę powiadomioną i efekt. Zamiast oceny „trudny” odnotuj zachowanie i podany przez pacjenta powód.",
+          "img": null
+        },
+        {
+          "prompt": "Po zmianie pozycji zapisano tylko „ułożono wygodniej”. Czego brakuje do oceny efektu?",
+          "answers": [
+            "Dokładnego opisu wszystkich zastosowanych poduszek",
+            "Powtórzenia pierwotnego wyniku bólu z wywiadu",
+            "Ponownej oceny bólu w porównywalnych warunkach",
+            "Nazwy kolejnego posiłku"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 10,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru",
+          "info": "O 10.00 pacjent podał ból 7/10 przy ruchu. Powiadomiono pielęgniarkę, ułożono wygodniej. O 10.20 ból przy ruchu 5/10. Przekazano utrzymywanie się bólu. Nigdy nie wpisuj z góry wykonania planowanej czynności.",
+          "img": null
+        },
+        {
+          "prompt": "Co powinno znaleźć się w części R meldunku SBAR?",
+          "answers": [
+            "Cała historia hospitalizacji",
+            "Wyłącznie numer pokoju",
+            "Skrócona ocena bieżących parametrów",
+            "Konkretna prośba o dalsze działanie"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 11,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru",
+          "info": "S oznacza bieżącą sytuację, B istotne tło, A ocenę opartą na obserwacjach, R konkretną prośbę lub zalecenie. Przedstaw się i wskaż pacjenta oraz miejsce. W zagrożeniu wezwij pomoc od razu, nawet bez wszystkich danych.",
+          "img": null
+        },
+        {
+          "prompt": "Po pilnym zgłoszeniu nie ma odpowiedzi, stan się pogarsza. Co dalej?",
+          "answers": [
+            "Czekam do przekazania dyżuru",
+            "Uruchamiam kolejny poziom alarmowania",
+            "Zamykam sprawę po wpisie",
+            "Powtarzam wpis w dokumentacji i czekam na odczytanie"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 11,
+          "topic": "Rozmowa, dokumentacja i przekazanie dyżuru",
+          "info": "Przykład z oddziału. „Potrzebuję pilnej pomocy w sali 4. Pacjent po operacji. Jest coraz bardziej senny, oddech spadł z 16 do 8 na minutę. Proszę przyjść natychmiast”. Upewnij się, że alarm odebrano. Przy braku reakcji wezwij kolejne wsparcie zgodnie z procedurą.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy potrzebna jest higiena rąk po kontakcie wyłącznie z otoczeniem chorego?",
+          "answers": [
+            "Tylko gdy pacjent gorączkuje",
+            "Dopiero po zmianie sali",
+            "Wyłącznie przed następnym kontaktem z płynami ustrojowymi",
+            "Po zakończeniu kontaktu z jego otoczeniem"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 12,
+          "topic": "Higiena rąk i zapobieganie zakażeniom",
+          "info": "Wykonuj higienę rąk przed dotknięciem pacjenta, przed czystą lub aseptyczną czynnością, po ryzyku kontaktu z płynami ustrojowymi, po kontakcie z pacjentem i po kontakcie z jego otoczeniem. Rękawiczki nie zastępują higieny rąk.",
+          "img": null
+        },
+        {
+          "prompt": "Po poprawieniu pościeli przechodzisz do higieny ust. Co uwzględnisz?",
+          "answers": [
+            "Tylko zmianę ułożenia głowy",
+            "Higienę rąk przed czystą czynnością",
+            "Te same rękawiczki co przy pościeli",
+            "Higienę rąk dopiero po zakończeniu opieki u tej osoby"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 12,
+          "topic": "Higiena rąk i zapobieganie zakażeniom",
+          "info": "Po poprawieniu pościeli i dotknięciu barierki masz pomóc przy higienie jamy ustnej. Zatrzymaj się, wykonaj higienę rąk i dobierz czyste środki ochrony. Drobnoustroje można przenieść między okolicami ciała tej samej osoby.",
+          "img": null
+        },
+        {
+          "prompt": "Które okolice łatwo pominąć przy wcieraniu preparatu?",
+          "answers": [
+            "Wyłącznie nadgarstki",
+            "Tylko środek dłoni",
+            "Kciuki, opuszki i przestrzenie między palcami",
+            "Tylko grzbiet ręki"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 13,
+          "topic": "Higiena rąk i zapobieganie zakażeniom",
+          "info": "W opiece klinicznej przy widocznie czystych rękach zwykle stosuje się preparat alkoholowy. Zwilż wszystkie powierzchnie, także kciuki, opuszki i przestrzenie między palcami. Wcieraj do wyschnięcia, zwykle 20–30 sekund zgodnie z instrukcją preparatu.",
+          "img": null
+        },
+        {
+          "prompt": "Po zdjęciu rękawic zauważasz widoczne zabrudzenie dłoni. Co zrobisz?",
+          "answers": [
+            "Umyję wodą i mydłem i osuszę",
+            "Użyję tylko preparatu alkoholowego",
+            "Założę kolejną parę",
+            "Wytrę suchym ręcznikiem"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 13,
+          "topic": "Higiena rąk i zapobieganie zakażeniom",
+          "info": "Widoczne zabrudzenie wymaga mycia wodą i mydłem. Cała procedura w opiece zdrowotnej trwa zwykle 40–60 sekund wraz ze spłukaniem i osuszeniem. Po kontakcie z podejrzewanymi drobnoustrojami przetrwalnikującymi stosuj zasady izolacji i mycie według procedury.",
+          "img": null
+        },
+        {
+          "prompt": "Co decyduje o doborze środków ochrony osobistej?",
+          "answers": [
+            "Jedynie wiek pacjenta",
+            "Przewidywana ekspozycja i zasady izolacji",
+            "Potwierdzenie rozpoznania zakażenia w badaniu",
+            "Długość dyżuru"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 14,
+          "topic": "Higiena rąk i zapobieganie zakażeniom",
+          "info": "Przy ryzyku kontaktu z krwią, błonami śluzowymi lub wydalinami dobierz rękawiczki. Przy rozprysku potrzebna jest również odpowiednia ochrona twarzy i odzieży. Przygotuj sprzęt przed pracą, oddziel czyste przybory od zużytych.",
+          "img": null
+        },
+        {
+          "prompt": "Brudną rękawicą dotknięto telefonu służbowego. Co uwzględnić?",
+          "answers": [
+            "Tylko zdjęcie rękawic",
+            "Przekazanie telefonu kolejnej osobie",
+            "Przemycie samego etui po zakończeniu wszystkich czynności",
+            "Oczyszczenie i dezynfekcję sprzętu zgodnie z instrukcją"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 14,
+          "topic": "Higiena rąk i zapobieganie zakażeniom",
+          "info": "Po toalecie intymnej zdejmij rękawiczki, wykonaj higienę rąk i dopiero sięgnij po czyste wyposażenie. Jeśli dotknięto zabrudzoną rękawicą telefonu służbowego, wycofaj go z użycia do oczyszczenia i dezynfekcji zgodnie z instrukcją.",
+          "img": null
+        },
+        {
+          "prompt": "Jak ograniczyć ryzyko zakłucia po użyciu igły?",
+          "answers": [
+            "Od razu wyrzucić do pojemnika na ostre odpady",
+            "Założyć osłonkę obiema rękami",
+            "Odłożyć na brzeg łóżka",
+            "Przekazać drugiej osobie do przeniesienia do pojemnika"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 15,
+          "topic": "Higiena rąk i zapobieganie zakażeniom",
+          "info": "Ostry sprzęt po użyciu trafia od razu do przeznaczonego pojemnika odpornego na przekłucie. Nie zakładaj ponownie osłonki na zużytą igłę. Przepełniony pojemnik wymień zgodnie z procedurą, bez dociskania zawartości.",
+          "img": null
+        },
+        {
+          "prompt": "Krew trafiła do oka. Jak rozpocząć postępowanie?",
+          "answers": [
+            "Wcieram preparat do dezynfekcji skóry",
+            "Czekam na zaczerwienienie",
+            "Obficie płuczę i pilnie zgłaszam ekspozycję",
+            "Płuczę oko i czekam na wyniki badań pacjenta"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 15,
+          "topic": "Higiena rąk i zapobieganie zakażeniom",
+          "info": "Po zakłuciu umyj miejsce wodą i mydłem, nie wyciskaj ani nie szoruj. Oko płucz obficie wodą lub solą fizjologiczną. Natychmiast zgłoś ekspozycję i uzyskaj pilną ocenę poekspozycyjną. Skuteczność części działań zależy od czasu. Nie czekaj na koniec dyżuru.",
+          "img": null
+        },
+        {
+          "prompt": "Widzisz 16 uniesień i 16 opadnięć klatki w minutę. Jaki wynik?",
+          "answers": [
+            "16 oddechów na minutę",
+            "32 oddechy na minutę",
+            "8 oddechów na minutę",
+            "64 oddechy na minutę"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 16,
+          "topic": "Parametry życiowe i błędy pomiaru",
+          "info": "Obserwuj ruch klatki lub brzucha przez pełną minutę. Wdech i wydech to jeden cykl. Oceń rytm, głębokość, wysiłek i możliwość mówienia. U przytomnego dorosłego w spoczynku orientacyjnie spotyka się 12–20 oddechów na minutę.",
+          "img": null
+        },
+        {
+          "prompt": "Chory z infekcją oddycha coraz szybciej i jest splątany. Co pierwsze?",
+          "answers": [
+            "Czekam na skargę na duszność",
+            "Proszę o spacer",
+            "Natychmiast alarmuję z powodu pogorszenia",
+            "Najpierw kończę pomiar wszystkich parametrów"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 16,
+          "topic": "Parametry życiowe i błędy pomiaru",
+          "info": "Wzrost z 14 do 24 w spoczynku przy infekcji wymaga szybkiej oceny, nawet gdy chory nie zgłasza duszności. Przy sinieniu, wyczerpaniu lub zaburzeniu świadomości natychmiast alarmuj. U osoby bez reakcji oceniaj oddech najwyżej 10 sekund.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego przy nierównym rytmie liczymy pełną minutę?",
+          "answers": [
+            "Pozwala to rozpoznać każdą arytmię",
+            "Pełna minuta wystarcza do ustalenia przyczyny zaburzeń",
+            "Zastępuje badanie EKG",
+            "Krótka próbka może pominąć nieregularność"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 17,
+          "topic": "Parametry życiowe i błędy pomiaru",
+          "info": "U przytomnej osoby połóż opuszki palca wskazującego i środkowego po stronie kciuka na nadgarstku. Uciskaj lekko, oceń częstość, miarowość i siłę. Przy niemiarowości licz pełną minutę. Własne tętnienie kciuka może mylić.",
+          "img": null
+        },
+        {
+          "prompt": "Nowo nierówne tętno z bólem w klatce. Co robisz?",
+          "answers": [
+            "Czekam do pomiaru na czczo",
+            "Natychmiast wzywam pomoc",
+            "Sprawdzam reakcję na wysiłek",
+            "Zapisuję tylko średnią częstość"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 17,
+          "topic": "Parametry życiowe i błędy pomiaru",
+          "info": "Po schodach tętno zwykle przyspiesza. Zanotuj aktywność. Nowy nierówny rytm w spoczynku zgłoś do oceny. Jeśli towarzyszą mu ból w klatce, omdlenie lub nasilona duszność, natychmiast wezwij pomoc.",
+          "img": null
+        },
+        {
+          "prompt": "Jak ułożyć ramię podczas pomiaru ciśnienia na siedząco?",
+          "answers": [
+            "Opuścić swobodnie w dół",
+            "Unieść nad głowę",
+            "Podeprzeć na wysokości serca",
+            "Napiąć mięśnie i zacisnąć pięść"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 18,
+          "topic": "Parametry życiowe i błędy pomiaru",
+          "info": "Przed planowym pomiarem pozwól odpocząć około pięciu minut. Oprzyj plecy, stopy ustaw płasko, podeprzyj ramię na wysokości serca. Dobierz mankiet do obwodu ramienia, załóż na odsłoniętą skórę. Podczas pomiaru nie rozmawiaj.",
+          "img": null
+        },
+        {
+          "prompt": "Wysoki odczyt uzyskano bardzo małym mankietem, pacjent bez dolegliwości. Co sprawdzisz?",
+          "answers": [
+            "Rozmiar mankietu i wynik po prawidłowym powtórzeniu",
+            "Czy zwiększyć dawkę leku samodzielnie",
+            "Średnią z trzech kolejnych pomiarów tym samym małym mankietem",
+            "Wynik innej osoby tym samym mankietem"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 18,
+          "topic": "Parametry życiowe i błędy pomiaru",
+          "info": "Zbyt mały mankiet może zawyżyć wynik. Przy niespodziewanej wartości bez objawów sprawdź technikę i powtórz po odpoczynku, zapisz oba wyniki, ramię i pozycję. Przy bólu w klatce lub nowych objawach neurologicznych nie odkładaj wezwania pomocy dla kolejnych pomiarów.",
+          "img": null
+        },
+        {
+          "prompt": "Co może powodować skaczący wynik pulsoksymetru?",
+          "answers": [
+            "Wyłącznie zakażenie",
+            "Ruch i zimna dłoń",
+            "Samo siedzenie pacjenta",
+            "Spokojne oddychanie"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 19,
+          "topic": "Parametry życiowe i błędy pomiaru",
+          "info": "Pulsoksymetr szacuje wysycenie hemoglobiny tlenem. Ogrzej zimną dłoń, ogranicz ruch, sprawdź ułożenie czujnika i stabilność sygnału. Zapisz SpO₂, tętno, objawy oraz czy chory oddycha powietrzem, czy otrzymuje tlen.",
+          "img": null
+        },
+        {
+          "prompt": "SpO₂ 97% na tlenie, pacjent oddycha 7 razy na minutę i trudno go obudzić. Co dalej?",
+          "answers": [
+            "Uznaję oddech za prawidłowy",
+            "Wyłączam tlen dla sprawdzenia",
+            "Szukam kolejnego pulsoksymetru przed zgłoszeniem zmiany",
+            "Natychmiast alarmuję i oceniam oddech"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 19,
+          "topic": "Parametry życiowe i błędy pomiaru",
+          "info": "Prawidłowo wyglądający odczyt nie wyklucza niewydolnej wentylacji. Po leku uspokajającym chory może bardzo wolno oddychać mimo dobrego wyniku na tlenie. Natychmiast alarmuj, jeśli trudno go wybudzić. Nie zmieniaj samodzielnie tlenoterapii.",
+          "img": null
+        },
+        {
+          "prompt": "Co ułatwia porównanie temperatur z dwóch dyżurów?",
+          "answers": [
+            "Stałe dodawanie jednego stopnia",
+            "Ten sam sposób i opis miejsca pomiaru",
+            "Pomiar po gorącej herbacie",
+            "Stałe przeliczanie pomiarów z różnych okolic według jednej tabeli"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 20,
+          "topic": "Temperatura, ból i pogorszenie stanu",
+          "info": "Zapisz wynik z jednostką, porą, miejscem pomiaru i typem urządzenia. Porównuj odczyty wykonane tą samą metodą. Po gorącym napoju pomiar w ustach może być mylący. Przestrzegaj instrukcji termometru.",
+          "img": null
+        },
+        {
+          "prompt": "Senior jest nagle splątany i szybko oddycha przy 36,5°C. Co robisz?",
+          "answers": [
+            "Wykluczam ciężką chorobę",
+            "Ograniczam się do ogrzania",
+            "Czekam na gorączkę",
+            "Natychmiast wzywam pomoc"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 20,
+          "topic": "Temperatura, ból i pogorszenie stanu",
+          "info": "Starsza osoba z poważnym zakażeniem może nie mieć gorączki. Oceń kontakt, oddychanie, kolor skóry i oddawanie moczu. Nowe splątanie z szybkim oddechem jest alarmujące także przy 36,5°C.",
+          "img": null
+        },
+        {
+          "prompt": "Jak interpretować wynik 0 w skali bólu NRS?",
+          "answers": [
+            "Pacjent nie zgłasza bólu",
+            "Nie można ocenić bólu",
+            "Najsilniejszy ból",
+            "Ból tylko przy ruchu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 21,
+          "topic": "Temperatura, ból i pogorszenie stanu",
+          "info": "W skali 0–10 zero oznacza brak bólu, a dziesięć najgorszy wyobrażalny ból. Zapytaj o miejsce, charakter, promieniowanie i początek. Oddziel ból w spoczynku od bólu przy ruchu. Ustal, jakiej czynności ból przeszkadza.",
+          "img": null
+        },
+        {
+          "prompt": "Po zabiegu ból 2 w spoczynku i 8 przy kaszlu. Co przekażesz?",
+          "answers": [
+            "Średnią 5 bez opisu",
+            "Tylko 2 ze spoczynku",
+            "Oba wyniki z sytuacją i wpływem na kaszel",
+            "Wyłącznie niższy wynik, bo był mierzony bez wysiłku"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 21,
+          "topic": "Temperatura, ból i pogorszenie stanu",
+          "info": "W spoczynku chory ocenia ból na 2, przy kaszlu na 8. Zapisz oba wyniki i zgłoś ograniczenie kaszlu zespołowi. Po interwencji zgodnie z planem sprawdź efekt w podobnych warunkach i działania niepożądane.",
+          "img": null
+        },
+        {
+          "prompt": "Który sygnał może świadczyć o bólu osoby z otępieniem?",
+          "answers": [
+            "Brak odpowiedzi słownej zawsze wyklucza ból",
+            "Wyłącznie gorączka",
+            "Dawny nawyk mówienia cicho bez zmian zachowania",
+            "Grymas powtarzający się przy ruchu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 22,
+          "topic": "Temperatura, ból i pogorszenie stanu",
+          "info": "U osoby niemówiącej poszukaj sposobu samooceny, np. wskazania na obrazku. Obserwuj grymas, napięcie, zmianę zachowania i obronę części ciała. Zespół może użyć skali obserwacyjnej dostosowanej do pacjenta.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjentka jęczy tylko przy zmianie pozycji. Co pierwsze?",
+          "answers": [
+            "Przyspieszam obracanie",
+            "Przerywam ruch i oceniam możliwy ból",
+            "Zapisuję brak współpracy",
+            "Odnotowuję objaw i kończę zaplanowaną serię ruchów"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 22,
+          "topic": "Temperatura, ból i pogorszenie stanu",
+          "info": "Przy obracaniu seniorka nagle odsuwa rękę opiekuna i jęczy. Przerwij, zapewnij bezpieczne ułożenie, zapytaj o ból i zgłoś zmianę. Sprawdź z zespołem możliwe źródło, zanim powtórzysz ruch.",
+          "img": null
+        },
+        {
+          "prompt": "Co przy podejrzeniu zakażenia szczególnie wskazuje na pogorszenie?",
+          "answers": [
+            "Stałe noszenie okularów",
+            "Niezmieniony apetyt",
+            "Nowe splątanie i znacznie mniej moczu",
+            "Dawne zaburzenie pamięci bez zmiany kontaktu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 23,
+          "topic": "Temperatura, ból i pogorszenie stanu",
+          "info": "Sepsa wiąże się z zagrażającą życiu dysfunkcją narządów w odpowiedzi na zakażenie. Podejrzewaj ciężkie pogorszenie przy nowym splątaniu, gwałtownie przyspieszonym oddechu, plamistej skórze lub znacznym ograniczeniu moczu. Nie czekaj na komplet objawów.",
+          "img": null
+        },
+        {
+          "prompt": "Po wezwaniu pomocy dorosły nie reaguje i jedynie łapie powietrze. Co robisz?",
+          "answers": [
+            "Rozpoczynam RKO i proszę o AED",
+            "Licząc westchnienia czekam minutę",
+            "Podaję płyn doustnie",
+            "Układam na boku i czekam na ustąpienie westchnień"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 23,
+          "topic": "Temperatura, ból i pogorszenie stanu",
+          "info": "Przy podejrzeniu ciężkiego pogorszenia alarmuj natychmiast. W domu dzwoń na 112 lub 999, w placówce wezwij zespół. Jeśli dorosły nie reaguje, wezwij pomoc na głośniku i oceń oddech do 10 sekund. Przy braku prawidłowego oddechu rozpocznij RKO, poproś o AED i postępuj według dyspozytora.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego przygotowujemy przybory przed rozpoczęciem toalety?",
+          "answers": [
+            "By skrócić rozmowę o zgodzie",
+            "By myć wszystkie okolice jedną myjką",
+            "By ograniczyć wychłodzenie i zostawianie chorego bez wsparcia",
+            "By wyręczyć każdego pacjenta"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 24,
+          "topic": "Codzienna higiena i komfort w łóżku",
+          "info": "Przygotuj przybory i odpady w zasięgu ręki. Zadbaj o ciepło, prywatność, zgodę i bezpieczną temperaturę wody. Pozwól pacjentowi wykonać możliwą część mycia. Przechodź od czystszych okolic do bardziej zabrudzonych, zmieniając materiały.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent sam umyje twarz, lecz potrzebuje przerwy. Jak zaplanować mycie?",
+          "answers": [
+            "Dzielę je na etapy i wspieram samodzielność",
+            "Rezygnuję z jego udziału",
+            "Wykonuję całość bez odpoczynku",
+            "Przejmuję całe mycie, żeby skrócić czas przy łóżku"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 24,
+          "topic": "Codzienna higiena i komfort w łóżku",
+          "info": "Chory męczy się po umyciu twarzy. Zaproponuj odpoczynek i podziel toaletę na etapy. Przy nowej duszności przerwij i oceń pilność pomocy. Po zakończeniu osusz fałdy skóry, przykryj pacjenta i zostaw dzwonek w zasięgu.",
+          "img": null
+        },
+        {
+          "prompt": "Czy osoba żywiona przez zgłębnik wymaga pielęgnacji jamy ustnej?",
+          "answers": [
+            "Nie, jeśli nie je ustami",
+            "Tak, nadal gromadzą się osad i wydzielina",
+            "Wyłącznie przy protezie",
+            "Dopiero gdy pacjent zacznie przyjmować płyny doustnie"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 25,
+          "topic": "Codzienna higiena i komfort w łóżku",
+          "info": "Zapytaj o suchość, ból i trudność w połykaniu. Obejrzyj śluzówki, język i miejsca ucisku protezy. Pomagaj myć zęby miękką szczoteczką z pastą z fluorem zwykle dwa razy dziennie. Protezy czyść osobno i przechowuj według zaleceń.",
+          "img": null
+        },
+        {
+          "prompt": "Chory krztusi się przy płukaniu ust. Co zmieniasz?",
+          "answers": [
+            "Zwiększam porcję wody",
+            "Odchylam głowę do tyłu",
+            "Wymuszam kolejne płukanie",
+            "Przerywam, oceniam oddech i zgłaszam potrzebę zmiany sposobu higieny"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 25,
+          "topic": "Codzienna higiena i komfort w łóżku",
+          "info": "U osoby z zaburzeniami połykania stosuj uzgodniony plan higieny jamy ustnej. Unikaj wlewania wody i wymuszania płukania. Kaszel, zaleganie wydzieliny lub trudność z oddychaniem wymagają przerwania i oceny. Także pacjent bez żywienia doustnego potrzebuje higieny ust.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego zmieniamy powierzchnię materiału przy kolejnych ruchach myjących?",
+          "answers": [
+            "By ograniczyć przenoszenie zanieczyszczeń",
+            "By mocniej ścierać naskórek",
+            "By zmniejszyć potrzebę osuszania",
+            "By zastąpić higienę rąk"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 26,
+          "topic": "Codzienna higiena i komfort w łóżku",
+          "info": "Zapewnij dyskrecję, rękawiczki i oddzielne czyste materiały. Oczyszczaj delikatnie od okolicy ujścia cewki w stronę odbytu, zmieniając powierzchnię materiału. Unikaj tarcia. Po myciu osusz skórę przez przykładanie miękkiego ręcznika.",
+          "img": null
+        },
+        {
+          "prompt": "Materiał chłonny zabrudzony stolcem, skóra piecze. Co teraz?",
+          "answers": [
+            "Czekanie do stałej pory zmiany",
+            "Intensywne szorowanie skóry",
+            "Zmiana, łagodne oczyszczenie, osuszenie i ocena skóry",
+            "Wymiana materiału bez oceny skóry do czasu wieczornej toalety"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 26,
+          "topic": "Codzienna higiena i komfort w łóżku",
+          "info": "Po zabrudzeniu stolcem szybko zmień materiał chłonny. Obejrzyj skórę i zastosuj ochronę barierową według planu. Rozlane podrażnienie w obszarze wilgoci może współistnieć z urazem od ucisku. Zgłoś ból i ubytki skóry.",
+          "img": null
+        },
+        {
+          "prompt": "Co sprawdzisz przed obracaniem pacjenta z drenem?",
+          "answers": [
+            "Wyłącznie kolor prześcieradła",
+            "Jedynie zgodność pory zmiany z harmonogramem",
+            "Zawartość szafki",
+            "Przebieg przewodów i potrzebną pomoc"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 27,
+          "topic": "Codzienna higiena i komfort w łóżku",
+          "info": "Przed zmianą pościeli sprawdź możliwość bezpiecznego obrotu oraz przebieg drenów i przewodów. Przy zależności ruchowej zapewnij pomoc i odpowiedni sprzęt. Zwijaj zabrudzoną pościel do środka bez trzepania. Wygładź fałdy.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent często budzi się w nocy. Co jest pierwszym krokiem planu?",
+          "answers": [
+            "Odwołanie wszystkich nocnych obserwacji",
+            "Rozpoznanie przyczyn i uzgodnienie bezpiecznych zmian",
+            "Ograniczenie płynów bez konsultacji",
+            "Przesunięcie wszystkich obserwacji na jedną porę bez oceny stanu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 27,
+          "topic": "Codzienna higiena i komfort w łóżku",
+          "info": "Chory źle śpi. Zapytaj o ból, hałas, potrzebę toalety i temperaturę. Uzgodnij łączenie czynności, gdy jest to bezpieczne. Zachowaj niezbędne kontrole nocne i dostęp do przycisku wezwania.",
+          "img": null
+        },
+        {
+          "prompt": "Którą informację sprawdzić przed pierwszym wstaniem po operacji nogi?",
+          "answers": [
+            "Jedynie wiek chorego",
+            "Wyłącznie czas operacji",
+            "Tylko sprawność chodzenia przed przyjęciem do szpitala",
+            "Dopuszczalne obciążenie i rodzaj asekuracji"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 28,
+          "topic": "Mobilizacja i zapobieganie upadkom",
+          "info": "Sprawdź zalecenia dotyczące obciążania kończyn, ból, czujność i zdolność utrzymania tułowia. Przygotuj stabilne obuwie, pomoc do chodu i wolną drogę. Zablokuj koła łóżka i wózka. Zapewnij przewidzianą w planie asekurację.",
+          "img": null
+        },
+        {
+          "prompt": "Po siadzie chory blednie i widzi mroczki. Co pierwsze?",
+          "answers": [
+            "Przechodzę szybko do stania",
+            "Zabezpieczam go, przerywam pionizację i proszę o pomoc",
+            "Zostawiam go na brzegu łóżka",
+            "Zachęcam do marszu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 28,
+          "topic": "Mobilizacja i zapobieganie upadkom",
+          "info": "Po pierwszym siadzie pojawiają się mroczki. Zabezpiecz pacjenta przed zsunięciem, z pomocą wróć do dobrze tolerowanej pozycji i zgłoś objawy. Zmiana pozycji może obniżyć ciśnienie. Nie kontynuuj marszu, aby „rozchodzić” zawroty.",
+          "img": null
+        },
+        {
+          "prompt": "Od czego zależy dobór sposobu przeniesienia na wózek?",
+          "answers": [
+            "Jedynie od wzrostu opiekuna",
+            "Wyłącznie od odległości do wózka",
+            "Od możliwości współpracy, obciążania i dostępnej pomocy",
+            "Wyłącznie od masy ciała, niezależnie od zdolności do współpracy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 29,
+          "topic": "Mobilizacja i zapobieganie upadkom",
+          "info": "Oceń, czy pacjent może aktywnie pomóc i wykonywać polecenia. Ustal, kto prowadzi ruch i kiedy się zatrzymacie. Przy dużej zależności potrzebny bywa podnośnik, sprzęt ślizgowy i przeszkolony zespół. Nie podciągaj za pachy ani ręce.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent po udarze osuwa się przy próbie transferu. Czego unikać?",
+          "answers": [
+            "Ciągnięcia za niedowładną rękę",
+            "Wezwania drugiej osoby",
+            "Podparcia kończyny",
+            "Ponownej oceny metody"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 29,
+          "topic": "Mobilizacja i zapobieganie upadkom",
+          "info": "Po udarze osłabiona ręka może ulec urazowi podczas pociągnięcia. Podeprzyj ją zgodnie z planem fizjoterapeuty. Jeśli pacjent nie utrzymuje ciężaru, zatrzymaj próbę ręcznego przenoszenia i poproś o dobranie bezpiecznej metody.",
+          "img": null
+        },
+        {
+          "prompt": "Co zmniejszy ryzyko nocnego upadku przy nagłym parciu?",
+          "answers": [
+            "Dzwonek poza zasięgiem",
+            "Uzgodniona pomoc i oświetlona droga",
+            "Śliskie skarpety",
+            "Samodzielne odstawienie leków"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 30,
+          "topic": "Mobilizacja i zapobieganie upadkom",
+          "info": "Zapytaj o wcześniejsze upadki, parcie na mocz, zawroty i działanie leków. Przywróć okulary, zapewnij światło, stabilne obuwie, niski poziom łóżka i dostępny dzwonek. Zaproponuj pomoc przed zwykłą porą nocnego wstawania.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent próbuje wspinać się przez barierkę. Co wymaga zmiany?",
+          "answers": [
+            "Wysokość łóżka na maksymalną",
+            "Położenie dzwonka dalej od pacjenta",
+            "Jedynie miejsce ustawienia łóżka bez sprawdzania potrzeb",
+            "Plan nadzoru i ocena przyczyny wstawania"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 30,
+          "topic": "Mobilizacja i zapobieganie upadkom",
+          "info": "Osoba splątana próbuje przejść nad barierką. Barierki mogą zwiększać ryzyko urazu lub zakleszczenia. Wezwij zespół, zapewnij nadzór i sprawdź potrzebę toalety, ból oraz przyczynę splątania. Ograniczenia wymagają indywidualnej oceny i podstawy prawnej.",
+          "img": null
+        },
+        {
+          "prompt": "Co poprzedza decyzję o podniesieniu pacjenta z podłogi?",
+          "answers": [
+            "Ocena stanu i możliwych obrażeń",
+            "Wypełnienie formularza upadku",
+            "Przeniesienie na fotel",
+            "Próba chodu po pokoju"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 31,
+          "topic": "Mobilizacja i zapobieganie upadkom",
+          "info": "Zanim pomożesz wstać, sprawdź bezpieczeństwo, reakcję, oddychanie, krwawienie i ból. Wezwij wsparcie. Przy podejrzeniu poważnego urazu nie przemieszczaj bez konieczności ratowania życia lub ochrony przed niebezpieczeństwem.",
+          "img": null
+        },
+        {
+          "prompt": "Po upadku chory przyjmujący antykoagulant uderzył głową, czuje się dobrze. Co robisz?",
+          "answers": [
+            "Czekam na widocznego siniaka",
+            "Samodzielnie odstawiam lek",
+            "Zapewniam pilną ocenę medyczną",
+            "Zalecam kontakt wyłącznie po wystąpieniu urazu skóry"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 31,
+          "topic": "Mobilizacja i zapobieganie upadkom",
+          "info": "Uderzenie głową przy lekach przeciwkrzepliwych wymaga pilnej oceny medycznej nawet bez widocznej rany. Przy senności, wymiotach lub objawach neurologicznych natychmiast alarmuj. Zanotuj czas, okoliczności, objawy i działania. Zmień plan zapobiegania upadkom.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie szukać ucisku u chorego długo leżącego na plecach?",
+          "answers": [
+            "Na piętach i nad kością krzyżową",
+            "Wyłącznie na dłoniach",
+            "Wyłącznie na brzuchu",
+            "Tylko na biodrze i kostce po stronie leżenia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 32,
+          "topic": "Skóra, odleżyny i rany",
+          "info": "Ucisk i przesuwanie tkanek względem siebie mogą uszkadzać skórę i głębsze warstwy. W leżeniu na plecach sprawdź potylicę, łokcie, kość krzyżową i pięty. Na boku obejrzyj małżowinę uszną, biodro i kostki.",
+          "img": null
+        },
+        {
+          "prompt": "Za uchem widać bolesny ślad po przewodzie tlenowym. Co robisz?",
+          "answers": [
+            "Kończę tlenoterapię",
+            "Silnie rozcieram ślad",
+            "Zgłaszam zmianę i proszę o ocenę ułożenia przewodu",
+            "Odkładam ocenę do momentu przerwania ciągłości skóry"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 32,
+          "topic": "Skóra, odleżyny i rany",
+          "info": "Ślad może powstać także pod przewodem tlenowym lub maską. Obejrzyj skórę za uszami i na nosie. Zgłoś ucisk, poproś o ocenę dopasowania urządzenia. Nie zdejmuj samodzielnie potrzebnego sprzętu leczniczego.",
+          "img": null
+        },
+        {
+          "prompt": "Co poza kolorem pomaga wykryć uszkodzenie od ucisku?",
+          "answers": [
+            "Jedynie suchość włosów",
+            "Wyłącznie obecność otwartego ubytku skóry",
+            "Kolor pościeli",
+            "Zmiana temperatury, spoistości lub ból"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 33,
+          "topic": "Skóra, odleżyny i rany",
+          "info": "Utrzymujące się miejscowe zaczerwienienie, które nie blednie przy delikatnym ucisku na nieuszkodzoną skórę, wymaga odciążenia i oceny. Na ciemniejszej skórze porównuj kolor, ciepłotę, twardość i bolesność z sąsiednią okolicą.",
+          "img": null
+        },
+        {
+          "prompt": "Pięta jest ciemnofioletowa i bolesna, skóra zamknięta. Co pierwsze?",
+          "answers": [
+            "Masaż co godzinę",
+            "Odciążenie i pilna ocena zmiany",
+            "Oparcie pięty na twardej podkładce",
+            "Czekanie na pęknięcie skóry"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 33,
+          "topic": "Skóra, odleżyny i rany",
+          "info": "Na pięcie pojawiła się ciemnofioletowa plama bez przerwania skóry. Możliwe jest głębsze uszkodzenie. Odciąż miejsce, zgłoś je pilnie pielęgniarce i opisz zmianę. Nie masuj i nie czekaj na otwartą ranę.",
+          "img": null
+        },
+        {
+          "prompt": "Co wyznacza odstęp między zmianami pozycji?",
+          "answers": [
+            "Jedna stała godzina dla każdego",
+            "Standardowy czas niezależny od rodzaju powierzchni podparcia",
+            "Indywidualne ryzyko, skóra i tolerancja",
+            "Tylko długość dyżuru"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 34,
+          "topic": "Skóra, odleżyny i rany",
+          "info": "Częstość zmiany pozycji dobierz z zespołem do ruchomości, stanu skóry, materaca, tolerancji i zaleceń. W planie uwzględnij odciążenie pięt przez odpowiednie podparcie podudzi, bez punktowego ucisku. Zapisuj pozycję i efekt.",
+          "img": null
+        },
+        {
+          "prompt": "Po zakupie materaca specjalistycznego rodzina chce przerwać obserwację skóry. Co zalecisz?",
+          "answers": [
+            "Kontynuować kontrolę i indywidualny plan ułożenia",
+            "Oglądać skórę dopiero przy gorączce",
+            "Zostawić chorego w jednej pozycji",
+            "Zmieniać ułożenie dopiero po zauważeniu pierwszego rumienia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 34,
+          "topic": "Skóra, odleżyny i rany",
+          "info": "Materac przeciwodleżynowy wspomaga rozkład nacisku. Nadal potrzebne są kontrole skóry i zmiany ułożenia. Gdy chory zsuwa się w łóżku, poproś o pomoc i właściwy sprzęt. Ciągnięcie po prześcieradle nasila tarcie.",
+          "img": null
+        },
+        {
+          "prompt": "Która obserwacja przydaje się w porównaniu zmian opatrunku?",
+          "answers": [
+            "Kolor opakowania materiału",
+            "Czas i zakres przesiąkania oraz ból",
+            "Ogólna ocena wyglądu bez porównania z poprzednim dniem",
+            "Wyłącznie wiek chorego"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 35,
+          "topic": "Skóra, odleżyny i rany",
+          "info": "Opisz lokalizację, czas zauważenia, ból, wygląd skóry wokół, przesiąkanie i rodzaj wydzieliny. Personel mierzy ranę ustaloną metodą. Nie odrywaj opatrunku tylko dla sprawdzenia i nie wkładaj niczego do rany.",
+          "img": null
+        },
+        {
+          "prompt": "Wokół rany narasta rumień, pacjent nagle jest splątany i szybko oddycha. Co robisz?",
+          "answers": [
+            "Czekam na planową zmianę opatrunku",
+            "Najpierw szczegółowo mierzę ranę i porównuję z wpisami",
+            "Zmieniam samodzielnie preparat",
+            "Natychmiast alarmuję z powodu objawów ogólnych"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 35,
+          "topic": "Skóra, odleżyny i rany",
+          "info": "Narastający ból, szerzące się zaczerwienienie, obrzęk lub ropna wydzielina wymagają pilnego kontaktu z zespołem. Nowe splątanie, szybki oddech lub gwałtowne osłabienie oznaczają potrzebę natychmiastowej pomocy. Dobór opatrunku wymaga oceny rany.",
+          "img": null
+        },
+        {
+          "prompt": "Która informacja może ujawnić ryzyko niedożywienia przy wysokiej masie ciała?",
+          "answers": [
+            "Wyłącznie dzisiejszy wzrost",
+            "Niezamierzona utrata masy i małe porcje",
+            "Stabilna wysoka masa bez zmiany apetytu i spożycia",
+            "Liczba talerzy w szafce"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 36,
+          "topic": "Żywienie i bezpieczne połykanie",
+          "info": "Zapytaj o niezamierzony spadek masy, zmniejszone porcje, trudności z kupowaniem, gryzieniem i połykaniem. Obrzęki mogą maskować utratę masy. Pacjent z nadwagą również może być niedożywiony. Zgłoś ryzyko do oceny przesiewowej.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent schudł z 80 do 74 kg. Ile procent masy wyjściowej utracił?",
+          "answers": [
+            "6%",
+            "8,1%",
+            "12,5%",
+            "7,5%"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 36,
+          "topic": "Żywienie i bezpieczne połykanie",
+          "info": "Spadek z 80 do 74 kg w ciągu trzech miesięcy to 6 kg. Podziel 6 przez wcześniejsze 80 i pomnóż przez 100. Wynik 7,5% wraz ze słabym apetytem wymaga oceny żywieniowej. Sam procent nie wyjaśnia przyczyny.",
+          "img": null
+        },
+        {
+          "prompt": "Co należy potwierdzić przed podaniem posiłku?",
+          "answers": [
+            "Zgodę na żywienie doustne, czujność i konsystencję",
+            "Jedynie temperaturę potrawy",
+            "Wyłącznie apetyt",
+            "Tylko porę podania"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 37,
+          "topic": "Żywienie i bezpieczne połykanie",
+          "info": "Sprawdź, czy pacjent może jeść doustnie, czy jest przytomny i jaka jest zalecona konsystencja. Zapewnij stabilną, możliwie wyprostowaną pozycję według planu. Sprawdź protezę, okulary i dostęp do przyborów. Nie karm osoby nadmiernie sennej.",
+          "img": null
+        },
+        {
+          "prompt": "Po ostrym udarze przed oceną połykania pacjent prosi o wodę. Co robisz?",
+          "answers": [
+            "Próbuję wody przez słomkę",
+            "Podaję tabletkę w jogurcie",
+            "Zgłaszam potrzebę oceny i wstrzymuję podaż doustną",
+            "Podaję jeden mały łyk jako samodzielny test przesiewowy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 37,
+          "topic": "Żywienie i bezpieczne połykanie",
+          "info": "Po świeżym udarze chory prosi o łyk wody, ocena połykania jeszcze się nie odbyła. Wstrzymaj podawanie doustne także tabletek do czasu oceny przez przeszkolony personel. Zgłoś pragnienie i potrzebę ustalenia drogi podania leków.",
+          "img": null
+        },
+        {
+          "prompt": "Czy brak kaszlu wyklucza przedostanie się pokarmu do dróg oddechowych?",
+          "answers": [
+            "Tak, u każdego dorosłego",
+            "Tak, przy napojach",
+            "Tak, jeśli pacjent siedzi",
+            "Nie, możliwa jest cicha aspiracja"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 38,
+          "topic": "Żywienie i bezpieczne połykanie",
+          "info": "Dysfagia to trudność w połykaniu. Przy dozwolonym karmieniu podawaj małe porcje w tempie pacjenta. Zaczekaj na przełknięcie, obserwuj zaleganie pokarmu, kaszel i zmianę głosu na mokry. Zachłyśnięcie może wystąpić bez kaszlu. Konsystencję ustala zespół.",
+          "img": null
+        },
+        {
+          "prompt": "Głos po łyku staje się mokry, chory oddycha. Co pierwsze?",
+          "answers": [
+            "Podaję większy łyk",
+            "Przerywam podawanie i oceniam oddech",
+            "Kładę chorego płasko",
+            "Sprawdzam reakcję po kolejnej porcji o innej konsystencji"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 38,
+          "topic": "Żywienie i bezpieczne połykanie",
+          "info": "Gdy głos staje się bulgoczący, przerwij posiłek i oceń oddychanie. Utrzymaj bezpieczną pozycję i zgłoś problem do pilnej oceny. Nie próbuj przepychać pokarmu wodą. Niemożność mówienia, kaszlu i oddychania wymaga alarmu i pomocy przy zadławieniu.",
+          "img": null
+        },
+        {
+          "prompt": "Który wpis pozwala najlepiej ocenić spożycie?",
+          "answers": [
+            "Obiad dostarczony",
+            "Taca zabrana",
+            "Połowa zupy i cały jogurt",
+            "Pacjent przy stole"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 39,
+          "topic": "Żywienie i bezpieczne połykanie",
+          "info": "Opisz część porcji i rodzaj produktu, np. połowa zupy, dwie łyżki mięsa, cały jogurt. Zapytaj o nudności, ból, smak i zmęczenie. Zgłoś utrzymujące się małe spożycie, żeby ustalić wsparcie z dietetykiem.",
+          "img": null
+        },
+        {
+          "prompt": "Chory po wielu dniach bez jedzenia chce od razu podwójną porcję. Co uwzględnić?",
+          "answers": [
+            "Potrzebę oceny ryzyka przy wznowieniu żywienia",
+            "Wyłącznie kaloryczność deseru",
+            "Automatyczne podwojenie wszystkich porcji",
+            "Konieczność szybkiego wyrównania deficytu w jednym posiłku"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 39,
+          "topic": "Żywienie i bezpieczne połykanie",
+          "info": "Po wielu dniach niemal bez jedzenia gwałtowne zwiększenie podaży może spowodować groźne zaburzenia elektrolitowe. Przekaż zespołowi czas ograniczonego jedzenia. Powrót do żywienia może wymagać planu i kontroli badań.",
+          "img": null
+        },
+        {
+          "prompt": "Jak uporządkować zapisy z kilku dróg podaży?",
+          "answers": [
+            "Dodać wszystkie wpisy z dowolnej doby",
+            "Liczyć tylko napoje ciepłe",
+            "Ujednolicić przedział czasu i jednostki",
+            "Dodać wszystkie zaplanowane objętości przed ich podaniem"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 40,
+          "topic": "Nawodnienie, bilans i obrzęki",
+          "info": "Ustal przedział czasu i jednostkę, zwykle mililitry. Po stronie podaży wpisuj rzeczywiście przyjęte płyny doustne, dojelitowe i dożylne według karty. Sprawdź, czy wliczono płyn do leków i przepłukiwań. Nie licz tej samej porcji dwa razy.",
+          "img": null
+        },
+        {
+          "prompt": "Z kubka 250 ml zostało 80 ml, bez rozlania. Ile wpisać jako wypite?",
+          "answers": [
+            "170 ml",
+            "250 ml",
+            "80 ml",
+            "330 ml"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 40,
+          "topic": "Nawodnienie, bilans i obrzęki",
+          "info": "W kubku było 250 ml, zostało 80 ml i nic się nie rozlało. Wypito 170 ml. Gdy część wylano i nie wiadomo ile, opisz brak dokładnego pomiaru. Podanie kubka nie oznacza wypicia jego zawartości.",
+          "img": null
+        },
+        {
+          "prompt": "Co oznacza dodatni bilans w karcie pomiarów?",
+          "answers": [
+            "Zawsze występuje przewodnienie",
+            "Odnotowana podaż przekracza zmierzone straty",
+            "Każdy mililitr różnicy pozostał w organizmie chorego",
+            "Należy odstawić wodę"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 41,
+          "topic": "Nawodnienie, bilans i obrzęki",
+          "info": "Do wydalania zaliczaj zmierzony mocz, wymioty i odpływ z drenów według planu. Odejmij sumę strat mierzonych od sumy podaży w tym samym czasie. Skóra i oddech także powodują utratę wody, której prosty bilans zwykle nie obejmuje.",
+          "img": null
+        },
+        {
+          "prompt": "Wpisano 900 i 500 ml podaży, 1000 i 100 ml strat. Jaki bilans?",
+          "answers": [
+            "−300 ml",
+            "+400 ml",
+            "+1400 ml",
+            "+300 ml"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 41,
+          "topic": "Nawodnienie, bilans i obrzęki",
+          "info": "W ciągu zmiany podano 900 ml doustnie i 500 ml dożylnie. Zmierzono 1000 ml moczu i 100 ml wymiotów. Podaż 1400 minus straty 1100 daje +300 ml. Z tego wyniku nie wyznaczaj samodzielnie ilości płynu do podania.",
+          "img": null
+        },
+        {
+          "prompt": "Który zestaw wymaga oceny możliwego niedoboru płynów?",
+          "answers": [
+            "Biegunka, osłabienie i mniej moczu",
+            "Stała masa i zwykła aktywność",
+            "Pojedyncze ziewnięcie",
+            "Pojedynczy ciemniejszy poranny mocz bez innych zmian"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 42,
+          "topic": "Nawodnienie, bilans i obrzęki",
+          "info": "Obserwuj pragnienie, suchość ust, słabość, zawroty przy wstawaniu oraz zmianę ilości moczu. Pojedynczy objaw nie wystarcza do rozpoznania odwodnienia. Sprawdź też biegunkę, wymioty, gorączkę oraz stosowane leki.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent ma limit płynów i bardzo suche usta. Co zrobisz?",
+          "answers": [
+            "Znoszę limit do końca dnia",
+            "Wstrzymuję wszystkie płyny",
+            "Sprawdzam bilans, pielęgnuję usta i zgłaszam problem",
+            "Zwiększam samodzielnie dawkę leku moczopędnego"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 42,
+          "topic": "Nawodnienie, bilans i obrzęki",
+          "info": "Pacjent z chorobą serca ma zalecony limit płynów, skarży się na pragnienie. Sprawdź zapis spożycia i objawy, zapewnij bezpieczną pielęgnację ust, przekaż problem do oceny. Nie zmieniaj limitu na podstawie uniwersalnej normy.",
+          "img": null
+        },
+        {
+          "prompt": "Co najbardziej poprawia porównywalność codziennego ważenia?",
+          "answers": [
+            "Zawsze inna waga",
+            "Raz przed śniadaniem, raz po kolacji",
+            "Ważenie z różnymi torbami",
+            "Podobne warunki, pora i ta sama waga"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 43,
+          "topic": "Nawodnienie, bilans i obrzęki",
+          "info": "Waż zgodnie z planem na tej samej wadze, o zbliżonej porze i w podobnym ubraniu, najlepiej rano po oddaniu moczu. Odnotuj obrzęki kostek lub okolicy krzyżowej, tolerancję wysiłku i duszność przy leżeniu.",
+          "img": null
+        },
+        {
+          "prompt": "Obrzękom towarzyszy nagła ciężka duszność w spoczynku. Jaki priorytet?",
+          "answers": [
+            "Powtórne ważenie przed zgłoszeniem",
+            "Alarm i pozycja ułatwiająca oddychanie",
+            "Ćwiczenie na schodach",
+            "Dokładne zliczenie bilansu przed zgłoszeniem duszności"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 43,
+          "topic": "Nawodnienie, bilans i obrzęki",
+          "info": "Szybki wzrost masy z nasileniem obrzęków zgłoś zgodnie z planem pilnego kontaktu. Nagła silna duszność w spoczynku wymaga natychmiastowej pomocy. Nie zmuszaj do leżenia płasko, jeśli nasila to duszność.",
+          "img": null
+        },
+        {
+          "prompt": "Co warto ustalić przy skardze na trudność w oddaniu moczu?",
+          "answers": [
+            "Wyłącznie zapach w łazience",
+            "Kolor bielizny",
+            "Wyłącznie liczbę nocnych wizyt w toalecie",
+            "Czas, ilość, parcie i ból"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 44,
+          "topic": "Wydalanie i opieka nad cewnikiem",
+          "info": "Spytaj o zwykłą częstość, ból, parcie i uczucie niepełnego opróżnienia. Ustal porę ostatniego oddania moczu i zmierzoną ilość. Zapewnij intymność, bezpieczną pomoc w dojściu do toalety i czas.",
+          "img": null
+        },
+        {
+          "prompt": "Po operacji wypływają tylko krople moczu, podbrzusze boleśnie rozpiera. Co zrobisz?",
+          "answers": [
+            "Uznaję kilka kropli za pełne opróżnienie",
+            "Pilnie zgłoszę możliwe zatrzymanie moczu",
+            "Uciskam silnie podbrzusze",
+            "Czekam, aż przez kilka godzin nie pojawi się ani kropla"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 44,
+          "topic": "Wydalanie i opieka nad cewnikiem",
+          "info": "Po operacji pacjent wielokrotnie oddaje kilka kropli, skarży się na bolesne rozpieranie podbrzusza. Możliwe zatrzymanie moczu wymaga pilnej oceny. Nie uciskaj brzucha i nie próbuj rozwiązać problemu dużą porcją wody.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie umieścić worek na mocz?",
+          "answers": [
+            "Na łóżku powyżej brzucha",
+            "Na podłodze obok stóp",
+            "Poniżej pęcherza i nad podłogą",
+            "Na wysokości barku"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 45,
+          "topic": "Wydalanie i opieka nad cewnikiem",
+          "info": "Worek powinien znajdować się poniżej pęcherza i nad podłogą. Ułóż przewód bez zagięć i ciągnięcia. Utrzymuj układ zamknięty. Prowadź codzienną delikatną higienę zgodnie z planem. Zespół ocenia, czy cewnik jest nadal potrzebny.",
+          "img": null
+        },
+        {
+          "prompt": "Po przesiadce na fotel worek pozostaje pusty. Co może sprawdzić opiekun?",
+          "answers": [
+            "Czy przewód jest zagięty i gdzie wisi worek",
+            "Drożność przez wstrzyknięcie płynu",
+            "Wnętrze cewnika po rozłączeniu",
+            "Czy po uniesieniu worka nad pęcherz płyn zacznie się cofać"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 45,
+          "topic": "Wydalanie i opieka nad cewnikiem",
+          "info": "Po przeniesieniu na fotel mocz przestał spływać. Obejrzyj położenie worka i widoczny przebieg przewodu bez rozłączania. Brak odpływu, ból lub wyciek obok cewnika zgłoś pilnie. Nie przepłukuj ani nie wymieniaj go samodzielnie.",
+          "img": null
+        },
+        {
+          "prompt": "Czy sam silny zapach moczu przesądza o zakażeniu?",
+          "answers": [
+            "Tak, wystarczy do rozpoczęcia antybiotyku",
+            "Nie, trzeba ocenić objawy i kontekst",
+            "Tak, zawsze przy cewniku",
+            "Tak, zwłaszcza rano"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 46,
+          "topic": "Wydalanie i opieka nad cewnikiem",
+          "info": "Nowe pieczenie, częstomocz, ból podbrzusza lub boku i gorączka wymagają oceny. Sam zapach lub mętność moczu nie przesądzają o zakażeniu. Przy splątaniu szukaj z zespołem także innych przyczyn.",
+          "img": null
+        },
+        {
+          "prompt": "Rodzina proponuje przelanie moczu z worka na posiew. Jak reagujesz?",
+          "answers": [
+            "Zgadzam się po wymieszaniu worka",
+            "Pobieram z worka po umyciu jego dolnego kranika",
+            "Rozłączam przewody do pobrania",
+            "Proszę personel o prawidłowe pobranie z portu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 46,
+          "topic": "Wydalanie i opieka nad cewnikiem",
+          "info": "Jeśli zlecono posiew u pacjenta z cewnikiem, odpowiednio przeszkolony personel pobiera próbkę aseptycznie z przeznaczonego portu według procedury. Mocz zalegający w worku może dać mylący wynik posiewu.",
+          "img": null
+        },
+        {
+          "prompt": "Co może sprzyjać zaparciu u pacjenta po operacji?",
+          "answers": [
+            "Opioidy i mała aktywność",
+            "Sama obecność dzwonka",
+            "Ruch zgodny z planem i regularny rytm posiłków",
+            "Zmiana koloru kubka"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 47,
+          "topic": "Wydalanie i opieka nad cewnikiem",
+          "info": "Zapisz ostatni stolec, zwykły rytm, konsystencję, wysiłek i ból. Opioidy i ograniczenie ruchu sprzyjają zaparciom. Ustal z zespołem bezpieczną aktywność, podaż płynów, dietę i ewentualne leczenie.",
+          "img": null
+        },
+        {
+          "prompt": "Po kilku dniach zaparcia pojawia się wodniste podciekanie. Co uwzględniasz?",
+          "answers": [
+            "Pewność, że jelito jest puste",
+            "Konieczność samodzielnego podania leku przeciw biegunce",
+            "Możliwe zaleganie stolca i potrzebę oceny",
+            "Opróżnienie zalegającego stolca potwierdzone samym wyciekiem"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 47,
+          "topic": "Wydalanie i opieka nad cewnikiem",
+          "info": "Po dniach zaparcia wodniste podciekanie może omijać zalegający stolec. Zgłoś to przed podaniem środków przeciwbiegunkowych. Narastający silny ból, rozdęcie, wymioty i brak gazów wymagają natychmiastowej pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Co oprócz nazwy i dawki trzeba sprawdzić przed podaniem?",
+          "answers": [
+            "Tożsamość, drogę, czas, alergie i aktualność zlecenia",
+            "Jedynie podobieństwo opakowania",
+            "Oznaczenie łóżka, dotychczasowe pory i podpis z poprzedniej zmiany",
+            "Zwyczaje innej osoby z tym rozpoznaniem"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 48,
+          "topic": "Bezpieczeństwo leków",
+          "info": "Uprawniony personel przed podaniem sprawdza tożsamość, aktualne zlecenie, lek, postać, dawkę, drogę, czas i alergie. Ocenia też wskazanie i wymagane pomiary. Po podaniu dokumentuje wykonanie i obserwuje efekt. W domu trzymaj aktualną listę preparatów.",
+          "img": null
+        },
+        {
+          "prompt": "Stara lista i nowy wypis podają różne dawki. Co robisz?",
+          "answers": [
+            "Wybieram średnią obu dawek",
+            "Stosuję obie listy razem",
+            "Pilnie wyjaśniam różnicę przed podaniem",
+            "Przyjmuję za podstawę wyłącznie datę wydrukowania listy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 48,
+          "topic": "Bezpieczeństwo leków",
+          "info": "Na wypisie jest inna dawka niż na starej liście. Przed podaniem wyjaśnij rozbieżność z osobą odpowiedzialną za leczenie. Przy leku zależnym od czasu szukaj kontaktu pilnie. Nie łącz samodzielnie obu schematów.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego nie wolno automatycznie kruszyć tabletki o przedłużonym uwalnianiu?",
+          "answers": [
+            "Zawsze traci cały smak",
+            "Może zmienić wyłącznie smak bez wpływu na uwalnianie",
+            "Zmienia się wyłącznie kolor",
+            "Może uwolnić dawkę zbyt szybko"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 49,
+          "topic": "Bezpieczeństwo leków",
+          "info": "Kruszenie preparatu o przedłużonym uwalnianiu może gwałtownie uwolnić dawkę. Zniszczenie otoczki dojelitowej zmienia miejsce uwalniania. Możliwość podziału, rozpuszczenia lub podania przez zgłębnik trzeba sprawdzić dla konkretnego preparatu.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent nie radzi sobie z połknięciem tabletki. Co ustalisz?",
+          "answers": [
+            "Czy wystarczy połknąć na leżąco",
+            "Bezpieczeństwo połykania i właściwą postać leku",
+            "Czy każdą kapsułkę można otworzyć",
+            "Jak ukryć dawkę w posiłku"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 49,
+          "topic": "Bezpieczeństwo leków",
+          "info": "Pacjent ma trudność z połykaniem dużej tabletki. Przerwij próbę, oceń bezpieczeństwo połykania i skontaktuj się z lekarzem lub farmaceutą w sprawie odpowiedniej postaci. Nie ukrywaj leku w jedzeniu bez wiedzy pacjenta.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego po wymiotach nie powtarzamy automatycznie dawki?",
+          "answers": [
+            "Lek zawsze wchłania się w całości",
+            "Każda dawka przestaje działać",
+            "Nie wiadomo, ile leku się wchłonęło",
+            "Zawsze trzeba podwoić kolejną"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 50,
+          "topic": "Bezpieczeństwo leków",
+          "info": "Po wymiotach tuż po przyjęciu leku nie wiadomo, ile się wchłonęło. Zapisz nazwę, dawkę, czas podania i wystąpienia objawów. Uzyskaj instrukcję od personelu. Ponowienie dawki może spowodować przedawkowanie.",
+          "img": null
+        },
+        {
+          "prompt": "Podejrzewasz pomyłkę w podaniu leku na oddziale. Co ma pierwszeństwo?",
+          "answers": [
+            "Ocena pacjenta i natychmiastowe zgłoszenie",
+            "Poczekanie na pierwsze objawy",
+            "Poprawienie wpisu bez zgłoszenia",
+            "Uzgodnienie treści wpisu przed oceną stanu chorego"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 50,
+          "topic": "Bezpieczeństwo leków",
+          "info": "Przy podejrzeniu podania niewłaściwego leku od razu zapewnij ocenę pacjenta i zgłoś zdarzenie. W domu przy podejrzeniu groźnego zatrucia dzwoń na 112 lub 999, zachowaj opakowanie. Nie prowokuj wymiotów. Dokumentację uzupełnij po zabezpieczeniu chorego.",
+          "img": null
+        },
+        {
+          "prompt": "Który opis reakcji na lek jest najbardziej użyteczny?",
+          "answers": [
+            "Samo słowo „uczulenie”",
+            "Nazwa, czas do wystąpienia i dokładne objawy",
+            "Wyłącznie kolor tabletki",
+            "Ogólne „źle znosi leki”"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 51,
+          "topic": "Bezpieczeństwo leków",
+          "info": "Spytaj o wcześniejsze reakcje i ich przebieg. Wpisz nazwę preparatu, czas i objawy zamiast samego „źle toleruje”. Nudności i nagły obrzęk języka wymagają różnej pilności. Nie przesądzaj mechanizmu reakcji bez oceny.",
+          "img": null
+        },
+        {
+          "prompt": "Po leku wystąpiły chrypka i obrzęk języka bez wysypki. Jak reagujesz?",
+          "answers": [
+            "Czekam na wysypkę",
+            "Podaję napój i obserwuję do rana",
+            "Obserwacja do czasu wystąpienia zmian skórnych lub spadku ciśnienia",
+            "Natychmiastowa pomoc jak przy możliwej anafilaksji"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 51,
+          "topic": "Bezpieczeństwo leków",
+          "info": "Nagła chrypka, obrzęk języka, duszność lub zasłabnięcie po leku mogą oznaczać anafilaksję nawet bez wysypki. Alarmuj natychmiast. Pomóż użyć przepisanego autowstrzykiwacza adrenaliny zgodnie z planem i instrukcją. Nie pozwól chodzić. Kontroluj oddech.",
+          "img": null
+        },
+        {
+          "prompt": "Co może sygnalizować przedostawanie się płynu poza naczynie?",
+          "answers": [
+            "Wyłącznie gorączka",
+            "Nowy obrzęk i pieczenie przy wkłuciu",
+            "Równomierny oddech",
+            "Nieuszkodzony opatrunek i niezmieniona temperatura skóry"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 52,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu",
+          "info": "Obejrzyj widoczne miejsce wkłucia i skórę wokół. Zapytaj o ból, pieczenie i uczucie rozpierania. Porównaj obrzęk, temperaturę i kolor z drugą kończyną. Zwróć uwagę na przeciekanie lub wilgotny opatrunek.",
+          "img": null
+        },
+        {
+          "prompt": "Podczas wlewu ręka zaczyna puchnąć. Co robi opiekun?",
+          "answers": [
+            "Masuje okolicę wkłucia",
+            "Przepłukuje dostęp",
+            "Czeka, aż urządzenie potwierdzi problem sygnałem dźwiękowym",
+            "Natychmiast przywołuje personel i opisuje zmianę"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 52,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu",
+          "info": "Gdy w trakcie wlewu pojawia się obrzęk i pieczenie, natychmiast wezwij pielęgniarkę. Personel wstrzymuje podaż i wdraża procedurę odpowiednią dla substancji. Nie przepłukuj wkłucia, nie usuwaj go samodzielnie ani nie dobieraj okładu w ciemno.",
+          "img": null
+        },
+        {
+          "prompt": "Co ocenia się najpierw po usłyszeniu alarmu urządzenia?",
+          "answers": [
+            "Stan pacjenta",
+            "Instrukcję serwisową",
+            "Historię ładowania baterii",
+            "Godzinę przeglądu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 53,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu",
+          "info": "Spójrz najpierw na pacjenta. Czy jest przytomny, oddycha swobodnie i nie zgłasza bólu? Wezwij osobę odpowiedzialną za urządzenie i przekaż treść komunikatu. Nie wyciszaj trwale alarmu ani nie zmieniaj parametrów bez uprawnień.",
+          "img": null
+        },
+        {
+          "prompt": "Alarm pompy i trudność w wybudzeniu pacjenta występują razem. Co zgłosisz jako pierwsze?",
+          "answers": [
+            "Model pompy",
+            "Poziom baterii",
+            "Nagłe zaburzenie świadomości i stan oddechu",
+            "Ostatnio zaprogramowaną prędkość wlewu i czas wymiany pompy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 53,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu",
+          "info": "Pompa sygnalizuje problem, jednocześnie chory stał się bardzo senny. Natychmiast alarmuj z powodu stanu pacjenta i oceń oddech. Druga osoba może odczytać komunikat. Rozwiązywanie problemu technicznego nie może opóźniać pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Co sprawdzić przy obracaniu chorego z drenem?",
+          "answers": [
+            "Czy można odłączyć zbiornik dla wygody",
+            "Czy da się skrócić przewód",
+            "Wyłącznie datę ostatniej wymiany opatrunku",
+            "Brak pociągania i przygniecenia przewodu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 54,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu",
+          "info": "Przy zmianie pozycji upewnij się, że przewód nie jest naciągnięty ani przygnieciony. Obserwuj zamocowanie i zmiany w wyglądzie płynu. Personel mierzy odpływ według rodzaju drenu. Nie zaciskaj go ani nie wciskaj z powrotem.",
+          "img": null
+        },
+        {
+          "prompt": "Zbiornik szybko wypełnia się świeżą krwią, chory blednie. Co pierwsze?",
+          "answers": [
+            "Czekam na pełny zbiornik",
+            "Natychmiast alarmuję i pozostaję przy pacjencie",
+            "Samodzielnie zaciskam dren",
+            "Porównuję z poprzednią dobą przed powiadomieniem zespołu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 54,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu",
+          "info": "Nagły przyrost świeżej krwi w zbiorniku z bladością i osłabieniem wymaga natychmiastowego alarmu. Także nagły brak odpływu z narastającym bólem wymaga pilnego zgłoszenia. Podaj czas, zmianę wyglądu i objawy pacjenta.",
+          "img": null
+        },
+        {
+          "prompt": "Czy odgłos po wtłoczeniu powietrza wystarczy do potwierdzenia położenia zgłębnika?",
+          "answers": [
+            "Tak, jeśli jest głośny",
+            "Tak, gdy nie ma bólu",
+            "Nie, potrzebna jest właściwa metoda zgodna z procedurą",
+            "Tak, jeśli chory mówi"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 55,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu",
+          "info": "Przed użyciem zgłębnika nosowo-żołądkowego przeszkolona osoba potwierdza jego położenie zgodnie z procedurą. Sama widoczna długość ani osłuchiwanie po wtłoczeniu powietrza nie wystarczają. Przestrzegaj planu ułożenia i nadzoru.",
+          "img": null
+        },
+        {
+          "prompt": "Po wymiotach zmieniła się długość zgłębnika przy nosie. Co robisz?",
+          "answers": [
+            "Wstrzymuję użycie do potwierdzenia położenia",
+            "Podaję próbnie wodę",
+            "Wsuwam go do poprzedniego znaku",
+            "Korzystam dalej, jeśli kaszel nie wystąpi po małej porcji"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 55,
+          "topic": "Dostępy, dreny i bezpieczeństwo sprzętu",
+          "info": "Po wymiotach oznaczenie przy nosie przesunęło się. Wstrzymaj korzystanie ze zgłębnika do fachowego potwierdzenia położenia. Nie podawaj próbnie wody ani leków. Przy duszności podczas żywienia natychmiast wezwij pomoc.",
+          "img": null
+        },
+        {
+          "prompt": "Co może sztucznie zawyżyć pomiar z palca?",
+          "answers": [
+            "Zapis godziny",
+            "Czyste suche dłonie",
+            "Resztki soku owocowego na skórze",
+            "Pomiar zgodny z instrukcją na czystych rękach"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 56,
+          "topic": "Cukrzyca i codzienna obserwacja",
+          "info": "Osoba przeszkolona sprawdza jednostki, zgodność i termin pasków oraz instrukcję glukometru. Przed pomiarem umyj i osusz dłonie. Resztki owoców na palcu mogą zawyżyć odczyt. Nakłuwacz jest osobisty.",
+          "img": null
+        },
+        {
+          "prompt": "Bezobjawowy chory ma nietypowy odczyt po obieraniu owoców. Co sprawdzisz?",
+          "answers": [
+            "Umycie i osuszenie rąk oraz ponowny pomiar",
+            "Potrzebę samodzielnej korekty insuliny",
+            "Wynik innego pacjenta tym samym nakłuwaczem",
+            "Uśrednienie odczytu z ostatnim pomiarem sprzed posiłku"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 56,
+          "topic": "Cukrzyca i codzienna obserwacja",
+          "info": "Wynik wygląda nietypowo tuż po obieraniu pomarańczy. Jeśli pacjent jest stabilny, sprawdź czystość dłoni i powtórz pomiar zgodnie z instrukcją. Przy ciężkich objawach alarmuj bez czekania. Zapisz wynik z jednostką, porą i związkiem z posiłkiem.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy można podać doustną glukozę przy hipoglikemii?",
+          "answers": [
+            "Gdy pacjent nie reaguje",
+            "Przy pełnym kontakcie i bezpiecznym połykaniu",
+            "Podczas drgawek",
+            "Przy częściowym kontakcie, gdy chory czasami reaguje"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 57,
+          "topic": "Cukrzyca i codzienna obserwacja",
+          "info": "Drżenie, poty, głód i zmiana zachowania mogą oznaczać hipoglikemię. U dorosłego z cukrzycą wynik poniżej 70 mg/dl, czyli 3,9 mmol/l, wymaga reakcji. Jeśli jest w pełnym kontakcie i bezpiecznie połyka, zwykle stosuje się 15 g szybko działającej glukozy według planu.",
+          "img": null
+        },
+        {
+          "prompt": "W trakcie niedocukrzenia pacjent przestaje odpowiadać. Co zmieniasz?",
+          "answers": [
+            "Wlewam słodki napój do ust",
+            "Czekam do zaplanowanego pomiaru",
+            "Najpierw wykonuję serię pomiarów w odstępach kwadransa",
+            "Nic doustnie, natychmiastowa pomoc i ocena oddechu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 57,
+          "topic": "Cukrzyca i codzienna obserwacja",
+          "info": "Sprawdź glikemię po 15 minutach. Gdy nadal jest niska i połykanie bezpieczne, powtórz zgodnie z planem. Przy braku poprawy szukaj pilnej pomocy. Przy zaburzeniach świadomości lub połykania nic doustnie, natychmiast alarmuj i kontroluj oddech.",
+          "img": null
+        },
+        {
+          "prompt": "Co grozi przy opóźnieniu posiłku po insulinie posiłkowej?",
+          "answers": [
+            "Niedocukrzenie",
+            "Zawsze wzrost cukru",
+            "Wyłącznie pragnienie",
+            "Wyłącznie wzrost glikemii po posiłku"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 58,
+          "topic": "Cukrzyca i codzienna obserwacja",
+          "info": "Zapytaj, jaki jest indywidualny plan związany z posiłkiem i kontrolą cukru. Opóźniona taca po insulinie posiłkowej zwiększa ryzyko niedocukrzenia. Powiadom personel od razu i sprawdź z nim dostęp do odpowiedniego posiłku i pomiarów.",
+          "img": null
+        },
+        {
+          "prompt": "Przy wysokiej glikemii pojawiają się wymioty i głęboki szybki oddech. Co pierwsze?",
+          "answers": [
+            "Zachęcam do biegania",
+            "Czekam do jutrzejszego śniadania",
+            "Natychmiast wzywam pomoc",
+            "Podwajam dawkę bez planu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 58,
+          "topic": "Cukrzyca i codzienna obserwacja",
+          "info": "Wysoka glikemia z wymiotami, bólem brzucha, głębokim szybkim oddechem lub sennością może oznaczać ciężkie zaburzenia metaboliczne. Wezwij natychmiast pomoc. Nie próbuj obniżać cukru wysiłkiem ani wymyśloną dawką insuliny.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego oglądamy stopy mimo braku bólu?",
+          "answers": [
+            "Brak bólu wyklucza ranę",
+            "Każda rana zawsze boli",
+            "But całkowicie chroni skórę",
+            "Neuropatia może osłabić czucie"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 59,
+          "topic": "Cukrzyca i codzienna obserwacja",
+          "info": "Codziennie obejrzyj podeszwy, pięty i przestrzenie między palcami. Użyj lusterka lub pomocy drugiej osoby. Sprawdź wnętrze buta i delikatnie osusz stopy. Osłabione czucie może ukryć ranę lub oparzenie od termoforu.",
+          "img": null
+        },
+        {
+          "prompt": "Stopa chorego z cukrzycą jest gorąca, czerwona i spuchnięta, ale prawie nie boli. Co zalecisz?",
+          "answers": [
+            "Długi spacer próbny",
+            "Unikanie obciążania i pilną ocenę",
+            "Ogrzewanie termoforem",
+            "Kontrolę dopiero wtedy, gdy pacjent zacznie zgłaszać ból"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 59,
+          "topic": "Cukrzyca i codzienna obserwacja",
+          "info": "Nowy pęcherz lub rana wymaga szybkiego kontaktu z zespołem, nawet bez bólu. Gorąca, czerwona, obrzęknięta stopa wymaga pilnej oceny i unikania obciążania. Nie przekłuwaj pęcherza ani nie wycinaj samodzielnie modzeli.",
+          "img": null
+        },
+        {
+          "prompt": "Skąd wziąć godziny zaprzestania jedzenia i picia przed operacją?",
+          "answers": [
+            "Z doświadczenia innego chorego",
+            "Z zawsze identycznej reguły północy",
+            "Z wcześniejszych zaleceń do innego zabiegu pacjenta",
+            "Z indywidualnych zaleceń zespołu zabiegowego"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 60,
+          "topic": "Opieka przed operacją i po zabiegu",
+          "info": "Sprawdź z zespołem zalecenia dotyczące ostatniego posiłku, płynów i leków, zwłaszcza przeciwkrzepliwych i przeciwcukrzycowych. Zależą od zabiegu i pacjenta. Nie odstawiaj samodzielnie przewlekłego leczenia.",
+          "img": null
+        },
+        {
+          "prompt": "Przed znieczuleniem chory wypił kawę z mlekiem. Jak postąpisz?",
+          "answers": [
+            "Zapiszę wyłącznie wodę",
+            "Podam zespołowi rodzaj, ilość i godzinę",
+            "Pominę napój, bo był płynny",
+            "Przekażę tylko porę ostatniego stałego posiłku"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 60,
+          "topic": "Opieka przed operacją i po zabiegu",
+          "info": "Pacjent przyznaje, że niedawno wypił kawę z mlekiem. Zapisz co, ile i kiedy wypił, przekaż zespołowi anestezjologicznemu przed zabiegiem. Mleko zmienia ocenę zawartości napoju. O dalszym postępowaniu decyduje zespół.",
+          "img": null
+        },
+        {
+          "prompt": "Co wymaga pierwszeństwa w obserwacji po znieczuleniu?",
+          "answers": [
+            "Godzina powrotu rodziny",
+            "Wybór posiłku",
+            "Drożność dróg oddechowych i oddychanie",
+            "Plan wypisu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 61,
+          "topic": "Opieka przed operacją i po zabiegu",
+          "info": "Po przekazaniu sprawdź z zespołem plan obserwacji. Priorytety obejmują drożność dróg oddechowych, oddech, krążenie, poziom świadomości i krwawienie. Następnie oceń ból, nudności i komfort. Częstość kontroli wynika ze stanu i procedury.",
+          "img": null
+        },
+        {
+          "prompt": "Po leku przeciwbólowym pacjent staje się trudny do wybudzenia. Co robisz?",
+          "answers": [
+            "Natychmiast alarmuję i oceniam oddech",
+            "Pozostawiam go do wyspania",
+            "Podaję doustnie kawę",
+            "Najpierw przeliczam wszystkie dawki z ostatniej doby"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 61,
+          "topic": "Opieka przed operacją i po zabiegu",
+          "info": "Pacjent początkowo odpowiadał na pytania, a po leku przeciwbólowym trudno go dobudzić. Nie zakładaj, że po operacji to zwykły sen. Natychmiast alarmuj i oceniaj oddech. Podaj nazwę i czas podania leku, jeśli je znasz.",
+          "img": null
+        },
+        {
+          "prompt": "Jak postąpić przy nowym jednostronnym bólu i obrzęku łydki po zabiegu?",
+          "answers": [
+            "Wykonać głęboki masaż",
+            "Pilnie zgłosić bez masażu i prób bólowych",
+            "Prowokować ból silnym ruchem stopy",
+            "Obserwować do pojawienia się zmian również na drugiej nodze"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 62,
+          "topic": "Opieka przed operacją i po zabiegu",
+          "info": "Zabieg i unieruchomienie zwiększają ryzyko zakrzepicy. Realizuj plan dozwolonej mobilizacji i przepisanej profilaktyki. Nowy jednostronny obrzęk i ból łydki wymagają pilnego zgłoszenia. Nie masuj i nie prowokuj bólu testami.",
+          "img": null
+        },
+        {
+          "prompt": "Po operacji występuje nagła duszność i ból w klatce bez bólu łydki. Jaki priorytet?",
+          "answers": [
+            "Wykluczyć zator z powodu braku bólu nogi",
+            "Wysłać chorego do dyżurki",
+            "Zaczekać z powiadomieniem zespołu do potwierdzenia bólu łydki",
+            "Natychmiast wezwać pomoc i ograniczyć wysiłek"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 62,
+          "topic": "Opieka przed operacją i po zabiegu",
+          "info": "Po operacji nagła duszność, ból w klatce lub omdlenie mogą sugerować zatorowość płucną, nawet bez wcześniejszego bólu nogi. Natychmiast wezwij pomoc i ogranicz wysiłek. Nie wysyłaj chorego pieszo po pomoc.",
+          "img": null
+        },
+        {
+          "prompt": "Co warto sprawdzić przed wypisem z raną?",
+          "answers": [
+            "Czy pacjent zna objawy alarmowe i miejsce kontaktu",
+            "Wyłącznie datę operacji",
+            "Tylko liczbę szwów",
+            "Jedynie nazwę sali"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 63,
+          "topic": "Opieka przed operacją i po zabiegu",
+          "info": "Przed wypisem ustal zasady mycia, zmiany opatrunku, obciążania, kontroli i ewentualnego zdjęcia szwów. Poproś pacjenta, aby wskazał numer kontaktowy i objawy, z którymi powinien zgłosić się wcześniej.",
+          "img": null
+        },
+        {
+          "prompt": "Po zabiegu głęboko rozeszła się rana brzucha i widać tkanki wewnętrzne. Co robisz?",
+          "answers": [
+            "Samodzielnie zbliżam brzegi na siłę",
+            "Czekam na termin zdjęcia szwów",
+            "Wzywam 112, luźno osłaniam i niczego nie wciskam",
+            "Najpierw organizuję transport na planową wizytę w poradni"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 63,
+          "topic": "Opieka przed operacją i po zabiegu",
+          "info": "Rana zaczyna się rozchodzić. Przerwij wysiłek i pilnie szukaj pomocy. Przy głębokim rozejściu, widocznych narządach lub dużym krwawieniu dzwoń na 112. Nie wciskaj tkanek do środka. Osłoń luźno jałowym materiałem i wykonuj polecenia dyspozytora.",
+          "img": null
+        },
+        {
+          "prompt": "Co przemawia za majaczeniem na tle wcześniejszego otępienia?",
+          "answers": [
+            "Nagła zmiana uwagi z wahaniami w ciągu dnia",
+            "Stałe trudności pamięciowe od kilku lat",
+            "Dawna potrzeba okularów",
+            "Powolna utrata pamięci bez zmian skupienia w ciągu dnia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 64,
+          "topic": "Opieka geriatryczna i majaczenie",
+          "info": "Otępienie zwykle rozwija się stopniowo. Majaczenie pojawia się w ciągu godzin lub dni, uwaga i kontakt mogą się wahać. Oba stany mogą współistnieć. Zapytaj bliskich o typowe zachowanie oraz ostatni czas zwykłego kontaktu.",
+          "img": null
+        },
+        {
+          "prompt": "Senior z otępieniem nagle przestał rozpoznawać domowników. Co robisz?",
+          "answers": [
+            "Uznaję to automatycznie za zwykły postęp otępienia",
+            "Zmieniam samodzielnie leki",
+            "Natychmiast szukam pomocy i podaję czas zmiany",
+            "Planuję ocenę pamięci na najbliższej wizycie kontrolnej"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 64,
+          "topic": "Opieka geriatryczna i majaczenie",
+          "info": "Osoba z otępieniem zwykle rozpoznaje domowników, dziś nagle ich nie poznaje i nie skupia uwagi. Nowe splątanie wymaga natychmiastowej pomocy medycznej. Przekaż informacje o zmianach leków, infekcji, bólu, upadku i przyjmowaniu płynów.",
+          "img": null
+        },
+        {
+          "prompt": "Jak może wyglądać mało widoczna postać majaczenia?",
+          "answers": [
+            "Zawsze głośny krzyk",
+            "Wyłącznie bezsenność",
+            "Wieloletnie trudności w przypominaniu nazwisk",
+            "Nowe spowolnienie i trudność w skupieniu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 65,
+          "topic": "Opieka geriatryczna i majaczenie",
+          "info": "Majaczenie może przebiegać z pobudzeniem albo ze spowolnieniem. Nagłe milczenie, senność, brak inicjatywy i trudność w utrzymaniu uwagi łatwo przeoczyć. Porównaj dzisiejszy kontakt z wcześniejszym, także przy posiłku.",
+          "img": null
+        },
+        {
+          "prompt": "Dotąd rozmowny pacjent nagle zasypia w połowie zdania przy posiłku. Co zrobisz?",
+          "answers": [
+            "Kończę posiłek za niego",
+            "Przerywam karmienie, oceniam reakcję i oddech oraz alarmuję",
+            "Uznaję ciszę za poprawę",
+            "Zostawiam tabletki do połknięcia"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 65,
+          "topic": "Opieka geriatryczna i majaczenie",
+          "info": "Pacjent zwykle sam prosi o gazetę. Dziś zamyka oczy w połowie zdania i nie sięga po śniadanie. Sprawdź reakcję i oddech, natychmiast zgłoś pogorszenie. Wstrzymaj karmienie przy osłabionej czujności.",
+          "img": null
+        },
+        {
+          "prompt": "Co może ułatwić orientację na oddziale?",
+          "answers": [
+            "Ciągły półmrok",
+            "Częste zmiany miejsca bez wyjaśnienia",
+            "Widoczny zegar i sprawne pomoce słuchowe",
+            "Zasłonięte przez całą dobę okna bez oznaczeń pory dnia"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 66,
+          "topic": "Opieka geriatryczna i majaczenie",
+          "info": "Przypominaj spokojnie, kim jesteś i gdzie pacjent się znajduje. Zadbaj o zegar, światło dzienne, okulary i aparat słuchowy. Ogranicz liczbę osób mówiących jednocześnie. Włącz bliskich za zgodą pacjenta.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent obawia się kradzieży okularów. Jak zacząć?",
+          "answers": [
+            "Uznaję obawę i wspólnie sprawdzamy miejsce przechowywania",
+            "Z góry potwierdzam kradzież",
+            "Wyśmiewam podejrzenie",
+            "Odrzucam je ze względu na otępienie"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 66,
+          "topic": "Opieka geriatryczna i majaczenie",
+          "info": "Pacjent boi się, że ktoś ukradł mu rzeczy. Nazwij emocję i pomóż sprawdzić miejsce przechowywania. Nie potwierdzaj niezweryfikowanej historii i nie zawstydzaj. Zgłoszenie realnej utraty rzeczy trzeba przekazać zgodnie z procedurą.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego na liście uwzględnia się również leki bez recepty?",
+          "answers": [
+            "Każdy z nich zawsze szkodzi",
+            "Możliwe interakcje i powielanie składników",
+            "Mają tylko jedną nazwę handlową",
+            "Zastępują wszystkie recepty"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 67,
+          "topic": "Opieka geriatryczna i majaczenie",
+          "info": "Zbierz listę leków na receptę, bez recepty, suplementów i preparatów doraźnych. Ustal, kto przygotowuje porcje i czy chory czyta etykiety. Różne nazwy handlowe mogą zawierać tę samą substancję.",
+          "img": null
+        },
+        {
+          "prompt": "Po nowym leku chory częściej upada. Co przekażesz do oceny?",
+          "answers": [
+            "Tylko nazwę ostatniej apteki",
+            "Listę nowych leków bez zmian dawek dotychczasowego leczenia",
+            "Własną decyzję o odstawieniu całego leczenia",
+            "Pełną listę, czas zmiany i okoliczności upadków"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 67,
+          "topic": "Opieka geriatryczna i majaczenie",
+          "info": "Po zmianie leczenia pojawiły się senność i upadki. Zapisz związek czasowy, objawy, możliwe urazy i przekaż listę do pilnego przeglądu przez zespół. Nie odstawiaj samodzielnie leków. Nagłe zaburzenia świadomości wymagają alarmu.",
+          "img": null
+        },
+        {
+          "prompt": "Od której ręki zwykle łatwiej rozpocząć ubieranie przy niedowładzie?",
+          "answers": [
+            "Zawsze od silniejszej bez podparcia",
+            "Od słabszej z bezpiecznym podparciem",
+            "Od obu przez pociągnięcie",
+            "Od ręki opiekuna"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 68,
+          "topic": "Opieka po udarze i w chorobach przewlekłych",
+          "info": "Rozłóż ubieranie na małe kroki. W stabilnym siadzie zgodnym z zaleceniami łatwiej zwykle ubrać najpierw słabszą rękę, a przy rozbieraniu zacząć od sprawniejszej. Podtrzymuj osłabioną kończynę, unikaj ciągnięcia. Dopasuj sposób do wskazówek terapeuty.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent sam wkłada koszulę, trudność sprawiają guziki. Co warto zapisać?",
+          "answers": [
+            "Całkowicie zależny",
+            "W pełni samodzielny we wszystkim",
+            "Całkowita zależność w ubieraniu bez rozróżnienia etapów",
+            "Sam wkłada koszulę, potrzebuje pomocy przy guzikach"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 68,
+          "topic": "Opieka po udarze i w chorobach przewlekłych",
+          "info": "Chory potrafi włożyć rękaw, ale wolno zapina guziki. Zapytaj, przy którym etapie chce pomocy. Daj czas i zaproponuj ubranie z łatwym zapięciem. Zapisz faktyczny zakres wsparcia zamiast ogólnego „niesamodzielny”.",
+          "img": null
+        },
+        {
+          "prompt": "Co może sugerować pomijanie jednostronne po udarze?",
+          "answers": [
+            "Stałe pomijanie jednej połowy talerza",
+            "Wybór innego deseru",
+            "Używanie okularów od lat",
+            "Trudność w używaniu obu rąk przy zapinaniu guzików"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 69,
+          "topic": "Opieka po udarze i w chorobach przewlekłych",
+          "info": "Po udarze pacjent może nie zauważać części przestrzeni, talerza lub własnej kończyny. Sprawdź bezpieczeństwo otoczenia i dostępność dzwonka. Przekaż obserwację terapeucie. Przyczyną może być także zaburzenie widzenia.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent nie dostrzega dzwonka po lewej. Gdzie go umieścić?",
+          "answers": [
+            "Po lewej jako jedyną formę treningu",
+            "Poza łóżkiem",
+            "W miejscu, które zauważa i dosięga",
+            "Za plecami"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 69,
+          "topic": "Opieka po udarze i w chorobach przewlekłych",
+          "info": "Przy znanym pomijaniu po jednej stronie prowadź ćwiczenia kierowania uwagi według planu terapeuty. Do czasu poprawy rzeczy potrzebne do wezwania pomocy muszą być zauważalne i dostępne. Nagły nowy ubytek widzenia wymaga natychmiastowej pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Jak oszczędzać energię przy stabilnej przewlekłej duszności?",
+          "answers": [
+            "Wykonać wszystko jak najszybciej na stojąco",
+            "Zrezygnować z każdej aktywności",
+            "Wykonać wszystkie czynności w jednej serii dla skrócenia wysiłku",
+            "Przygotować przybory, siedzieć i robić przerwy"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 70,
+          "topic": "Opieka po udarze i w chorobach przewlekłych",
+          "info": "Zapytaj, jaki wysiłek chory zwykle toleruje. Rozłóż mycie i ubieranie na etapy w stabilnym siadzie, przygotuj przybory i przerwy. Wspieraj pozycję ułatwiającą oddychanie. Nowe nasilenie duszności wymaga oceny.",
+          "img": null
+        },
+        {
+          "prompt": "Dziś duszność pojawia się już przy myciu twarzy, wcześniej po schodach. Co to zmienia?",
+          "answers": [
+            "Wystarczy odnotować starą diagnozę",
+            "Wymaga pilnej oceny pogorszenia tolerancji wysiłku",
+            "To poprawa sprawności",
+            "Wystarczy rozłożyć mycie na etapy bez zgłaszania zmiany"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 70,
+          "topic": "Opieka po udarze i w chorobach przewlekłych",
+          "info": "Dotąd pacjent odpoczywał po schodach, dziś nie może bez przerwy umyć twarzy. Zgłoś zmianę pilnie. Przy duszności w spoczynku, sinieniu lub niemożności wypowiedzenia zdania alarmuj natychmiast. Nie zwiększaj samodzielnie przepływu tlenu.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego przy tlenoterapii nie wolno palić?",
+          "answers": [
+            "Tlen usuwa ryzyko zapłonu",
+            "Dym jedynie zmienia kolor przewodu",
+            "Tlen nasila spalanie materiałów",
+            "Zakaz dotyczy tylko pełnych butli"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 71,
+          "topic": "Opieka po udarze i w chorobach przewlekłych",
+          "info": "Tlen ułatwia gwałtowne spalanie. Nie dopuszczaj do palenia, otwartego ognia ani iskier w pobliżu urządzenia. Przewody ułóż tak, by nie powodowały potknięć. Stosuj instrukcję dostawcy i zalecone ustawienia.",
+          "img": null
+        },
+        {
+          "prompt": "Brak prądu, pacjent zależny od koncentratora nie ma rezerwy. Jak reagujesz?",
+          "answers": [
+            "Wzywam pilnie pomoc i wdrażam plan awaryjny",
+            "Czekam kilka godzin bez kontaktu",
+            "Podłączam przypadkowe źródło gazu",
+            "Kontaktuję się wyłącznie z dostawcą energii elektrycznej"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 71,
+          "topic": "Opieka po udarze i w chorobach przewlekłych",
+          "info": "Dla koncentratora zasilanego z sieci ustal wcześniej plan na awarię prądu, kontakt z dostawcą i sposób użycia zaleconego zabezpieczenia. Gdy pacjent zależny od tlenu traci dostęp do terapii i nie ma bezpiecznej rezerwy, wezwij pilnie pomoc.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy można włączyć podejście paliatywne?",
+          "answers": [
+            "Wyłącznie w ostatniej godzinie życia",
+            "Dopiero po utracie kontaktu",
+            "Także równolegle z leczeniem choroby",
+            "Dopiero po zakończeniu każdego leczenia przyczynowego"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 72,
+          "topic": "Komfort, opieka paliatywna i bliscy",
+          "info": "Opieka paliatywna łagodzi cierpienie fizyczne, psychiczne, społeczne i duchowe. Może towarzyszyć leczeniu choroby. Zapytaj o priorytety, np. czas na rozmowę z rodziną, możliwość snu lub mniejszy ból przy zmianie ułożenia.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent chce rozmawiać z synem bez nasilonego bólu. Co ustalić?",
+          "answers": [
+            "Plan łagodzenia bólu z obserwacją czujności",
+            "Samodzielne pominięcie leków",
+            "Zakaz wizyty bez rozmowy",
+            "Wyłącznie liczbę odwiedzin"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 72,
+          "topic": "Komfort, opieka paliatywna i bliscy",
+          "info": "Pacjent chce być przytomny podczas wizyty syna, ale obawia się bólu. Przekaż oba cele zespołowi i ustalcie plan obserwacji bólu oraz senności. Nie pomijaj samodzielnie leków, aby pacjent nie zasnął.",
+          "img": null
+        },
+        {
+          "prompt": "Co warto ocenić przy zmniejszeniu apetytu?",
+          "answers": [
+            "Wyłącznie liczbę nakryć",
+            "Nudności, ból ust, zaparcie i połykanie",
+            "Jedynie godzinę wizyty",
+            "Wyłącznie preferencje smakowe z okresu przed chorobą"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 73,
+          "topic": "Komfort, opieka paliatywna i bliscy",
+          "info": "Przy zaawansowanej chorobie apetyt może spadać. Zapytaj o nudności, ból jamy ustnej, zaparcie i trudność w połykaniu. Zaoferuj małe preferowane porcje tylko przy dozwolonym i bezpiecznym połykaniu. Szanuj odmowę.",
+          "img": null
+        },
+        {
+          "prompt": "Senny pacjent z trudnością połykania ma suche wargi. Co jest bezpieczniejsze?",
+          "answers": [
+            "Wlewanie płynu strzykawką do ust",
+            "Karmienie mimo braku kontaktu",
+            "Przymuszanie do dużych łyków",
+            "Pielęgnacja ust według planu i omówienie nawodnienia"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 73,
+          "topic": "Komfort, opieka paliatywna i bliscy",
+          "info": "Rodzina boi się, że chory cierpi z pragnienia. Pokaż zaleconą pielęgnację ust i warg. Przy senności nie wlewaj płynu do ust. Omów z zespołem przyczyny, cele i możliwe korzyści oraz obciążenia dodatkowego nawodnienia.",
+          "img": null
+        },
+        {
+          "prompt": "Co powinno być dostępne przed nocnym nasileniem objawów?",
+          "answers": [
+            "Aktualny plan i całodobowe kontakty",
+            "Wyłącznie poprzedni wypis",
+            "Zapas przypadkowych leków",
+            "Jedynie kalendarz odwiedzin"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 74,
+          "topic": "Komfort, opieka paliatywna i bliscy",
+          "info": "Ustal z zespołem, z kim kontaktować się w dzień i w nocy, jakie objawy zgłaszać i jakie zalecenia wydano na wypadek nasilenia dolegliwości. Miej pod ręką aktualny plan oraz numery hospicjum i pomocy alarmowej.",
+          "img": null
+        },
+        {
+          "prompt": "Ból nie ustępuje mimo działań z planu. Co przekażesz zespołowi?",
+          "answers": [
+            "Jedynie rozpoznanie sprzed lat",
+            "Tylko godzinę kolejnej wizyty",
+            "Nasilenie, czas, wykonane działania i ich efekt",
+            "Tylko informację, że zapisane zalecenia były przestrzegane"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 74,
+          "topic": "Komfort, opieka paliatywna i bliscy",
+          "info": "Gdy ból narasta mimo uzgodnionego postępowania, skontaktuj się niezwłocznie z zespołem. Podaj czas, nasilenie, podjęte działania i efekt. W nagłym zagrożeniu stosuj uzgodniony plan ratunkowy, a gdy go brak lub sytuacja jest niejasna, dzwoń na 112 lub 999.",
+          "img": null
+        },
+        {
+          "prompt": "Jak odpowiedzieć na wyrażony lęk przed cierpieniem?",
+          "answers": [
+            "Zagwarantuję całkowity brak objawów",
+            "Zakończę rozmowę zmianą tematu",
+            "Poproszę o nieporuszanie trudnych spraw",
+            "Zapytam o największą obawę i ustalę potrzebne wsparcie"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 75,
+          "topic": "Komfort, opieka paliatywna i bliscy",
+          "info": "Na pytanie „Czy będę cierpieć?” nie obiecuj wyniku, którego nie znasz. Zapytaj, czego chory obawia się najbardziej, wysłuchaj i przekaż konkretne potrzeby zespołowi. Uszanuj ciszę i chęć obecności wybranej osoby.",
+          "img": null
+        },
+        {
+          "prompt": "Wyczerpany opiekun zaczyna mylić leki. Co warto zorganizować od razu?",
+          "answers": [
+            "Więcej zadań dla tej samej osoby",
+            "Zastępstwo i bezpieczną weryfikację leczenia",
+            "Ukrycie pomyłek przed zespołem",
+            "Przełożenie oceny pomyłek na kolejną planową wizytę"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 75,
+          "topic": "Komfort, opieka paliatywna i bliscy",
+          "info": "Bliski nie śpi od kilku nocy i myli pory leków. Potraktuj to jako zagrożenie dla obojga. Zorganizuj zastępstwo, sprawdzenie leków przez osobę kompetentną i kontakt z zespołem w sprawie dodatkowej pomocy lub opieki wytchnieniowej.",
+          "img": null
+        },
+        {
+          "prompt": "Jak ocenić gotowość domu do przyjęcia pacjenta?",
+          "answers": [
+            "Zapytać tylko o liczbę pokoi",
+            "Założyć dostępność rodziny przez całą dobę",
+            "Sprawdzić wyłącznie odległość od szpitala",
+            "Porównać wymagane czynności i bariery z możliwościami chorego"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 76,
+          "topic": "Wypis, edukacja i ciągłość opieki",
+          "info": "Przejdź z pacjentem w wyobraźni drogę od wejścia do łóżka i łazienki. Ustal liczbę schodów, szerokość przejścia, możliwość siadania, dostęp do telefonu i wsparcie nocą. Sprzęt dobieraj z zespołem do realnych warunków.",
+          "img": null
+        },
+        {
+          "prompt": "Chory chodzi po płaskim, do domu prowadzą schody. Co trzeba ustalić?",
+          "answers": [
+            "Wyłącznie długość korytarza",
+            "Transport i bezpieczny sposób pokonania schodów",
+            "Gotowość do samodzielnego wejścia bez oceny",
+            "Zdolność do pokonania takiej samej odległości po płaskim"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 76,
+          "topic": "Wypis, edukacja i ciągłość opieki",
+          "info": "Pacjent przechodzi dziesięć metrów po płaskim, mieszka na piętrze bez windy. Przed wypisem ustal bezpieczny transport i plan pokonania bariery z zespołem. Sam wynik marszu po korytarzu nie potwierdza umiejętności wejścia po schodach.",
+          "img": null
+        },
+        {
+          "prompt": "Które pytanie sprawdza praktyczne zrozumienie instrukcji?",
+          "answers": [
+            "Wszystko jasne?",
+            "Czy podpis jest czytelny?",
+            "Jak jutro zorganizuje pani przyjęcie leków?",
+            "Czy na pewno będzie pani pamiętać o zaleceniach?"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 77,
+          "topic": "Wypis, edukacja i ciągłość opieki",
+          "info": "Przekaż kilka informacji prostym językiem. Zamiast pytać tylko „Czy wszystko jasne?”, poproś o opowiedzenie własnymi słowami, co pacjent zrobi w domu. Wyjaśnij, że sprawdzasz sposób przekazania instrukcji.",
+          "img": null
+        },
+        {
+          "prompt": "Pacjent planuje brać stary i nowy odpowiednik razem. Co robisz?",
+          "answers": [
+            "Wyjaśniam ryzyko powielenia i ponownie sprawdzam zrozumienie",
+            "Uznaję podpis na wypisie za wystarczający",
+            "Wyrzucam wszystkie leki",
+            "Potwierdzam obie nazwy bez sprawdzenia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 77,
+          "topic": "Wypis, edukacja i ciągłość opieki",
+          "info": "Pacjent mówi, że weźmie jednocześnie lek sprzed pobytu i jego nowy odpowiednik. Porównaj nazwy substancji z zatwierdzoną listą, wyjaśnij z zespołem możliwe powielenie i ponownie poproś o opis planu. Przekaż czytelną wersję pisemną.",
+          "img": null
+        },
+        {
+          "prompt": "Co wyróżnia kompletny plan kontynuacji opieki?",
+          "answers": [
+            "Samo zalecenie „kontrola”",
+            "Odpowiedzialna osoba, termin i potwierdzony kontakt",
+            "Przypuszczenie, że rodzina umie wykonać czynność",
+            "Data planowanej kontroli bez wskazania miejsca i osoby"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 78,
+          "topic": "Wypis, edukacja i ciągłość opieki",
+          "info": "Zapisz, kto wykona następny opatrunek, kiedy odbędzie się kontrola, kto sprawdzi oczekujący wynik i skąd pacjent otrzyma sprzęt. Ustal, czy wskazana osoba jest dostępna, przeszkolona i zgadza się przejąć zadanie.",
+          "img": null
+        },
+        {
+          "prompt": "Pierwsza zmiana opatrunku wypada w dzień zamknięcia poradni. Co ustalisz przed wypisem?",
+          "answers": [
+            "Przesunięcie terminu bez konsultacji",
+            "Samodzielne wykonanie przez nieprzeszkoloną osobę",
+            "Pozostawienie rodzinie listy placówek bez potwierdzenia wizyty",
+            "Potwierdzone zastępstwo lub wizytę i kontakt awaryjny"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 78,
+          "topic": "Wypis, edukacja i ciągłość opieki",
+          "info": "Wypis w piątek, pierwszy opatrunek w sobotę, poradnia zamknięta. Przed wyjściem potwierdź konkretny termin, miejsce lub wizytę domową i kontakt awaryjny. W razie luki wróć do osoby koordynującej wypis.",
+          "img": null
+        },
+        {
+          "prompt": "Pani Anna po udarze zaczyna kaszleć po łyku i ma mokry głos. Jak reagujesz na początku?",
+          "answers": [
+            "Przerywam podawanie, oceniam oddech i zapewniam pilną ocenę",
+            "Podaję następny łyk dla potwierdzenia",
+            "Przyspieszam karmienie",
+            "Kładę ją płasko z kubkiem"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 79,
+          "topic": "Wypis, edukacja i ciągłość opieki",
+          "info": "Pani Anna po udarze wróciła do domu. Zwykle je samodzielnie przy nadzorze. Dziś kaszle po łyku i ma mokry głos. Przerwij podawanie, oceń oddech, utrzymaj bezpieczną pozycję i pilnie zapewnij ocenę połykania. Przekaż, co i kiedy się zmieniło.",
+          "img": null
+        },
+        {
+          "prompt": "Podczas oczekiwania na ocenę połykania nagle opada kącik ust i słabnie ręka. Co zmieniasz?",
+          "answers": [
+            "Czekam na poradę żywieniową",
+            "Podaję doustnie aspirynę",
+            "Alarmuję z podejrzeniem udaru i podaję ostatni czas bez objawów",
+            "Najpierw powtarzam ocenę połykania według wcześniejszego planu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 79,
+          "topic": "Wypis, edukacja i ciągłość opieki",
+          "info": "Po chwili pojawia się nowa asymetria twarzy i osłabienie ręki. Natychmiast dzwoń na 112 lub 999. Podaj ostatni czas bez nowych objawów, obserwuj oddech i nie podawaj nic doustnie. Zmiana stanu wymaga zmiany priorytetu, nawet gdy poprzedni plan był prawidłowy.",
+          "img": null
+        }
+      ]
+    }
+  ]
+}

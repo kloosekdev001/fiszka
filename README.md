@@ -80,6 +80,24 @@ Prywatnie edytowany kurs zachowuje wcześniejszy materiał. Pełny test jest dos
 
 To autorski trening. Pytania mają cztery warianty odpowiedzi. Szkolenie, klubowy egzamin próbny i praktykę odbywasz poza aplikacją. Przed egzaminem sprawdź [przepisy i komunikaty organizatora](ZRODLA.md).
 
+## Pielęgniarstwo i opieka nad pacjentem
+
+[Otwórz kurs](https://kloosekdev001.github.io/fiszka/pielegniarstwo/) lub [pobierz wersję do importu](https://kloosekdev001.github.io/fiszka/pielegniarstwo/kurs.json). Od wydania 2.30.0 w kategorii **Nauka**. Kurs po polsku zawiera 20 działów, 80 lekcji i 160 pytań jednokrotnego wyboru z uzasadnieniami. Dotyczy dorosłych w domu i na oddziale.
+
+| Działy | Czego się nauczysz |
+| --- | --- |
+| 1–4 | Prawa pacjenta, plan opieki, dokumentacja, SBAR i ochrona przed zakażeniami |
+| 5–8 | Pomiary, ocena bólu, pogorszenie stanu, higiena i mobilizacja |
+| 9–12 | Odciążanie skóry, obserwacja ran, bezpieczne karmienie, bilans płynów i wydalanie |
+| 13–16 | Bezpieczeństwo leków, obserwacja sprzętu, cukrzyca i opieka okołooperacyjna |
+| 17–20 | Majaczenie, powrót do sprawności po udarze, opieka paliatywna i wypis |
+
+Wbudowany kurs zawiera dodatkowe ćwiczenia. Przekaż w 30 sekund informację o pacjentce po operacji biodra, zaznacz najważniejsze elementy i porównaj swoją wypowiedź z przykładem. W ćwiczeniu z bilansem płynów przelicz fikcyjne objętości i sprawdź, czego nie pokazuje sam wynik. Lista i wartości ćwiczeń są tymczasowe. Nie wprowadzaj danych pacjentów.
+
+Wybierz fiszki, quiz z jednego działu, trening sytuacyjny po jednym pytaniu z każdego działu lub pełny quiz. Plik JSON służy do importu lekcji i pytań. Do nauki we wbudowanym kursie nie trzeba pobierać go osobno.
+
+To materiał teoretyczny. Nie nadaje uprawnień, nie zastępuje zajęć klinicznych pod nadzorem ani porady medycznej. [Materiały do dalszej nauki](ZRODLA.md#pielęgniarstwo-i-opieka-nad-pacjentem). Postępowanie w nagłych zdarzeniach można powtórzyć w [kursie pierwszej pomocy](https://kloosekdev001.github.io/fiszka/pomoc/).
+
 ## Przysposobienie obronne
 
 [Otwórz kurs](https://kloosekdev001.github.io/fiszka/po/) lub [pobierz plik JSON do importu](https://kloosekdev001.github.io/fiszka/po/kurs.json). Od wersji 2.29.0 kurs jest dostępny w kategorii **Nauka**. Obejmuje 16 działów, 64 lekcje i 128 pytań z wyjaśnieniami. Każda lekcja łączy zasadę z zastosowaniem w konkretnej sytuacji. Materiał jest po polsku.
