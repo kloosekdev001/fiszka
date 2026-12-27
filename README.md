@@ -56,6 +56,19 @@ Kalkulatory weryfikują wybrane limity liczbowe. Sprawdź również dokumentacj�
 
 Test ma charakter szkoleniowy. Formę i warunki zaliczenia potwierdź u komisji. Przed połowem sprawdź [przepisy](ZRODLA.md), bieżące zakazy i swoje zezwolenie. Własne edycje zachowują zapisany materiał i mogą mieć inny zakres.
 
+## Myślistwo · egzamin na uprawnienia podstawowe
+
+[Otwórz kurs](https://kloosekdev001.github.io/fiszka/myslistwo/). Od wersji 2.22.0 oryginał zawiera 30 działów, 120 zagadnień i 240 pytań. Ilustracje 16 gatunków pomagają w nauce rozpoznawania zwierząt.
+
+1. Wybierz **Krok po kroku** i poznaj formalności, przebieg egzaminu oraz zasady oceny. Przejdź do pięciu działów o bezpieczeństwie i rozwiąż krótkie quizy tematyczne.
+2. W **Kalendarzu okresów polowań** porównaj np. jelenia szlachetnego i daniela w drugim roku życia. Sprawdź wyjątki dla danego województwa. Tabela podaje daty bazowe, bez automatycznych korekt o dni wolne i przepisy lokalne.
+3. Wybierz **Egzamin ustny** i odpowiedz na trzy pytania przed odkryciem omówień. Przyznaj sobie od 0 do 5 punktów za każdą odpowiedź. Próg to 9/15. Samoocena nie wymaga mikrofonu i dotyczy bieżącego zestawu.
+4. **Test próbny** losuje 100 pytań. W trybie quizu wynik sprawdzany jest osobno dla pierwszych 30 pytań o bezpieczeństwo (minimum 24) i kolejnych 70 (minimum 56). Użyj powtórki błędów, aby wrócić do trudniejszych zagadnień. Dla mieszanego trybu z fiszkami i powtórek częściowych nie wylicza się progów egzaminu.
+
+Test zawiera pytania autorskie z informacją zwrotną. Można uczyć się bez limitu czasu. Na egzaminie pisemnym czas nie przekracza 120 minut. Wymagane szkolenie i sprawdzian praktyczny odbywają się poza aplikacją. Zobacz [akty prawne i źródła](ZRODLA.md).
+
+Prywatnie edytowany kurs zachowuje wcześniejszy materiał. Pełny test jest dostępny, jeśli edycja zawiera co najmniej 30 pytań z pięciu działów bezpieczeństwa i 70 z pozostałych działów.
+
 ## Eksport wszystkich kursów
 
 1. W Fiszce 2.17.0 lub nowszej wybierz **☰ → Kursy i kopia zapasowa → Eksport wszystkich kursów**.

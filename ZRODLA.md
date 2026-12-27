@@ -28,9 +28,13 @@ Quiz „Stopnie służbowe” zawiera autorskie, uproszczone schematy naramienni
 - [Rejestracja jednostek](https://api.sejm.gov.pl/eli/acts/DU/2018/1137/text/U/D20181137Lj.pdf) · art. 3. [Żegluga śródlądowa](https://api.sejm.gov.pl/eli/acts/DU/2001/43/text/U/D20010043Lj.pdf) · art. 37a
 - [Rybołówstwo morskie](https://api.sejm.gov.pl/eli/acts/DU/2015/222/text/U/D20150222Lj.pdf) · art. 90 i 92. [Nowelizacja](https://api.sejm.gov.pl/eli/acts/DU/2026/1755/text/O/D20261755.pdf) · art. 1 pkt 36–37 i art. 18, przepisy o aplikacji od 5 stycznia 2027 r. [Bieżące wytyczne GIRM](https://www.gov.pl/web/girm/rybolowstwo-rekreacyjne)
 
-Kurs „Myślistwo” zawiera autorskie ilustracje 12 gatunków oraz uproszczone schematy tropów, poroża i rogu. Ilustracje przedstawiają przykładowe osobniki. Wygląd zwierząt zmienia się z wiekiem i porą roku. Kurs wprowadza w tematykę łowiecką i nie zastępuje wymaganego szkolenia ani egzaminu.
+**Myślistwo · 2.22.0**. Stan na 27 grudnia 2026 r. Autorskie materiały do nauki teorii na polski egzamin podstawowy. Pytania nie pochodzą z bazy PZŁ. Schematy tropów, poroża i rogu oraz ilustracje 16 gatunków pokazują wybrane cechy. Wygląd zależy m.in. od płci, wieku, pory roku i warunków obserwacji. Przed egzaminem sprawdź komunikaty PZŁ, przed wyjściem w teren również uchwały sejmiku i ograniczenia weterynaryjne.
 
-- [Prawo łowieckie, w szczególności art. 1–3, 8, 8a, 23, 26, 42, 42aa, 42ab, 42b i 46](https://api.sejm.gov.pl/eli/acts/DU/1995/713/text/U/D19950713Lj.pdf)
+- [Rozporządzenie w sprawie uprawnień do wykonywania polowania](https://api.sejm.gov.pl/eli/acts/DU/2010/19/text/O/D20100019.pdf) · § 3–19, szczególnie § 7–8 (100 pytań, 30 o bezpieczeństwie, dwa progi po 80%) i § 10–11 (ustny).
+- [Prawo łowieckie](https://api.sejm.gov.pl/eli/acts/DU/1995/713/text/U/D19950713Lj.pdf) · art. 1–3, 8–10, 15, 23–29, 32–33b, 42–44 i 46–50.
+- [Warunki wykonywania polowania i znakowania tusz wraz z odnośnikami do zmian](https://eli.gov.pl/eli/DU/2005/548/ogl) · w szczególności § 8–20 i 31–33.
+- [Ustawa o broni i amunicji](https://api.sejm.gov.pl/eli/acts/DU/1999/549/text/U/D19990549Lj.pdf) · art. 9, 13, 25, 26 i 32 oraz [przechowywanie broni, § 5](https://api.sejm.gov.pl/eli/acts/DU/2023/364/text/O/D20230364.pdf).
+- [Ochrona gatunkowa zwierząt](https://api.sejm.gov.pl/eli/acts/DU/2022/2380/text/O/D20222380.pdf), [szacowanie szkód](https://api.sejm.gov.pl/eli/acts/DU/2019/776/text/O/D20190776.pdf), [bioasekuracja](https://api.sejm.gov.pl/eli/acts/DU/2020/160/text/O/D20200160.pdf) oraz [mięso na użytek własny, § 7, 9 i 12](https://api.sejm.gov.pl/eli/acts/DU/2026/1091/text/O/D20261091.pdf).
 - [Lista gatunków zwierząt łownych](https://api.sejm.gov.pl/eli/acts/DU/2023/2454/text.html) wraz ze [zmianą obowiązującą od 2 stycznia 2026 r.](https://api.sejm.gov.pl/eli/acts/DU/2025/1286/text/O/D20251286.pdf)
 - [Okresy polowań na zwierzęta łowne, w tym całoroczna ochrona łosia w § 1 ust. 5](https://api.sejm.gov.pl/eli/acts/DU/2023/99/text.html)
 
