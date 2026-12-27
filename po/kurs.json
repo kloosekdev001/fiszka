@@ -1,0 +1,2512 @@
+{
+  "format": "Fiszka",
+  "version": 2,
+  "kind": "course",
+  "category": "Nauka",
+  "images": [],
+  "courses": [
+    {
+      "name": "Przysposobienie obronne",
+      "lessons": [
+        {
+          "title": "Co zostało z lekcji PO",
+          "text": "W dawnym przysposobieniu obronnym łączono wiedzę o obronności państwa z alarmowaniem, ochroną przed skutkami zagrożeń i ratownictwem. Dzisiejszy uczeń może przećwiczyć te umiejętności na planie szkoły. Znajdź dwa wyjścia, punkt zbiórki, apteczkę i defibrylator AED, jeśli jest dostępny.\n\nStary podręcznik pomaga zrozumieć zadania obrony cywilnej. Nazwy organów, sygnały, numery telefonów i procedury mogły się zmienić. Przygotowując ćwiczenie, porównaj wiedzę historyczną z aktualnymi zaleceniami i planem swojej szkoły. Podczas zdarzenia stosuj polecenia służb.",
+          "source": "Do dalszej nauki · Ustawa o ochronie ludności i obronie cywilnej",
+          "img": null,
+          "topic": "Od szkolnego PO do ochrony ludności"
+        },
+        {
+          "title": "Ochrona ludności i obrona cywilna",
+          "text": "Ochrona ludności obejmuje przygotowanie na zagrożenia, ostrzeganie, ratowanie ludzi i zapewnienie warunków przetrwania. W polskiej ustawie z 5 grudnia 2024 r. wprowadzenie stanu wojennego lub nastanie czasu wojny oznacza przejście ochrony ludności w obronę cywilną. Wiele konkretnych zadań pozostaje podobnych.\n\nPo powodzi i po zniszczeniu wodociągu w czasie wojny mogą być potrzebne te same działania. Trzeba ostrzec mieszkańców, dostarczyć bezpieczną wodę i zorganizować zakwaterowanie. Zapamiętaj cel każdego działania. On pomaga zrozumieć podział obowiązków.",
+          "source": "Do dalszej nauki · Ustawa o ochronie ludności i obronie cywilnej",
+          "img": null,
+          "topic": "Od szkolnego PO do ochrony ludności"
+        },
+        {
+          "title": "Kto za co odpowiada",
+          "text": "Wojsko odpowiada za obronę państwa i może wspierać działania ratownicze. Straż pożarna prowadzi m.in. działania ratownicze przy pożarach, wypadkach i skażeniach. Policja zabezpiecza teren i ruch. Ratownictwo medyczne udziela pomocy osobom w nagłym zagrożeniu zdrowotnym. Samorząd przekazuje informacje lokalne i organizuje wsparcie.\n\nPrzy wypadku z uwięzionym kierowcą i rozlanym paliwem zgłoś na 112 oba zagrożenia. Operator potrzebuje opisu, żeby przekazać sprawę odpowiednim służbom. Pytanie o planowane miejsce wydawania wody kieruj do gminy lub wodociągów. Linia alarmowa musi pozostać dostępna dla osób zagrożonych.",
+          "source": "Do dalszej nauki · Ustawa o ochronie ludności i obronie cywilnej",
+          "img": null,
+          "topic": "Od szkolnego PO do ochrony ludności"
+        },
+        {
+          "title": "Ochrona cywilów i znaki ochronne",
+          "text": "Prawo humanitarne chroni ludność cywilną podczas konfliktu zbrojnego. Niebieski trójkąt równoboczny na pomarańczowym tle jest międzynarodowym znakiem rozpoznawczym obrony cywilnej. Czerwony krzyż na białym tle to odrębny chroniony znak. Rozpoznanie symbolu nie wystarcza do ustalenia aktualnego przeznaczenia i dostępności obiektu.\n\nGdy szkoła przyjmuje ewakuowanych, pomagaj w zadaniach przydzielonych przez opiekuna, np. kierowaniu do punktu informacji. Nie umieszczaj samowolnie znaków ochronnych na pojeździe. Nie publikuj wizerunków, list nazwisk ani lokalizacji osób wymagających ochrony.",
+          "source": "Do dalszej nauki · Ustawa o ochronie ludności i obronie cywilnej",
+          "img": null,
+          "topic": "Od szkolnego PO do ochrony ludności"
+        },
+        {
+          "title": "Co oznacza trzyminutowa syrena",
+          "text": "W polskim systemie alarmowania ludności modulowany dźwięk syreny przez trzy minuty oznacza ogłoszenie alarmu. Wysokość dźwięku zmienia się. Sam sygnał nie rozstrzyga, czy chodzi o zagrożenie z powietrza, awarię przemysłową czy inną sytuację.\n\nOddal się od bezpośredniego niebezpieczeństwa i znajdź osłonę. Sprawdź komunikat władz lub służb, np. w radiu, telefonie lub przez szkolny radiowęzeł. Nie czekaj na koniec syreny, jeśli widzisz zagrożenie. Nie wychodź na balkon sprawdzać, co się stało.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji"
+        },
+        {
+          "title": "Odwołanie alarmu i koniec zagrożenia",
+          "text": "Ciągły dźwięk syreny przez trzy minuty oznacza odwołanie alarmu dla ludności. Nie myl stałego tonu z ciszą po sygnale modulowanym. Samo ucichnięcie syreny po trzech minutach ogłaszania alarmu nie oznacza odwołania.\n\nPo odwołaniu sprawdź komunikaty o dalszych ograniczeniach. Jeżeli po powodzi odwołano alarm, a wodociągi nadal zakazują picia wody, przestrzegaj zakazu. Odwołanie jednego ostrzeżenia nie potwierdza sprawności wszystkich instalacji.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji"
+        },
+        {
+          "title": "Alert RCB i zasięg ostrzeżenia",
+          "text": "Alert RCB to wiadomość SMS kierowana do użytkowników telefonów znajdujących się na zagrożonym obszarze. Nie wymaga instalowania aplikacji ani zapisów. Zwróć uwagę na miejsce, czas, rodzaj zagrożenia i konkretne zalecenie. Telefon może być rozładowany albo bez zasięgu, więc przydaje się także radio na baterie.\n\nPrzykład ćwiczeniowy. SMS ostrzega przed burzą od godziny 15 i zaleca unikanie otwartej przestrzeni. Dziś o 16 masz trening na boisku. Pokaż wiadomość prowadzącemu przed wyjściem i ustalcie bezpieczne miejsce zajęć. Nie czekaj na pierwsze wyładowanie.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji"
+        },
+        {
+          "title": "Fałszywy alarm w komunikatorze",
+          "text": "Zrzut ekranu łatwo oderwać od daty i miejsca. Sprawdź pierwotnego nadawcę, pełny tekst, godzinę publikacji, nazwę gminy i aktualizacje. Wejdź samodzielnie na znaną stronę instytucji. Pilna prośba o płatność lub dane logowania w rzekomym alercie to sygnał ostrzegawczy.\n\nKoledzy rozsyłają informację o ewakuacji szkoły. Nie przekazuj niesprawdzonego zrzutu dalej. Zgłoś go nauczycielowi, sprawdź komunikat szkoły lub służb. Jeśli widzisz ogień albo słyszysz rzeczywisty alarm ewakuacyjny, wykonaj procedurę bez czekania na potwierdzenie w internecie.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji"
+        },
+        {
+          "title": "Pierwsze zdanie do operatora",
+          "text": "W Polsce 112 służy do zgłoszeń alarmowych, a 999 łączy z dyspozytorem medycznym. Zacznij od miejsca i zdarzenia. Dodaj liczbę osób, stan poszkodowanych i utrudnienia. Odpowiadaj na pytania, wykonuj polecenia i pozostań na linii zgodnie z instrukcją.\n\nPrzećwicz bez wybierania numeru. „Nowa Wieś, gmina Lipowa, szkoła przy Leśnej 4, wejście od boiska. Jeden dorosły upadł, nie reaguje, oddycha nieprawidłowo. Mam telefon na głośniku”. Taki opis pozwala kierować pomoc, gdy świadek zaczyna resuscytację.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Wezwanie pomocy i łączność awaryjna"
+        },
+        {
+          "title": "Wypadek bez adresu",
+          "text": "W lesie lub na drodze podaj nazwę trasy, kierunek, ostatnią miejscowość, kilometr, numer szlaku lub charakterystyczny obiekt. Odczytaj współrzędne z mapy, jeśli możesz to zrobić bez zwłoki. Powiedz, czy punkt oznacza ciebie, czy osobę potrzebującą pomocy.\n\nJeśli widzisz wypadek po drugiej stronie drogi szybkiego ruchu, zgłoś właściwą jezdnię i kierunek. Nie przebiegaj przez pasy. Na szlaku wyślij osobę do bezpiecznego punktu spotkania z ratownikami tylko po uzgodnieniu i bez pozostawienia poszkodowanego bez opieki.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Wezwanie pomocy i łączność awaryjna"
+        },
+        {
+          "title": "Podział zadań bez chaosu",
+          "text": "Gdy świadków jest wielu, wskaż konkretną osobę, daj jej jedno wykonalne zadanie i poproś o potwierdzenie. „Olu, zadzwoń na 112 i wróć z informacją. Marku, przynieś AED z portierni”. Zawołanie „niech ktoś zadzwoni” sprzyja temu, że każdy liczy na kogoś innego.\n\nPo przyjeździe służb przekaż, co się wydarzyło, jakie objawy zauważono, kiedy rozpoczęto pomoc i co zrobiono. Ustal, czy zgłoszenie faktycznie przyjęto. Jeżeli pojawia się nowe zagrożenie lub zmienia się stan poszkodowanego, przekaż zmianę operatorowi.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Wezwanie pomocy i łączność awaryjna"
+        },
+        {
+          "title": "Kiedy sieć przestaje działać",
+          "text": "Na kartce zapisz numery bliskich, kontakt spoza okolicy i dwa miejsca spotkania. Ustalcie porę prób kontaktu. Przy przeciążeniu sieci krótki SMS może przejść łatwiej niż rozmowa. To sposób na kontakt z rodziną. Zwykłego SMS-a nie traktuj jako uniwersalnej metody zgłaszania na 112.\n\nWłącz oszczędzanie energii, przyciemnij ekran, ogranicz zbędne nagrania i trzymaj telefon gotowy na połączenie od służb. Jeśli próba połączenia alarmowego się nie udaje, poproś konkretną osobę o użycie innego telefonu lub wezwanie pomocy z bezpiecznego miejsca.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Wezwanie pomocy i łączność awaryjna"
+        },
+        {
+          "title": "Zapas wody dla rodziny",
+          "text": "Do wstępnego planowania przyjmij co najmniej 3 litry wody na osobę na dobę na trzy doby. Pomnóż liczbę osób przez liczbę dni i przez 3. Zwiększ zapas przy upale, większych potrzebach zdrowotnych lub wysiłku. Osobno uwzględnij higienę, zwierzęta i dodatkową wodę potrzebną do przygotowania posiłków.\n\nCztery osoby przez trzy doby potrzebują w tym przykładzie 4 × 3 × 3 = 36 litrów. To 24 butelki po 1,5 litra. Przechowuj je z dala od słońca i chemikaliów, regularnie wymieniaj. To zapas domowy. Samo 36 litrów wody waży około 36 kg, więc plan ewakuacji wymaga osobnego przemyślenia.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Pierwsze 72 godziny bez dostaw"
+        },
+        {
+          "title": "Jedzenie bez prądu",
+          "text": "Wybierz produkty, które domownicy jedzą na co dzień, długo zachowują przydatność i wymagają mało wody. Ułóż posiłki na jeden dzień bez gotowania i powtórz plan dla trzech dni. Uwzględnij alergie, dietę niemowląt i ręczny otwieracz do puszek.\n\nW głębi półki ustaw produkty o dłuższej trwałości, z przodu te z krótszą. Przy zakupach uzupełniaj zużyte zapasy. Po długiej przerwie w chłodzeniu nie oceniaj bezpieczeństwa łatwo psującego się jedzenia przez próbowanie. W razie wątpliwości co do temperatury i czasu wyrzuć je.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Pierwsze 72 godziny bez dostaw"
+        },
+        {
+          "title": "Leki, sprzęt i szczególne potrzeby",
+          "text": "Z opiekunem zanotuj nazwy przyjmowanych leków, potrzebny sprzęt i kontakty medyczne. Zapas leków, warunki przechowywania i sposób działania podczas przerwy w zasilaniu ustal z lekarzem lub farmaceutą. Dołącz zapasowe okulary, baterie do aparatu słuchowego i środki higieny według potrzeb.\n\nJeśli ktoś korzysta z urządzenia medycznego zależnego od prądu, ustal wcześniej czas działania baterii, zapasowe źródło zgodne z instrukcją i bezpieczne miejsce z zasilaniem. Przećwicz kontakt z opiekunem. W razie bezpośredniego zagrożenia życia dzwoń na 112 lub 999 bez czekania na rozładowanie baterii.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Pierwsze 72 godziny bez dostaw"
+        },
+        {
+          "title": "Rodzinny plan na kartce",
+          "text": "Zapiszcie miejsce A blisko domu, poza strefą zagrożenia, oraz miejsce B poza osiedlem. Ustalcie, kto odbiera dziecko ze szkoły zgodnie z jej procedurą, kto wspiera seniora i kto ma transporter zwierzęcia. Przydzielcie zastępstwa. Wspólny plan pomaga uniknąć kilku sprzecznych wypraw.\n\nPróba przy stole. Most prowadzący do punktu A zamknięto, telefony nie działają. Każdy wskazuje bezpieczną drogę do B i sposób uzyskania komunikatu. Jeśli obowiązuje nakaz pozostania w budynku lub służby zmieniły trasę, rodzinny plan ustępuje bieżącym poleceniom.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Pierwsze 72 godziny bez dostaw"
+        },
+        {
+          "title": "Plecak na wyjście",
+          "text": "Pakuj według potrzeb. Przygotuj wodę, jedzenie bez gotowania, leki, dokumenty lub zabezpieczone kopie, kontakty na papierze, latarkę, radio, zasilanie, apteczkę, odzież, ochronę przed deszczem i gotówkę w małych nominałach. Umieść ważne rzeczy w wodoodpornych opakowaniach.\n\nPróba. Załóż plecak i przejdź w bezpiecznych warunkach krótki odcinek ze schodami. Sprawdź, czy obie ręce są wolne i czy potrafisz wyjąć latarkę po ciemku. Zmniejsz obciążenie do swoich możliwości. W sytuacji nagłej nie wracaj po plecak i nie czekaj na skompletowanie wyposażenia.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Ewakuacja domu i szkoły"
+        },
+        {
+          "title": "Dwie drogi i punkt zbiórki",
+          "text": "Na planie szkoły odszukaj znak „tu jesteś”. Prześledź wyjście podstawowe i zapasowe. Na korytarzu potwierdź kierunki znakami ewakuacyjnymi. Po alarmie słuchaj prowadzącego, idź spokojnie i nie używaj zwykłej windy. Podczas pożaru zamykaj za sobą drzwi bez zamykania na klucz, jeśli jest to bezpieczne.\n\nDroga, którą codziennie wychodzisz, może być zadymiona. Nie wchodź w dym. Poinformuj opiekuna i skorzystaj z bezpiecznej alternatywy. Na miejscu zbiórki pozostań z grupą. Zgłoś brak koleżanki i jej ostatnią znaną lokalizację. Poszukiwania wewnątrz pozostaw ratownikom.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Ewakuacja domu i szkoły"
+        },
+        {
+          "title": "Pomoc bez odbierania samodzielności",
+          "text": "Zapytaj osobę, jak najlepiej pomóc. Osobie niewidomej przedstaw się i zaproponuj ramię, opowiadając o stopniach i przeszkodach. Osobie niesłyszącej pokaż krótki komunikat tekstowy i kierunek. Nie chwytaj nagle za rękę i nie rozdzielaj z psem asystującym.\n\nJeżeli schody są niedostępne dla osoby na wózku, uruchom ustaloną procedurę asysty. Podaj koordynatorowi i służbom kondygnację, dokładne miejsce i liczbę oczekujących. Nie wykonuj improwizowanego przenoszenia po schodach. Z ustalonego miejsca oczekiwania korzystaj zgodnie z planem i sytuacją.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Ewakuacja domu i szkoły"
+        },
+        {
+          "title": "Ewakuacja zarządzona przez służby",
+          "text": "Z komunikatu wypisz obszar, czas wyjścia, punkt zbiórki, sposób przewozu i drogi wyłączone z użycia. Ubierz się odpowiednio, zabierz przygotowany plecak, leki i potrzebne pomoce. Media odłączaj tylko wtedy, gdy jest to bezpieczne i zgodne z instrukcją. Nigdy nie opóźniaj pilnej ewakuacji.\n\nW punkcie przyjęcia zgłoś osoby wymagające pomocy, potrzebę leków i fakt rozdzielenia rodziny. Nie wracaj przez zamkniętą drogę, nawet gdy z daleka osiedle wygląda spokojnie. Poczekaj na zgodę właściwych służb. Ukryte szkody mogą dotyczyć prądu, gazu albo konstrukcji.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Ewakuacja domu i szkoły"
+        },
+        {
+          "title": "Wyjść czy pozostać w środku",
+          "text": "Zacznij od ustalenia, gdzie znajduje się źródło zagrożenia. Pożar w twoim mieszkaniu wymaga bezpiecznego wyjścia. Chmura niebezpiecznej substancji na zewnątrz może wymagać zamknięcia się w budynku. Przemieszczenie przez chmurę zwiększa narażenie. Uwzględnij oficjalne polecenia i zmiany sytuacji.\n\nPorównaj dwa komunikaty. „Mieszkańcy ulicy Leśnej pozostają w domach” i „Mieszkańcy ulicy Polnej udają się do szkoły nr 2”. Sąsiednie ulice mogą mieć inne warunki. Odszukaj swoją lokalizację i sprawdź czas komunikatu. Nie kopiuj decyzji osoby z innego obszaru.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Schronienie i zagrożenie z powietrza"
+        },
+        {
+          "title": "Gdzie szukać osłony",
+          "text": "W spokojnym czasie sprawdź w gminie informacje o miejscach schronienia. Ustal dojście od domu i od szkoły oraz dostępność dla osób o ograniczonej mobilności. Schron, ukrycie i miejsce doraźnego schronienia mogą zapewniać różny poziom ochrony. Zwykła piwnica nie gwarantuje ochrony przed skażeniem ani zalaniem.\n\nPrzejdź dozwoloną trasę za dnia. Zaznacz przeszkody, np. zamkniętą bramę, i przygotuj drugie dojście. Nie wchodź samowolnie do zamkniętych obiektów. Po ogłoszeniu zagrożenia korzystaj z dostępnej bezpiecznej osłony zgodnie z poleceniami. Nie trać czasu na szukanie odległego idealnego obiektu.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Schronienie i zagrożenie z powietrza"
+        },
+        {
+          "title": "Odłamki, szyby i osłona głowy",
+          "text": "Podczas bezpośredniego zagrożenia wybuchem odsuń się od okien, szklanych drzwi i fasad. Gdy nie ma czasu na dojście do wyznaczonego miejsca, wybierz osłonięte wnętrze stabilnego budynku, możliwie daleko od ścian zewnętrznych. Przyjmij niską pozycję i chroń głowę oraz kark.\n\nNa zewnątrz szukaj solidnej osłony. Gdy brak budynku i wybuch jest bezpośrednim zagrożeniem, wykorzystaj bezpieczne obniżenie terenu, połóż się nisko i osłoń głowę. Oddal się od pojazdów i przeszkleń, jeśli możesz. Nie podchodź do miejsca uderzenia ani do szczątków.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Schronienie i zagrożenie z powietrza"
+        },
+        {
+          "title": "Gdy budynek został uszkodzony",
+          "text": "Po wstrząsie oceń pożar, zapach gazu, odłamki i uszkodzenia. Jeśli bezpieczna droga wyjścia jest dostępna, wydostań się z zagrożonego budynku i odejdź od elewacji. Nie korzystaj z windy. Nie dotykaj kabli, nie wracaj po rzeczy i nie wchodź do konstrukcji grożącej zawaleniem.\n\nJeśli jesteś uwięziony, zgłoś na 112 adres, piętro i możliwie dokładne położenie. Osłoń usta i nos przed pyłem, nie używaj ognia. Zamiast stale krzyczeć, oszczędzaj siły i dawaj krótkie sygnały, np. gwizdkiem lub stukaniem w dostępny stabilny element. Nie przesuwaj ciężkich podpór.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Schronienie i zagrożenie z powietrza"
+        },
+        {
+          "title": "Ogień w mieszkaniu",
+          "text": "Ostrzeż innych i kieruj się do bezpiecznego wyjścia. Zamknij za sobą drzwi, jeśli możesz to zrobić bez zwłoki. Ograniczysz dopływ powietrza i przemieszczanie się dymu. Z bezpiecznego miejsca zadzwoń na 112. Podaj piętro, mieszkanie, liczbę osób i informację o uwięzionych.\n\nJeśli ktoś już zgłasza pożar, zajmij się bezpiecznym wyjściem. Nie ukrywaj się w szafie ani pod łóżkiem. Nie wracaj po zwierzę. Przekaż ratownikom, w którym pomieszczeniu może przebywać. Na zewnątrz nie blokuj dojazdu straży.",
+          "source": "Do dalszej nauki · Państwowa Straż Pożarna",
+          "img": null,
+          "topic": "Pożar, dym i ewakuacja"
+        },
+        {
+          "title": "Dym odciął klatkę schodową",
+          "text": "Jeżeli pożar jest poza mieszkaniem, a jedyne wyjście prowadzi przez gęsty dym, nie wchodź na klatkę. Zamknij drzwi, zadzwoń na 112 i podaj dokładne miejsce pobytu oraz liczbę osób. Ogranicz napływ dymu przez szczeliny, jeśli to bezpieczne.\n\nPrzejdź do możliwie bezpiecznego pokoju z oknem lub na balkon wolny od dymu i płomieni. Zasygnalizuj obecność ratownikom. Pozostań w kontakcie ze służbami. Nie skacz. Mokra chusta nie chroni przed tlenkiem węgla ani brakiem tlenu. Niska pozycja nie zmienia gęstego dymu w bezpieczną drogę.",
+          "source": "Do dalszej nauki · Państwowa Straż Pożarna",
+          "img": null,
+          "topic": "Pożar, dym i ewakuacja"
+        },
+        {
+          "title": "Płonący olej i granice gaszenia",
+          "text": "Woda w gorącym tłuszczu gwałtownie paruje i rozrzuca płonące krople. Nigdy nie polewaj nią oleju i nie przenoś płonącej patelni. Ostrzeż domowników. W razie pożaru zaalarmuj straż. Priorytetem jest swobodna droga odwrotu.\n\nTylko przy małym ogniu, gdy można bezpiecznie działać bez sięgania nad płomieniem, wyłącz grzanie i nasuń dopasowaną metalową pokrywkę. Pozostaw do ostygnięcia. Przy braku bezpiecznych warunków od razu się wycofaj. Gaśnica do tłuszczów kuchennych ma oznaczenie F. Użycia ucz się pod nadzorem.",
+          "source": "Do dalszej nauki · Państwowa Straż Pożarna",
+          "img": null,
+          "topic": "Pożar, dym i ewakuacja"
+        },
+        {
+          "title": "Czujki i nocna próba",
+          "text": "Czujka dymu ostrzega o produktach pożaru, a czujka czadu o niebezpiecznym stężeniu tlenku węgla. Jedna funkcja nie zastąpi drugiej, chyba że jest to odpowiednie urządzenie wielofunkcyjne. Montaż, testowanie i wymianę prowadź zgodnie z instrukcją producenta.\n\nSprawdźcie z dorosłym, czy alarm słychać w sypialniach przy zamkniętych drzwiach i czy osoba niedosłysząca ma skuteczne powiadomienie. Ustalcie wyjście nocne. Do testu użyjcie funkcji testowej urządzenia. Nie rozpalajcie ognia i nie wytwarzajcie czadu.",
+          "source": "Do dalszej nauki · Państwowa Straż Pożarna",
+          "img": null,
+          "topic": "Pożar, dym i ewakuacja"
+        },
+        {
+          "title": "Zapach gazu w kuchni",
+          "text": "Gaz paliwowy może utworzyć z powietrzem mieszaninę wybuchową. W pomieszczeniu nie używaj telefonu, dzwonka, zapalniczki ani przełączników. Nawet wyłączenie światła może spowodować iskrę. Ostrzeż głosem i wyjdź. Nie szukaj miejsca wycieku.\n\nOtwórz okno ręcznie lub zamknij dostępny zawór wyłącznie wtedy, gdy jest to od razu bezpieczne, potrafisz to zrobić i nie opóźnia to wyjścia. Z zewnątrz powiadom pogotowie gazowe 992, a w razie zagrożenia ludzi dzwoń na 112. Nie wracaj bez zgody służb.",
+          "source": "Do dalszej nauki · Państwowa Straż Pożarna",
+          "img": null,
+          "topic": "Gaz, czad i brak prądu"
+        },
+        {
+          "title": "Ból głowy u kilku osób",
+          "text": "Czad jest bezbarwny i bezwonny. Powstaje podczas niepełnego spalania. Jednoczesny ból głowy, nudności, senność lub zawroty głowy u kilku osób w pomieszczeniu z urządzeniem spalającym paliwo mogą wskazywać na zatrucie. Nie czekaj na zapach ani na alarm czujki.\n\nOstrzeż innych, opuść zagrożone miejsce, wyjdź na świeże powietrze i dzwoń na 112. Powiedz o podejrzeniu czadu. Nie wracaj bez zabezpieczenia po nieprzytomną osobę, wskaż jej miejsce ratownikom. Poprawa po wyjściu nie wyklucza potrzeby pilnej oceny medycznej.",
+          "source": "Do dalszej nauki · Państwowa Straż Pożarna",
+          "img": null,
+          "topic": "Gaz, czad i brak prądu"
+        },
+        {
+          "title": "Zerwana linia i porażenie",
+          "text": "Leżący przewód może pozostawać pod napięciem, nawet gdy nie iskrzy. Prąd może rozchodzić się w ziemi i wodzie. Trzymaj duży odstęp, ostrzeż przechodniów i zgłoś zagrożenie na 112. Nie zbliżaj się, żeby odczytać oznaczenie słupa. Awarię sieci energetycznej zgłasza się także pod 991.\n\nPrzy porażeniu z domowego urządzenia nie chwytaj poszkodowanego, dopóki prąd nie został bezpiecznie odłączony. Jeśli bez ryzyka można użyć właściwego wyłącznika, odłącz zasilanie. Gdy miejsce jest bezpieczne, oceń reakcję i oddech oraz wykonuj polecenia dyspozytora. Potrzebna jest ocena medyczna.",
+          "source": "Do dalszej nauki · Państwowa Straż Pożarna",
+          "img": null,
+          "topic": "Gaz, czad i brak prądu"
+        },
+        {
+          "title": "Awaria zasilania w zimie",
+          "text": "Używaj latarek. Ogranicz otwieranie lodówki. Odłącz wrażliwe urządzenia, jeśli jest bezpiecznie. Sprawdź sytuację domowników zależnych od ogrzewania lub urządzeń medycznych. Ubierz się warstwowo i zaplanuj przejście do ogrzewanego miejsca, zanim dojdzie do wychłodzenia.\n\nNigdy nie ogrzewaj mieszkania grillem, kuchenką turystyczną ani piekarnikiem gazowym. Agregat spalinowy powinien pracować na otwartej przestrzeni z dala od okien, drzwi i wlotów powietrza, zgodnie z instrukcją. Otwarty garaż i balkon przy oknach nie są bezpiecznym rozwiązaniem.",
+          "source": "Do dalszej nauki · Państwowa Straż Pożarna",
+          "img": null,
+          "topic": "Gaz, czad i brak prądu"
+        },
+        {
+          "title": "Zanim woda odetnie wyjście",
+          "text": "Obserwuj ostrzeżenia hydrologiczne i komunikaty gminy. Przygotuj dokumenty, leki, wodę oraz drogę na wyżej położony teren. Zgłoś wcześniej osoby potrzebujące przewozu. Jeśli jest czas i nie ma zagrożenia, przenieś wartościowe rzeczy wyżej. Nie schodź do zalewanej piwnicy.\n\nPo zarządzeniu ewakuacji rusz zgodnie z poleceniami. Nie czekaj, aż woda dotrze do progu. Niżej położony przejazd lub most może zostać odcięty wcześniej niż dom. Nie chodź na wały oglądać fali. Pozostaw miejsce dla osób prowadzących akcję.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Powódź i bezpieczeństwo nad wodą"
+        },
+        {
+          "title": "Zalany przejazd",
+          "text": "Mętna woda zasłania wyrwy, studzienki i uszkodzenia drogi. Nurt może przewrócić człowieka i porwać pojazd. Nie próbuj przejść, przejechać rowerem ani przekonać kierowcy do wjazdu. Zawróć przed wodą i wybierz drogę dopuszczoną przez służby.\n\nGdy woda odetnie wyjście, przejdź w wyższe bezpieczne miejsce z możliwością sygnalizowania i dalszego wyjścia. Unikaj zamkniętego strychu bez drogi ratunku. Zadzwoń na 112, podaj liczbę osób, położenie i tempo podnoszenia wody.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Powódź i bezpieczeństwo nad wodą"
+        },
+        {
+          "title": "Po opadnięciu wody",
+          "text": "Wracaj po dopuszczeniu terenu przez służby. Pęknięcia ścian, zapach gazu i przewody w wodzie wymagają wycofania się oraz zgłoszenia. Nie uruchamiaj zalanych instalacji i urządzeń przed sprawdzeniem przez specjalistę. Sprzątanie uzgodnij z dorosłymi i zadbaj o ochronę skóry.\n\nZalana studnia wymaga oceny zgodnie z zaleceniami sanitarnymi. Do picia, mycia zębów i przygotowania jedzenia używaj wody uznanej za bezpieczną. Gotowanie nie usuwa wielu zanieczyszczeń chemicznych. Wyrzuć żywność, która miała kontakt z wodą powodziową. Sprawdź komunikat sanepidu.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Powódź i bezpieczeństwo nad wodą"
+        },
+        {
+          "title": "Pomoc z brzegu i przy załamaniu lodu",
+          "text": "Osoba tonąca może być cicha i niezdolna do wołania. Wezwij ratownika, wskaż konkretną osobę do telefonu na 112 i obserwuj ostatnie położenie poszkodowanego. Z bezpiecznego brzegu rzuć koło lub inny wyporny przedmiot. Nie wchodź do wody bez odpowiednich umiejętności i zabezpieczenia.\n\nGdy lód załamał się pod człowiekiem, nie wbiegaj na taflę. Z brzegu, jeżeli możesz bezpiecznie, podaj długi przedmiot lub rzuć środek wypornościowy. Po wydobyciu oceń oddech. Przy braku prawidłowego oddechu postępuj według dyspozytora. W utonięciu szczególnie ważne są oddechy ratownicze.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Powódź i bezpieczeństwo nad wodą"
+        },
+        {
+          "title": "Burza na otwartym terenie",
+          "text": "Gdy słyszysz grzmot, jesteś w zasięgu zagrożenia piorunem. Zejdź z wody i boiska. Najlepszym schronieniem jest solidny budynek lub zamknięty samochód z metalowym dachem. Wiata, namiot, samotne drzewo i otwarta trybuna nie zapewniają podobnej ochrony.\n\nJeżeli jesteście grupą bez dostępu do schronienia, oddalcie się od wzniesień, samotnych drzew i metalowych ogrodzeń. Nie kładźcie się płasko na ziemi. W drodze do bezpiecznego miejsca nie skupiajcie się ciasno. Do aktywności na otwartej przestrzeni wróćcie najwcześniej 30 minut po ostatnim grzmocie i po ustąpieniu zagrożenia.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Burza, upał i wychłodzenie"
+        },
+        {
+          "title": "Wichura i spadające przedmioty",
+          "text": "Przed nadejściem silnego wiatru zabezpiecz z dorosłym luźne rzeczy na balkonie i zamknij okna. Sprawdź prognozę przed drogą do szkoły. Gdy zaczyna się wichura, nie wychodź na dach ani na balkon ratować przedmiotów. Odsuń się od okien.\n\nNa ulicy unikaj drzew, rusztowań, reklam, lekkich konstrukcji i przewodów. Poszukaj stabilnego budynku. Po przejściu wichury nie zbliżaj się do nadłamanych konarów. Jeśli gałąź zwisa nad uczęszczanym wejściem, ostrzeż innych z dystansu i zgłoś zagrożenie.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Burza, upał i wychłodzenie"
+        },
+        {
+          "title": "Udar cieplny",
+          "text": "Ból głowy, osłabienie i zawroty po pracy w upale wymagają przerwy, chłodu i obserwacji. Splątanie, zaburzenia przytomności lub drgawki po ekspozycji na gorąco sugerują udar cieplny. Skóra może być spocona. Nie czekaj na pomiar temperatury, żeby wezwać 112.\n\nRozpocznij chłodzenie równolegle z wezwaniem pomocy. Przenieś osobę w cień, jeśli bezpiecznie, usuń nadmiar odzieży, zwilżaj skórę chłodną wodą i zapewnij ruch powietrza. Obserwuj oddech. Osobie splątanej, sennej lub nieprzytomnej nie podawaj nic do picia. Wykonuj instrukcje dyspozytora.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Burza, upał i wychłodzenie"
+        },
+        {
+          "title": "Wychłodzenie po przemoczeniu",
+          "text": "Wychłodzenie jest możliwe także powyżej zera. Wiatr i mokra odzież przyspieszają utratę ciepła. Dreszcze, niewyraźna mowa, niezgrabność i narastająca senność są niepokojące. Ustanie dreszczy przy pogorszeniu kontaktu może oznaczać pogłębienie wychłodzenia.\n\nPrzy zaburzeniach świadomości lub znacznym wychłodzeniu dzwoń na 112. Obchodź się z osobą delikatnie. Osłoń od wiatru i zimnego gruntu, w schronieniu zastąp mokrą odzież suchą, otul także głowę bez zasłaniania twarzy. Nie rozcieraj kończyn, nie podawaj alkoholu i nie stosuj gorącej kąpieli. Kontroluj oddech.",
+          "source": "Do dalszej nauki · Rządowe Centrum Bezpieczeństwa",
+          "img": null,
+          "topic": "Burza, upał i wychłodzenie"
+        },
+        {
+          "title": "Awaria chemiczna w pobliżu szkoły",
+          "text": "Widzisz nietypową chmurę przy zakładzie lub uszkodzonej cysternie. Nie podchodź i nie rozpoznawaj substancji węchem. Oddal się od źródła i toru przemieszczania chmury. Jeżeli znajdujesz się na jej drodze i możesz to bezpiecznie zrobić, wychodź poprzecznie do kierunku wiatru. Z bezpiecznego miejsca wezwij 112.\n\nGdy służby polecają schronienie w budynku, wejdź do środka, zamknij okna, drzwi i nawiewy powietrza zewnętrznego zgodnie z instrukcją, wyłącz urządzenia pobierające powietrze z zewnątrz. Przejdź do wskazanego pomieszczenia. Nie zakładaj, że piwnica jest bezpieczna dla każdej substancji.",
+          "source": "Do dalszej nauki · Państwowa Agencja Atomistyki",
+          "img": null,
+          "topic": "Skażenia i ochrona indywidualna"
+        },
+        {
+          "title": "Co zatrzymuje maska",
+          "text": "Filtr cząstek, np. prawidłowo dopasowana półmaska FFP2, może ograniczać wdychanie części pyłów i aerozoli. Nie zabezpiecza przed tlenkiem węgla, wieloma gazami ani brakiem tlenu. Mokra chusta i zwykła maseczka nie tworzą ochrony do wejścia w strefę skażenia.\n\nKtoś zasłabł w zamkniętym zbiorniku. Nie wchodź za nim nawet w masce przeciwpyłowej. Zabezpiecz dostęp z bezpiecznego miejsca, zadzwoń na 112 i podaj, ile osób jest w środku. Ratownicy potrzebują informacji o możliwej niebezpiecznej atmosferze.",
+          "source": "Do dalszej nauki · Państwowa Agencja Atomistyki",
+          "img": null,
+          "topic": "Skażenia i ochrona indywidualna"
+        },
+        {
+          "title": "Zagrożenie radiacyjne",
+          "text": "Promieniowanie i skażenie to różne pojęcia. Skażenie oznacza obecność substancji promieniotwórczej np. na ubraniu. Narażenie zewnętrzne ogranicza krótszy czas, większa odległość od źródła i odpowiednia osłona. Przy komunikacie o zagrożeniu schroń się zgodnie z instrukcją, najlepiej w głębi solidnego budynku z dala od okien.\n\nŚledź komunikaty Państwowej Agencji Atomistyki i służb. Jodek potasu chroni tarczycę przed określonym zagrożeniem związanym z radioaktywnym jodem. Przyjmuje się go tylko po wyraźnym zaleceniu władz dla danej grupy i zgodnie z przekazaną instrukcją. Płyn Lugola i sól nie stanowią domowego zamiennika.",
+          "source": "Do dalszej nauki · Państwowa Agencja Atomistyki",
+          "img": null,
+          "topic": "Skażenia i ochrona indywidualna"
+        },
+        {
+          "title": "Pył na ubraniu i higiena",
+          "text": "Po możliwym kontakcie z pyłem promieniotwórczym przejdź do schronienia i stosuj zalecenia służb. Ostrożnie zdejmij wierzchnią odzież bez strzepywania. Zamknij ją w worku i odłóż z dala od ludzi oraz zwierząt. Chroni to pozostałych przed przenoszeniem pyłu.\n\nUmyj odsłoniętą skórę letnią wodą i mydłem bez szorowania, włosy delikatnie szamponem bez odżywki. Załóż czystą odzież. Nie stosuj wybielaczy na skórę. Przy nieznanej substancji chemicznej nie przenoś automatycznie tej procedury. Uzyskaj pilne instrukcje od 112.",
+          "source": "Do dalszej nauki · Państwowa Agencja Atomistyki",
+          "img": null,
+          "topic": "Skażenia i ochrona indywidualna"
+        },
+        {
+          "title": "Nie reaguje na głos",
+          "text": "Upewnij się, że miejsce jest bezpieczne. Zwróć się głośno do osoby i delikatnie porusz jej ramionami. Gdy dorosły nie reaguje, natychmiast wezwij pomoc pod 112 lub 999, najlepiej na głośniku. Poproś kogoś o przyniesienie AED. Oceń oddech podczas łączenia się z dyspozytorem.\n\nUdrożnij drogi oddechowe przez odchylenie głowy i uniesienie żuchwy za brodę. Przez najwyżej 10 sekund patrz, słuchaj i wyczuwaj oddech. Pojedyncze westchnienia i rzadkie, głośne łapanie powietrza nie są prawidłowym oddychaniem. W razie wątpliwości postępuj jak przy zatrzymaniu krążenia.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech"
+        },
+        {
+          "title": "Uciskanie klatki piersiowej",
+          "text": "Gdy dorosły nie reaguje i nie oddycha prawidłowo, rozpocznij resuscytację krążeniowo-oddechową (RKO). Ułóż nasadę dłoni pośrodku klatki na dolnej połowie mostka, drugą dłoń na niej. Przy wyprostowanych łokciach uciskaj 100–120 razy na minutę na głębokość 5–6 cm. Pozwól klatce wrócić po każdym ucisku.\n\nJeśli potrafisz i możesz, po 30 uciśnięciach wykonaj 2 oddechy, każdy przez około sekundę do widocznego uniesienia klatki. Jeśli nie, prowadź ciągłe uciski. Ograniczaj przerwy. Kontynuuj do przejęcia przez pomoc, powrotu prawidłowych oznak życia z oddechem, wyczerpania lub zagrożenia. Ćwicz wyłącznie na fantomie.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech"
+        },
+        {
+          "title": "Defibrylator AED",
+          "text": "Włącz AED i słuchaj poleceń. Odsłoń klatkę i w razie potrzeby szybko osusz miejsca przyklejenia elektrod. Naklej elektrody według rysunków. Gdy jest drugi ratownik, niech w tym czasie kontynuuje uciski, dopóki urządzenie nie poleci odsunąć się.\n\nPodczas analizy i wyładowania nikt nie dotyka poszkodowanego. Sprawdź to wzrokiem i głośno uprzedź innych. Po wyładowaniu lub komunikacie, że wyładowanie nie jest zalecane, niezwłocznie wróć do RKO zgodnie z poleceniami. AED nie zaleca wstrząsu we wszystkich rytmach zatrzymania krążenia.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech"
+        },
+        {
+          "title": "Nieprzytomny oddycha prawidłowo",
+          "text": "Jeżeli nieprzytomny dorosły oddycha prawidłowo i nie podejrzewasz urazu, ułóż go w pozycji bocznej bezpiecznej. Utrzymuj drożność dróg oddechowych, osłoń od zimna, pozostań przy nim i stale obserwuj oddech. Niczego nie podawaj do ust.\n\nPrzy podejrzeniu urazu ogranicz przemieszczanie i postępuj według dyspozytora. Drożność dróg oddechowych ma pierwszeństwo. Jeśli oddech przestaje być prawidłowy, powiadom dyspozytora, ułóż na plecach i rozpocznij RKO. Pozycja boczna wymaga ponownej oceny stanu.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech"
+        },
+        {
+          "title": "Silne krwawienie",
+          "text": "Wezwij 112 i jak najszybciej zastosuj mocny, ciągły ucisk bezpośrednio na krwawiące miejsce, najlepiej przez opatrunek lub czysty materiał. Jeśli są dostępne, załóż rękawiczki. Przy wbitym przedmiocie uciskaj wokół niego i nie wyjmuj go. Ogranicz utratę ciepła poszkodowanego.\n\nNie odrywaj opatrunku co chwilę, by zajrzeć pod spód. Utrzymuj skuteczny ucisk. Przy zagrażającym życiu krwotoku z kończyny, którego nie udaje się zatamować uciskiem, potrzebna może być przeznaczona do tego opaska uciskowa. Działaj zgodnie z instrukcją dyspozytora i przeszkoleniem. Zanotuj godzinę założenia, nie luzuj jej samodzielnie.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz"
+        },
+        {
+          "title": "Oparzenie gorącą wodą",
+          "text": "Przerwij kontakt ze źródłem ciepła. Zdejmij biżuterię i luźną odzież w pobliżu oparzenia, jeśli nie przywarła. Chłodź oparzone miejsce chłodną bieżącą wodą przez około 20 minut. Nie używaj lodu, tłuszczu ani pasty do zębów. Chroń resztę ciała przed wychłodzeniem.\n\nPo chłodzeniu osłoń ranę luźno jałowym nieprzylegającym opatrunkiem. Nie przekłuwaj pęcherzy. Przy oparzeniu rozległym, głębokim, obejmującym twarz lub podejrzeniu uszkodzenia dróg oddechowych wezwij pilnie pomoc równolegle z pierwszą pomocą. Chrypka i duszność po pożarze są szczególnie niebezpieczne.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz"
+        },
+        {
+          "title": "Wypadek rowerowy i podejrzenie urazu",
+          "text": "Zabezpiecz siebie i ostrzeż nadjeżdżających bez wchodzenia na jezdnię. Przy utracie przytomności, zaburzeniach mowy, silnym bólu szyi lub poważnym mechanizmie urazu wezwij 112. Nie próbuj nastawiać kończyny ani sprawdzać zakresu ruchu szyi. Poproś przytomną osobę, żeby pozostała w bezruchu.\n\nPrzemieszczaj poszkodowanego tylko, gdy wymaga tego bezpieczeństwo lub ratowanie życia. Przy nieprawidłowym oddechu nie opóźniaj RKO z obawy przed urazem. Przekaż ratownikom przebieg upadku, utratę przytomności i zmiany w zachowaniu. Po urazie głowy z objawami nie wraca się tego dnia do sportu.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz"
+        },
+        {
+          "title": "Zadławienie dorosłego",
+          "text": "Gdy osoba skutecznie kaszle i może mówić, zachęcaj do kaszlu i obserwuj. Przy nieskutecznym kaszlu, niemożności mówienia lub oddychania wezwij 112. U pochylonego dorosłego wykonaj do 5 uderzeń między łopatkami, oceniając skutek po każdym. Gdy nie pomagają, wykonaj do 5 uciśnięć nadbrzusza.\n\nPowtarzaj naprzemiennie obie serie, dopóki jest to potrzebne i osoba pozostaje przytomna. W zaawansowanej ciąży lub przy niemożności objęcia brzucha stosuje się uciśnięcia klatki zamiast nadbrzusza. Po utracie przytomności rozpocznij RKO i wykonuj polecenia dyspozytora. Nie szukaj przedmiotu palcem na ślepo. Po uciskach potrzebna jest ocena medyczna.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz"
+        },
+        {
+          "title": "Skala i długość marszu",
+          "text": "Skala 1 do 25 000 oznacza, że 1 cm na mapie to 25 000 cm w terenie. Podziel przez 100, a otrzymasz 250 metrów. Na mapie 1 do 50 000 ten sam centymetr oznacza 500 metrów. Upewnij się, że wydruk nie został przeskalowany. Na powiększonej kopii korzystaj z podziałki liniowej wydrukowanej razem z mapą.\n\nDroga składa się z trzech odcinków o długościach 2 cm, 3 cm i 1 cm na oryginalnej mapie 1 do 25 000. Suma 6 cm × 250 m daje 1500 m. Odcinek prosty między końcami może być krótszy, lecz na trasie trzeba ominąć rzekę lub ogrodzenie.",
+          "source": "Do dalszej nauki · Geoportal · mapy",
+          "img": null,
+          "topic": "Terenoznawstwo i droga bez GPS"
+        },
+        {
+          "title": "Północ i azymut",
+          "text": "Azymut to kąt mierzony od kierunku północy zgodnie z ruchem wskazówek zegara. Wschód to 90°, południe 180°, zachód 270°. Na prostej mapie ćwiczebnej z zaznaczoną północą ustaw ją zgodnie z otoczeniem i potwierdź kierunki po dwóch widocznych obiektach.\n\nW prostym ćwiczeniu azymut powrotny różni się o 180°. Dla 60° dodaj 180° i otrzymasz 240°. Dla 250° odejmij 180° i otrzymasz 70°. Odsuń kompas od metalu i urządzeń elektrycznych. W rzeczywistej nawigacji uwzględnij oznaczenia północy na mapie i deklinację. Sam kierunek nie przesądza o możliwości przejścia.",
+          "source": "Do dalszej nauki · Geoportal · mapy",
+          "img": null,
+          "topic": "Terenoznawstwo i droga bez GPS"
+        },
+        {
+          "title": "Wybór drogi ewakuacji",
+          "text": "Odczytaj legendę mapy, rzeki, mosty i różnice wysokości. Gęsto ułożone poziomice przy tym samym cięciu oznaczają bardziej stromy stok. Zaznacz drogę podstawową i rezerwową. Obie powinny być dostępne dla najmniej mobilnej osoby w grupie.\n\nTrasa A ma 800 m i wiedzie przez zalany tunel. Trasa B ma 1,4 km i biegnie wyżej po drodze otwartej przez służby. Wybierz B, jeżeli pozostaje bezpieczna. Przy planistycznym tempie 3 km/h przejście 1,4 km zajmie około 28 minut, do czego trzeba dodać zapas na postoje i przeszkody.",
+          "source": "Do dalszej nauki · Geoportal · mapy",
+          "img": null,
+          "topic": "Terenoznawstwo i droga bez GPS"
+        },
+        {
+          "title": "Zgubienie szlaku",
+          "text": "Zatrzymaj grupę w bezpiecznym miejscu. Policz uczestników i ustal ostatni pewny punkt. Sprawdź oznaczenia szlaku, mapę i położenie względem rozpoznawalnych obiektów. Nie wysyłaj pojedynczych uczniów w różne kierunki. Jeżeli narasta zagrożenie, wcześniej wezwij pomoc.\n\nPrzekaż nazwę szlaku, ostatni drogowskaz, kierunek marszu, czas od punktu, współrzędne, stan grupy i zapas baterii. Zapis 50,1° północnej szerokości i 19,9° wschodniej długości podaj z nazwami obu wartości. Po uzgodnieniu miejsca oczekiwania nie odchodź bez powiadomienia, chyba że grozi ci niebezpieczeństwo.",
+          "source": "Do dalszej nauki · Geoportal · mapy",
+          "img": null,
+          "topic": "Terenoznawstwo i droga bez GPS"
+        },
+        {
+          "title": "Znalezisko w lesie",
+          "text": "Zardzewiały przedmiot przypominający amunicję traktuj jako niebezpieczny. Nie dotykaj go, nie obracaj ani nie przenoś. Odległy czas wojny nie gwarantuje bezpieczeństwa. Ostrzeż grupę i ostrożnie wycofaj się tą samą bezpieczną drogą. W okolicy mogą leżeć inne niebezpieczne przedmioty.\n\nZ bezpiecznego miejsca zgłoś znalezisko na 112. Wskaż lokalizację względem ścieżki, skrzyżowania lub charakterystycznego drzewa. Powstrzymaj innych przed zbliżaniem się, samemu zachowując dystans. Nie wracaj po zdjęcie ani nie wbijaj przy przedmiocie znaczników.",
+          "source": "Do dalszej nauki · Policja",
+          "img": null,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie"
+        },
+        {
+          "title": "Podejrzany pakunek",
+          "text": "Porzucony bagaż na dworcu lub nieznany pakunek po otrzymaniu groźby wymaga zgłoszenia obsłudze, ochronie albo policji. Nie otwieraj, nie przestawiaj i nie próbuj sam ustalać zawartości. Oddal się i ostrzeż innych. Telefonu użyj z bezpiecznej odległości.\n\nPrzekaż zaobserwowane fakty, np. położenie, wygląd i czas zauważenia. Nie rozpowszechniaj przypuszczeń o sprawcy. Jeśli zarządzono ewakuację, wybierz wskazaną drogę oddalającą od pakunku. Nie wracaj po plecak pozostawiony obok.",
+          "source": "Do dalszej nauki · Policja",
+          "img": null,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie"
+        },
+        {
+          "title": "Zagrożenie przemocą w szkole",
+          "text": "Gdy istnieje bezpieczna droga oddalająca od bezpośredniego zagrożenia, wyjdź bez rzeczy, ostrzeż innych po drodze i wezwij pomoc z bezpiecznego miejsca. Nie zbliżaj się, żeby nagrywać. Nie myl takiego zdarzenia ze zwykłą ewakuacją pożarową. Droga do punktu zbiórki może być niebezpieczna.\n\nJeżeli bezpieczne wyjście jest odcięte, schroń się zgodnie z procedurą szkoły. Zamknij drzwi, odsuń się od okien i drzwi, wycisz telefon także z wibracji. Powiadom 112, gdy można to zrobić bez narażania innych. Wykonuj polecenia policji i trzymaj dłonie widoczne.",
+          "source": "Do dalszej nauki · Policja",
+          "img": null,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie"
+        },
+        {
+          "title": "Szczątki drona i uszkodzona bateria",
+          "text": "Nie dotykaj obcego drona ani fragmentów urządzenia po upadku. Mogą mieć ostre krawędzie, uszkodzone akumulatory lub inne niebezpieczne elementy. Nie próbuj odłączać przewodów ani zabierać podzespołów. Oddal się, ostrzeż ludzi i powiadom służby przez 112.\n\nGdy widać dym, odsuń się od niego i przekaż informację o dymieniu. Podaj dokładne położenie służbom. Nie publikuj lokalizacji zdarzenia, zdjęć działań służb i ruchów wojsk w czasie rzeczywistym. Zbieranie materiału do internetu może narazić ludzi i utrudnić interwencję.",
+          "source": "Do dalszej nauki · Policja",
+          "img": null,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie"
+        },
+        {
+          "title": "Jak pomóc osobie w panice",
+          "text": "Najpierw oceń bezpieczeństwo i wyklucz oczywiste zagrożenie zdrowia. Mów spokojnie, przedstaw się i zaproponuj jedną prostą czynność. „Jestem Kuba. Wyjdziemy teraz tymi drzwiami. Pójdę obok”. Sprawdź, czy osoba zrozumiała. Nie zawstydzaj i nie wymuszaj relacji z wydarzenia.\n\nSzybki oddech może towarzyszyć lękowi, ale także zatruciu, astmie i urazowi. Duszności, bólu w klatce, omdlenia lub zaburzeń świadomości nie przypisuj automatycznie stresowi. Wezwij pomoc. Nie polecaj oddychania do papierowej torby.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej"
+        },
+        {
+          "title": "Rozdzielona rodzina",
+          "text": "Jeśli podczas ewakuacji spotkasz zagubione dziecko, zostań z nim w bezpiecznym, widocznym miejscu, włącz opiekuna lub obsługę punktu i zawiadom odpowiednie służby. Zapytaj o imię i potrzebną pomoc bez wypytywania publicznie o prywatne szczegóły. Nie zabieraj dziecka do własnego domu.\n\nKtoś rozpoznaje dziecko i chce je odebrać. Przekaż sprawę osobom odpowiedzialnym za punkt lub policji, aby zweryfikowały uprawnienie do odbioru. Nie publikuj zdjęć dziecka i jego aktualnej lokalizacji w otwartej grupie. Gdy ginie dziecko, zgłoś to natychmiast. Nie ma obowiązku czekania 24 godzin.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej"
+        },
+        {
+          "title": "Bezpieczna pomoc sąsiedzka",
+          "text": "Zanim ruszysz do pomocy, ustal z koordynatorem konkretne potrzeby i granice zadania. Uczeń może z opiekunem kompletować paczki, przekazywać sprawdzone komunikaty i pomagać w punkcie informacji. Wejście do zalanego domu, obsługa uszkodzonych instalacji i działania w skażeniu wymagają specjalistów.\n\nPunkt zbiórki prosi o wodę w zamkniętych butelkach i środki higieny. Przywieź tylko potrzebne artykuły w uzgodnione miejsce, opisane i posegregowane. Przypadkowe rzeczy zajmują przestrzeń i czas ludzi, którzy powinni wydawać pomoc. Nie blokuj dojazdu pojazdów ratowniczych.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej"
+        },
+        {
+          "title": "Ćwiczenie końcowe bez ryzyka",
+          "text": "Przy stole podzielcie się rolami. Jedna osoba czyta komunikat, druga odszukuje drogę na planie, trzecia sprawdza obecność, czwarta wciela się w operatora. Symulujcie rozmowę bez dzwonienia do służb. Nie uruchamiajcie syren, nie blokujcie wyjść i nie wytwarzajcie dymu.\n\nW drugiej rundzie prowadzący informuje, że przejście jest odcięte i jedna osoba nie może zejść schodami. Zmieńcie plan. Po ćwiczeniu sprawdźcie, czy znacie położenie wszystkich, czy pomoc otrzymała dokładny adres i czy droga była dostępna. Zapiszcie jedną poprawkę, osobę odpowiedzialną i termin ponownej próby.",
+          "source": "Do dalszej nauki · Poradnik bezpieczeństwa",
+          "img": null,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej"
+        }
+      ],
+      "cards": [
+        {
+          "prompt": "Które zadanie sprawdza praktyczną gotowość ucznia?",
+          "answers": [
+            "Wskazanie dwóch wyjść i miejsca zbiórki",
+            "Odtworzenie dawnej nazwy urzędu",
+            "Podanie roku wydania książki",
+            "Wyliczenie rodzajów szkół"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 0,
+          "topic": "Od szkolnego PO do ochrony ludności",
+          "info": "W dawnym przysposobieniu obronnym łączono wiedzę o obronności państwa z alarmowaniem, ochroną przed skutkami zagrożeń i ratownictwem. Dzisiejszy uczeń może przećwiczyć te umiejętności na planie szkoły. Znajdź dwa wyjścia, punkt zbiórki, apteczkę i defibrylator AED, jeśli jest dostępny.",
+          "img": null
+        },
+        {
+          "prompt": "Dawny podręcznik i obecna instrukcja szkolna różnią się miejscem zbiórki. Co przyjąć na ćwiczeniu?",
+          "answers": [
+            "Punkt z podręcznika",
+            "Miejsce wybrane przez pierwszą osobę",
+            "Aktualny plan szkoły i polecenia prowadzącego",
+            "Najbliższy parking bez sprawdzania planu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 0,
+          "topic": "Od szkolnego PO do ochrony ludności",
+          "info": "Stary podręcznik pomaga zrozumieć zadania obrony cywilnej. Nazwy organów, sygnały, numery telefonów i procedury mogły się zmienić. Przygotowując ćwiczenie, porównaj wiedzę historyczną z aktualnymi zaleceniami i planem swojej szkoły. Podczas zdarzenia stosuj polecenia służb.",
+          "img": null
+        },
+        {
+          "prompt": "Co jest przykładem ochrony ludności w czasie pokoju?",
+          "answers": [
+            "Wyłącznie dowodzenie oddziałami wojskowymi",
+            "Wyłącznie ogłoszenie mobilizacji",
+            "Wyłącznie organizacja obrony granic",
+            "Ostrzeżenie mieszkańców przed powodzią"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 1,
+          "topic": "Od szkolnego PO do ochrony ludności",
+          "info": "Ochrona ludności obejmuje przygotowanie na zagrożenia, ostrzeganie, ratowanie ludzi i zapewnienie warunków przetrwania. W polskiej ustawie z 5 grudnia 2024 r. wprowadzenie stanu wojennego lub nastanie czasu wojny oznacza przejście ochrony ludności w obronę cywilną. Wiele konkretnych zadań pozostaje podobnych.",
+          "img": null
+        },
+        {
+          "prompt": "Wodociąg został uszkodzony, a woda może być skażona. Jakie dwa zadania są pilne dla mieszkańców?",
+          "answers": [
+            "Najpierw wycena napraw i odszkodowań",
+            "Ostrzeżenie i dostęp do bezpiecznej wody",
+            "Wyłącznie poszukiwanie przyczyny awarii",
+            "Wyłącznie wymiana liczników"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 1,
+          "topic": "Od szkolnego PO do ochrony ludności",
+          "info": "Po powodzi i po zniszczeniu wodociągu w czasie wojny mogą być potrzebne te same działania. Trzeba ostrzec mieszkańców, dostarczyć bezpieczną wodę i zorganizować zakwaterowanie. Zapamiętaj cel każdego działania. On pomaga zrozumieć podział obowiązków.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie szukać planowych godzin wydawania wody po awarii?",
+          "answers": [
+            "Pod numerem 112",
+            "U dyspozytora medycznego",
+            "W komunikatach gminy lub wodociągów",
+            "Na radiowym kanale ratowników"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 2,
+          "topic": "Od szkolnego PO do ochrony ludności",
+          "info": "Wojsko odpowiada za obronę państwa i może wspierać działania ratownicze. Straż pożarna prowadzi m.in. działania ratownicze przy pożarach, wypadkach i skażeniach. Policja zabezpiecza teren i ruch. Ratownictwo medyczne udziela pomocy osobom w nagłym zagrożeniu zdrowotnym. Samorząd przekazuje informacje lokalne i organizuje wsparcie.",
+          "img": null
+        },
+        {
+          "prompt": "W rozbitym aucie jest człowiek, na drodze widać wyciek. Jak zgłosić zdarzenie?",
+          "answers": [
+            "Jedno zgłoszenie na 112 z opisem obu zagrożeń",
+            "Podać tylko markę samochodu",
+            "Poczekać na identyfikację cieczy",
+            "Zacząć od pytania w grupie sąsiedzkiej"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 2,
+          "topic": "Od szkolnego PO do ochrony ludności",
+          "info": "Przy wypadku z uwięzionym kierowcą i rozlanym paliwem zgłoś na 112 oba zagrożenia. Operator potrzebuje opisu, żeby przekazać sprawę odpowiednim służbom. Pytanie o planowane miejsce wydawania wody kieruj do gminy lub wodociągów. Linia alarmowa musi pozostać dostępna dla osób zagrożonych.",
+          "img": null
+        },
+        {
+          "prompt": "Który znak rozpoznawczy jest związany z obroną cywilną?",
+          "answers": [
+            "Zielony kwadrat z białym krzyżem",
+            "Niebieski trójkąt na pomarańczowym tle",
+            "Czerwony krzyż na białym tle",
+            "Czerwony prostokąt z gaśnicą"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 3,
+          "topic": "Od szkolnego PO do ochrony ludności",
+          "info": "Prawo humanitarne chroni ludność cywilną podczas konfliktu zbrojnego. Niebieski trójkąt równoboczny na pomarańczowym tle jest międzynarodowym znakiem rozpoznawczym obrony cywilnej. Czerwony krzyż na białym tle to odrębny chroniony znak. Rozpoznanie symbolu nie wystarcza do ustalenia aktualnego przeznaczenia i dostępności obiektu.",
+          "img": null
+        },
+        {
+          "prompt": "W punkcie przyjęcia ewakuowanych proszą cię o listę nazwisk do publikacji. Jak reagujesz?",
+          "answers": [
+            "Publikuję listę bez adresów",
+            "Robię zdjęcie tablicy rejestracji",
+            "Przesyłam listę wszystkim uczniom",
+            "Kieruję sprawę do koordynatora i chronię dane"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 3,
+          "topic": "Od szkolnego PO do ochrony ludności",
+          "info": "Gdy szkoła przyjmuje ewakuowanych, pomagaj w zadaniach przydzielonych przez opiekuna, np. kierowaniu do punktu informacji. Nie umieszczaj samowolnie znaków ochronnych na pojeździe. Nie publikuj wizerunków, list nazwisk ani lokalizacji osób wymagających ochrony.",
+          "img": null
+        },
+        {
+          "prompt": "Co oznacza modulowany sygnał syreny dla ludności trwający trzy minuty?",
+          "answers": [
+            "Odwołanie alarmu",
+            "Ogłoszenie alarmu",
+            "Dokładnie wskazany rodzaj skażenia",
+            "Zawsze zapowiedź ćwiczenia"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 4,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji",
+          "info": "W polskim systemie alarmowania ludności modulowany dźwięk syreny przez trzy minuty oznacza ogłoszenie alarmu. Wysokość dźwięku zmienia się. Sam sygnał nie rozstrzyga, czy chodzi o zagrożenie z powietrza, awarię przemysłową czy inną sytuację.",
+          "img": null
+        },
+        {
+          "prompt": "Słychać zmienny dźwięk syreny, ale nie znasz przyczyny. Co robisz?",
+          "answers": [
+            "Zakładam konkretny rodzaj ataku",
+            "Czekam przy oknie na koniec sygnału",
+            "Dzwonię na 112 tylko z pytaniem o przyczynę",
+            "Szukam osłony i sprawdzam oficjalny komunikat"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 4,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji",
+          "info": "Oddal się od bezpośredniego niebezpieczeństwa i znajdź osłonę. Sprawdź komunikat władz lub służb, np. w radiu, telefonie lub przez szkolny radiowęzeł. Nie czekaj na koniec syreny, jeśli widzisz zagrożenie. Nie wychodź na balkon sprawdzać, co się stało.",
+          "img": null
+        },
+        {
+          "prompt": "Jak brzmi akustyczne odwołanie alarmu dla ludności?",
+          "answers": [
+            "Ciągły ton przez trzy minuty",
+            "Ton modulowany przez trzy minuty",
+            "Cisza po pierwszym sygnale",
+            "Każdy pojedynczy krótki ton"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 5,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji",
+          "info": "Ciągły dźwięk syreny przez trzy minuty oznacza odwołanie alarmu dla ludności. Nie myl stałego tonu z ciszą po sygnale modulowanym. Samo ucichnięcie syreny po trzech minutach ogłaszania alarmu nie oznacza odwołania.",
+          "img": null
+        },
+        {
+          "prompt": "Po odwołaniu alarmu nadal obowiązuje zakaz picia wody z kranu. Co robisz?",
+          "answers": [
+            "Piję po odczekaniu trzech minut",
+            "Uznaję, że syrena odwołała też zakaz",
+            "Używam bezpiecznej wody do zniesienia zakazu",
+            "Sprawdzam wodę wyłącznie po zapachu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 5,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji",
+          "info": "Po odwołaniu sprawdź komunikaty o dalszych ograniczeniach. Jeżeli po powodzi odwołano alarm, a wodociągi nadal zakazują picia wody, przestrzegaj zakazu. Odwołanie jednego ostrzeżenia nie potwierdza sprawności wszystkich instalacji.",
+          "img": null
+        },
+        {
+          "prompt": "Co należy zrobić, by otrzymywać Alert RCB na działający telefon w zasięgu sieci?",
+          "answers": [
+            "Założyć płatne konto",
+            "Zgłosić swój numer pod 112",
+            "Włączyć specjalny odbiornik satelitarny",
+            "Nie są wymagane zapisy ani aplikacja"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 6,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji",
+          "info": "Alert RCB to wiadomość SMS kierowana do użytkowników telefonów znajdujących się na zagrożonym obszarze. Nie wymaga instalowania aplikacji ani zapisów. Zwróć uwagę na miejsce, czas, rodzaj zagrożenia i konkretne zalecenie. Telefon może być rozładowany albo bez zasięgu, więc przydaje się także radio na baterie.",
+          "img": null
+        },
+        {
+          "prompt": "Ostrzeżenie burzowe obejmuje godzinę treningu w terenie. Co zrobisz przed zajęciami?",
+          "answers": [
+            "Czekam na uderzenie pioruna w okolicy",
+            "Ustalam z prowadzącym przeniesienie zajęć w bezpieczne miejsce",
+            "Idę na boisko, jeśli nie pada",
+            "Zostaję pod samotnym drzewem"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 6,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji",
+          "info": "Przykład ćwiczeniowy. SMS ostrzega przed burzą od godziny 15 i zaleca unikanie otwartej przestrzeni. Dziś o 16 masz trening na boisku. Pokaż wiadomość prowadzącemu przed wyjściem i ustalcie bezpieczne miejsce zajęć. Nie czekaj na pierwsze wyładowanie.",
+          "img": null
+        },
+        {
+          "prompt": "Co najszybciej ujawni, że prawdziwe ostrzeżenie dotyczyło innego zdarzenia?",
+          "answers": [
+            "Liczba udostępnień",
+            "Wielkie litery w nagłówku",
+            "Data, obszar i pełny komunikat u źródła",
+            "Logo w rogu zrzutu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 7,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji",
+          "info": "Zrzut ekranu łatwo oderwać od daty i miejsca. Sprawdź pierwotnego nadawcę, pełny tekst, godzinę publikacji, nazwę gminy i aktualizacje. Wejdź samodzielnie na znaną stronę instytucji. Pilna prośba o płatność lub dane logowania w rzekomym alercie to sygnał ostrzegawczy.",
+          "img": null
+        },
+        {
+          "prompt": "Weryfikujesz plotkę, ale w szkole ogłoszono ewakuację. Co ma pierwszeństwo?",
+          "answers": [
+            "Wykonanie szkolnej procedury ewakuacyjnej",
+            "Odszukanie autora zrzutu",
+            "Przesłanie nagrania do klasy",
+            "Czekanie na wiadomość od znajomego"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 7,
+          "topic": "Syreny, ostrzeżenia i wiarygodność informacji",
+          "info": "Koledzy rozsyłają informację o ewakuacji szkoły. Nie przekazuj niesprawdzonego zrzutu dalej. Zgłoś go nauczycielowi, sprawdź komunikat szkoły lub służb. Jeśli widzisz ogień albo słyszysz rzeczywisty alarm ewakuacyjny, wykonaj procedurę bez czekania na potwierdzenie w internecie.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego precyzyjne miejsce zdarzenia należy podać wcześnie?",
+          "answers": [
+            "Zastępuje informację o stanie poszkodowanego",
+            "Automatycznie kończy rozmowę",
+            "Pomaga wysłać pomoc nawet przy zerwaniu połączenia",
+            "Pozwala uniknąć odpowiedzi na pytania"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 8,
+          "topic": "Wezwanie pomocy i łączność awaryjna",
+          "info": "W Polsce 112 służy do zgłoszeń alarmowych, a 999 łączy z dyspozytorem medycznym. Zacznij od miejsca i zdarzenia. Dodaj liczbę osób, stan poszkodowanych i utrudnienia. Odpowiadaj na pytania, wykonuj polecenia i pozostań na linii zgodnie z instrukcją.",
+          "img": null
+        },
+        {
+          "prompt": "W miejscowości są dwa budynki tej samej szkoły. Co dodać do zgłoszenia?",
+          "answers": [
+            "Adres właściwego budynku i dostępne wejście",
+            "Wyłącznie nazwę szkoły",
+            "Tylko imię nauczyciela",
+            "Tylko planowaną godzinę końca zajęć"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 8,
+          "topic": "Wezwanie pomocy i łączność awaryjna",
+          "info": "Przećwicz bez wybierania numeru. „Nowa Wieś, gmina Lipowa, szkoła przy Leśnej 4, wejście od boiska. Jeden dorosły upadł, nie reaguje, oddycha nieprawidłowo. Mam telefon na głośniku”. Taki opis pozwala kierować pomoc, gdy świadek zaczyna resuscytację.",
+          "img": null
+        },
+        {
+          "prompt": "Co poza numerem drogi pomaga skierować służby na właściwą jezdnię?",
+          "answers": [
+            "Kolor samochodu świadka",
+            "Kierunek jazdy i kilometr zdarzenia",
+            "Miejsce zameldowania kierowcy",
+            "Nazwa stacji radiowej"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 9,
+          "topic": "Wezwanie pomocy i łączność awaryjna",
+          "info": "W lesie lub na drodze podaj nazwę trasy, kierunek, ostatnią miejscowość, kilometr, numer szlaku lub charakterystyczny obiekt. Odczytaj współrzędne z mapy, jeśli możesz to zrobić bez zwłoki. Powiedz, czy punkt oznacza ciebie, czy osobę potrzebującą pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Dzwonisz z polany, a ranny jest przy moście 300 m dalej. Co wyjaśniasz?",
+          "answers": [
+            "Tylko swoją bieżącą pozycję",
+            "Tylko odległość od domu",
+            "Że telefon zawsze sam odnajdzie rannego",
+            "Który punkt oznacza rozmówcę, a który rannego"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 9,
+          "topic": "Wezwanie pomocy i łączność awaryjna",
+          "info": "Jeśli widzisz wypadek po drugiej stronie drogi szybkiego ruchu, zgłoś właściwą jezdnię i kierunek. Nie przebiegaj przez pasy. Na szlaku wyślij osobę do bezpiecznego punktu spotkania z ratownikami tylko po uzgodnieniu i bez pozostawienia poszkodowanego bez opieki.",
+          "img": null
+        },
+        {
+          "prompt": "Jak zmniejszyć ryzyko, że żaden świadek nie wezwie pomocy?",
+          "answers": [
+            "Wyznaczyć konkretną osobę i uzyskać potwierdzenie",
+            "Poprosić ogólnie całą grupę",
+            "Założyć, że telefon trzymają wszyscy",
+            "Najpierw zebrać nazwiska świadków"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 10,
+          "topic": "Wezwanie pomocy i łączność awaryjna",
+          "info": "Gdy świadków jest wielu, wskaż konkretną osobę, daj jej jedno wykonalne zadanie i poproś o potwierdzenie. „Olu, zadzwoń na 112 i wróć z informacją. Marku, przynieś AED z portierni”. Zawołanie „niech ktoś zadzwoni” sprzyja temu, że każdy liczy na kogoś innego.",
+          "img": null
+        },
+        {
+          "prompt": "Stan poszkodowanego nagle się pogorszył po przyjęciu zgłoszenia. Co robisz?",
+          "answers": [
+            "Czekam bez przekazywania zmiany",
+            "Odwołuję poprzednie zgłoszenie",
+            "Aktualizuję zgłoszenie i dostosowuję pomoc",
+            "Proszę świadków o przesłanie filmu znajomym"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 10,
+          "topic": "Wezwanie pomocy i łączność awaryjna",
+          "info": "Po przyjeździe służb przekaż, co się wydarzyło, jakie objawy zauważono, kiedy rozpoczęto pomoc i co zrobiono. Ustal, czy zgłoszenie faktycznie przyjęto. Jeżeli pojawia się nowe zagrożenie lub zmienia się stan poszkodowanego, przekaż zmianę operatorowi.",
+          "img": null
+        },
+        {
+          "prompt": "Jak przygotować się na niedostępność listy kontaktów w smartfonie?",
+          "answers": [
+            "Przechowywać wszystko tylko w chmurze",
+            "Zapisać numery jedynie w telefonie",
+            "Polegać na ostatnich połączeniach",
+            "Mieć papierową kartę kontaktów i uzgodnione miejsca spotkań"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 11,
+          "topic": "Wezwanie pomocy i łączność awaryjna",
+          "info": "Na kartce zapisz numery bliskich, kontakt spoza okolicy i dwa miejsca spotkania. Ustalcie porę prób kontaktu. Przy przeciążeniu sieci krótki SMS może przejść łatwiej niż rozmowa. To sposób na kontakt z rodziną. Zwykłego SMS-a nie traktuj jako uniwersalnej metody zgłaszania na 112.",
+          "img": null
+        },
+        {
+          "prompt": "Po zgłoszeniu wypadku zostało 8% baterii. Co sprzyja kontaktowi z ratownikami?",
+          "answers": [
+            "Włączenie trybu samolotowego na stałe",
+            "Oszczędzanie energii z możliwością odebrania telefonu",
+            "Transmisja wideo do znajomych",
+            "Wyłączenie telefonu bez uzgodnienia"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 11,
+          "topic": "Wezwanie pomocy i łączność awaryjna",
+          "info": "Włącz oszczędzanie energii, przyciemnij ekran, ogranicz zbędne nagrania i trzymaj telefon gotowy na połączenie od służb. Jeśli próba połączenia alarmowego się nie udaje, poproś konkretną osobę o użycie innego telefonu lub wezwanie pomocy z bezpiecznego miejsca.",
+          "img": null
+        },
+        {
+          "prompt": "Ile wynosi podstawowy zapas dla dwóch osób na trzy doby przy 3 l dziennie na osobę?",
+          "answers": [
+            "6 litrów",
+            "9 litrów",
+            "12 litrów",
+            "18 litrów"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 12,
+          "topic": "Pierwsze 72 godziny bez dostaw",
+          "info": "Do wstępnego planowania przyjmij co najmniej 3 litry wody na osobę na dobę na trzy doby. Pomnóż liczbę osób przez liczbę dni i przez 3. Zwiększ zapas przy upale, większych potrzebach zdrowotnych lub wysiłku. Osobno uwzględnij higienę, zwierzęta i dodatkową wodę potrzebną do przygotowania posiłków.",
+          "img": null
+        },
+        {
+          "prompt": "Ile pełnych butelek po 1,5 l odpowiada 36 litrom?",
+          "answers": [
+            "18",
+            "24",
+            "36",
+            "54"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 12,
+          "topic": "Pierwsze 72 godziny bez dostaw",
+          "info": "Cztery osoby przez trzy doby potrzebują w tym przykładzie 4 × 3 × 3 = 36 litrów. To 24 butelki po 1,5 litra. Przechowuj je z dala od słońca i chemikaliów, regularnie wymieniaj. To zapas domowy. Samo 36 litrów wody waży około 36 kg, więc plan ewakuacji wymaga osobnego przemyślenia.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego część zapasu powinna nadawać się do jedzenia bez gotowania?",
+          "answers": [
+            "Suchy produkt zawsze ma więcej witamin",
+            "Po każdej awarii gaz działa normalnie",
+            "Może zabraknąć energii i wody do przygotowania posiłku",
+            "Gotowanie eliminuje wszystkie rodzaje skażeń"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 13,
+          "topic": "Pierwsze 72 godziny bez dostaw",
+          "info": "Wybierz produkty, które domownicy jedzą na co dzień, długo zachowują przydatność i wymagają mało wody. Ułóż posiłki na jeden dzień bez gotowania i powtórz plan dla trzech dni. Uwzględnij alergie, dietę niemowląt i ręczny otwieracz do puszek.",
+          "img": null
+        },
+        {
+          "prompt": "W lodówce było mięso, ale nie wiadomo, jak długo pozostawało ciepłe. Co robisz?",
+          "answers": [
+            "Rezygnuję ze spożycia przy niepewnym przechowywaniu",
+            "Próbuję kawałka",
+            "Oceniam wyłącznie zapach",
+            "Zamrażam ponownie, żeby usunąć ryzyko"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 13,
+          "topic": "Pierwsze 72 godziny bez dostaw",
+          "info": "W głębi półki ustaw produkty o dłuższej trwałości, z przodu te z krótszą. Przy zakupach uzupełniaj zużyte zapasy. Po długiej przerwie w chłodzeniu nie oceniaj bezpieczeństwa łatwo psującego się jedzenia przez próbowanie. W razie wątpliwości co do temperatury i czasu wyrzuć je.",
+          "img": null
+        },
+        {
+          "prompt": "Co zyskujesz dzięki papierowej liście leków?",
+          "answers": [
+            "Prawo do samodzielnej zmiany leczenia",
+            "Możliwość przekazania informacji także bez telefonu",
+            "Zastępstwo recepty w każdej sytuacji",
+            "Gwarancję właściwej temperatury przechowywania"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 14,
+          "topic": "Pierwsze 72 godziny bez dostaw",
+          "info": "Z opiekunem zanotuj nazwy przyjmowanych leków, potrzebny sprzęt i kontakty medyczne. Zapas leków, warunki przechowywania i sposób działania podczas przerwy w zasilaniu ustal z lekarzem lub farmaceutą. Dołącz zapasowe okulary, baterie do aparatu słuchowego i środki higieny według potrzeb.",
+          "img": null
+        },
+        {
+          "prompt": "Domownik korzysta z urządzenia podtrzymującego życie. Co ustalić przed awarią?",
+          "answers": [
+            "Jedynie numer elektrowni",
+            "Tylko koszt poboru prądu",
+            "Wyłącznie liczbę gniazd w domu",
+            "Czas podtrzymania, bezpieczne zasilanie i miejsce pomocy"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 14,
+          "topic": "Pierwsze 72 godziny bez dostaw",
+          "info": "Jeśli ktoś korzysta z urządzenia medycznego zależnego od prądu, ustal wcześniej czas działania baterii, zapasowe źródło zgodne z instrukcją i bezpieczne miejsce z zasilaniem. Przećwicz kontakt z opiekunem. W razie bezpośredniego zagrożenia życia dzwoń na 112 lub 999 bez czekania na rozładowanie baterii.",
+          "img": null
+        },
+        {
+          "prompt": "Po co wyznaczać drugie miejsce spotkania poza osiedlem?",
+          "answers": [
+            "Pierwszy punkt może znaleźć się w zagrożonej strefie",
+            "Każdy domownik ma pójść gdzie indziej",
+            "Drugi punkt zastępuje plan szkoły",
+            "Aby zawsze wybrać dalszą trasę"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 15,
+          "topic": "Pierwsze 72 godziny bez dostaw",
+          "info": "Zapiszcie miejsce A blisko domu, poza strefą zagrożenia, oraz miejsce B poza osiedlem. Ustalcie, kto odbiera dziecko ze szkoły zgodnie z jej procedurą, kto wspiera seniora i kto ma transporter zwierzęcia. Przydzielcie zastępstwa. Wspólny plan pomaga uniknąć kilku sprzecznych wypraw.",
+          "img": null
+        },
+        {
+          "prompt": "Służby nakazały pozostać w budynku, a rodzina planowała spotkanie. Co robisz?",
+          "answers": [
+            "Wychodzę do punktu A mimo nakazu",
+            "Wysyłam młodszą osobę na rozpoznanie",
+            "Stosuję polecenie i w miarę możliwości powiadamiam rodzinę",
+            "Wychodzę dopiero po ucichnięciu syreny"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 15,
+          "topic": "Pierwsze 72 godziny bez dostaw",
+          "info": "Próba przy stole. Most prowadzący do punktu A zamknięto, telefony nie działają. Każdy wskazuje bezpieczną drogę do B i sposób uzyskania komunikatu. Jeśli obowiązuje nakaz pozostania w budynku lub służby zmieniły trasę, rodzinny plan ustępuje bieżącym poleceniom.",
+          "img": null
+        },
+        {
+          "prompt": "Który test najlepiej sprawdza użyteczność plecaka?",
+          "answers": [
+            "Próba niesienia i odnalezienia najważniejszych rzeczy",
+            "Porównanie pojemności z plecakiem kolegi",
+            "Zważenie samego pustego plecaka",
+            "Policzenie liczby kieszeni"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 16,
+          "topic": "Ewakuacja domu i szkoły",
+          "info": "Pakuj według potrzeb. Przygotuj wodę, jedzenie bez gotowania, leki, dokumenty lub zabezpieczone kopie, kontakty na papierze, latarkę, radio, zasilanie, apteczkę, odzież, ochronę przed deszczem i gotówkę w małych nominałach. Umieść ważne rzeczy w wodoodpornych opakowaniach.",
+          "img": null
+        },
+        {
+          "prompt": "Wychodzisz z płonącego budynku i przypominasz sobie o plecaku w pokoju. Co robisz?",
+          "answers": [
+            "Wracam tylko po dokumenty",
+            "Proszę kolegę o wejście po plecak",
+            "Kontynuuję wyjście bez wracania po rzeczy",
+            "Zatrzymuję grupę do czasu spakowania"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 16,
+          "topic": "Ewakuacja domu i szkoły",
+          "info": "Próba. Załóż plecak i przejdź w bezpiecznych warunkach krótki odcinek ze schodami. Sprawdź, czy obie ręce są wolne i czy potrafisz wyjąć latarkę po ciemku. Zmniejsz obciążenie do swoich możliwości. W sytuacji nagłej nie wracaj po plecak i nie czekaj na skompletowanie wyposażenia.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego warto znać wyjście zapasowe?",
+          "answers": [
+            "Zawsze prowadzi krótszą trasą",
+            "Służy tylko nauczycielom",
+            "Zastępuje obowiązek zbiórki",
+            "Najczęściej używana droga może zostać odcięta"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 17,
+          "topic": "Ewakuacja domu i szkoły",
+          "info": "Na planie szkoły odszukaj znak „tu jesteś”. Prześledź wyjście podstawowe i zapasowe. Na korytarzu potwierdź kierunki znakami ewakuacyjnymi. Po alarmie słuchaj prowadzącego, idź spokojnie i nie używaj zwykłej windy. Podczas pożaru zamykaj za sobą drzwi bez zamykania na klucz, jeśli jest to bezpieczne.",
+          "img": null
+        },
+        {
+          "prompt": "Po sprawdzeniu obecności brakuje jednej osoby. Co zrobisz?",
+          "answers": [
+            "Wrócę sam do szatni",
+            "Przekażę prowadzącemu, gdzie ostatnio ją widziano",
+            "Rozejdę się z grupą w poszukiwaniu jej na ulicy",
+            "Od razu pójdę do domu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 17,
+          "topic": "Ewakuacja domu i szkoły",
+          "info": "Droga, którą codziennie wychodzisz, może być zadymiona. Nie wchodź w dym. Poinformuj opiekuna i skorzystaj z bezpiecznej alternatywy. Na miejscu zbiórki pozostań z grupą. Zgłoś brak koleżanki i jej ostatnią znaną lokalizację. Poszukiwania wewnątrz pozostaw ratownikom.",
+          "img": null
+        },
+        {
+          "prompt": "Jak zacząć wsparcie osoby niewidomej podczas ewakuacji?",
+          "answers": [
+            "Odciągnąć psa asystującego",
+            "Chwycić za laskę i prowadzić za nią",
+            "Przedstawić się i zapytać o sposób pomocy",
+            "Popychać lekko od tyłu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 18,
+          "topic": "Ewakuacja domu i szkoły",
+          "info": "Zapytaj osobę, jak najlepiej pomóc. Osobie niewidomej przedstaw się i zaproponuj ramię, opowiadając o stopniach i przeszkodach. Osobie niesłyszącej pokaż krótki komunikat tekstowy i kierunek. Nie chwytaj nagle za rękę i nie rozdzielaj z psem asystującym.",
+          "img": null
+        },
+        {
+          "prompt": "Schody uniemożliwiają samodzielne wyjście koledze na wózku. Co jest najważniejsze?",
+          "answers": [
+            "Uruchomić plan asysty i przekazać dokładne położenie",
+            "Samodzielnie znieść wózek bez przeszkolenia",
+            "Wysłać go do zwykłej windy podczas pożaru",
+            "Zgłosić tylko, że ktoś pozostał gdzieś w szkole"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 18,
+          "topic": "Ewakuacja domu i szkoły",
+          "info": "Jeżeli schody są niedostępne dla osoby na wózku, uruchom ustaloną procedurę asysty. Podaj koordynatorowi i służbom kondygnację, dokładne miejsce i liczbę oczekujących. Nie wykonuj improwizowanego przenoszenia po schodach. Z ustalonego miejsca oczekiwania korzystaj zgodnie z planem i sytuacją.",
+          "img": null
+        },
+        {
+          "prompt": "Co najpierw ustalisz z komunikatu o ewakuacji?",
+          "answers": [
+            "Kiedy dostanę odszkodowanie",
+            "Czy dotyczy mojego miejsca, kiedy i którędy wyjść",
+            "Którą trasą zawsze jadę do szkoły",
+            "Kto pierwszy przesłał zdjęcie"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 19,
+          "topic": "Ewakuacja domu i szkoły",
+          "info": "Z komunikatu wypisz obszar, czas wyjścia, punkt zbiórki, sposób przewozu i drogi wyłączone z użycia. Ubierz się odpowiednio, zabierz przygotowany plecak, leki i potrzebne pomoce. Media odłączaj tylko wtedy, gdy jest to bezpieczne i zgodne z instrukcją. Nigdy nie opóźniaj pilnej ewakuacji.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego po wyjeździe nie wystarczy brak widocznego dymu, aby wrócić?",
+          "answers": [
+            "Powrót jest zawsze zakazany przez miesiąc",
+            "Wystarczy sprawdzić oświetlenie uliczne",
+            "O powrocie decyduje pierwszy sąsiad",
+            "Mogą pozostać zagrożenia instalacyjne lub konstrukcyjne"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 19,
+          "topic": "Ewakuacja domu i szkoły",
+          "info": "W punkcie przyjęcia zgłoś osoby wymagające pomocy, potrzebę leków i fakt rozdzielenia rodziny. Nie wracaj przez zamkniętą drogę, nawet gdy z daleka osiedle wygląda spokojnie. Poczekaj na zgodę właściwych służb. Ukryte szkody mogą dotyczyć prądu, gazu albo konstrukcji.",
+          "img": null
+        },
+        {
+          "prompt": "Co pomaga odróżnić potrzebę ewakuacji od schronienia na miejscu?",
+          "answers": [
+            "Sama długość syreny",
+            "Położenie zagrożenia i właściwy komunikat",
+            "Wyłącznie liczba pięter",
+            "Odległość od rodzinnego punktu spotkania"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 20,
+          "topic": "Schronienie i zagrożenie z powietrza",
+          "info": "Zacznij od ustalenia, gdzie znajduje się źródło zagrożenia. Pożar w twoim mieszkaniu wymaga bezpiecznego wyjścia. Chmura niebezpiecznej substancji na zewnątrz może wymagać zamknięcia się w budynku. Przemieszczenie przez chmurę zwiększa narażenie. Uwzględnij oficjalne polecenia i zmiany sytuacji.",
+          "img": null
+        },
+        {
+          "prompt": "Sąsiad z drugiej ulicy dostał zalecenie wyjazdu, twoja ulica ma pozostać w domach. Co wybierasz?",
+          "answers": [
+            "Wyjeżdżam za sąsiadem bez sprawdzania",
+            "Idę na granicę stref fotografować",
+            "Czekam na decyzję znajomych z innej gminy",
+            "Stosuję aktualne zalecenie dla swojego obszaru"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 20,
+          "topic": "Schronienie i zagrożenie z powietrza",
+          "info": "Porównaj dwa komunikaty. „Mieszkańcy ulicy Leśnej pozostają w domach” i „Mieszkańcy ulicy Polnej udają się do szkoły nr 2”. Sąsiednie ulice mogą mieć inne warunki. Odszukaj swoją lokalizację i sprawdź czas komunikatu. Nie kopiuj decyzji osoby z innego obszaru.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie sprawdzać dostępność lokalnych miejsc schronienia?",
+          "answers": [
+            "W aktualnych informacjach gminy i służb",
+            "Tylko na starej mapie z podręcznika",
+            "Wyłącznie po grubości drzwi",
+            "Na podstawie koloru budynku"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 21,
+          "topic": "Schronienie i zagrożenie z powietrza",
+          "info": "W spokojnym czasie sprawdź w gminie informacje o miejscach schronienia. Ustal dojście od domu i od szkoły oraz dostępność dla osób o ograniczonej mobilności. Schron, ukrycie i miejsce doraźnego schronienia mogą zapewniać różny poziom ochrony. Zwykła piwnica nie gwarantuje ochrony przed skażeniem ani zalaniem.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego trasa do osłony wymaga sprawdzenia przed alarmem?",
+          "answers": [
+            "Każda piwnica ma takie samo wejście",
+            "Mapa zawsze pokazuje aktualny stan zamków",
+            "Może być zamknięta lub niedostępna dla części osób",
+            "Po alarmie wszystkie przejścia otwierają się automatycznie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 21,
+          "topic": "Schronienie i zagrożenie z powietrza",
+          "info": "Przejdź dozwoloną trasę za dnia. Zaznacz przeszkody, np. zamkniętą bramę, i przygotuj drugie dojście. Nie wchodź samowolnie do zamkniętych obiektów. Po ogłoszeniu zagrożenia korzystaj z dostępnej bezpiecznej osłony zgodnie z poleceniami. Nie trać czasu na szukanie odległego idealnego obiektu.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego odchodzisz od okien nawet po stronie przeciwnej do huku?",
+          "answers": [
+            "Okno zawsze przyciąga pioruny",
+            "Przy oknie radio przestaje działać",
+            "Zamknięte okno zawsze zapewnia pełną ochronę",
+            "Szkło może rozpaść się pod wpływem fali ciśnienia"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 22,
+          "topic": "Schronienie i zagrożenie z powietrza",
+          "info": "Podczas bezpośredniego zagrożenia wybuchem odsuń się od okien, szklanych drzwi i fasad. Gdy nie ma czasu na dojście do wyznaczonego miejsca, wybierz osłonięte wnętrze stabilnego budynku, możliwie daleko od ścian zewnętrznych. Przyjmij niską pozycję i chroń głowę oraz kark.",
+          "img": null
+        },
+        {
+          "prompt": "Słychać bliskie eksplozje, a klatka schodowa jest przeszklona. Co daje lepszą doraźną osłonę?",
+          "answers": [
+            "Obserwowanie z otwartego okna",
+            "Niska pozycja w osłoniętym wnętrzu z dala od szyb",
+            "Przejście na balkon",
+            "Oczekiwanie przy szklanych drzwiach"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 22,
+          "topic": "Schronienie i zagrożenie z powietrza",
+          "info": "Na zewnątrz szukaj solidnej osłony. Gdy brak budynku i wybuch jest bezpośrednim zagrożeniem, wykorzystaj bezpieczne obniżenie terenu, połóż się nisko i osłoń głowę. Oddal się od pojazdów i przeszkleń, jeśli możesz. Nie podchodź do miejsca uderzenia ani do szczątków.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego po wyjściu trzeba odejść od uszkodzonej elewacji?",
+          "answers": [
+            "Przy ścianie nigdy nie słychać radia",
+            "Ulica zawsze jest przeznaczona do zbiórki",
+            "Mogą odpaść fragmenty muru i szkło",
+            "Otwarta klatka oznacza koniec ryzyka"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 23,
+          "topic": "Schronienie i zagrożenie z powietrza",
+          "info": "Po wstrząsie oceń pożar, zapach gazu, odłamki i uszkodzenia. Jeśli bezpieczna droga wyjścia jest dostępna, wydostań się z zagrożonego budynku i odejdź od elewacji. Nie korzystaj z windy. Nie dotykaj kabli, nie wracaj po rzeczy i nie wchodź do konstrukcji grożącej zawaleniem.",
+          "img": null
+        },
+        {
+          "prompt": "Jesteś uwięziony, po zgłoszeniu słyszysz ratowników. Jak zaznaczysz położenie?",
+          "answers": [
+            "Krótkie powtarzane sygnały dźwiękowe",
+            "Rozpalenie ognia",
+            "Wyciąganie podpór",
+            "Stały krzyk aż do wyczerpania"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 23,
+          "topic": "Schronienie i zagrożenie z powietrza",
+          "info": "Jeśli jesteś uwięziony, zgłoś na 112 adres, piętro i możliwie dokładne położenie. Osłoń usta i nos przed pyłem, nie używaj ognia. Zamiast stale krzyczeć, oszczędzaj siły i dawaj krótkie sygnały, np. gwizdkiem lub stukaniem w dostępny stabilny element. Nie przesuwaj ciężkich podpór.",
+          "img": null
+        },
+        {
+          "prompt": "Co ogranicza rozprzestrzenianie dymu podczas wyjścia z płonącego mieszkania?",
+          "answers": [
+            "Otwarcie wszystkich okien",
+            "Zablokowanie drzwi w pozycji otwartej",
+            "Domknięcie drzwi za sobą, jeśli jest bezpieczne",
+            "Włączenie wentylatora nad kuchenką"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 24,
+          "topic": "Pożar, dym i ewakuacja",
+          "info": "Ostrzeż innych i kieruj się do bezpiecznego wyjścia. Zamknij za sobą drzwi, jeśli możesz to zrobić bez zwłoki. Ograniczysz dopływ powietrza i przemieszczanie się dymu. Z bezpiecznego miejsca zadzwoń na 112. Podaj piętro, mieszkanie, liczbę osób i informację o uwięzionych.",
+          "img": null
+        },
+        {
+          "prompt": "Po wyjściu okazuje się, że kot został w pokoju. Co zrobisz?",
+          "answers": [
+            "Podam strażakom ostatnie znane miejsce pobytu kota",
+            "Wrócę na chwilę z mokrym ręcznikiem",
+            "Poproszę młodszego kolegę o pomoc w szukaniu",
+            "Otworzę drzwi i zostawię je na stałe otwarte"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 24,
+          "topic": "Pożar, dym i ewakuacja",
+          "info": "Jeśli ktoś już zgłasza pożar, zajmij się bezpiecznym wyjściem. Nie ukrywaj się w szafie ani pod łóżkiem. Nie wracaj po zwierzę. Przekaż ratownikom, w którym pomieszczeniu może przebywać. Na zewnątrz nie blokuj dojazdu straży.",
+          "img": null
+        },
+        {
+          "prompt": "Pożar piętro niżej, mieszkanie wolne od dymu, cała klatka zadymiona. Jaki pierwszy krok?",
+          "answers": [
+            "Biec przez dym po schodach",
+            "Zamknąć drzwi i zgłosić na 112, gdzie czekamy",
+            "Zjechać zwykłą windą",
+            "Otworzyć drzwi na oścież dla przewiewu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 25,
+          "topic": "Pożar, dym i ewakuacja",
+          "info": "Jeżeli pożar jest poza mieszkaniem, a jedyne wyjście prowadzi przez gęsty dym, nie wchodź na klatkę. Zamknij drzwi, zadzwoń na 112 i podaj dokładne miejsce pobytu oraz liczbę osób. Ogranicz napływ dymu przez szczeliny, jeśli to bezpieczne.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego mokra tkanina nie wystarczy do przejścia przez zadymioną klatkę?",
+          "answers": [
+            "Chroni wyłącznie powyżej drugiego piętra",
+            "Działa tylko w pionowej pozycji",
+            "Jest skuteczna dopiero po podgrzaniu",
+            "Nie chroni przed toksycznymi gazami i niedoborem tlenu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 25,
+          "topic": "Pożar, dym i ewakuacja",
+          "info": "Przejdź do możliwie bezpiecznego pokoju z oknem lub na balkon wolny od dymu i płomieni. Zasygnalizuj obecność ratownikom. Pozostań w kontakcie ze służbami. Nie skacz. Mokra chusta nie chroni przed tlenkiem węgla ani brakiem tlenu. Niska pozycja nie zmienia gęstego dymu w bezpieczną drogę.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego nie używa się wody do płonącego oleju?",
+          "answers": [
+            "Gwałtowne parowanie może rozrzucić płonący tłuszcz",
+            "Woda zawsze zapala się od patelni",
+            "Woda uniemożliwia wezwanie straży",
+            "Olej po kontakcie z wodą natychmiast krzepnie"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 26,
+          "topic": "Pożar, dym i ewakuacja",
+          "info": "Woda w gorącym tłuszczu gwałtownie paruje i rozrzuca płonące krople. Nigdy nie polewaj nią oleju i nie przenoś płonącej patelni. Ostrzeż domowników. W razie pożaru zaalarmuj straż. Priorytetem jest swobodna droga odwrotu.",
+          "img": null
+        },
+        {
+          "prompt": "Płomienie objęły szafki nad patelnią. Co robisz?",
+          "answers": [
+            "Wynoszę patelnię na korytarz",
+            "Szukam pokrywki nad ogniem",
+            "Wycofuję się, ostrzegam innych i wzywam pomoc",
+            "Napełniam wiadro wodą"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 26,
+          "topic": "Pożar, dym i ewakuacja",
+          "info": "Tylko przy małym ogniu, gdy można bezpiecznie działać bez sięgania nad płomieniem, wyłącz grzanie i nasuń dopasowaną metalową pokrywkę. Pozostaw do ostygnięcia. Przy braku bezpiecznych warunków od razu się wycofaj. Gaśnica do tłuszczów kuchennych ma oznaczenie F. Użycia ucz się pod nadzorem.",
+          "img": null
+        },
+        {
+          "prompt": "Jaki sprzęt ostrzega przed tlenkiem węgla?",
+          "answers": [
+            "Zwykła czujka ruchu",
+            "Sama czujka dymu bez funkcji CO",
+            "Domowy termometr",
+            "Sprawna czujka CO"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 27,
+          "topic": "Pożar, dym i ewakuacja",
+          "info": "Czujka dymu ostrzega o produktach pożaru, a czujka czadu o niebezpiecznym stężeniu tlenku węgla. Jedna funkcja nie zastąpi drugiej, chyba że jest to odpowiednie urządzenie wielofunkcyjne. Montaż, testowanie i wymianę prowadź zgodnie z instrukcją producenta.",
+          "img": null
+        },
+        {
+          "prompt": "Jak sprawdzić, czy nocny alarm dotrze do domowników?",
+          "answers": [
+            "Celowe zadymienie korytarza",
+            "Uzgodniony test urządzenia i sprawdzenie sygnału w pokojach",
+            "Zasłonięcie wentylacji",
+            "Odczytanie samej daty zakupu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 27,
+          "topic": "Pożar, dym i ewakuacja",
+          "info": "Sprawdźcie z dorosłym, czy alarm słychać w sypialniach przy zamkniętych drzwiach i czy osoba niedosłysząca ma skuteczne powiadomienie. Ustalcie wyjście nocne. Do testu użyjcie funkcji testowej urządzenia. Nie rozpalajcie ognia i nie wytwarzajcie czadu.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego nie wyłączasz światła po wyczuciu gazu?",
+          "answers": [
+            "Ciemność zwiększa ilość gazu",
+            "Żarówka pochłania gaz",
+            "Oświetlenie neutralizuje zagrożenie",
+            "Przełączenie może wywołać iskrę"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 28,
+          "topic": "Gaz, czad i brak prądu",
+          "info": "Gaz paliwowy może utworzyć z powietrzem mieszaninę wybuchową. W pomieszczeniu nie używaj telefonu, dzwonka, zapalniczki ani przełączników. Nawet wyłączenie światła może spowodować iskrę. Ostrzeż głosem i wyjdź. Nie szukaj miejsca wycieku.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie bezpieczniej zadzwonić na 992 przy podejrzeniu wycieku?",
+          "answers": [
+            "Przy kuchence dla lepszej obserwacji",
+            "Z bezpiecznego miejsca na zewnątrz",
+            "Tuż obok zaworu w pomieszczeniu",
+            "W windzie w zagrożonym budynku"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 28,
+          "topic": "Gaz, czad i brak prądu",
+          "info": "Otwórz okno ręcznie lub zamknij dostępny zawór wyłącznie wtedy, gdy jest to od razu bezpieczne, potrafisz to zrobić i nie opóźnia to wyjścia. Z zewnątrz powiadom pogotowie gazowe 992, a w razie zagrożenia ludzi dzwoń na 112. Nie wracaj bez zgody służb.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego brak zapachu w domu nie wyklucza czadu?",
+          "answers": [
+            "Można go wyczuć tylko tuż przy podłodze",
+            "Pojawia się tylko z widocznym dymem",
+            "Tlenek węgla jest bezwonny",
+            "Powstaje tylko podczas pożaru lasu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 29,
+          "topic": "Gaz, czad i brak prądu",
+          "info": "Czad jest bezbarwny i bezwonny. Powstaje podczas niepełnego spalania. Jednoczesny ból głowy, nudności, senność lub zawroty głowy u kilku osób w pomieszczeniu z urządzeniem spalającym paliwo mogą wskazywać na zatrucie. Nie czekaj na zapach ani na alarm czujki.",
+          "img": null
+        },
+        {
+          "prompt": "W łazience z piecykiem dwie osoby odczuwają nudności i senność. Co jest najpilniejsze?",
+          "answers": [
+            "Wyjście na świeże powietrze i wezwanie 112",
+            "Dokończenie kąpieli przy otwartych drzwiach",
+            "Oczekiwanie na wykrywalny zapach",
+            "Samodzielny przegląd piecyka"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 29,
+          "topic": "Gaz, czad i brak prądu",
+          "info": "Ostrzeż innych, opuść zagrożone miejsce, wyjdź na świeże powietrze i dzwoń na 112. Powiedz o podejrzeniu czadu. Nie wracaj bez zabezpieczenia po nieprzytomną osobę, wskaż jej miejsce ratownikom. Poprawa po wyjściu nie wyklucza potrzeby pilnej oceny medycznej.",
+          "img": null
+        },
+        {
+          "prompt": "Przewód leży na mokrym chodniku i nie iskrzy. Jak ocenić sytuację?",
+          "answers": [
+            "Założyć, że zabezpieczenia zadziałały",
+            "Traktować jako potencjalnie pod napięciem",
+            "Przesunąć suchym kijem",
+            "Przejść blisko, omijając sam kabel"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 30,
+          "topic": "Gaz, czad i brak prądu",
+          "info": "Leżący przewód może pozostawać pod napięciem, nawet gdy nie iskrzy. Prąd może rozchodzić się w ziemi i wodzie. Trzymaj duży odstęp, ostrzeż przechodniów i zgłoś zagrożenie na 112. Nie zbliżaj się, żeby odczytać oznaczenie słupa. Awarię sieci energetycznej zgłasza się także pod 991.",
+          "img": null
+        },
+        {
+          "prompt": "Osoba dotyka uszkodzonego urządzenia pod napięciem. Co musi poprzedzić bezpośrednią pomoc?",
+          "answers": [
+            "Chwycenie poszkodowanego za nadgarstek",
+            "Polanie urządzenia wodą",
+            "Sprawdzenie oddechu bez usunięcia zagrożenia",
+            "Bezpieczne odłączenie źródła prądu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 30,
+          "topic": "Gaz, czad i brak prądu",
+          "info": "Przy porażeniu z domowego urządzenia nie chwytaj poszkodowanego, dopóki prąd nie został bezpiecznie odłączony. Jeśli bez ryzyka można użyć właściwego wyłącznika, odłącz zasilanie. Gdy miejsce jest bezpieczne, oceń reakcję i oddech oraz wykonuj polecenia dyspozytora. Potrzebna jest ocena medyczna.",
+          "img": null
+        },
+        {
+          "prompt": "Co ma pierwszeństwo po utracie prądu w domu z osobą korzystającą z aparatury medycznej?",
+          "answers": [
+            "Sprawdzenie jej bezpieczeństwa i zasilania zastępczego",
+            "Pełne naładowanie konsoli",
+            "Sprawdzenie wszystkich kanałów telewizji",
+            "Przeniesienie zawartości każdej szafki"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 31,
+          "topic": "Gaz, czad i brak prądu",
+          "info": "Używaj latarek. Ogranicz otwieranie lodówki. Odłącz wrażliwe urządzenia, jeśli jest bezpiecznie. Sprawdź sytuację domowników zależnych od ogrzewania lub urządzeń medycznych. Ubierz się warstwowo i zaplanuj przejście do ogrzewanego miejsca, zanim dojdzie do wychłodzenia.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego nawet otwarty garaż jest złym miejscem na pracujący agregat spalinowy?",
+          "answers": [
+            "Otwarta brama usuwa cały tlen",
+            "Agregat przestaje działać w cieniu",
+            "Spaliny z czadem mogą się gromadzić i przenikać do domu",
+            "Prąd powstaje wyłącznie w słońcu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 31,
+          "topic": "Gaz, czad i brak prądu",
+          "info": "Nigdy nie ogrzewaj mieszkania grillem, kuchenką turystyczną ani piekarnikiem gazowym. Agregat spalinowy powinien pracować na otwartej przestrzeni z dala od okien, drzwi i wlotów powietrza, zgodnie z instrukcją. Otwarty garaż i balkon przy oknach nie są bezpiecznym rozwiązaniem.",
+          "img": null
+        },
+        {
+          "prompt": "Co ustalić w domu zagrożonym powodzią, w którym mieszka osoba o ograniczonej mobilności?",
+          "answers": [
+            "Sposób jej wyjazdu zanim woda odetnie drogę",
+            "Tylko miejsce na meble",
+            "Wyłącznie poziom wody sprzed roku",
+            "Termin spaceru wzdłuż wału"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 32,
+          "topic": "Powódź i bezpieczeństwo nad wodą",
+          "info": "Obserwuj ostrzeżenia hydrologiczne i komunikaty gminy. Przygotuj dokumenty, leki, wodę oraz drogę na wyżej położony teren. Zgłoś wcześniej osoby potrzebujące przewozu. Jeśli jest czas i nie ma zagrożenia, przenieś wartościowe rzeczy wyżej. Nie schodź do zalewanej piwnicy.",
+          "img": null
+        },
+        {
+          "prompt": "Dom jest jeszcze suchy, ale ogłoszono ewakuację. Dlaczego trzeba ruszyć?",
+          "answers": [
+            "Suchy dom zawsze oznacza błąd komunikatu",
+            "Najbezpieczniej zostać w piwnicy",
+            "Droga ucieczki może zostać odcięta wcześniej",
+            "Ewakuacja dotyczy tylko domów już zalanych"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 32,
+          "topic": "Powódź i bezpieczeństwo nad wodą",
+          "info": "Po zarządzeniu ewakuacji rusz zgodnie z poleceniami. Nie czekaj, aż woda dotrze do progu. Niżej położony przejazd lub most może zostać odcięty wcześniej niż dom. Nie chodź na wały oglądać fali. Pozostaw miejsce dla osób prowadzących akcję.",
+          "img": null
+        },
+        {
+          "prompt": "Co sprawia, że znajoma zalana ulica może być nieprzejezdna?",
+          "answers": [
+            "Wyłącznie zmieniony kolor asfaltu",
+            "Brak innych rowerzystów",
+            "Sama długość ulicy",
+            "Nurt i niewidoczne uszkodzenia nawierzchni"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 33,
+          "topic": "Powódź i bezpieczeństwo nad wodą",
+          "info": "Mętna woda zasłania wyrwy, studzienki i uszkodzenia drogi. Nurt może przewrócić człowieka i porwać pojazd. Nie próbuj przejść, przejechać rowerem ani przekonać kierowcy do wjazdu. Zawróć przed wodą i wybierz drogę dopuszczoną przez służby.",
+          "img": null
+        },
+        {
+          "prompt": "Woda odcięła parter. Które miejsce jest lepsze do oczekiwania na ratunek?",
+          "answers": [
+            "Zamknięty schowek pod schodami",
+            "Wyższy bezpieczny poziom z możliwością wyjścia i sygnalizacji",
+            "Piwnica z zapasem żywności",
+            "Zamknięty strych bez wyjścia"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 33,
+          "topic": "Powódź i bezpieczeństwo nad wodą",
+          "info": "Gdy woda odetnie wyjście, przejdź w wyższe bezpieczne miejsce z możliwością sygnalizowania i dalszego wyjścia. Unikaj zamkniętego strychu bez drogi ratunku. Zadzwoń na 112, podaj liczbę osób, położenie i tempo podnoszenia wody.",
+          "img": null
+        },
+        {
+          "prompt": "Kto powinien sprawdzić zalaną instalację elektryczną przed ponownym użyciem?",
+          "answers": [
+            "Dowolny mieszkaniec z latarką",
+            "Pierwszy sąsiad z działającym prądem",
+            "Osoba z odpowiednimi kwalifikacjami",
+            "Uczeń po obejrzeniu poradnika"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 34,
+          "topic": "Powódź i bezpieczeństwo nad wodą",
+          "info": "Wracaj po dopuszczeniu terenu przez służby. Pęknięcia ścian, zapach gazu i przewody w wodzie wymagają wycofania się oraz zgłoszenia. Nie uruchamiaj zalanych instalacji i urządzeń przed sprawdzeniem przez specjalistę. Sprzątanie uzgodnij z dorosłymi i zadbaj o ochronę skóry.",
+          "img": null
+        },
+        {
+          "prompt": "Woda ze studni po powodzi znów jest przezroczysta. Czy można z niej zrobić herbatę?",
+          "answers": [
+            "Dopiero po potwierdzeniu bezpieczeństwa, wcześniej korzystam z pewnego źródła",
+            "Tak, jeśli pachnie normalnie",
+            "Tak, wystarczy każde zagotowanie",
+            "Tak, po przelaniu przez ściereczkę"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 34,
+          "topic": "Powódź i bezpieczeństwo nad wodą",
+          "info": "Zalana studnia wymaga oceny zgodnie z zaleceniami sanitarnymi. Do picia, mycia zębów i przygotowania jedzenia używaj wody uznanej za bezpieczną. Gotowanie nie usuwa wielu zanieczyszczeń chemicznych. Wyrzuć żywność, która miała kontakt z wodą powodziową. Sprawdź komunikat sanepidu.",
+          "img": null
+        },
+        {
+          "prompt": "Które działanie jest bezpieczne dla nieprzeszkolonego świadka tonięcia?",
+          "answers": [
+            "Podpłynąć bez zabezpieczenia",
+            "Wezwać pomoc i rzucić z brzegu środek wypornościowy",
+            "Chwycić tonącego za ręce w głębokiej wodzie",
+            "Założyć, że brak krzyku oznacza zabawę"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 35,
+          "topic": "Powódź i bezpieczeństwo nad wodą",
+          "info": "Osoba tonąca może być cicha i niezdolna do wołania. Wezwij ratownika, wskaż konkretną osobę do telefonu na 112 i obserwuj ostatnie położenie poszkodowanego. Z bezpiecznego brzegu rzuć koło lub inny wyporny przedmiot. Nie wchodź do wody bez odpowiednich umiejętności i zabezpieczenia.",
+          "img": null
+        },
+        {
+          "prompt": "Ktoś wpadł do przerębla. Dlaczego nie biegniesz do niego po lodzie?",
+          "answers": [
+            "Niska temperatura uniemożliwia telefon",
+            "Ratowanie z brzegu nigdy nie jest możliwe",
+            "Człowiek w wodzie zawsze może wyjść sam",
+            "Tafla może załamać się także pod ratownikiem"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 35,
+          "topic": "Powódź i bezpieczeństwo nad wodą",
+          "info": "Gdy lód załamał się pod człowiekiem, nie wbiegaj na taflę. Z brzegu, jeżeli możesz bezpiecznie, podaj długi przedmiot lub rzuć środek wypornościowy. Po wydobyciu oceń oddech. Przy braku prawidłowego oddechu postępuj według dyspozytora. W utonięciu szczególnie ważne są oddechy ratownicze.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie szukać schronienia podczas burzy na boisku?",
+          "answers": [
+            "Pod najwyższym drzewem",
+            "W solidnym budynku szkoły",
+            "Pod otwartą wiatą",
+            "W namiocie przy ogrodzeniu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 36,
+          "topic": "Burza, upał i wychłodzenie",
+          "info": "Gdy słyszysz grzmot, jesteś w zasięgu zagrożenia piorunem. Zejdź z wody i boiska. Najlepszym schronieniem jest solidny budynek lub zamknięty samochód z metalowym dachem. Wiata, namiot, samotne drzewo i otwarta trybuna nie zapewniają podobnej ochrony.",
+          "img": null
+        },
+        {
+          "prompt": "Ostatni grzmot był o 16.20, kolejny o 16.38. Kiedy najwcześniej rozważyć powrót na boisko, jeśli jest już bezpiecznie?",
+          "answers": [
+            "O 16.50",
+            "O 16.58",
+            "O 16.38",
+            "O 17.08"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 36,
+          "topic": "Burza, upał i wychłodzenie",
+          "info": "Jeżeli jesteście grupą bez dostępu do schronienia, oddalcie się od wzniesień, samotnych drzew i metalowych ogrodzeń. Nie kładźcie się płasko na ziemi. W drodze do bezpiecznego miejsca nie skupiajcie się ciasno. Do aktywności na otwartej przestrzeni wróćcie najwcześniej 30 minut po ostatnim grzmocie i po ustąpieniu zagrożenia.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy najlepiej usunąć luźne przedmioty z balkonu?",
+          "answers": [
+            "Przed nadejściem wichury, gdy jest bezpiecznie",
+            "Podczas najsilniejszych porywów",
+            "Dopiero gdy spadają na ulicę",
+            "W trakcie wyładowań atmosferycznych"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 37,
+          "topic": "Burza, upał i wychłodzenie",
+          "info": "Przed nadejściem silnego wiatru zabezpiecz z dorosłym luźne rzeczy na balkonie i zamknij okna. Sprawdź prognozę przed drogą do szkoły. Gdy zaczyna się wichura, nie wychodź na dach ani na balkon ratować przedmiotów. Odsuń się od okien.",
+          "img": null
+        },
+        {
+          "prompt": "Po wichurze nad wejściem wisi złamany konar. Co wybierasz?",
+          "answers": [
+            "Sprawdzam stabilność, ciągnąc za gałąź",
+            "Przebiegam tuż pod nią",
+            "Ostrzegam z dystansu, zgłaszam i wybieram inne wejście",
+            "Wchodzę na drzewo z kolegą"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 37,
+          "topic": "Burza, upał i wychłodzenie",
+          "info": "Na ulicy unikaj drzew, rusztowań, reklam, lekkich konstrukcji i przewodów. Poszukaj stabilnego budynku. Po przejściu wichury nie zbliżaj się do nadłamanych konarów. Jeśli gałąź zwisa nad uczęszczanym wejściem, ostrzeż innych z dystansu i zgłoś zagrożenie.",
+          "img": null
+        },
+        {
+          "prompt": "Który objaw po biegu w upale szczególnie alarmuje?",
+          "answers": [
+            "Uczeń jest spragniony, ale w pełni logiczny",
+            "Uczeń prosi o krótką przerwę",
+            "Uczeń ma mokrą koszulkę bez innych objawów",
+            "Uczeń nie rozpoznaje miejsca i odpowiada bez sensu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 38,
+          "topic": "Burza, upał i wychłodzenie",
+          "info": "Ból głowy, osłabienie i zawroty po pracy w upale wymagają przerwy, chłodu i obserwacji. Splątanie, zaburzenia przytomności lub drgawki po ekspozycji na gorąco sugerują udar cieplny. Skóra może być spocona. Nie czekaj na pomiar temperatury, żeby wezwać 112.",
+          "img": null
+        },
+        {
+          "prompt": "Uczeń po wysiłku jest splątany i gorący. Co robić podczas wzywania pomocy?",
+          "answers": [
+            "Czekać z chłodzeniem na przyjazd karetki",
+            "Aktywnie chłodzić i kontrolować oddech",
+            "Zmusić go do wypicia litra wody",
+            "Przykryć kilkoma kocami"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 38,
+          "topic": "Burza, upał i wychłodzenie",
+          "info": "Rozpocznij chłodzenie równolegle z wezwaniem pomocy. Przenieś osobę w cień, jeśli bezpiecznie, usuń nadmiar odzieży, zwilżaj skórę chłodną wodą i zapewnij ruch powietrza. Obserwuj oddech. Osobie splątanej, sennej lub nieprzytomnej nie podawaj nic do picia. Wykonuj instrukcje dyspozytora.",
+          "img": null
+        },
+        {
+          "prompt": "Po przemoczeniu kolega przestał drżeć i trudno go dobudzić. Jak to ocenić?",
+          "answers": [
+            "Pewny dowód ogrzania",
+            "Sygnał do szybkiego biegu",
+            "Możliwe ciężkie wychłodzenie wymagające pilnej pomocy",
+            "Zwykły powód do drzemki bez nadzoru"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 39,
+          "topic": "Burza, upał i wychłodzenie",
+          "info": "Wychłodzenie jest możliwe także powyżej zera. Wiatr i mokra odzież przyspieszają utratę ciepła. Dreszcze, niewyraźna mowa, niezgrabność i narastająca senność są niepokojące. Ustanie dreszczy przy pogorszeniu kontaktu może oznaczać pogłębienie wychłodzenia.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego izolujesz także od podłoża?",
+          "answers": [
+            "Ciepło ucieka również przez kontakt z zimną ziemią",
+            "Koc na górze zawsze wystarcza",
+            "Podłoże nie wpływa na utratę ciepła",
+            "Tylko głowa może tracić ciepło"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 39,
+          "topic": "Burza, upał i wychłodzenie",
+          "info": "Przy zaburzeniach świadomości lub znacznym wychłodzeniu dzwoń na 112. Obchodź się z osobą delikatnie. Osłoń od wiatru i zimnego gruntu, w schronieniu zastąp mokrą odzież suchą, otul także głowę bez zasłaniania twarzy. Nie rozcieraj kończyn, nie podawaj alkoholu i nie stosuj gorącej kąpieli. Kontroluj oddech.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego nie podchodzisz do uszkodzonej cysterny, żeby odczytać tablicę?",
+          "answers": [
+            "Numer pojazdu zastępuje ocenę ryzyka",
+            "Każda substancja jest widoczna",
+            "Mogę wejść w strefę toksyczną lub zagrożoną pożarem",
+            "Brak zapachu oznacza bezpieczeństwo"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 40,
+          "topic": "Skażenia i ochrona indywidualna",
+          "info": "Widzisz nietypową chmurę przy zakładzie lub uszkodzonej cysternie. Nie podchodź i nie rozpoznawaj substancji węchem. Oddal się od źródła i toru przemieszczania chmury. Jeżeli znajdujesz się na jej drodze i możesz to bezpiecznie zrobić, wychodź poprzecznie do kierunku wiatru. Z bezpiecznego miejsca wezwij 112.",
+          "img": null
+        },
+        {
+          "prompt": "Polecenie dotyczy pozostania w szkole z powodu chmury na zewnątrz. Co ograniczy narażenie?",
+          "answers": [
+            "Zamknięcie okien i odcięcie nawiewu z zewnątrz według instrukcji",
+            "Przewietrzenie na przestrzał",
+            "Wyjście na boisko",
+            "Zebranie klasy przy otwartym oknie"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 40,
+          "topic": "Skażenia i ochrona indywidualna",
+          "info": "Gdy służby polecają schronienie w budynku, wejdź do środka, zamknij okna, drzwi i nawiewy powietrza zewnętrznego zgodnie z instrukcją, wyłącz urządzenia pobierające powietrze z zewnątrz. Przejdź do wskazanego pomieszczenia. Nie zakładaj, że piwnica jest bezpieczna dla każdej substancji.",
+          "img": null
+        },
+        {
+          "prompt": "Przed czym może chronić prawidłowo dobrany filtr cząstek?",
+          "answers": [
+            "Przed każdym gazem przemysłowym",
+            "Przed częścią pyłów i aerozoli",
+            "Przed brakiem tlenu",
+            "Przed tlenkiem węgla w zadymionym garażu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 41,
+          "topic": "Skażenia i ochrona indywidualna",
+          "info": "Filtr cząstek, np. prawidłowo dopasowana półmaska FFP2, może ograniczać wdychanie części pyłów i aerozoli. Nie zabezpiecza przed tlenkiem węgla, wieloma gazami ani brakiem tlenu. Mokra chusta i zwykła maseczka nie tworzą ochrony do wejścia w strefę skażenia.",
+          "img": null
+        },
+        {
+          "prompt": "Osoba straciła przytomność w zamkniętym zbiorniku. Co zrobisz jako świadek?",
+          "answers": [
+            "Wejdę na wstrzymanym oddechu",
+            "Zejdę w maseczce przeciwpyłowej",
+            "Poproszę kolegę o zejście z latarką",
+            "Wezwę specjalistyczną pomoc, pozostając na zewnątrz"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 41,
+          "topic": "Skażenia i ochrona indywidualna",
+          "info": "Ktoś zasłabł w zamkniętym zbiorniku. Nie wchodź za nim nawet w masce przeciwpyłowej. Zabezpiecz dostęp z bezpiecznego miejsca, zadzwoń na 112 i podaj, ile osób jest w środku. Ratownicy potrzebują informacji o możliwej niebezpiecznej atmosferze.",
+          "img": null
+        },
+        {
+          "prompt": "Które trzy czynniki pomagają ograniczyć napromienienie od źródła zewnętrznego?",
+          "answers": [
+            "Czas, odległość i osłona",
+            "Zapach, smak i barwa",
+            "Tylko bieżąca temperatura i wiatr",
+            "Sama grubość odzieży codziennej"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 42,
+          "topic": "Skażenia i ochrona indywidualna",
+          "info": "Promieniowanie i skażenie to różne pojęcia. Skażenie oznacza obecność substancji promieniotwórczej np. na ubraniu. Narażenie zewnętrzne ogranicza krótszy czas, większa odległość od źródła i odpowiednia osłona. Przy komunikacie o zagrożeniu schroń się zgodnie z instrukcją, najlepiej w głębi solidnego budynku z dala od okien.",
+          "img": null
+        },
+        {
+          "prompt": "W sieci pojawia się apel o profilaktyczne przyjmowanie jodu. Jak reagujesz?",
+          "answers": [
+            "Biorę preparat po każdym alarmie",
+            "Zastępuję zalecany preparat płynem Lugola",
+            "Sprawdzam oficjalne zalecenia i nie przyjmuję nic na własną rękę",
+            "Zwiększam ilość soli w posiłkach"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 42,
+          "topic": "Skażenia i ochrona indywidualna",
+          "info": "Śledź komunikaty Państwowej Agencji Atomistyki i służb. Jodek potasu chroni tarczycę przed określonym zagrożeniem związanym z radioaktywnym jodem. Przyjmuje się go tylko po wyraźnym zaleceniu władz dla danej grupy i zgodnie z przekazaną instrukcją. Płyn Lugola i sól nie stanowią domowego zamiennika.",
+          "img": null
+        },
+        {
+          "prompt": "Po co przy zdejmowaniu zapylonej odzieży unikać strzepywania?",
+          "answers": [
+            "Żeby ogrzać tkaninę",
+            "Aby ocenić dawkę po kolorze",
+            "Żeby usunąć skażenie samym ruchem",
+            "Aby nie przenieść pyłu w powietrze i na innych"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 43,
+          "topic": "Skażenia i ochrona indywidualna",
+          "info": "Po możliwym kontakcie z pyłem promieniotwórczym przejdź do schronienia i stosuj zalecenia służb. Ostrożnie zdejmij wierzchnią odzież bez strzepywania. Zamknij ją w worku i odłóż z dala od ludzi oraz zwierząt. Chroni to pozostałych przed przenoszeniem pyłu.",
+          "img": null
+        },
+        {
+          "prompt": "Co robisz po odłożeniu do worka odzieży z podejrzanym pyłem promieniotwórczym?",
+          "answers": [
+            "Intensywnie szoruję skórę aż do zaczerwienienia",
+            "Delikatnie myję skórę i zakładam czystą odzież",
+            "Nakładam odżywkę na zapylone włosy",
+            "Czyszczę skórę środkiem do podłóg"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 43,
+          "topic": "Skażenia i ochrona indywidualna",
+          "info": "Umyj odsłoniętą skórę letnią wodą i mydłem bez szorowania, włosy delikatnie szamponem bez odżywki. Załóż czystą odzież. Nie stosuj wybielaczy na skórę. Przy nieznanej substancji chemicznej nie przenoś automatycznie tej procedury. Uzyskaj pilne instrukcje od 112.",
+          "img": null
+        },
+        {
+          "prompt": "Co robisz po stwierdzeniu, że dorosły nie reaguje w bezpiecznym miejscu?",
+          "answers": [
+            "Najpierw szukam dokumentów",
+            "Obserwuję bez telefonu przez kilka minut",
+            "Zaczynam od podania napoju",
+            "Wzywam pomoc, włączam głośnik i sprawdzam oddech"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 44,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech",
+          "info": "Upewnij się, że miejsce jest bezpieczne. Zwróć się głośno do osoby i delikatnie porusz jej ramionami. Gdy dorosły nie reaguje, natychmiast wezwij pomoc pod 112 lub 999, najlepiej na głośniku. Poproś kogoś o przyniesienie AED. Oceń oddech podczas łączenia się z dyspozytorem.",
+          "img": null
+        },
+        {
+          "prompt": "Dorosły nie reaguje i tylko pojedynczo łapie powietrze. Jak to ocenisz?",
+          "answers": [
+            "Oddycha prawidłowo, zostawię go samego",
+            "To nieprawidłowy oddech, rozpocznę RKO",
+            "Wystarczy podać wodę",
+            "Trzeba przez minutę szukać tętna"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 44,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech",
+          "info": "Udrożnij drogi oddechowe przez odchylenie głowy i uniesienie żuchwy za brodę. Przez najwyżej 10 sekund patrz, słuchaj i wyczuwaj oddech. Pojedyncze westchnienia i rzadkie, głośne łapanie powietrza nie są prawidłowym oddychaniem. W razie wątpliwości postępuj jak przy zatrzymaniu krążenia.",
+          "img": null
+        },
+        {
+          "prompt": "Jakie tempo i głębokość ucisków stosuje się w RKO dorosłego?",
+          "answers": [
+            "60–80/min i 2 cm",
+            "140–160/min i 3 cm",
+            "100–120/min i 5–6 cm",
+            "80–90/min i 8 cm"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 45,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech",
+          "info": "Gdy dorosły nie reaguje i nie oddycha prawidłowo, rozpocznij resuscytację krążeniowo-oddechową (RKO). Ułóż nasadę dłoni pośrodku klatki na dolnej połowie mostka, drugą dłoń na niej. Przy wyprostowanych łokciach uciskaj 100–120 razy na minutę na głębokość 5–6 cm. Pozwól klatce wrócić po każdym ucisku.",
+          "img": null
+        },
+        {
+          "prompt": "Nie potrafisz wykonać oddechów ratowniczych u dorosłego z zatrzymaniem krążenia. Co robisz?",
+          "answers": [
+            "Prowadzę ciągłe uciski zgodnie z instrukcją dyspozytora",
+            "Czekam bez działania na karetkę",
+            "Wykonuję tylko 2 uciski na minutę",
+            "Przerywam po pierwszych 30 uciskach"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 45,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech",
+          "info": "Jeśli potrafisz i możesz, po 30 uciśnięciach wykonaj 2 oddechy, każdy przez około sekundę do widocznego uniesienia klatki. Jeśli nie, prowadź ciągłe uciski. Ograniczaj przerwy. Kontynuuj do przejęcia przez pomoc, powrotu prawidłowych oznak życia z oddechem, wyczerpania lub zagrożenia. Ćwicz wyłącznie na fantomie.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy wszyscy muszą odsunąć ręce od poszkodowanego?",
+          "answers": [
+            "Od chwili zauważenia AED aż do karetki",
+            "Podczas analizy rytmu i wyładowania",
+            "Podczas samego otwierania torby",
+            "Przez cały czas włączania urządzenia"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 46,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech",
+          "info": "Włącz AED i słuchaj poleceń. Odsłoń klatkę i w razie potrzeby szybko osusz miejsca przyklejenia elektrod. Naklej elektrody według rysunków. Gdy jest drugi ratownik, niech w tym czasie kontynuuje uciski, dopóki urządzenie nie poleci odsunąć się.",
+          "img": null
+        },
+        {
+          "prompt": "AED nie zaleca wyładowania. Dorosły dalej nie oddycha prawidłowo. Co dalej?",
+          "answers": [
+            "Kończę pomoc, bo serce musi pracować",
+            "Odklejam elektrody i chowam urządzenie",
+            "Podaję doustnie płyn",
+            "Natychmiast wracam do RKO według poleceń"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 46,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech",
+          "info": "Podczas analizy i wyładowania nikt nie dotyka poszkodowanego. Sprawdź to wzrokiem i głośno uprzedź innych. Po wyładowaniu lub komunikacie, że wyładowanie nie jest zalecane, niezwłocznie wróć do RKO zgodnie z poleceniami. AED nie zaleca wstrząsu we wszystkich rytmach zatrzymania krążenia.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy rozważasz pozycję boczną bezpieczną u dorosłego bez urazu?",
+          "answers": [
+            "Nie reaguje, ale oddycha prawidłowo",
+            "Nie reaguje i tylko wzdycha co kilkanaście sekund",
+            "Nie reaguje i nie oddycha",
+            "Jest przytomny i prosi o pozycję siedzącą"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 47,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech",
+          "info": "Jeżeli nieprzytomny dorosły oddycha prawidłowo i nie podejrzewasz urazu, ułóż go w pozycji bocznej bezpiecznej. Utrzymuj drożność dróg oddechowych, osłoń od zimna, pozostań przy nim i stale obserwuj oddech. Niczego nie podawaj do ust.",
+          "img": null
+        },
+        {
+          "prompt": "Osoba w pozycji bocznej przestaje oddychać prawidłowo. Co robisz?",
+          "answers": [
+            "Pozostawiam na boku do przyjazdu pomocy",
+            "Czekam na pierwsze drgawki",
+            "Zgłaszam zmianę, obracam na plecy i rozpoczynam RKO",
+            "Szukam dokumentacji medycznej"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 47,
+          "topic": "Pierwsza pomoc dla dorosłych · reakcja i oddech",
+          "info": "Przy podejrzeniu urazu ogranicz przemieszczanie i postępuj według dyspozytora. Drożność dróg oddechowych ma pierwszeństwo. Jeśli oddech przestaje być prawidłowy, powiadom dyspozytora, ułóż na plecach i rozpocznij RKO. Pozycja boczna wymaga ponownej oceny stanu.",
+          "img": null
+        },
+        {
+          "prompt": "Co zastosujesz przede wszystkim przy silnie krwawiącej ranie bez wbitego przedmiotu?",
+          "answers": [
+            "Mocny, ciągły ucisk w miejscu krwawienia",
+            "Wielokrotne przemywanie przed uciskiem",
+            "Przykładanie luźnych gazików bez nacisku",
+            "Samo uniesienie kończyny"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 48,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz",
+          "info": "Wezwij 112 i jak najszybciej zastosuj mocny, ciągły ucisk bezpośrednio na krwawiące miejsce, najlepiej przez opatrunek lub czysty materiał. Jeśli są dostępne, załóż rękawiczki. Przy wbitym przedmiocie uciskaj wokół niego i nie wyjmuj go. Ogranicz utratę ciepła poszkodowanego.",
+          "img": null
+        },
+        {
+          "prompt": "Po zastosowaniu opaski na zagrażający życiu krwotok z kończyny czego dopilnować?",
+          "answers": [
+            "Luzować ją regularnie co kilka minut",
+            "Zakryć godzinę założenia",
+            "Zanotować czas i pozostawić opaskę bez samodzielnego luzowania",
+            "Zdjąć od razu po ustaniu krwawienia"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 48,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz",
+          "info": "Nie odrywaj opatrunku co chwilę, by zajrzeć pod spód. Utrzymuj skuteczny ucisk. Przy zagrażającym życiu krwotoku z kończyny, którego nie udaje się zatamować uciskiem, potrzebna może być przeznaczona do tego opaska uciskowa. Działaj zgodnie z instrukcją dyspozytora i przeszkoleniem. Zanotuj godzinę założenia, nie luzuj jej samodzielnie.",
+          "img": null
+        },
+        {
+          "prompt": "Jak schłodzić świeże oparzenie termiczne przedramienia?",
+          "answers": [
+            "Lodem bezpośrednio na skórze",
+            "Tłustą maścią przed chłodzeniem",
+            "Gorącym kompresem",
+            "Chłodną bieżącą wodą przez około 20 minut"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 49,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz",
+          "info": "Przerwij kontakt ze źródłem ciepła. Zdejmij biżuterię i luźną odzież w pobliżu oparzenia, jeśli nie przywarła. Chłodź oparzone miejsce chłodną bieżącą wodą przez około 20 minut. Nie używaj lodu, tłuszczu ani pasty do zębów. Chroń resztę ciała przed wychłodzeniem.",
+          "img": null
+        },
+        {
+          "prompt": "Po wyjściu z pożaru osoba zaczyna mówić chrapliwie i ciężko oddycha. Co robisz?",
+          "answers": [
+            "Czekam na widoczne pęcherze na skórze",
+            "Natychmiast wzywam 112 i obserwuję oddech",
+            "Proszę o powrót po dokumenty",
+            "Podaję jedynie pastylkę na gardło"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 49,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz",
+          "info": "Po chłodzeniu osłoń ranę luźno jałowym nieprzylegającym opatrunkiem. Nie przekłuwaj pęcherzy. Przy oparzeniu rozległym, głębokim, obejmującym twarz lub podejrzeniu uszkodzenia dróg oddechowych wezwij pilnie pomoc równolegle z pierwszą pomocą. Chrypka i duszność po pożarze są szczególnie niebezpieczne.",
+          "img": null
+        },
+        {
+          "prompt": "Rowerzysta po upadku zgłasza silny ból szyi. Co robisz?",
+          "answers": [
+            "Proszę o obracanie głowy w każdą stronę",
+            "Próbuję rozciągnąć szyję",
+            "Ograniczam ruch, wzywam pomoc i obserwuję",
+            "Pomagam od razu wsiąść na rower"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 50,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz",
+          "info": "Zabezpiecz siebie i ostrzeż nadjeżdżających bez wchodzenia na jezdnię. Przy utracie przytomności, zaburzeniach mowy, silnym bólu szyi lub poważnym mechanizmie urazu wezwij 112. Nie próbuj nastawiać kończyny ani sprawdzać zakresu ruchu szyi. Poproś przytomną osobę, żeby pozostała w bezruchu.",
+          "img": null
+        },
+        {
+          "prompt": "Poszkodowany po upadku nie reaguje i nie oddycha prawidłowo. Co ma pierwszeństwo?",
+          "answers": [
+            "Wezwanie pomocy, drożność dróg oddechowych i RKO",
+            "Zachowanie każdej pozycji do przyjazdu służb",
+            "Sprawdzenie roweru",
+            "Unieruchomienie dłoni przed oceną oddechu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 50,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz",
+          "info": "Przemieszczaj poszkodowanego tylko, gdy wymaga tego bezpieczeństwo lub ratowanie życia. Przy nieprawidłowym oddechu nie opóźniaj RKO z obawy przed urazem. Przekaż ratownikom przebieg upadku, utratę przytomności i zmiany w zachowaniu. Po urazie głowy z objawami nie wraca się tego dnia do sportu.",
+          "img": null
+        },
+        {
+          "prompt": "Dorosły głośno kaszle i odpowiada na pytania po zakrztuszeniu. Jak pomóc?",
+          "answers": [
+            "Natychmiast wykonywać uciśnięcia nadbrzusza",
+            "Zachęcać do kaszlu i obserwować",
+            "Wlewać wodę do ust",
+            "Wkładać palce głęboko do ust"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 51,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz",
+          "info": "Gdy osoba skutecznie kaszle i może mówić, zachęcaj do kaszlu i obserwuj. Przy nieskutecznym kaszlu, niemożności mówienia lub oddychania wezwij 112. U pochylonego dorosłego wykonaj do 5 uderzeń między łopatkami, oceniając skutek po każdym. Gdy nie pomagają, wykonaj do 5 uciśnięć nadbrzusza.",
+          "img": null
+        },
+        {
+          "prompt": "Dorosły przy ciężkim zadławieniu traci przytomność. Co zmieniasz?",
+          "answers": [
+            "Kontynuuję w pozycji stojącej",
+            "Zostawiam na krześle",
+            "Szukam ciała obcego na ślepo",
+            "Bezpiecznie układam i rozpoczynam RKO, zapewniając wezwanie pomocy"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 51,
+          "topic": "Pierwsza pomoc · krwawienie, oparzenie, uraz",
+          "info": "Powtarzaj naprzemiennie obie serie, dopóki jest to potrzebne i osoba pozostaje przytomna. W zaawansowanej ciąży lub przy niemożności objęcia brzucha stosuje się uciśnięcia klatki zamiast nadbrzusza. Po utracie przytomności rozpocznij RKO i wykonuj polecenia dyspozytora. Nie szukaj przedmiotu palcem na ślepo. Po uciskach potrzebna jest ocena medyczna.",
+          "img": null
+        },
+        {
+          "prompt": "Ile metrów w terenie odpowiada 1 cm na mapie w skali 1 do 50 000?",
+          "answers": [
+            "50 m",
+            "500 m",
+            "5 km",
+            "250 m"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 52,
+          "topic": "Terenoznawstwo i droga bez GPS",
+          "info": "Skala 1 do 25 000 oznacza, że 1 cm na mapie to 25 000 cm w terenie. Podziel przez 100, a otrzymasz 250 metrów. Na mapie 1 do 50 000 ten sam centymetr oznacza 500 metrów. Upewnij się, że wydruk nie został przeskalowany. Na powiększonej kopii korzystaj z podziałki liniowej wydrukowanej razem z mapą.",
+          "img": null
+        },
+        {
+          "prompt": "Droga na mapie 1 do 25 000 ma łącznie 6 cm. Jaka jest jej długość?",
+          "answers": [
+            "6 km",
+            "15 km",
+            "750 m",
+            "1,5 km"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 52,
+          "topic": "Terenoznawstwo i droga bez GPS",
+          "info": "Droga składa się z trzech odcinków o długościach 2 cm, 3 cm i 1 cm na oryginalnej mapie 1 do 25 000. Suma 6 cm × 250 m daje 1500 m. Odcinek prosty między końcami może być krótszy, lecz na trasie trzeba ominąć rzekę lub ogrodzenie.",
+          "img": null
+        },
+        {
+          "prompt": "W którym kierunku prowadzi azymut 270°?",
+          "answers": [
+            "Na zachód",
+            "Na wschód",
+            "Na południe",
+            "Na północ"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 53,
+          "topic": "Terenoznawstwo i droga bez GPS",
+          "info": "Azymut to kąt mierzony od kierunku północy zgodnie z ruchem wskazówek zegara. Wschód to 90°, południe 180°, zachód 270°. Na prostej mapie ćwiczebnej z zaznaczoną północą ustaw ją zgodnie z otoczeniem i potwierdź kierunki po dwóch widocznych obiektach.",
+          "img": null
+        },
+        {
+          "prompt": "Przeszedłeś prosty odcinek o azymucie 250°. Jaki jest azymut przeciwny w tym samym układzie?",
+          "answers": [
+            "110°",
+            "160°",
+            "70°",
+            "340°"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 53,
+          "topic": "Terenoznawstwo i droga bez GPS",
+          "info": "W prostym ćwiczeniu azymut powrotny różni się o 180°. Dla 60° dodaj 180° i otrzymasz 240°. Dla 250° odejmij 180° i otrzymasz 70°. Odsuń kompas od metalu i urządzeń elektrycznych. W rzeczywistej nawigacji uwzględnij oznaczenia północy na mapie i deklinację. Sam kierunek nie przesądza o możliwości przejścia.",
+          "img": null
+        },
+        {
+          "prompt": "Co oznaczają gęsto ułożone poziomice na tej samej mapie?",
+          "answers": [
+            "Głębszą wodę w każdej rzece",
+            "Szerszą drogę",
+            "Większą liczbę budynków",
+            "Większe nachylenie terenu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 54,
+          "topic": "Terenoznawstwo i droga bez GPS",
+          "info": "Odczytaj legendę mapy, rzeki, mosty i różnice wysokości. Gęsto ułożone poziomice przy tym samym cięciu oznaczają bardziej stromy stok. Zaznacz drogę podstawową i rezerwową. Obie powinny być dostępne dla najmniej mobilnej osoby w grupie.",
+          "img": null
+        },
+        {
+          "prompt": "Masz do wyboru zalany skrót 800 m i otwartą bezpieczną drogę 1,4 km. Co wybierasz?",
+          "answers": [
+            "Skrót po sprawdzeniu głębokości stopą",
+            "Drogę 1,4 km z zapasem czasu",
+            "Tunel, jeśli ktoś już przez niego przeszedł",
+            "Najkrótszą trasę w linii prostej"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 54,
+          "topic": "Terenoznawstwo i droga bez GPS",
+          "info": "Trasa A ma 800 m i wiedzie przez zalany tunel. Trasa B ma 1,4 km i biegnie wyżej po drodze otwartej przez służby. Wybierz B, jeżeli pozostaje bezpieczna. Przy planistycznym tempie 3 km/h przejście 1,4 km zajmie około 28 minut, do czego trzeba dodać zapas na postoje i przeszkody.",
+          "img": null
+        },
+        {
+          "prompt": "Co ustalić po stwierdzeniu, że grupa zgubiła szlak?",
+          "answers": [
+            "Kto pobiegnie sam w nieznane",
+            "Najkrótszy kierunek w dół stoku",
+            "Liczbę osób i ostatni pewny punkt",
+            "Gdzie rozdzielić grupę bez łączności"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 55,
+          "topic": "Terenoznawstwo i droga bez GPS",
+          "info": "Zatrzymaj grupę w bezpiecznym miejscu. Policz uczestników i ustal ostatni pewny punkt. Sprawdź oznaczenia szlaku, mapę i położenie względem rozpoznawalnych obiektów. Nie wysyłaj pojedynczych uczniów w różne kierunki. Jeżeli narasta zagrożenie, wcześniej wezwij pomoc.",
+          "img": null
+        },
+        {
+          "prompt": "Ratownik zna twoje współrzędne i umówiliście się na oczekiwanie. Co dalej?",
+          "answers": [
+            "Pozostaję w bezpiecznym miejscu i sygnalizuję konieczne zmiany",
+            "Idę dalej bez powiadomienia",
+            "Wyłączam telefon na całą noc",
+            "Rozsyłam grupę w poszukiwaniu samochodu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 55,
+          "topic": "Terenoznawstwo i droga bez GPS",
+          "info": "Przekaż nazwę szlaku, ostatni drogowskaz, kierunek marszu, czas od punktu, współrzędne, stan grupy i zapas baterii. Zapis 50,1° północnej szerokości i 19,9° wschodniej długości podaj z nazwami obu wartości. Po uzgodnieniu miejsca oczekiwania nie odchodź bez powiadomienia, chyba że grozi ci niebezpieczeństwo.",
+          "img": null
+        },
+        {
+          "prompt": "Jak traktować stary, silnie skorodowany przedmiot przypominający pocisk?",
+          "answers": [
+            "Jako bezpieczny po wielu latach",
+            "Jako przedmiot do przewiezienia na komisariat",
+            "Jako potencjalnie niebezpieczny bez dotykania",
+            "Jako okaz do odkopania i identyfikacji"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 56,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie",
+          "info": "Zardzewiały przedmiot przypominający amunicję traktuj jako niebezpieczny. Nie dotykaj go, nie obracaj ani nie przenoś. Odległy czas wojny nie gwarantuje bezpieczeństwa. Ostrzeż grupę i ostrożnie wycofaj się tą samą bezpieczną drogą. W okolicy mogą leżeć inne niebezpieczne przedmioty.",
+          "img": null
+        },
+        {
+          "prompt": "Operator pyta o lokalizację znaleziska. Co podajesz?",
+          "answers": [
+            "Opis dojścia i położenie z bezpiecznego miejsca",
+            "Numer odczytany po obróceniu przedmiotu",
+            "Zdjęcie wymagające powrotu do znaleziska",
+            "Wynik próby przesunięcia butem"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 56,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie",
+          "info": "Z bezpiecznego miejsca zgłoś znalezisko na 112. Wskaż lokalizację względem ścieżki, skrzyżowania lub charakterystycznego drzewa. Powstrzymaj innych przed zbliżaniem się, samemu zachowując dystans. Nie wracaj po zdjęcie ani nie wbijaj przy przedmiocie znaczników.",
+          "img": null
+        },
+        {
+          "prompt": "Jak zareagować na podejrzany pakunek przy wejściu?",
+          "answers": [
+            "Zanieść przedmiot do ochrony",
+            "Odejść, ostrzec otoczenie i zgłosić obsłudze lub służbom",
+            "Otworzyć zewnętrzną kieszeń",
+            "Sprawdzić wagę pakunku"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 57,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie",
+          "info": "Porzucony bagaż na dworcu lub nieznany pakunek po otrzymaniu groźby wymaga zgłoszenia obsłudze, ochronie albo policji. Nie otwieraj, nie przestawiaj i nie próbuj sam ustalać zawartości. Oddal się i ostrzeż innych. Telefonu użyj z bezpiecznej odległości.",
+          "img": null
+        },
+        {
+          "prompt": "Jaki opis pomaga służbom bez narażania świadka?",
+          "answers": [
+            "Samodzielna ocena zawartości po otwarciu",
+            "Domysły o pochodzeniu właściciela",
+            "Numer znaleziony dopiero po przeniesieniu",
+            "Miejsce, wygląd i czas zauważenia"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 57,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie",
+          "info": "Przekaż zaobserwowane fakty, np. położenie, wygląd i czas zauważenia. Nie rozpowszechniaj przypuszczeń o sprawcy. Jeśli zarządzono ewakuację, wybierz wskazaną drogę oddalającą od pakunku. Nie wracaj po plecak pozostawiony obok.",
+          "img": null
+        },
+        {
+          "prompt": "Co decyduje o skorzystaniu z drogi wyjścia przy bezpośrednim zagrożeniu przemocą?",
+          "answers": [
+            "Czy droga bezpiecznie oddala od zagrożenia",
+            "Czy po drodze można odebrać plecak",
+            "Czy doprowadzi do miejsca nagrywania",
+            "Czy to zawsze najbliższa klatka"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 58,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie",
+          "info": "Gdy istnieje bezpieczna droga oddalająca od bezpośredniego zagrożenia, wyjdź bez rzeczy, ostrzeż innych po drodze i wezwij pomoc z bezpiecznego miejsca. Nie zbliżaj się, żeby nagrywać. Nie myl takiego zdarzenia ze zwykłą ewakuacją pożarową. Droga do punktu zbiórki może być niebezpieczna.",
+          "img": null
+        },
+        {
+          "prompt": "Wyjście prowadzi w stronę napastnika. Co robisz?",
+          "answers": [
+            "Idę do punktu zbiórki niezależnie od zagrożenia",
+            "Wychodzę sprawdzić, co się dzieje",
+            "Szukam bezpiecznego schronienia zgodnie z procedurą i wyciszam telefon",
+            "Włączam transmisję na żywo"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 58,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie",
+          "info": "Jeżeli bezpieczne wyjście jest odcięte, schroń się zgodnie z procedurą szkoły. Zamknij drzwi, odsuń się od okien i drzwi, wycisz telefon także z wibracji. Powiadom 112, gdy można to zrobić bez narażania innych. Wykonuj polecenia policji i trzymaj dłonie widoczne.",
+          "img": null
+        },
+        {
+          "prompt": "Czy wolno podnieść wyglądający na nieuszkodzony fragment obcego drona po upadku?",
+          "answers": [
+            "Tak, jeśli jest zimny",
+            "Tak, jeżeli nie słychać silnika",
+            "Tak, żeby zanieść go nauczycielowi",
+            "Nie, należy zachować dystans i zgłosić zdarzenie"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 59,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie",
+          "info": "Nie dotykaj obcego drona ani fragmentów urządzenia po upadku. Mogą mieć ostre krawędzie, uszkodzone akumulatory lub inne niebezpieczne elementy. Nie próbuj odłączać przewodów ani zabierać podzespołów. Oddal się, ostrzeż ludzi i powiadom służby przez 112.",
+          "img": null
+        },
+        {
+          "prompt": "Z miejsca upadku urządzenia zaczyna wydobywać się dym. Co zmieniasz?",
+          "answers": [
+            "Pochylam się nad baterią",
+            "Oddalam się od dymu i aktualizuję zgłoszenie",
+            "Przenoszę urządzenie do pomieszczenia",
+            "Podchodzę z telefonem dla lepszego kadru"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 59,
+          "topic": "Niewybuchy, przemoc i bezpieczne zachowanie",
+          "info": "Gdy widać dym, odsuń się od niego i przekaż informację o dymieniu. Podaj dokładne położenie służbom. Nie publikuj lokalizacji zdarzenia, zdjęć działań służb i ruchów wojsk w czasie rzeczywistym. Zbieranie materiału do internetu może narazić ludzi i utrudnić interwencję.",
+          "img": null
+        },
+        {
+          "prompt": "Co pomaga osobie przytłoczonej stresem podczas wyjścia ze szkoły?",
+          "answers": [
+            "Kilka sprzecznych poleceń naraz",
+            "Nacisk na szczegółowe wyjaśnienie lęku",
+            "Publiczne ocenianie reakcji",
+            "Krótka spokojna instrukcja i obecność drugiej osoby"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 60,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej",
+          "info": "Najpierw oceń bezpieczeństwo i wyklucz oczywiste zagrożenie zdrowia. Mów spokojnie, przedstaw się i zaproponuj jedną prostą czynność. „Jestem Kuba. Wyjdziemy teraz tymi drzwiami. Pójdę obok”. Sprawdź, czy osoba zrozumiała. Nie zawstydzaj i nie wymuszaj relacji z wydarzenia.",
+          "img": null
+        },
+        {
+          "prompt": "Po alarmie kolega ma silny ból w klatce i duszność. Jak reagujesz?",
+          "answers": [
+            "Uznaję, że to wyłącznie stres",
+            "Traktuję to jako możliwe zagrożenie medyczne i wzywam pomoc",
+            "Proszę o oddychanie do torby",
+            "Zostawiam go samego do uspokojenia"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 60,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej",
+          "info": "Szybki oddech może towarzyszyć lękowi, ale także zatruciu, astmie i urazowi. Duszności, bólu w klatce, omdlenia lub zaburzeń świadomości nie przypisuj automatycznie stresowi. Wezwij pomoc. Nie polecaj oddychania do papierowej torby.",
+          "img": null
+        },
+        {
+          "prompt": "Co zrobić po zauważeniu małego dziecka bez opiekuna w punkcie przyjęcia?",
+          "answers": [
+            "Odesłać dziecko samo do domu",
+            "Opublikować dane i zdjęcie",
+            "Zapewnić obecność bezpiecznej osoby i powiadomić obsługę",
+            "Zabrać je bez zgłoszenia do samochodu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 61,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej",
+          "info": "Jeśli podczas ewakuacji spotkasz zagubione dziecko, zostań z nim w bezpiecznym, widocznym miejscu, włącz opiekuna lub obsługę punktu i zawiadom odpowiednie służby. Zapytaj o imię i potrzebną pomoc bez wypytywania publicznie o prywatne szczegóły. Nie zabieraj dziecka do własnego domu.",
+          "img": null
+        },
+        {
+          "prompt": "Obca osoba twierdzi, że zna zagubione dziecko. Co robisz?",
+          "answers": [
+            "Proszę odpowiedzialne służby o sprawdzenie uprawnień",
+            "Wydaję dziecko po podaniu imienia",
+            "Przekazuję tej osobie listę rodzin",
+            "Pozwalam jej zabrać dziecko bez weryfikacji"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 61,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej",
+          "info": "Ktoś rozpoznaje dziecko i chce je odebrać. Przekaż sprawę osobom odpowiedzialnym za punkt lub policji, aby zweryfikowały uprawnienie do odbioru. Nie publikuj zdjęć dziecka i jego aktualnej lokalizacji w otwartej grupie. Gdy ginie dziecko, zgłoś to natychmiast. Nie ma obowiązku czekania 24 godzin.",
+          "img": null
+        },
+        {
+          "prompt": "Które zadanie jest właściwe dla ucznia działającego z opiekunem?",
+          "answers": [
+            "Sprawdzanie zalanej rozdzielni",
+            "Kompletowanie paczek według potrzeb koordynatora",
+            "Przenoszenie niewybuchów",
+            "Rozpoznawanie składu nieznanej cieczy"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 62,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej",
+          "info": "Zanim ruszysz do pomocy, ustal z koordynatorem konkretne potrzeby i granice zadania. Uczeń może z opiekunem kompletować paczki, przekazywać sprawdzone komunikaty i pomagać w punkcie informacji. Wejście do zalanego domu, obsługa uszkodzonych instalacji i działania w skażeniu wymagają specjalistów.",
+          "img": null
+        },
+        {
+          "prompt": "Jak pomóc, gdy magazyn wydał konkretną listę potrzeb?",
+          "answers": [
+            "Zawieźć wszystkie niepotrzebne rzeczy",
+            "Zaparkować w bramie dla karetek",
+            "Przyjechać bez sprawdzania godzin pracy",
+            "Przekazać uzgodnione, posegregowane produkty"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 62,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej",
+          "info": "Punkt zbiórki prosi o wodę w zamkniętych butelkach i środki higieny. Przywieź tylko potrzebne artykuły w uzgodnione miejsce, opisane i posegregowane. Przypadkowe rzeczy zajmują przestrzeń i czas ludzi, którzy powinni wydawać pomoc. Nie blokuj dojazdu pojazdów ratowniczych.",
+          "img": null
+        },
+        {
+          "prompt": "Jak przećwiczyć rozmowę alarmową bez zajmowania numeru 112?",
+          "answers": [
+            "Z drugą osobą w roli operatora bez wybierania numeru",
+            "Przez prawdziwy telefon próbny na 112",
+            "Przez zgłoszenie fikcyjnego pożaru",
+            "Uruchamiając alarm bez ustalenia ze szkołą"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 63,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej",
+          "info": "Przy stole podzielcie się rolami. Jedna osoba czyta komunikat, druga odszukuje drogę na planie, trzecia sprawdza obecność, czwarta wciela się w operatora. Symulujcie rozmowę bez dzwonienia do służb. Nie uruchamiajcie syren, nie blokujcie wyjść i nie wytwarzajcie dymu.",
+          "img": null
+        },
+        {
+          "prompt": "Grupa szybko wyszła, ale nie wiadomo, gdzie jest jeden uczeń. Jaki wniosek z ćwiczenia?",
+          "answers": [
+            "Liczy się wyłącznie czas opuszczenia klasy",
+            "Następnym razem zrezygnować ze zbiórki",
+            "Trzeba poprawić ewidencję obecności i przekazywanie informacji",
+            "Uczniowie powinni sami przeszukiwać budynek"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 63,
+          "topic": "Stres, współpraca i ćwiczenia obrony cywilnej",
+          "info": "W drugiej rundzie prowadzący informuje, że przejście jest odcięte i jedna osoba nie może zejść schodami. Zmieńcie plan. Po ćwiczeniu sprawdźcie, czy znacie położenie wszystkich, czy pomoc otrzymała dokładny adres i czy droga była dostępna. Zapiszcie jedną poprawkę, osobę odpowiedzialną i termin ponownej próby.",
+          "img": null
+        }
+      ]
+    }
+  ]
+}

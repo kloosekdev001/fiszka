@@ -80,6 +80,17 @@ Prywatnie edytowany kurs zachowuje wcześniejszy materiał. Pełny test jest dos
 
 To autorski trening. Pytania mają cztery warianty odpowiedzi. Szkolenie, klubowy egzamin próbny i praktykę odbywasz poza aplikacją. Przed egzaminem sprawdź [przepisy i komunikaty organizatora](ZRODLA.md).
 
+## Przysposobienie obronne
+
+[Otwórz kurs](https://kloosekdev001.github.io/fiszka/po/) lub [pobierz plik JSON do importu](https://kloosekdev001.github.io/fiszka/po/kurs.json). Od wersji 2.29.0 kurs jest dostępny w kategorii **Nauka**. Obejmuje 16 działów, 64 lekcje i 128 pytań z wyjaśnieniami. Każda lekcja łączy zasadę z zastosowaniem w konkretnej sytuacji. Materiał jest po polsku.
+
+1. Zacznij od alarmów i rozmowy z operatorem 112. Przećwicz opis miejsca bez wykonywania połączenia.
+2. Przejdź do ćwiczenia w domu i szkole. Zaznaczenia na liście są tymczasowe. Kalkulator pomaga oszacować podstawowy zapas wody na trzy doby.
+3. Porównaj decyzje o ewakuacji i schronieniu w różnych zagrożeniach. Wróć do wybranej lekcji przez wyszukiwarkę lub listę działów.
+4. Wybierz fiszki, quiz z jednego działu, trening sytuacyjny z 16 zadaniami lub pełny quiz. Po sprawdzeniu odpowiedzi przeczytaj uzasadnienie.
+
+Plik JSON zawiera lekcje i pytania. Dodatkowe ćwiczenia, lista i kalkulator są częścią wbudowanego kursu. Kopia do importu nie jest potrzebna do korzystania z niego. [Zakres historyczny i materiały do dalszej nauki](ZRODLA.md#przysposobienie-obronne).
+
 ## Konie · zdrowie, praca i hodowla
 
 [Otwórz kurs o koniach](https://kloosekdev001.github.io/fiszka/konie/) lub [pobierz wersję do importu](https://kloosekdev001.github.io/fiszka/konie/kurs.json). Od wydania 2.28.0 kurs jest dostępny w kategorii **Hobby**. Plik JSON służy do tworzenia oddzielnej, własnej kopii. Wbudowany kurs działa bez importu.

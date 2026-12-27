@@ -96,3 +96,22 @@ Autorski kurs edukacyjny dla opiekunów koni. Odnośniki służą do dalszej nau
 - [FEI · Veterinary Regulations](https://inside.fei.org/fei/regulations/veterinary)
 
 Zalecenia AAEP pochodzą z USA. Dobór szczepień i zwalczanie pasożytów należy omówić z lekarzem w Polsce. Przed startem sprawdź regulamin konkretnej imprezy, a przy identyfikacji konia również zasady odpowiedniego związku hodowlanego. Zakresy parametrów spoczynkowych podano orientacyjnie dla dorosłych koni. Przykłady liczbowe nie wyznaczają dawki pokarmowej ani dopuszczalnej masy zaprzęgu.
+
+## Przysposobienie obronne
+
+Autorski kurs dla uczniów szkoły średniej inspirowany tematyką polskiego PO z lat dziewięćdziesiątych i początku XXI wieku. Historycznym punktem odniesienia jest podstawa programowa z 2002 r. Zielona okładka nie identyfikuje jednoznacznie podręcznika. Nie ustalono rankingu sprzedaży ani jednego wydania. Dobór materiału obejmuje przede wszystkim przydatne w codziennym życiu zadania cywilne, od alarmowania przez pierwszą pomoc po terenoznawstwo.
+
+### Kontekst i dalsza lektura
+
+- [Numer alarmowy 112](https://www.gov.pl/web/numer-alarmowy-112)
+- [Podstawa programowa z 2002 r. · kontekst historyczny](https://eli.gov.pl/eli/DU/2002/458/ogl)
+- [Ustawa o ochronie ludności i obronie cywilnej](https://eli.gov.pl/eli/DU/2024/1907/ogl)
+- [Poradnik bezpieczeństwa](https://www.gov.pl/web/poradnikbezpieczenstwa)
+- [Rządowe Centrum Bezpieczeństwa](https://www.gov.pl/web/rcb)
+- [Państwowa Straż Pożarna](https://www.gov.pl/web/kgpsp)
+- [Państwowa Agencja Atomistyki](https://www.gov.pl/web/paa)
+- [Polska Rada Resuscytacji](https://www.prc.krakow.pl/)
+- [Geoportal · mapy](https://www.geoportal.gov.pl/)
+- [Policja](https://policja.pl/)
+
+Sygnały dotyczą alarmowania ludności w Polsce. W sprawie aktualnych procedur należy sprawdzić obowiązujące przepisy i lokalne komunikaty, a w szkole również jej plan ewakuacji. Podczas zdarzenia stosuj się do poleceń służb i dyspozytora. Ćwiczenia w aplikacji służą nauce teorii. Praktyczne umiejętności pierwszej pomocy wymagają treningu z instruktorem i sprzętem ćwiczebnym.
