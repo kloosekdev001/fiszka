@@ -1,0 +1,2512 @@
+{
+  "format": "Fiszka",
+  "version": 2,
+  "kind": "course",
+  "category": "Hobby",
+  "images": [],
+  "courses": [
+    {
+      "name": "Konie · zdrowie, praca i hodowla",
+      "lessons": [
+        {
+          "title": "Poznaj normę swojego konia",
+          "text": "Zacznij przy drzwiach boksu. Zobacz, czy koń reaguje na otoczenie, jak stoi i oddycha, czy zjadł paszę, ile wypił i jakie zostawił odchody. Przy wejściu odezwij się, podejdź od strony łopatki i zachowaj drogę wyjścia. Nie wchodź do boksu z miotającym się koniem.\n\nPrzez tydzień zapisuj obserwacje zdrowego konia rano i wieczorem. Jeśli zwykle pierwszy podchodzi do siana, a dziś stoi sam i podchodzi do paszy bez jedzenia, odnotuj godzinę ostatniego prawidłowego posiłku. Sprawdź objawy bólu i zadzwoń do lekarza, jeśli odmawia jedzenia lub zachowanie budzi niepokój.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Obchód stajni i badanie konia w spoczynku"
+        },
+        {
+          "title": "Temperatura i tętno dorosłego konia",
+          "text": "U spokojnego dorosłego konia orientacyjnie spodziewamy się temperatury około 37,2–38,3°C i tętna około 28–44 uderzeń/min. Wiek, stres, otoczenie i wysiłek zmieniają wynik. Pomiar temperatury w odbytnicy wykonuj wyłącznie po przeszkoleniu, z asekuracją, z boku konia. W razie oporu zrezygnuj.\n\nPo pokazie lekarza wyczuj opuszkami tętno na tętnicy twarzowej przy dolnej krawędzi żuchwy. Policz przez 30 sekund i pomnóż przez dwa. Przy rytmie nierównym licz całą minutę. Wynik 30 w pół minuty to 60/min. U spokojnego konia z bólem brzucha pilnie zgłoś to lekarzowi. Nie czekaj na następny pomiar.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Obchód stajni i badanie konia w spoczynku"
+        },
+        {
+          "title": "Oddech i błony śluzowe",
+          "text": "Jeden wdech i wydech to jeden oddech. Obserwuj bok z dystansu przez minutę. U dorosłego w spoczynku często jest to 8–16 oddechów/min. Silna praca brzucha, rozszerzenie nozdrzy lub głośny, wysilony oddech w spoczynku wymagają pilnego telefonu. Zapewnij spokój i świeże powietrze bez wymuszania ruchu.\n\nJeśli jest bezpiecznie, unieś wargę. Zdrowe dziąsła są zwykle różowe i wilgotne. Po krótkim uciśnięciu niepigmentowanego miejsca kolor zwykle wraca w ciągu 1–2 sekund. Wyraźne opóźnienie, bladość, sinienie lub ciemnoczerwone dziąsła alarmują. Prawidłowy wynik nie wyklucza choroby.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Obchód stajni i badanie konia w spoczynku"
+        },
+        {
+          "title": "Zgłoszenie i przygotowanie stajni",
+          "text": "Zapisz w telefonie numer lekarza prowadzącego, dyżuru, kliniki i transportu. Przy bramie umieść adres, współrzędne, kod dojazdu dla obsługi i opis drogi. Przygotuj oświetlenie, czystą wodę, rękawiczki, termometr, gaziki, jałowe opatrunki i numery paszportów. Sprawdzaj terminy ważności wyposażenia.\n\nPrzećwicz rozmowę. „Wałach, 12 lat, od 15 minut próbuje się kłaść i kopie w brzuch. Od rana nie widziałam kału. Jesteśmy w stajni przy…”. Podaj leki, ciążę i ostatni wysiłek, jeśli dotyczą konia. Ustal, co robić do przyjazdu. Nie opóźniaj wezwania, by wypełnić wszystkie rubryki.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Obchód stajni i badanie konia w spoczynku"
+        },
+        {
+          "title": "Krwawienie i rana przy stawie",
+          "text": "Przerwij pracę i zabezpiecz miejsce. Przy silnym krwawieniu dzwoń po pomoc. Jeśli jest bezpiecznie i nic nie tkwi w ranie, przyłóż czysty gruby opatrunek i utrzymuj bezpośredni ucisk. Gdy przesiąka, dołóż kolejną warstwę. Nie odrywaj pierwszej, bo możesz usunąć skrzep.\n\nMała rana nad stawem lub pochewką ścięgna może sięgać głęboko. Pilnie skontaktuj się z lekarzem, ogranicz ruch i podaj datę ochrony przeciw tężcowi. Nie sonduj rany i nie nakładaj maści do jej wnętrza. Zdjęcie wykonaj tylko bez opóźniania pomocy.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Pierwsze decyzje w nagłych przypadkach"
+        },
+        {
+          "title": "Bolesne oko",
+          "text": "Mrużenie powiek, łzawienie, obrzęk, nadwrażliwość na światło lub zmętnienie rogówki mogą oznaczać uraz albo zapalenie zagrażające widzeniu. Przerwij pracę, zadzwoń pilnie do lekarza, zapewnij spokojne zacienione miejsce i zapobiegaj pocieraniu oka bez ucisku.\n\nNie otwieraj powiek siłą ani nie wyciągaj wbitego przedmiotu. Wcześniej przepisane krople mogą zaszkodzić przy nowym urazie. Zwłaszcza steroidy mogą pogorszyć owrzodzenie rogówki. Lekarz może użyć fluoresceiny do oceny jej powierzchni. Powtarzające się epizody też wymagają badania.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Pierwsze decyzje w nagłych przypadkach"
+        },
+        {
+          "title": "Koń leży, chwieje się lub ma drgawki",
+          "text": "Koń, który nie może wstać, nagle traci równowagę albo ma napad drgawek, stanowi zagrożenie także dla ludzi. Natychmiast wezwij lekarza. Odsuń osoby i inne zwierzęta, z bezpiecznej odległości zanotuj czas. Nie chwytaj kończyn, nie wkładaj nic do pyska i nie próbuj samodzielnie podnosić konia.\n\nJeśli kilku koniom towarzyszy gorączka lub chwiejność, wstrzymaj przemieszczanie stada i poinformuj lekarza przed jego przyjazdem. Nie prowadź chwiejnego zwierzęcia przez stajnię do izolatki. Bezpieczniej odgrodzić obszar i zorganizować odrębną obsługę.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Pierwsze decyzje w nagłych przypadkach"
+        },
+        {
+          "title": "Pożar, wypadek i bezpieczny transport",
+          "text": "Przy pożarze lub zdarzeniu drogowym w Polsce najpierw chroń ludzi i wezwij służby pod 112. Podaj miejsce, liczbę zagrożonych ludzi i koni, przeszkody oraz dojazd. Równolegle wyznacz osobę do telefonu do lekarza. Nie wchodź w dym i nie wypuszczaj koni na drogę.\n\nUstal wcześniej ogrodzone miejsce zbiórki i przećwicz ewakuację z obsługą. Po wypadku przyczepy nie otwieraj klapy od strony ruchu ani nie uwalniaj zakleszczonego zwierzęcia bez zabezpieczenia przez służby. Transport poważnie rannego konia uzgadniaj z lekarzem, bo ruch może pogłębić uraz.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Pierwsze decyzje w nagłych przypadkach"
+        },
+        {
+          "title": "Kolka bywa cicha",
+          "text": "Kolka oznacza ból brzucha o różnych przyczynach. Koń może się oglądać na boki, grzebać, pocić, tarzać albo tylko przestać jeść i stać z opuszczoną głową. Także koń ciężki i spokojny może słabo okazywać ból. Przy podejrzeniu kolki od razu zadzwoń do lekarza.\n\nUsuń paszę, dostęp do wody uzgodnij z lekarzem. Nie wlewaj oleju ani wody do pyska. Pozwól bezpiecznie spokojnie leżeć. Krótki spacer tylko na zalecenie lekarza, jeśli jest bezpieczny. Nie wyczerpuj konia wielogodzinnym oprowadzaniem. Zgłaszaj nasilanie bólu i zanotuj ostatni kał.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Kolka i inne problemy przewodu pokarmowego"
+        },
+        {
+          "title": "Co lekarz ocenia przy kolce",
+          "text": "Zanotuj początek, nawroty bólu, tętno, poty, kał, picie i niedawne zmiany paszy. Oddanie porcji kału nie wyklucza problemu w wyższym odcinku jelit. Jeśli po chwilowej poprawie ból powraca, przekaż tę zmianę natychmiast. Nie podawaj kolejnej dawki leku bez uzgodnienia.\n\nLekarz łączy badanie ogólne z oceną brzucha i zależnie od wskazań może wykorzystać USG, sondę lub badanie rektalne. Te czynności należą do lekarza. Przygotuj paszport, transport i kontakt do kliniki zawczasu. Przy części przyczyn czas do zabiegu jest kluczowy.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Kolka i inne problemy przewodu pokarmowego"
+        },
+        {
+          "title": "Zatkanie przełyku",
+          "text": "Jeśli podczas jedzenia koń nagle kaszle, wyciąga szyję, ślini się, a z nozdrzy wypływa ślina z paszą, podejrzewaj zatkanie przełyku. Natychmiast zabierz paszę i wodę, wezwij lekarza. Zachowaj spokój i pozwól koniowi swobodnie opuścić głowę.\n\nNie przepychaj pokarmu, nie płucz wężem ani nie podawaj płynów. Grozi to dostaniem się treści do płuc. Po epizodzie ustal z lekarzem powrót do żywienia i kontroluj oddech, kaszel oraz temperaturę. Przy nawrotach potrzebna jest m.in. ocena zębów, tempa jedzenia i konsystencji dawki.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Kolka i inne problemy przewodu pokarmowego"
+        },
+        {
+          "title": "Biegunka i podejrzana pasza",
+          "text": "Obfita wodnista biegunka szybko prowadzi do utraty wody i elektrolitów. Pilnie zadzwoń do lekarza, zapewnij wodę, odgrodź konia, używaj osobnych wiader, rękawic i obuwia. Umyj ręce wodą z mydłem. Nie czekaj na gorączkę, zwłaszcza u źrebięcia.\n\nJeżeli po otwarciu nowej partii paszy choruje kilka koni, wstrzymaj skarmianie tej partii wszystkim zwierzętom. Zachowaj opakowanie i numer partii, spisz kto jadł i kiedy. Uzgodnij bezpieczne żywienie zastępcze. Nie zakładaj, że wspólny posiłek dowodzi zatrucia i wyklucza zakażenie.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Kolka i inne problemy przewodu pokarmowego"
+        },
+        {
+          "title": "Nagle nie obciąża nogi",
+          "text": "Przerwij pracę. Nie próbuj rozchodzić kulawizny. Silny ból, niemożność obciążenia, nienaturalny kąt kończyny lub rana przy stawie wymagają natychmiastowej pomocy. Nie każ koniowi wracać pieszo do domu. Jeśli miejsce jest niebezpieczne, uzgodnij zabezpieczenie z lekarzem i służbami.\n\nPodaj, którą nogę oszczędza, kiedy to się zaczęło i na jakim podłożu pracował. Z bezpiecznej odległości odnotuj obrzęk. Nagły ropień kopyta może wyglądać równie dramatycznie jak złamanie. O potrzebie obrazowania, stabilizacji i możliwości przewozu decyduje lekarz.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Kulawizny, kopyta i urazy"
+        },
+        {
+          "title": "Ochwat i koń niechętny do skrętu",
+          "text": "Ochwat uszkadza struktury łączące ścianę kopyta z kością kopytową. Wypatruj krótkiego sztywnego kroku, przenoszenia ciężaru, niechęci do ruszenia, silniej wyczuwalnego tętna palcowego i czasem odciążania przodu. Nie wywołuj objawów ciasnym nawrotem. Ciepło kopyta samo nie rozstrzyga.\n\nDzwoń natychmiast. Przerwij wypas, ogranicz ruch bez zmuszania do marszu, zapewnij głębokie miękkie podłoże i wodę. Ustal bezpieczną paszę z lekarzem. Nie głodź. Po opanowaniu bólu potrzebna jest współpraca lekarza z kowalem i ocena przyczyn, w tym zaburzeń insuliny, PPID lub ciężkiej choroby ogólnej.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Kulawizny, kopyta i urazy"
+        },
+        {
+          "title": "Gwoźdź, zagwożdżenie i codzienna kontrola",
+          "text": "Czyść kopyta przed pracą i po niej, jeśli koń bezpiecznie podaje nogi. Obejrzyj podeszwę, rowki strzałki, piętki i mocowanie podkowy. Po podkuciu zgłoś nową bolesność lekarzowi i kowalowi. Ustal terminy werkowania według wzrostu rogu, ustawienia i obciążenia, także u konia bosego.\n\nGdy w podeszwie tkwi gwóźdź, pilnie dzwoń do lekarza. Nie wyrywaj go, nie wciskaj i nie każ koniowi chodzić. Zapytaj, jak zabezpieczyć miejsce bez manipulowania przedmiotem. Jego położenie może pomóc podczas RTG. Nawet jeśli wypadł, potrzebna jest ocena głębokości i ochrony przeciw tężcowi.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Kulawizny, kopyta i urazy"
+        },
+        {
+          "title": "Ścięgna i powrót do obciążeń",
+          "text": "Porównuj symetryczne okolice nóg przed treningiem i następnego ranka. Nowy miejscowy obrzęk, ciepło lub bolesność wzdłuż ścięgna po ciężkiej pracy wymagają przerwania wysiłku i kontaktu z lekarzem. Przy ostrym urazie chłodzenie uzgodnij z lekarzem. Nie rozmasowuj bolesnej struktury.\n\nUstąpienie kulawizny może wyprzedzać odbudowę tkanki. Lekarz może zalecić USG i kontrolę w czasie. Zapisuj minuty ruchu, rodzaj podłoża i reakcję następnego dnia. Zwiększaj obciążenie zgodnie z rehabilitacją. Po nawrocie obrzęku wstrzymaj zwiększanie obciążeń i zgłoś zmianę.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Kulawizny, kopyta i urazy"
+        },
+        {
+          "title": "Kaszel w stajni",
+          "text": "Kaszel na początku jazdy, spadek wydolności i wysiłek wydechowy mogą towarzyszyć astmie koni. Przyczyną może być też zakażenie. Zapisz temperaturę, wypływ z nosa, związek z sianem i liczbę kaszlących koni. Wstrzymaj pracę i umów badanie. Duszność w spoczynku to stan nagły.\n\nUsuń z otoczenia pylącą ściółkę i spleśniałe siano, popraw wentylację. Sprzątaj bez koni w strefie pyłu. Rozważ z lekarzem paszę objętościową o małym zapyleniu. Samo otwarcie drzwi na godzinę niewiele zmieni, jeżeli koń stale oddycha pyłem znad paszy.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Oddech, zakażenia i ochrona stada"
+        },
+        {
+          "title": "Gorączka po zawodach",
+          "text": "Powrót z zawodów, apatia, gorączka i kaszel uzasadniają podejrzenie choroby zakaźnej. Wstrzymaj wyjazdy i kontakty, powiadom lekarza i zarządzającego. Nie idź z chorym przez wspólną myjkę. Poinformuj osoby opiekujące się końmi, które miały z nim kontakt.\n\nWyznacz sprzęt, wiadra, odzież i osobę do opieki. Jeśli obsługa jest wspólna, najpierw obsługuj zdrowe, na końcu odseparowane konie. Zapisuj temperatury i objawy według zaleceń. Powrót do grupy uzgodnij z lekarzem, nawet gdy kaszel zniknie.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Oddech, zakażenia i ochrona stada"
+        },
+        {
+          "title": "Grypa, herpeswirusy i zołzy",
+          "text": "Grypa często daje nagłą gorączkę i suchy kaszel. Zakażenie herpeswirusami koni może obejmować drogi oddechowe, poronienia lub zaburzenia neurologiczne. Przy zołzach możliwe są bolesne powiększone węzły pod żuchwą i ropny wypływ. Objawy nakładają się. Rozpoznanie ustala lekarz.\n\nGorączka z chwiejnością zadu, trudnością oddawania moczu lub osłabieniem wymaga natychmiastowego wezwania lekarza i zabezpieczenia miejsca. Nie otwieraj ropni. Ustąpienie objawów nie potwierdza końca zakaźności. Niektóre konie po zołzach mogą pozostawać nosicielami.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Oddech, zakażenia i ochrona stada"
+        },
+        {
+          "title": "Nowy koń w stadzie",
+          "text": "Przed przyjazdem zapytaj o podróże, zachorowania w stajni, dokumentację szczepień i kontrolę pasożytów. Z lekarzem ustal okres odseparowania i potrzebne badania. Zaplanuj osobny wybieg, pojenie oraz sprzęt. Wspólny płot umożliwiający dotykanie chrapami nie stanowi skutecznego rozdzielenia.\n\nPo zgodzie na zakończenie separacji sanitarnej przejdź do bezpiecznego zapoznawania. Zacznij od kontaktu wzrokowego i spokojnego towarzysza. Zapewnij przestrzeń do odejścia oraz rozstawione punkty siana. Sprawdź, czy nowy koń naprawdę dostaje się do wody i paszy.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Oddech, zakażenia i ochrona stada"
+        },
+        {
+          "title": "Sucha masa w praktyce",
+          "text": "Podstawą dawki jest bezpieczna pasza objętościowa. Sucha masa (SM) to masa paszy po odjęciu wody. Jako punkt wyjścia dla wielu zdrowych dorosłych koni rozważa się około 1,5–2% masy ciała na dobę w SM pasz objętościowych. To przykład planowania. Potrzeby zmieniają kondycja, choroby, praca i wypas.\n\nKoń 500 kg, założenie 1,8% masy ciała. 500 × 0,018 = 9 kg SM. Jeżeli całe włókno pochodzi z siana o 90% SM, 9 ÷ 0,90 = 10 kg siana do zjedzenia na dobę. Uwzględnij pozostawione resztki i trawę. Nie dodawaj pełnej porcji siana automatycznie do pełnego wypasu.",
+          "source": "Do dalszej nauki · University of Minnesota Extension · żywienie i utrzymanie",
+          "img": null,
+          "topic": "Żywienie od siana do gotowej dawki"
+        },
+        {
+          "title": "Waga, miarka i analiza paszy",
+          "text": "Zważ pustą miarkę i miarkę z paszą. Odejmij masę miarki i opisz wynik dla konkretnej paszy. Granulat i sieczka zajmujące tę samą objętość mogą ważyć zupełnie inaczej. Powtórz ważenie po zmianie produktu. Kontroluj też masę porcji siana, bo kostki są nierówne.\n\nAnaliza paszy pozwala ocenić suchą masę, energię, białko, cukry i minerały. Dwa podobne siana mogą dostarczać różnych ilości energii. W pierwszej kolejności zbilansuj bazę objętościową, następnie uzupełnij stwierdzone niedobory. Sprawdź sumę dawek selenu z kilku preparatów z żywieniowcem.",
+          "source": "Do dalszej nauki · University of Minnesota Extension · żywienie i utrzymanie",
+          "img": null,
+          "topic": "Żywienie od siana do gotowej dawki"
+        },
+        {
+          "title": "Zmiana dawki i wypas",
+          "text": "Przewód pokarmowy konia korzysta z fermentacji włókna w jelicie grubym. Nagła zmiana partii siana, duża porcja skrobi albo gwałtowne wejście na trawę może zaburzyć trawienie. Nową paszę zwykle wprowadzaj stopniowo przez około 10–14 dni, czasem dłużej. Spleśniałą lub skażoną wycofaj od razu.\n\nPrzy zmianie zdrowego siana na inną partię zacznij od małego dodatku nowego. Przez kolejne dni zwiększaj udział, oceniając apetyt i kał. Wypas wprowadzaj po ocenie ryzyka. Przy przebytym ochwacie lub zaburzeniach insuliny nawet krótki wypas może wymagać ograniczenia przez lekarza.",
+          "source": "Do dalszej nauki · University of Minnesota Extension · żywienie i utrzymanie",
+          "img": null,
+          "topic": "Żywienie od siana do gotowej dawki"
+        },
+        {
+          "title": "Woda, sól i elektrolity",
+          "text": "Zdrowy koń powinien mieć stały dostęp do czystej wody. Zapotrzebowanie rośnie w upale, laktacji, przy suchej dawce i poceniu. Zimą sprawdzaj zamarzanie i przepływ w poidle. Podstaw wiadro na znany czas. Jeżeli w 30 sekund zbierasz 2 litry, przepływ to 4 l/min. Sprawdź wydajność z obsługą.\n\nSpocony koń traci wodę i sole. Oferuj wodę po pracy i podczas przerw. Zaplanuj sól i ewentualne elektrolity według dawki i potliwości. Jeśli używasz roztworu, postaw też zwykłą wodę. Nie wlewaj nic na siłę osłabionemu koniowi. Utrzymująca się odmowa picia z apatią wymaga pilnej pomocy.",
+          "source": "Do dalszej nauki · University of Minnesota Extension · żywienie i utrzymanie",
+          "img": null,
+          "topic": "Żywienie od siana do gotowej dawki"
+        },
+        {
+          "title": "Ocena BCS i masa ciała",
+          "text": "W skali Hennekego od 1 do 9 oceniasz otłuszczenie szyi, kłębu, okolicy za łopatką, żeber, lędźwi i nasady ogona. Oglądaj i dotykaj, bo zimowa sierść myli. Przy BCS 5 żebra zwykle są łatwe do wyczucia, ale słabo widoczne. Umięśnienie oceń oddzielnie.\n\nCo 2–4 tygodnie użyj tej samej taśmy, miejsca pomiaru i pory dnia. Zdjęcia z boku i zadu rób w podobnej pozycji. Taśma daje przybliżenie, zwłaszcza u koni zimnokrwistych. Gdy potrzebna jest dokładna masa do leczenia, skorzystaj z wagi i porady lekarza.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Kondycja, choroby metaboliczne i senior"
+        },
+        {
+          "title": "Insulina, EMS i PPID",
+          "text": "Tłuszcz na grzebieniu szyi i nawracający ochwat uzasadniają ocenę gospodarki insulinowej. Koński zespół metaboliczny (EMS) wiąże się z nieprawidłową regulacją insuliny i ryzykiem ochwatu. Także koń bez wyraźnej otyłości może być zagrożony.\n\nU starszego konia opóźnione linienie, ubytek mięśni grzbietu, wzmożone picie i infekcje mogą towarzyszyć zaburzeniu części pośredniej przysadki (PPID). Lekarz dobiera badania hormonalne i interpretuje je m.in. z uwzględnieniem sezonu. Oba problemy mogą współistnieć. Nie rozpoczynaj ćwiczeń przy bólu kopyt.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Kondycja, choroby metaboliczne i senior"
+        },
+        {
+          "title": "Gdy koń chudnie mimo karmienia",
+          "text": "Sprawdź, ile koń rzeczywiście zjada. Rozsypane ziarno, zwitki przeżutego siana, przykry zapach z pyska i powolne żucie sugerują problem stomatologiczny. Inne możliwości obejmują choroby przewlekłe, pasożyty, ból i konkurencję w grupie. Zaplanuj badanie przed zwiększaniem treściwej.\n\nU seniora z nieskutecznym żuciem uzgodnij odpowiedni zamiennik długiego włókna. Produkty wymagające namoczenia przygotuj według instrukcji producenta, małymi świeżymi porcjami. Zmierz czas jedzenia i zaplanuj spokojne karmienie osobno z zachowaniem kontaktu wzrokowego ze stadem.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Kondycja, choroby metaboliczne i senior"
+        },
+        {
+          "title": "Żołądek konia pracującego",
+          "text": "Wielogodzinne przerwy w dostępie do włókna, intensywny trening i duże posiłki bogate w skrobię zwiększają ryzyko niektórych zmian wrzodowych. Zapisz apetyt, reakcję przy popręgu i zmianę wyników. Niechęć do siodłania sama w sobie nie potwierdza wrzodów.\n\nUłóż plan całej doby z uwzględnieniem nocy i transportu. Ogranicz długie przerwy w pobieraniu włókna, rozdziel potrzebną paszę treściwą na mniejsze posiłki. Lekarz może zalecić gastroskopię i rozróżnić zmiany części gruczołowej i bezgruczołowej. Nie lecz w ciemno na podstawie zachowania.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Kondycja, choroby metaboliczne i senior"
+        },
+        {
+          "title": "Codzienne czyszczenie jako kontrola",
+          "text": "Przy spokojnym, zabezpieczonym koniu przesuwaj dłonie od szyi po grzbiet, okolice popręgu i zad. Porównuj strony. Rozdziel sierść w miejscu kontaktu z rzędem lub uprzężą. Szukaj strupów, ciepła, obrzęku, połamanych włosów i bolesności. Zachowaj bezpieczną pozycję przy zadzie.\n\nPrzed pracą usuń zaschnięty pot i piasek, obejrzyj szwy. Po zdjęciu sprzętu sprawdź skórę ponownie i następnego dnia. Przy bolesności lub uszkodzeniu nie zakładaj uciskającego elementu. Zapisz położenie zmiany i poszukaj przyczyny z osobą dopasowującą sprzęt.",
+          "source": "Do dalszej nauki · University of Minnesota Extension · żywienie i utrzymanie",
+          "img": null,
+          "topic": "Pielęgnacja i warunki utrzymania"
+        },
+        {
+          "title": "Pęciny, szczotki i gruda",
+          "text": "Gruda to określenie zapalenia skóry pęcin o różnych przyczynach. Wilgoć, uszkodzenia skóry, pasożyty i nadwrażliwość mogą dawać podobny obraz. U koni z obfitymi szczotkami rozchylaj włosy aż do skóry. Zwróć uwagę na świąd, tupanie, wilgotne strupy i zgrubienia.\n\nZapewnij suchą strefę odpoczynku, delikatnie usuń luźny brud i osusz. Nie zrywaj strupów ani nie stosuj drażniących preparatów. Przy rozległych zmianach skonsultuj przyczynę. Szybko narastający, gorący, bolesny obrzęk nogi lub gorączka wymagają pilnego badania.",
+          "source": "Do dalszej nauki · University of Minnesota Extension · żywienie i utrzymanie",
+          "img": null,
+          "topic": "Pielęgnacja i warunki utrzymania"
+        },
+        {
+          "title": "Boks, pastwisko i ogrodzenie",
+          "text": "Codziennie przejdź wzdłuż ogrodzenia. Sprawdź widoczność taśm, wystające elementy, luźne pętle, śliskie bramy i dojście do wody. Usuń niebezpieczne przedmioty. Zapewnij suche miejsce do leżenia, możliwość swobodnego wstawania, wentylację i schronienie przed pogodą.\n\nPo burzy sprawdź gałęzie i dostęp do roślin trujących, np. cisu. Nie wrzucaj na wybieg ścinków ogrodowych ani skoszonej trawy z kosiarki. Przy podejrzeniu zjedzenia toksycznej rośliny odetnij dostęp całej grupie, sfotografuj roślinę i pilnie zadzwoń, nawet bez objawów.",
+          "source": "Do dalszej nauki · University of Minnesota Extension · żywienie i utrzymanie",
+          "img": null,
+          "topic": "Pielęgnacja i warunki utrzymania"
+        },
+        {
+          "title": "Ruch, odpoczynek i relacje",
+          "text": "Konie potrzebują regularnego swobodnego ruchu, kontaktu z innymi końmi i poczucia bezpieczeństwa. Do pełnego snu potrzebują możliwości położenia się. Otarte nadgarstki, przysypianie z uginaniem nóg lub brak śladów leżenia skłaniają do sprawdzenia bólu, miejsca i relacji w grupie.\n\nPrzez kilka dni zapisuj, kto odpędza kogo i kiedy. Rozmieść więcej miejsc karmienia niż koni, zostaw drogi odejścia. Nowe tkanie, łykawość lub agresja wymagają przeglądu zdrowia, żywienia i środowiska. Samo mechaniczne zablokowanie zachowania nie usuwa przyczyny.",
+          "source": "Do dalszej nauki · University of Minnesota Extension · żywienie i utrzymanie",
+          "img": null,
+          "topic": "Pielęgnacja i warunki utrzymania"
+        },
+        {
+          "title": "Kalendarz indywidualny",
+          "text": "Zacznij od paszportu, potwierdzonych dat, nazw szczepionek, wieku, ciąży i planowanych wyjazdów. Z lekarzem omów tężec i grypę koni oraz wskazania do innych szczepień, np. przeciw herpeswirusom lub wirusowi Zachodniego Nilu zależnie od ryzyka. Uwzględnij lokalną sytuację i dostępność preparatów w Polsce.\n\nDla każdej choroby rozpisz dawki podstawowe, przypominające i datę kolejnej kontroli według charakterystyki produktu. Brak dokumentacji po zakupie to wskazanie do ustalenia planu z lekarzem. Nie zgaduj dat i nie przenoś terminów z paszportu innego konia.",
+          "source": "Do dalszej nauki · AAEP · Vaccination Guidelines",
+          "img": null,
+          "topic": "Szczepienia i plan profilaktyki"
+        },
+        {
+          "title": "Tężec po zranieniu",
+          "text": "Konie są szczególnie wrażliwe na tężec. Nawet mała głęboka rana kłuta może stwarzać ryzyko. Przekaż lekarzowi czas urazu, lokalizację, zanieczyszczenie i datę ostatniej potwierdzonej dawki. Po urazie nie czekaj na sztywność mięśni czy trudności z otwieraniem pyska.\n\nLekarz ocenia potrzebę dodatkowej ochrony zależnie od rany i historii szczepień. Szczepienie wymaga czasu na powstanie odporności. W wybranych sytuacjach lekarz rozważa krótkotrwałą ochronę bierną. Przebyte szczepienie nie usuwa potrzeby fachowej oceny rany kłutej.",
+          "source": "Do dalszej nauki · AAEP · Vaccination Guidelines",
+          "img": null,
+          "topic": "Szczepienia i plan profilaktyki"
+        },
+        {
+          "title": "Grypa i starty sportowe",
+          "text": "Przed sezonem porównaj plan lekarza z bieżącymi wymaganiami organizatora, PZJ lub FEI dla danego startu. Sprawdź dokładne odstępy w serii, datę ostatniej dawki, wymagane wpisy i okres przed przyjazdem, w którym szczepienie jest niedopuszczalne. Zasady sportowe mogą być bardziej rygorystyczne.\n\nZaznacz w kalendarzu wyjazd, przyjazd na miejsce i zapas czasu na ewentualne wyjaśnienia. Jeżeli odstęp jest wątpliwy, skontaktuj się z lekarzem i organizatorem przed załadunkiem. Szczepiony koń z kaszlem lub gorączką pozostaje w stajni pod oceną lekarza.",
+          "source": "Do dalszej nauki · Polski Związek Jeździecki · przepisy",
+          "img": null,
+          "topic": "Szczepienia i plan profilaktyki"
+        },
+        {
+          "title": "Przed i po szczepieniu",
+          "text": "Przed wizytą przekaż informacje o chorobach, lekach, ciąży i poprzednich reakcjach. Szczepienie planuj z wyprzedzeniem, bez łączenia go z ciężką pracą i dalekim transportem. O zdolności do szczepienia decyduje lekarz po ocenie konia.\n\nZapisz datę, nazwę preparatu, serię, zalecenia i kolejny termin. Obserwuj zachowanie, temperaturę i miejsce podania. Niewielka tkliwość może być przejściowa. Narastający obrzęk, utrzymującą się gorączkę zgłoś lekarzowi. Duszność, nagły obrzęk pyska lub zapaść wymagają natychmiastowej pomocy.",
+          "source": "Do dalszej nauki · AAEP · Vaccination Guidelines",
+          "img": null,
+          "topic": "Szczepienia i plan profilaktyki"
+        },
+        {
+          "title": "Co mówi badanie kału",
+          "text": "Badanie liczby jaj w gramie kału (EPG) pomaga ocenić wydalanie jaj niektórych pasożytów i zanieczyszczanie pastwiska. Wynik zmienia się w czasie. Interpretuj go z lekarzem w kontekście wieku, sezonu, historii zabiegów i objawów. Samo EPG nie mierzy uszkodzenia jelita.\n\nNiski wynik nie wyklucza m.in. otorbionych larw małych słupkowców ani tasiemców. Koń z chudnięciem, bólem brzucha lub biegunką wymaga badania klinicznego bez względu na liczbę jaj. Nie ustalaj dawki leku według EPG.",
+          "source": "Do dalszej nauki · AAEP · Internal Parasite Control Guidelines",
+          "img": null,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie"
+        },
+        {
+          "title": "Plan zależny od wieku",
+          "text": "Źrebię, roczniak i dorosły koń mają różne ryzyko. U młodych znaczenie mają m.in. glisty, u dorosłych często małe słupkowce. Ustal z lekarzem plan podstawowy i wskazania do dodatkowych zabiegów. Nie przenoś schematu dla dorosłych na źrebię.\n\nPrzed zakupem odtwórz daty i nazwy substancji czynnych. Przy nieznanej historii, zwłaszcza wychudzonego źrebięcia, najpierw potrzebna jest ocena lekarska. Duża inwazja glist może wiązać się z ryzykiem niedrożności. Po leczeniu ból brzucha wymaga pilnego zgłoszenia.",
+          "source": "Do dalszej nauki · AAEP · Internal Parasite Control Guidelines",
+          "img": null,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie"
+        },
+        {
+          "title": "Czy leczenie było skuteczne",
+          "text": "Zapytaj lekarza o test redukcji liczby jaj w kale (FECRT). Porównuje on wyniki uzyskane przed leczeniem i po nim, w terminie dobranym do preparatu i pasożyta. Wnioski o skuteczności w stadzie wymagają właściwego doboru koni i interpretacji przez lekarza.\n\nPrzy słabszym efekcie sprawdź z lekarzem szacowanie masy, sposób podania, wyplucie preparatu i dokładność dokumentacji. Nie powtarzaj samodzielnie leczenia. Zmiana nazwy handlowej nie gwarantuje zmiany substancji czynnej. Częste leczenie bez wskazań sprzyja selekcji oporności.",
+          "source": "Do dalszej nauki · AAEP · Internal Parasite Control Guidelines",
+          "img": null,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie"
+        },
+        {
+          "title": "Pastwisko jako część profilaktyki",
+          "text": "Regularnie usuwaj odchody z wybiegów, w praktyce kilka razy w tygodniu lub częściej przy dużej obsadzie. Unikaj nadmiernego wyjadania roślinności. Organizuj rotację z uwzględnieniem klimatu i regeneracji runi. Samo przeniesienie stada nie usuwa ryzyka.\n\nNa planie padoków zaznacz zagęszczenie koni, miejsca karmienia i gromadzenia odchodów. Podawaj siano na czystym podłożu ograniczającym pobieranie piasku i kału. Ustal harmonogram sprzątania z przypisaniem odpowiedzialności. Oceń wykonanie razem z wynikami badań.",
+          "source": "Do dalszej nauki · AAEP · Internal Parasite Control Guidelines",
+          "img": null,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie"
+        },
+        {
+          "title": "Siodło w spoczynku i ruchu",
+          "text": "Na równym podłożu obejrzyj symetrię grzbietu i delikatnie sprawdź reakcję na dotyk. Siodło powinno zapewniać swobodę łopatki, przestrzeń nad kręgosłupem i równomierne podparcie bez nacisku na lędźwie. Dopasowanie wymaga oceny także pod jeźdźcem przez kompetentnego specjalistę.\n\nPo zmianie masy lub umięśnienia stary sprzęt może uciskać. Sucha plama w mokrej sierści bywa wskazówką, sama nie potwierdza punktu ucisku. Powtarzające się obrzęki, reakcje bólowe lub nowe białe włosy w miejscu nacisku skłaniają do kontroli grzbietu i dopasowania.",
+          "source": "Do dalszej nauki · British Horse Society · opieka i dobrostan",
+          "img": null,
+          "topic": "Koń wierzchowy od siodłania do powrotu"
+        },
+        {
+          "title": "Pysk, ogłowie i popręg",
+          "text": "Obejrzyj kąciki warg, okolice potylicy i nosa. Sprawdź symetrię pasków, stan wędzidła, swobodę żuchwy i nozdrzy. Upewnij się, że popręg jest czysty i nie przyszczypuje skóry za łokciem. Dociągaj go stopniowo, obserwując reakcję.\n\nOtwieranie pyska, potrząsanie głową i niechęć do kontaktu mogą wiązać się z bólem zębów, urazem, dopasowaniem ogłowia lub działaniem ręki. Zatrzymaj pracę i szukaj przyczyny. Dociągnięcie nachrapnika może zamaskować sygnał bez poprawy komfortu.",
+          "source": "Do dalszej nauki · British Horse Society · opieka i dobrostan",
+          "img": null,
+          "topic": "Koń wierzchowy od siodłania do powrotu"
+        },
+        {
+          "title": "Plan po przerwie",
+          "text": "Po okresie bez treningu oceń zdrowie, kopyta i kondycję. Po chorobie lub urazie potrzebna jest zgoda lekarza. Zacznij od spokojnych odcinków stępa po równym, stabilnym podłożu, w zakresie ustalonym dla konkretnego konia. Zaplanuj rozgrzewkę i wyciszenie.\n\nZwiększaj jedną rzecz naraz, np. czas, pozostawiając tempo, teren i trudność bez zmian. Zapisz oddech po wysiłku, zachowanie i stan nóg nazajutrz. Dobra wydolność serca nie oznacza jeszcze gotowości ścięgien do skoków. Nie nadrabiaj straconego tygodnia podwójną pracą.",
+          "source": "Do dalszej nauki · British Horse Society · opieka i dobrostan",
+          "img": null,
+          "topic": "Koń wierzchowy od siodłania do powrotu"
+        },
+        {
+          "title": "Kiedy zachowanie mówi o bólu",
+          "text": "Nowa niechęć do przejść, brykanie, częsta zmiana nogi w galopie, potykanie lub usztywnienie grzbietu mogą sygnalizować dyskomfort. Przerwij niebezpieczną jazdę. Najpierw oceń zdrowie, podłoże i sprzęt, później trudność zadania i komunikację jeźdźca.\n\nJeżeli objawy pojawiają się tylko przy jednej wodzy lub po określonym czasie, zapisz tę zależność. Pokaż lekarzowi dostępne nagranie, bez odtwarzania bolesnej sytuacji. Po upadku jeźdźca zabezpiecz też człowieka i w razie zagrożenia wezwij 112.",
+          "source": "Do dalszej nauki · British Horse Society · opieka i dobrostan",
+          "img": null,
+          "topic": "Koń wierzchowy od siodłania do powrotu"
+        },
+        {
+          "title": "Chomąto i napierśnik",
+          "text": "Chomąto powinno przenosić siłę na odpowiednie powierzchnie barków, bez ucisku tchawicy i blokowania łopatki. Napierśnik za wysoko może uciskać szyję i drogi oddechowe, za nisko ograniczać ruch stawu ramiennego. Dobór zależy od budowy, pojazdu, zaczepu i rodzaju pracy.\n\nZ doświadczonym instruktorem oceń dopasowanie w spoczynku oraz pod lekkim obciążeniem. Obserwuj oddech, długość kroku i przesuwanie się pasów. Po krótkiej próbie sprawdź oba barki. Narastający świst lub trudność w oddychaniu wymaga bezpiecznego zatrzymania i pilnej oceny.",
+          "source": "Do dalszej nauki · Brooke · dobrostan zwierząt pracujących",
+          "img": null,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu"
+        },
+        {
+          "title": "Kontrola uprzęży i pojazdu",
+          "text": "Przed zaprzęganiem z asekuracją przeszkolonej osoby skontroluj szwy, sprzączki, lejce, pasy pociągowe, zaczepy i elementy przytrzymujące pojazd. Sprawdź hamulce, koła, ogumienie i dyszel lub dyszelki. Uszkodzona część wyklucza próbę pod obciążeniem. Nie wchodź między niezabezpieczony pojazd i konia.\n\nPasy pociągowe przenoszą siłę ciągnięcia. Przy zjeździe pojazd może napierać na konia. Zależnie od konstrukcji potrzebne są właściwe urządzenia przytrzymujące, np. naszelnik lub pas oporowy, oraz sprawne hamulce. Podjazd i zjazd stawiają odmienne wymagania. Ćwicz z instruktorem na zabezpieczonym placu.",
+          "source": "Do dalszej nauki · Brooke · dobrostan zwierząt pracujących",
+          "img": null,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu"
+        },
+        {
+          "title": "Jak ocenić obciążenie wozu",
+          "text": "Nie istnieje jeden bezpieczny przelicznik kilogramów ładunku na masę konia. Uwzględnij masę samego pojazdu, pasażerów, nachylenie, opór nawierzchni, stan kół, tempo, pogodę, czas i przygotowanie konia. Ruszanie z miejsca i głęboki piasek mogą znacznie zwiększać potrzebną siłę.\n\nPrzykład. Wóz 320 kg, cztery osoby po 75 kg i 30 kg sprzętu dają razem 650 kg masy toczącej się. Ta liczba nie jest siłą uciągu ani zgodą na jazdę. Przed mokrym podjazdem zmniejsz ładunek lub zmień trasę. Zaplanuj wodę, bezpieczne postoje i możliwość przerwania kursu.",
+          "source": "Do dalszej nauki · Brooke · dobrostan zwierząt pracujących",
+          "img": null,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu"
+        },
+        {
+          "title": "Para koni i nierówne ciągnięcie",
+          "text": "Przy pracy w parze dobierz konie pod względem tempa, wyszkolenia i kondycji. Z bezpiecznej pozycji obserwuj rytm, prostoliniowość i równomierność napięcia pasów pociągowych. Jeden koń może przejąć większy wysiłek, choć pojazd utrzymuje stałą prędkość.\n\nGdy jeden pas stale zwisa, a drugi koń skraca krok, zatrzymaj zaprzęg w bezpiecznym miejscu, zabezpiecz pojazd i skorzystaj z pomocy. Sprawdź dopasowanie, sprzęt, otarcia i oznaki kulawizny. Nie koryguj pasów w ruchu. Powrót do pracy uzależnij od przyczyny i zdrowia obu koni.",
+          "source": "Do dalszej nauki · Brooke · dobrostan zwierząt pracujących",
+          "img": null,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu"
+        },
+        {
+          "title": "Przegrzanie i szybkie chłodzenie",
+          "text": "Wysoka wilgotność utrudnia odparowanie potu. Szybki oddech bez poprawy, gorąca skóra, osłabienie, chwiejność lub zaburzenia świadomości po pracy to alarm. Pot może być obfity albo skąpy. Przerwij wysiłek, zabezpiecz konia i ludzi, wezwij lekarza. Zacznij chłodzenie od razu.\n\nGdy jest bezpiecznie, usuń sprzęt zatrzymujący ciepło. Polewaj dużą ilością chłodnej lub zimnej wody możliwie dużą powierzchnię ciała, stale odnawiając wodę. Zapewnij przewiew i cień. Nie przerywaj skutecznego chłodzenia na ciągłe ściąganie wody. Nie zmuszaj chwiejnego konia do chodzenia ani picia.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Wysiłek, upał i podróż"
+        },
+        {
+          "title": "Bolesna sztywność mięśni",
+          "text": "Nagłe skrócenie kroku, twarde bolesne mięśnie zadu, poty i niechęć do ruchu w trakcie lub po wysiłku mogą oznaczać rabdomiolizę, czyli uszkodzenie mięśni. Mocz może ciemnieć, lecz nie zawsze tak się dzieje. Przerwij wysiłek i natychmiast skontaktuj się z lekarzem.\n\nNie zmuszaj do powrotu stępem i nie masuj intensywnie zadu. Zapewnij spokój, wodę i postępuj według wskazówek lekarza. Przy nawrotach przekaż historię dni wolnych, dawek i treningów. Lekarz może ocenić enzymy mięśniowe oraz wskazania do badań w kierunku miopatii, w tym PSSM1 u predysponowanych ras.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Wysiłek, upał i podróż"
+        },
+        {
+          "title": "Odpoczynek w pracy terenowej",
+          "text": "Jeszcze przed wyjazdem oceń pogodę, wilgotność, cień, wodę, stan podłoża i możliwe drogi powrotu. Koń z gęstą okrywą lub nieprzyzwyczajony do upału może oddawać ciepło wolniej. Wybierz chłodniejszą porę, skróć trasę i zmniejsz wysiłek. Zrezygnuj z pracy, gdy nie można zapewnić bezpieczeństwa.\n\nPo odcinku zanotuj częstość oddechów i tętno, potem powtórz po kilku minutach odpoczynku. Porównuj z wcześniejszą regeneracją tego samego konia. Brak poprawy, osowiałość lub nieprawidłowy chód wykluczają dalszą pracę i wymagają oceny. Nie kieruj się wyłącznie godziną odjazdu.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Wysiłek, upał i podróż"
+        },
+        {
+          "title": "Podróż i gorączka transportowa",
+          "text": "Przed wyjazdem sprawdź zdolność do transportu, paszport, wymagane dokumenty, podłogę, wentylację i zapas wody. Zaplanuj przerwy oraz kontakt z lekarzem na trasie. Z przeszkoloną obsługą zapewnij bezpieczną możliwość opuszczania głowy i zachowania równowagi podczas podróży.\n\nPo przyjeździe i w następnych dniach kontroluj temperaturę, apetyt, oddech i kaszel. Gorączka, osowiałość lub przyspieszenie oddechu po długim przewozie mogą wskazywać na poważną chorobę płuc lub opłucnej. Wstrzymaj pracę i kontakty, pilnie zadzwoń i podaj czas podróży.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Wysiłek, upał i podróż"
+        },
+        {
+          "title": "Czy przeznaczyć klacz do rozrodu",
+          "text": "Zdefiniuj cel hodowlany, plan opieki nad źrebięciem i budżet na powikłania. Oceń zdrowie, charakter, budowę i funkcjonalność rodziców. Uwzględnij historię kulawizn, wcześniejszych porodów i zdrowia potomstwa. Klacz wycofana ze sportu z powodu choroby może również źle znosić ciążę.\n\nZaplanuj z lekarzem ocenę ogólną i rozrodczą klaczy. Przejrzyj rodowody pod kątem pokrewieństwa i chorób dziedzicznych. Dla danej rasy sprawdź zalecane badania oraz warunki księgi stadnej. Zagwarantuj nadzór nad końcówką ciąży, opiekę dyżurną i możliwość przewozu klaczy ze źrebięciem.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Hodowla i przygotowanie do rozrodu"
+        },
+        {
+          "title": "Dokumentacja i identyfikacja",
+          "text": "Załóż kartę każdej klaczy i źrebięcia. Zapisuj identyfikator, pochodzenie, kontakty właściciela, badania, daty stanówki, rozpoznania ciąży, szczepienia, leki, poród i rozwój młodego. Dokumentację medyczną łącz z właściwym zwierzęciem także po zmianie imienia.\n\nW Polsce sprawdź bieżące zasady identyfikacji koniowatych, zgłoszeń w IRZplus i wymogów związku hodowlanego. Uzgodnij z podmiotem identyfikującym procedurę uzyskania dokumentu dla źrebięcia. Przed leczeniem udostępnij lekarzowi paszport i informację o statusie konia w łańcuchu żywnościowym.",
+          "source": "Do dalszej nauki · ARiMR · identyfikacja i rejestracja zwierząt",
+          "img": null,
+          "topic": "Hodowla i przygotowanie do rozrodu"
+        },
+        {
+          "title": "Potwierdzenie ciąży i bliźnięta",
+          "text": "Notuj daty obserwacji rui i stanówki, a termin badania ustal z lekarzem rozrodu. Brak kolejnej zauważonej rui nie potwierdza ciąży. Wczesne USG, często planowane około 14.–16. dnia po owulacji, pozwala m.in. ocenić liczbę pęcherzyków zarodkowych. Termin zależy od danych o owulacji.\n\nCiąża bliźniacza u klaczy niesie duże ryzyko utraty ciąży i powikłań. Jeśli lekarz podejrzewa bliźnięta, ustal dalszą ocenę od razu. Kolejne badanie służy m.in. kontroli rozwoju i żywotności zarodka. Prowadź kalendarz wizyt nawet przy prawidłowym pierwszym wyniku.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Hodowla i przygotowanie do rozrodu"
+        },
+        {
+          "title": "Poronienie w stadzie",
+          "text": "Poronienie wymaga natychmiastowej konsultacji także wtedy, gdy klacz wygląda dobrze. Powstrzymaj przemieszczanie koni, oddziel miejsce zdarzenia od innych zwierząt i ludzi. Nie pozwól psom ani pozostałym klaczom zbliżać się do tkanek. Szczególnie chroń kobiety w ciąży.\n\nNie dotykaj płodu ani łożyska bez instrukcji lekarza. Odgrodź teren i zapewnij oddzielną obsługę. Przekaż wiek ciąży, stan klaczy, informacje o gorączkach, podróżach i innych poronieniach. Lekarz ustali diagnostykę i dalsze zasady bezpieczeństwa. Sam wygląd płodu nie rozstrzyga przyczyny.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Hodowla i przygotowanie do rozrodu"
+        },
+        {
+          "title": "Ostatni trymestr",
+          "text": "Ciąża trwa średnio około 11 miesięcy, ale dokładna data jest zmienna. W końcowym okresie szybko rosną potrzeby płodu. Co kilka tygodni oceniaj kondycję klaczy. Dopasuj z żywieniowcem energię, wartościowe białko oraz wapń, fosfor i mikroelementy do analizy dawki. Unikaj gwałtownego tuczenia.\n\nZ wyprzedzeniem zaplanuj z lekarzem profilaktykę i ewentualne szczepienia przedporodowe. Obserwuj wymię, apetyt i zachowanie. Przedwczesne wypełnienie wymienia, wypływ mleka, wydzielina ze sromu, gorączka lub ból brzucha wymagają pilnego kontaktu. Utrata siary jest ważna również dla źrebięcia.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie"
+        },
+        {
+          "title": "Przygotowanie porodówki",
+          "text": "Z odpowiednim wyprzedzeniem przyzwyczaj klacz do przestronnego, spokojnego, suchego miejsca bez ostrych krawędzi. Zapewnij czystą ściółkę, dobre światło, zegar, bezpieczną obserwację i swobodny dojazd. Przygotuj numer dyżuru i plan wezwania pomocy. Sama kamera nie zastąpi osoby gotowej do działania.\n\nW pierwszej fazie klacz może chodzić, pocić się, kłaść i wstawać. Obserwuj z dystansu i zapisuj czas. Nie zakładaj, że silny ból to zawsze prawidłowy początek porodu. Przy nasilonym bólu, pogorszeniu stanu lub niejasnym przebiegu dzwoń od razu.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie"
+        },
+        {
+          "title": "Kiedy poród wymaga natychmiastowej pomocy",
+          "text": "Zanotuj godzinę odejścia wód. Faza wypierania u klaczy jest zwykle krótka, często trwa około 10–20 minut. Typowy obraz to jasna błona, dwa przednie kopytka jedno nieco przed drugim i nos między kończynami. Brak widocznego postępu po odejściu wód, nieprawidłowy układ lub silne bezskuteczne parcie są alarmem.\n\nGruba czerwona, aksamitna błona zamiast jasnego worka może oznaczać przedwczesne oddzielenie łożyska i zagrożenie niedotlenieniem. Dzwoń natychmiast na głośniku i wykonuj pilne wskazówki lekarza w czasie rzeczywistym. Nie czekaj na upływ podręcznikowego czasu. Nie ciągnij samodzielnie za kończyny ani nie próbuj zmieniać ułożenia.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie"
+        },
+        {
+          "title": "Łożysko i stan klaczy",
+          "text": "Od urodzenia źrebięcia odmierz czas do wydalenia łożyska. Porozum się z lekarzem wcześniej, jeśli nie odchodzi, tak aby nie przekroczyć trzech godzin bez interwencji. Niewydalenie do 3 godzin to stan nagły. Nie ciągnij za błony i nie obciążaj ich. Lekarz powinien ocenić kompletność wydalonego łożyska.\n\nNawet niewielki pozostawiony fragment może wywołać ciężkie zapalenie i ochwat. W kolejnych dniach obserwuj temperaturę, apetyt, wydzielinę i chód. Silny ból, chwiejność, bladość, osłabienie lub obfite krwawienie wymagają natychmiastowej pomocy, także gdy łożysko już odeszło.",
+          "source": "Do dalszej nauki · MSD Veterinary Manual · konie",
+          "img": null,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie"
+        },
+        {
+          "title": "Zasada 1–2–3",
+          "text": "Najpierw sprawdź oddech i reakcję noworodka, nie przeszkadzając klaczy. Zapisz godzinę urodzenia. Orientacyjne punkty kontrolne to wstanie źrebięcia do godziny, skuteczne ssanie do dwóch i wydalenie łożyska przez klacz do trzech. Jeśli któryś etap się opóźnia, dzwoń do lekarza.\n\nPrzy zaburzonym oddechu, wiotkości, braku prób wstania, osłabieniu lub odrzuceniu przez matkę działaj od razu. Te objawy są ważniejsze od zegarka. Uzgodnij badanie klaczy i źrebięcia w pierwszej dobie również po pozornie prawidłowym porodzie.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia"
+        },
+        {
+          "title": "Siara i odporność bierna",
+          "text": "Źrebię otrzymuje przeciwciała przede wszystkim z siary. Ich wchłanianie jest najskuteczniejsze w pierwszych godzinach życia i szybko maleje. Przyglądaj się, czy źrebię chwyta strzyk, rytmicznie ssie i połyka. Samo stanie pod wymieniem nie potwierdza pobrania siary.\n\nPrzy słabym ssaniu, utracie siary przed porodem lub wypływie mleka z nozdrzy dzwoń pilnie. Nie wlewaj mleka do pyska, bo grozi to zachłyśnięciem. Lekarz może zlecić pomiar IgG we krwi, często w pierwszych 12–24 godzinach lub wcześniej przy ryzyku, i dobrać sposób pomocy.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia"
+        },
+        {
+          "title": "Pępek, smółka i stawy",
+          "text": "Oglądaj pępek bez ciągnięcia. Obrzęk, bolesność, wilgotna wydzielina lub wyciek moczu wymagają szybkiej oceny. Z lekarzem ustal higienę kikuta. Obserwuj wydalenie smółki, pierwszego ciemnego kału. Wielokrotne parcie, niepokój i wzdęcie są alarmem. Nie wykonuj samodzielnych wlewek.\n\nOsowiałość, ograniczenie ssania, bolesny obrzęk stawu lub kulawizna u źrebięcia mogą wskazywać na ciężkie zakażenie nawet bez wysokiej gorączki. Pilnie wezwij lekarza. Nie przenoś norm tętna dorosłego na noworodka. Notuj też, czy źrebię regularnie wraca do wymienia.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia"
+        },
+        {
+          "title": "Wzrost, kopyta i odsadzenie",
+          "text": "W regularnych odstępach oceniaj wzrost, masę, ustawienie kończyn, symetrię kopyt i swobodę ruchu. Szybki przyrost i niezbilansowana dawka zwiększają ryzyko problemów rozwojowych. Dopasuj energię, białko i minerały z żywieniowcem. Nową deformację lub obrzęk stawu pokaż lekarzowi wcześnie.\n\nOdsadzenie planuj według zdrowia, samodzielnego jedzenia, wieku i warunków społecznych. Stopniowo przyzwyczajaj młode do krótkiej rozłąki, zapewnij spokojnego towarzysza i bezpieczne ogrodzenie. Unikaj kumulowania transportu, zmiany paszy i odsadzenia. Kontroluj apetyt młodego oraz wymię i temperaturę klaczy.",
+          "source": "Do dalszej nauki · AAEP · opieka nad koniem",
+          "img": null,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia"
+        }
+      ],
+      "cards": [
+        {
+          "prompt": "Od czego rozpocząć obchód przed wejściem do boksu?",
+          "answers": [
+            "Od obserwacji zachowania, postawy i oddechu",
+            "Od podania smakołyku",
+            "Od zakładania ogłowia",
+            "Od przeprowadzenia konia kłusem"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 0,
+          "topic": "Obchód stajni i badanie konia w spoczynku",
+          "info": "Zacznij przy drzwiach boksu. Zobacz, czy koń reaguje na otoczenie, jak stoi i oddycha, czy zjadł paszę, ile wypił i jakie zostawił odchody. Przy wejściu odezwij się, podejdź od strony łopatki i zachowaj drogę wyjścia. Nie wchodź do boksu z miotającym się koniem.",
+          "img": null
+        },
+        {
+          "prompt": "Zwykle łakomy koń nagle nie je. Która informacja szczególnie pomoże lekarzowi?",
+          "answers": [
+            "Ile paszy kupiono na cały miesiąc",
+            "Kiedy odbył się ostatni pomiar wzrostu",
+            "Kiedy ostatnio normalnie jadł i jak się teraz zachowuje",
+            "Sama nazwa producenta siana"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 0,
+          "topic": "Obchód stajni i badanie konia w spoczynku",
+          "info": "Przez tydzień zapisuj obserwacje zdrowego konia rano i wieczorem. Jeśli zwykle pierwszy podchodzi do siana, a dziś stoi sam i podchodzi do paszy bez jedzenia, odnotuj godzinę ostatniego prawidłowego posiłku. Sprawdź objawy bólu i zadzwoń do lekarza, jeśli odmawia jedzenia lub zachowanie budzi niepokój.",
+          "img": null
+        },
+        {
+          "prompt": "Który zestaw mieści się w typowych wartościach u spokojnego dorosłego konia?",
+          "answers": [
+            "39,5°C i 36 uderzeń/min",
+            "37,7°C i 80 uderzeń/min",
+            "35°C i 60 uderzeń/min",
+            "37,7°C i 36 uderzeń/min"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 1,
+          "topic": "Obchód stajni i badanie konia w spoczynku",
+          "info": "U spokojnego dorosłego konia orientacyjnie spodziewamy się temperatury około 37,2–38,3°C i tętna około 28–44 uderzeń/min. Wiek, stres, otoczenie i wysiłek zmieniają wynik. Pomiar temperatury w odbytnicy wykonuj wyłącznie po przeszkoleniu, z asekuracją, z boku konia. W razie oporu zrezygnuj.",
+          "img": null
+        },
+        {
+          "prompt": "Koń z objawami kolki ma 30 uderzeń w 30 sekund. Co przekażesz pilnie?",
+          "answers": [
+            "Tętno 30/min",
+            "Tętno 60/min i objawy bólu",
+            "Tętno 15/min",
+            "Tętno 90/min"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 1,
+          "topic": "Obchód stajni i badanie konia w spoczynku",
+          "info": "Po pokazie lekarza wyczuj opuszkami tętno na tętnicy twarzowej przy dolnej krawędzi żuchwy. Policz przez 30 sekund i pomnóż przez dwa. Przy rytmie nierównym licz całą minutę. Wynik 30 w pół minuty to 60/min. U spokojnego konia z bólem brzucha pilnie zgłoś to lekarzowi. Nie czekaj na następny pomiar.",
+          "img": null
+        },
+        {
+          "prompt": "Przez minutę obserwujesz 12 wdechów i 12 wydechów. Ile to oddechów?",
+          "answers": [
+            "24",
+            "6",
+            "12",
+            "48"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 2,
+          "topic": "Obchód stajni i badanie konia w spoczynku",
+          "info": "Jeden wdech i wydech to jeden oddech. Obserwuj bok z dystansu przez minutę. U dorosłego w spoczynku często jest to 8–16 oddechów/min. Silna praca brzucha, rozszerzenie nozdrzy lub głośny, wysilony oddech w spoczynku wymagają pilnego telefonu. Zapewnij spokój i świeże powietrze bez wymuszania ruchu.",
+          "img": null
+        },
+        {
+          "prompt": "Koń jest osowiały, kolor dziąsła wraca po 4 sekundach. Jak reagujesz?",
+          "answers": [
+            "Pilnie zgłaszam możliwe zaburzenie krążenia",
+            "Przyjmuję, że to typowy wynik",
+            "Rozpoczynam rozgrzewkę",
+            "Oceniam sprawę dopiero po wieczornym karmieniu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 2,
+          "topic": "Obchód stajni i badanie konia w spoczynku",
+          "info": "Jeśli jest bezpiecznie, unieś wargę. Zdrowe dziąsła są zwykle różowe i wilgotne. Po krótkim uciśnięciu niepigmentowanego miejsca kolor zwykle wraca w ciągu 1–2 sekund. Wyraźne opóźnienie, bladość, sinienie lub ciemnoczerwone dziąsła alarmują. Prawidłowy wynik nie wyklucza choroby.",
+          "img": null
+        },
+        {
+          "prompt": "Co warto przygotować, zanim potrzebna będzie pomoc w nocy?",
+          "answers": [
+            "Wyłącznie numer właściciela",
+            "Tylko książkę treningową",
+            "Adres, dojazd, kontakty dyżurne i sprawne oświetlenie",
+            "Tylko paszport konia"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 3,
+          "topic": "Obchód stajni i badanie konia w spoczynku",
+          "info": "Zapisz w telefonie numer lekarza prowadzącego, dyżuru, kliniki i transportu. Przy bramie umieść adres, współrzędne, kod dojazdu dla obsługi i opis drogi. Przygotuj oświetlenie, czystą wodę, rękawiczki, termometr, gaziki, jałowe opatrunki i numery paszportów. Sprawdzaj terminy ważności wyposażenia.",
+          "img": null
+        },
+        {
+          "prompt": "Który opis najlepiej pomaga ustalić pilność wizyty?",
+          "answers": [
+            "Objawy, czas początku, zmiany i lokalizacja",
+            "Samo przypuszczenie diagnozy",
+            "Jedynie nazwa rasy",
+            "Wyłącznie tygodniowy plan treningowy"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 3,
+          "topic": "Obchód stajni i badanie konia w spoczynku",
+          "info": "Przećwicz rozmowę. „Wałach, 12 lat, od 15 minut próbuje się kłaść i kopie w brzuch. Od rana nie widziałam kału. Jesteśmy w stajni przy…”. Podaj leki, ciążę i ostatni wysiłek, jeśli dotyczą konia. Ustal, co robić do przyjazdu. Nie opóźniaj wezwania, by wypełnić wszystkie rubryki.",
+          "img": null
+        },
+        {
+          "prompt": "Co zrobić, jeśli opatrunek uciskany na krwawiącej ranie przesiąka?",
+          "answers": [
+            "Odkleić opatrunek do kontroli",
+            "Dołożyć warstwę i utrzymać ucisk",
+            "Zostawić ranę odsłoniętą",
+            "Rozpocząć rozcieranie wokół rany"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 4,
+          "topic": "Pierwsze decyzje w nagłych przypadkach",
+          "info": "Przerwij pracę i zabezpiecz miejsce. Przy silnym krwawieniu dzwoń po pomoc. Jeśli jest bezpiecznie i nic nie tkwi w ranie, przyłóż czysty gruby opatrunek i utrzymuj bezpośredni ucisk. Gdy przesiąka, dołóż kolejną warstwę. Nie odrywaj pierwszej, bo możesz usunąć skrzep.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego mała rana nad stawem wymaga pilnej oceny?",
+          "answers": [
+            "O pilności decyduje tylko długość rany",
+            "Brak krwi wyklucza uszkodzenie",
+            "Tylko otarcia siodła wymagają oceny",
+            "Może sięgać do wnętrza stawu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 4,
+          "topic": "Pierwsze decyzje w nagłych przypadkach",
+          "info": "Mała rana nad stawem lub pochewką ścięgna może sięgać głęboko. Pilnie skontaktuj się z lekarzem, ogranicz ruch i podaj datę ochrony przeciw tężcowi. Nie sonduj rany i nie nakładaj maści do jej wnętrza. Zdjęcie wykonaj tylko bez opóźniania pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Koń po padoku silnie mruży jedno oko i łzawi. Co jest najpilniejsze?",
+          "answers": [
+            "Pilna konsultacja i ochrona przed pocieraniem",
+            "Obserwacja przez kilka dni",
+            "Zakończenie zaplanowanej jazdy",
+            "Samodzielne rozchylenie powiek siłą"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 5,
+          "topic": "Pierwsze decyzje w nagłych przypadkach",
+          "info": "Mrużenie powiek, łzawienie, obrzęk, nadwrażliwość na światło lub zmętnienie rogówki mogą oznaczać uraz albo zapalenie zagrażające widzeniu. Przerwij pracę, zadzwoń pilnie do lekarza, zapewnij spokojne zacienione miejsce i zapobiegaj pocieraniu oka bez ucisku.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego nie sięgasz po stare krople sterydowe?",
+          "answers": [
+            "Zawsze barwią sierść",
+            "Działają wyłącznie u źrebiąt",
+            "Mogą pogorszyć uszkodzenie rogówki",
+            "Ich jedynym działaniem jest nawilżanie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 5,
+          "topic": "Pierwsze decyzje w nagłych przypadkach",
+          "info": "Nie otwieraj powiek siłą ani nie wyciągaj wbitego przedmiotu. Wcześniej przepisane krople mogą zaszkodzić przy nowym urazie. Zwłaszcza steroidy mogą pogorszyć owrzodzenie rogówki. Lekarz może użyć fluoresceiny do oceny jej powierzchni. Powtarzające się epizody też wymagają badania.",
+          "img": null
+        },
+        {
+          "prompt": "Która reakcja podczas drgawek chroni człowieka i konia?",
+          "answers": [
+            "Zabezpieczenie otoczenia z dystansu i wezwanie pomocy",
+            "Unieruchamianie nóg rękami",
+            "Włożenie przedmiotu między zęby",
+            "Natychmiastowe ciągnięcie za kantar"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 6,
+          "topic": "Pierwsze decyzje w nagłych przypadkach",
+          "info": "Koń, który nie może wstać, nagle traci równowagę albo ma napad drgawek, stanowi zagrożenie także dla ludzi. Natychmiast wezwij lekarza. Odsuń osoby i inne zwierzęta, z bezpiecznej odległości zanotuj czas. Nie chwytaj kończyn, nie wkładaj nic do pyska i nie próbuj samodzielnie podnosić konia.",
+          "img": null
+        },
+        {
+          "prompt": "Chwiejny koń stoi w boksie, w stajni są gorączki. Jak ograniczyć ryzyko?",
+          "answers": [
+            "Przeprowadzić go przez wspólny wybieg",
+            "Wysłać zdrowe konie na zawody",
+            "Odseparować miejsce i pilnie poinformować lekarza",
+            "Zebrać stado w jednym boksie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 6,
+          "topic": "Pierwsze decyzje w nagłych przypadkach",
+          "info": "Jeśli kilku koniom towarzyszy gorączka lub chwiejność, wstrzymaj przemieszczanie stada i poinformuj lekarza przed jego przyjazdem. Nie prowadź chwiejnego zwierzęcia przez stajnię do izolatki. Bezpieczniej odgrodzić obszar i zorganizować odrębną obsługę.",
+          "img": null
+        },
+        {
+          "prompt": "Przyczepa przewróciła się na ruchliwej drodze. Co robisz najpierw?",
+          "answers": [
+            "Od razu otwieram klapę na jezdnię",
+            "Najpierw szukam paszportu",
+            "Najpierw próbuję ustawić przyczepę pionowo",
+            "Chronię ludzi i wzywam 112"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 7,
+          "topic": "Pierwsze decyzje w nagłych przypadkach",
+          "info": "Przy pożarze lub zdarzeniu drogowym w Polsce najpierw chroń ludzi i wezwij służby pod 112. Podaj miejsce, liczbę zagrożonych ludzi i koni, przeszkody oraz dojazd. Równolegle wyznacz osobę do telefonu do lekarza. Nie wchodź w dym i nie wypuszczaj koni na drogę.",
+          "img": null
+        },
+        {
+          "prompt": "Jakie miejsce zbiórki zaplanować na wypadek ewakuacji koni?",
+          "answers": [
+            "Pobocze drogi",
+            "Ogrodzone, z dala od dróg i zagrożenia",
+            "Środek podjazdu straży",
+            "Zadymiony korytarz"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 7,
+          "topic": "Pierwsze decyzje w nagłych przypadkach",
+          "info": "Ustal wcześniej ogrodzone miejsce zbiórki i przećwicz ewakuację z obsługą. Po wypadku przyczepy nie otwieraj klapy od strony ruchu ani nie uwalniaj zakleszczonego zwierzęcia bez zabezpieczenia przez służby. Transport poważnie rannego konia uzgadniaj z lekarzem, bo ruch może pogłębić uraz.",
+          "img": null
+        },
+        {
+          "prompt": "Koń przestał jeść i kilkakrotnie ogląda się na brzuch. Co oznacza brak tarzania?",
+          "answers": [
+            "Kolkę można wykluczyć",
+            "Na pewno chodzi o zęby",
+            "Nadal możliwa jest kolka wymagająca telefonu",
+            "To dowód prawidłowego trawienia"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 8,
+          "topic": "Kolka i inne problemy przewodu pokarmowego",
+          "info": "Kolka oznacza ból brzucha o różnych przyczynach. Koń może się oglądać na boki, grzebać, pocić, tarzać albo tylko przestać jeść i stać z opuszczoną głową. Także koń ciężki i spokojny może słabo okazywać ból. Przy podejrzeniu kolki od razu zadzwoń do lekarza.",
+          "img": null
+        },
+        {
+          "prompt": "Koń z podejrzeniem kolki leży spokojnie w bezpiecznym miejscu. Co z ruchem?",
+          "answers": [
+            "Ustalam z lekarzem, czy krótki spacer jest wskazany",
+            "Oprowadzam bez przerwy aż do wyczerpania",
+            "Wymuszam kłus na lonży",
+            "Zawsze przewożę bez konsultacji"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 8,
+          "topic": "Kolka i inne problemy przewodu pokarmowego",
+          "info": "Usuń paszę, dostęp do wody uzgodnij z lekarzem. Nie wlewaj oleju ani wody do pyska. Pozwól bezpiecznie spokojnie leżeć. Krótki spacer tylko na zalecenie lekarza, jeśli jest bezpieczny. Nie wyczerpuj konia wielogodzinnym oprowadzaniem. Zgłaszaj nasilanie bólu i zanotuj ostatni kał.",
+          "img": null
+        },
+        {
+          "prompt": "Po oddaniu kału ból wraca. Co ten fakt zmienia?",
+          "answers": [
+            "Kał wyklucza niedrożność",
+            "Można odwołać wizytę",
+            "Potrzebna jest pilna aktualizacja zgłoszenia",
+            "To wskazanie do zwiększenia porcji paszy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 9,
+          "topic": "Kolka i inne problemy przewodu pokarmowego",
+          "info": "Zanotuj początek, nawroty bólu, tętno, poty, kał, picie i niedawne zmiany paszy. Oddanie porcji kału nie wyklucza problemu w wyższym odcinku jelit. Jeśli po chwilowej poprawie ból powraca, przekaż tę zmianę natychmiast. Nie podawaj kolejnej dawki leku bez uzgodnienia.",
+          "img": null
+        },
+        {
+          "prompt": "Co może przygotować właściciel w czasie oczekiwania na badanie kolki?",
+          "answers": [
+            "Historię objawów, dokumenty i gotowość transportu",
+            "Samodzielne sondowanie",
+            "Badanie rektalne",
+            "Próbę wysiłkową"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 9,
+          "topic": "Kolka i inne problemy przewodu pokarmowego",
+          "info": "Lekarz łączy badanie ogólne z oceną brzucha i zależnie od wskazań może wykorzystać USG, sondę lub badanie rektalne. Te czynności należą do lekarza. Przygotuj paszport, transport i kontakt do kliniki zawczasu. Przy części przyczyn czas do zabiegu jest kluczowy.",
+          "img": null
+        },
+        {
+          "prompt": "Pasza wypływa z nozdrzy w trakcie posiłku. Co robisz?",
+          "answers": [
+            "Podaję wodę strzykawką",
+            "Usuwam paszę i wodę oraz pilnie wzywam lekarza",
+            "Daję marchew na przepchnięcie",
+            "Kontynuuję karmienie wolniej"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 10,
+          "topic": "Kolka i inne problemy przewodu pokarmowego",
+          "info": "Jeśli podczas jedzenia koń nagle kaszle, wyciąga szyję, ślini się, a z nozdrzy wypływa ślina z paszą, podejrzewaj zatkanie przełyku. Natychmiast zabierz paszę i wodę, wezwij lekarza. Zachowaj spokój i pozwól koniowi swobodnie opuścić głowę.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego kaszel i gorączka po zatkaniu przełyku wymagają szybkiej kontroli?",
+          "answers": [
+            "Potwierdzają wyleczenie",
+            "Świadczą wyłącznie o pragnieniu",
+            "Są typowym skutkiem zmiany kantara",
+            "Istnieje ryzyko zachłystowego zapalenia płuc"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 10,
+          "topic": "Kolka i inne problemy przewodu pokarmowego",
+          "info": "Nie przepychaj pokarmu, nie płucz wężem ani nie podawaj płynów. Grozi to dostaniem się treści do płuc. Po epizodzie ustal z lekarzem powrót do żywienia i kontroluj oddech, kaszel oraz temperaturę. Przy nawrotach potrzebna jest m.in. ocena zębów, tempa jedzenia i konsystencji dawki.",
+          "img": null
+        },
+        {
+          "prompt": "Dorosły koń ma nagłą obfitą wodnistą biegunkę. Co jest priorytetem?",
+          "answers": [
+            "Pilna pomoc, woda i odseparowanie",
+            "Oczekiwanie na gorączkę",
+            "Wspólne pojenie ze stadem",
+            "Trening w celu pobudzenia jelit"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 11,
+          "topic": "Kolka i inne problemy przewodu pokarmowego",
+          "info": "Obfita wodnista biegunka szybko prowadzi do utraty wody i elektrolitów. Pilnie zadzwoń do lekarza, zapewnij wodę, odgrodź konia, używaj osobnych wiader, rękawic i obuwia. Umyj ręce wodą z mydłem. Nie czekaj na gorączkę, zwłaszcza u źrebięcia.",
+          "img": null
+        },
+        {
+          "prompt": "Kilka koni zachorowało po nowej dostawie. Jaka informacja ułatwia prześledzenie narażenia?",
+          "answers": [
+            "Wyłącznie łączna masa dostawy",
+            "Liczba stanowisk w stajni bez przypisania paszy",
+            "Numer partii, godziny i lista koni, które ją jadły",
+            "Tylko koszt dostawy paszy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 11,
+          "topic": "Kolka i inne problemy przewodu pokarmowego",
+          "info": "Jeżeli po otwarciu nowej partii paszy choruje kilka koni, wstrzymaj skarmianie tej partii wszystkim zwierzętom. Zachowaj opakowanie i numer partii, spisz kto jadł i kiedy. Uzgodnij bezpieczne żywienie zastępcze. Nie zakładaj, że wspólny posiłek dowodzi zatrucia i wyklucza zakażenie.",
+          "img": null
+        },
+        {
+          "prompt": "Koń po potknięciu nie obciąża nogi. Co zrobić na miejscu?",
+          "answers": [
+            "Przerwać ruch, zabezpieczyć miejsce i wezwać lekarza",
+            "Poprosić o kilka okrążeń kłusa",
+            "Doprowadzić do stajni na piechotę",
+            "Załadować bez oceny urazu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 12,
+          "topic": "Kulawizny, kopyta i urazy",
+          "info": "Przerwij pracę. Nie próbuj rozchodzić kulawizny. Silny ból, niemożność obciążenia, nienaturalny kąt kończyny lub rana przy stawie wymagają natychmiastowej pomocy. Nie każ koniowi wracać pieszo do domu. Jeśli miejsce jest niebezpieczne, uzgodnij zabezpieczenie z lekarzem i służbami.",
+          "img": null
+        },
+        {
+          "prompt": "Czy nagła, bardzo silna kulawizna potwierdza ropień kopyta?",
+          "answers": [
+            "Tak, jeśli koń jest podkuty",
+            "Tak, gdy nie ma rany",
+            "Nie, trzeba wykluczyć również poważny uraz",
+            "Tak, gdy koń jadł normalnie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 12,
+          "topic": "Kulawizny, kopyta i urazy",
+          "info": "Podaj, którą nogę oszczędza, kiedy to się zaczęło i na jakim podłożu pracował. Z bezpiecznej odległości odnotuj obrzęk. Nagły ropień kopyta może wyglądać równie dramatycznie jak złamanie. O potrzebie obrazowania, stabilizacji i możliwości przewozu decyduje lekarz.",
+          "img": null
+        },
+        {
+          "prompt": "Kuc po wiosennym wypasie stawia bardzo krótkie kroki i przenosi ciężar. Czego obawiasz się szczególnie?",
+          "answers": [
+            "Wyłącznie braku kondycji",
+            "Typowego zmęczenia mięśni",
+            "Za długiej sierści",
+            "Ochwatu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 13,
+          "topic": "Kulawizny, kopyta i urazy",
+          "info": "Ochwat uszkadza struktury łączące ścianę kopyta z kością kopytową. Wypatruj krótkiego sztywnego kroku, przenoszenia ciężaru, niechęci do ruszenia, silniej wyczuwalnego tętna palcowego i czasem odciążania przodu. Nie wywołuj objawów ciasnym nawrotem. Ciepło kopyta samo nie rozstrzyga.",
+          "img": null
+        },
+        {
+          "prompt": "Co zrobić przy podejrzeniu ochwatu?",
+          "answers": [
+            "Wykonać próbę szybkich nawrotów",
+            "Przerwać wypas, ograniczyć ruch i pilnie zadzwonić",
+            "Wymusić spacer po asfalcie",
+            "Pozostawić na bujnej trawie do jutra"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 13,
+          "topic": "Kulawizny, kopyta i urazy",
+          "info": "Dzwoń natychmiast. Przerwij wypas, ogranicz ruch bez zmuszania do marszu, zapewnij głębokie miękkie podłoże i wodę. Ustal bezpieczną paszę z lekarzem. Nie głodź. Po opanowaniu bólu potrzebna jest współpraca lekarza z kowalem i ocena przyczyn, w tym zaburzeń insuliny, PPID lub ciężkiej choroby ogólnej.",
+          "img": null
+        },
+        {
+          "prompt": "Co kontrolujesz u konia bosego po kamienistej trasie?",
+          "answers": [
+            "Tylko temperaturę nadgarstka",
+            "Wyłącznie kształt piętek raz w roku",
+            "Podeszwę, strzałkę, ścianę kopyta i bolesność",
+            "Jedynie czystość pęcin"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 14,
+          "topic": "Kulawizny, kopyta i urazy",
+          "info": "Czyść kopyta przed pracą i po niej, jeśli koń bezpiecznie podaje nogi. Obejrzyj podeszwę, rowki strzałki, piętki i mocowanie podkowy. Po podkuciu zgłoś nową bolesność lekarzowi i kowalowi. Ustal terminy werkowania według wzrostu rogu, ustawienia i obciążenia, także u konia bosego.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego czekasz na zalecenie lekarza przed usunięciem gwoździa z kopyta?",
+          "answers": [
+            "Kierunek wkłucia pomaga ocenić zagrożone struktury",
+            "Każdy gwóźdź wypada bez szkody",
+            "Wystarczy późniejsza korekcja rogu",
+            "Brak krwi wyklucza głęboką ranę"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 14,
+          "topic": "Kulawizny, kopyta i urazy",
+          "info": "Gdy w podeszwie tkwi gwóźdź, pilnie dzwoń do lekarza. Nie wyrywaj go, nie wciskaj i nie każ koniowi chodzić. Zapytaj, jak zabezpieczyć miejsce bez manipulowania przedmiotem. Jego położenie może pomóc podczas RTG. Nawet jeśli wypadł, potrzebna jest ocena głębokości i ochrony przeciw tężcowi.",
+          "img": null
+        },
+        {
+          "prompt": "Co ułatwia wychwycenie wczesnego urazu ścięgna?",
+          "answers": [
+            "Ocena wyłącznie w galopie",
+            "Sprawdzanie tylko raz w sezonie",
+            "Regularne porównanie obu nóg i reakcji po pracy",
+            "Porównanie z nogą innego konia"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 15,
+          "topic": "Kulawizny, kopyta i urazy",
+          "info": "Porównuj symetryczne okolice nóg przed treningiem i następnego ranka. Nowy miejscowy obrzęk, ciepło lub bolesność wzdłuż ścięgna po ciężkiej pracy wymagają przerwania wysiłku i kontaktu z lekarzem. Przy ostrym urazie chłodzenie uzgodnij z lekarzem. Nie rozmasowuj bolesnej struktury.",
+          "img": null
+        },
+        {
+          "prompt": "Koń po urazie ścięgna przestał kuleć. Co rozstrzyga o powrocie do skoków?",
+          "answers": [
+            "Etap gojenia oceniony przez lekarza i plan rehabilitacji",
+            "Pierwszy dzień bez kulawizny",
+            "Najbliższy termin zawodów",
+            "Sam apetyt"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 15,
+          "topic": "Kulawizny, kopyta i urazy",
+          "info": "Ustąpienie kulawizny może wyprzedzać odbudowę tkanki. Lekarz może zalecić USG i kontrolę w czasie. Zapisuj minuty ruchu, rodzaj podłoża i reakcję następnego dnia. Zwiększaj obciążenie zgodnie z rehabilitacją. Po nawrocie obrzęku wstrzymaj zwiększanie obciążeń i zgłoś zmianę.",
+          "img": null
+        },
+        {
+          "prompt": "Koń kaszle przy każdym rozpoczęciu jazdy. Co powinno znaleźć się w notatce?",
+          "answers": [
+            "Tylko płeć konia",
+            "Związek z paszą i wysiłkiem, temperatura i wypływ z nosa",
+            "Wyłącznie informacja o liczbie treningów",
+            "Sama data zakupu konia"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 16,
+          "topic": "Oddech, zakażenia i ochrona stada",
+          "info": "Kaszel na początku jazdy, spadek wydolności i wysiłek wydechowy mogą towarzyszyć astmie koni. Przyczyną może być też zakażenie. Zapisz temperaturę, wypływ z nosa, związek z sianem i liczbę kaszlących koni. Wstrzymaj pracę i umów badanie. Duszność w spoczynku to stan nagły.",
+          "img": null
+        },
+        {
+          "prompt": "Która zmiana najszerzej ogranicza ekspozycję na pył?",
+          "answers": [
+            "Zamknięcie nawiewów",
+            "Zamiatanie przy karmieniu",
+            "Użycie pachnącego sprayu",
+            "Wentylacja, mało pyląca pasza i ściółka oraz sprzątanie bez koni"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 16,
+          "topic": "Oddech, zakażenia i ochrona stada",
+          "info": "Usuń z otoczenia pylącą ściółkę i spleśniałe siano, popraw wentylację. Sprzątaj bez koni w strefie pyłu. Rozważ z lekarzem paszę objętościową o małym zapyleniu. Samo otwarcie drzwi na godzinę niewiele zmieni, jeżeli koń stale oddycha pyłem znad paszy.",
+          "img": null
+        },
+        {
+          "prompt": "Po powrocie z zawodów koń ma gorączkę i kaszel. Jak potraktować jutrzejszy wyjazd?",
+          "answers": [
+            "Wstrzymać przemieszczanie i zadzwonić do lekarza",
+            "Pojechać, jeśli kaszel minie przed startem",
+            "Zabrać go tylko jako konia towarzyszącego",
+            "Sprawdzić stan dopiero na zawodach"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 17,
+          "topic": "Oddech, zakażenia i ochrona stada",
+          "info": "Powrót z zawodów, apatia, gorączka i kaszel uzasadniają podejrzenie choroby zakaźnej. Wstrzymaj wyjazdy i kontakty, powiadom lekarza i zarządzającego. Nie idź z chorym przez wspólną myjkę. Poinformuj osoby opiekujące się końmi, które miały z nim kontakt.",
+          "img": null
+        },
+        {
+          "prompt": "Jaka kolejność obsługi ogranicza przenoszenie choroby?",
+          "answers": [
+            "Najpierw chore, potem reszta bez zmiany odzieży",
+            "Dowolnie ze wspólnymi wiadrami",
+            "Zdrowe konie przed izolowanymi, z rozdzieleniem sprzętu",
+            "Wszystkie w jednej myjce"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 17,
+          "topic": "Oddech, zakażenia i ochrona stada",
+          "info": "Wyznacz sprzęt, wiadra, odzież i osobę do opieki. Jeśli obsługa jest wspólna, najpierw obsługuj zdrowe, na końcu odseparowane konie. Zapisuj temperatury i objawy według zaleceń. Powrót do grupy uzgodnij z lekarzem, nawet gdy kaszel zniknie.",
+          "img": null
+        },
+        {
+          "prompt": "Co szczególnie nasuwa podejrzenie zołzów przy gorączce?",
+          "answers": [
+            "Bolesne powiększenie węzłów pod żuchwą",
+            "Wyłącznie starta grzywa",
+            "Pęknięcie ściany kopyta",
+            "Izolowane otarcie popręgu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 18,
+          "topic": "Oddech, zakażenia i ochrona stada",
+          "info": "Grypa często daje nagłą gorączkę i suchy kaszel. Zakażenie herpeswirusami koni może obejmować drogi oddechowe, poronienia lub zaburzenia neurologiczne. Przy zołzach możliwe są bolesne powiększone węzły pod żuchwą i ropny wypływ. Objawy nakładają się. Rozpoznanie ustala lekarz.",
+          "img": null
+        },
+        {
+          "prompt": "Koń po gorączce chwieje się na zadzie. Jak zareagować?",
+          "answers": [
+            "Wspólny spacer z innym koniem",
+            "Próba równowagi na lonży",
+            "Natychmiastowa pomoc, odgrodzenie i wstrzymanie kontaktów",
+            "Trening do pierwszego potknięcia"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 18,
+          "topic": "Oddech, zakażenia i ochrona stada",
+          "info": "Gorączka z chwiejnością zadu, trudnością oddawania moczu lub osłabieniem wymaga natychmiastowego wezwania lekarza i zabezpieczenia miejsca. Nie otwieraj ropni. Ustąpienie objawów nie potwierdza końca zakaźności. Niektóre konie po zołzach mogą pozostawać nosicielami.",
+          "img": null
+        },
+        {
+          "prompt": "Co zaplanować przed rozładunkiem nowego konia?",
+          "answers": [
+            "Powitanie w ciasnym przejściu",
+            "Wspólne wiadro dla zapoznania",
+            "Natychmiastowe dołączenie do źrebiąt",
+            "Miejsce odseparowania, własne pojenie i plan z lekarzem"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 19,
+          "topic": "Oddech, zakażenia i ochrona stada",
+          "info": "Przed przyjazdem zapytaj o podróże, zachorowania w stajni, dokumentację szczepień i kontrolę pasożytów. Z lekarzem ustal okres odseparowania i potrzebne badania. Zaplanuj osobny wybieg, pojenie oraz sprzęt. Wspólny płot umożliwiający dotykanie chrapami nie stanowi skutecznego rozdzielenia.",
+          "img": null
+        },
+        {
+          "prompt": "Po włączeniu do grupy nowy koń chudnie mimo obfitości siana. Co sprawdzisz?",
+          "answers": [
+            "Wyłącznie ilość siana kupioną na miesiąc",
+            "Czy inne konie nie odganiają go od paszy i wody",
+            "Rozmiar przyczepy",
+            "Tylko długość dnia"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 19,
+          "topic": "Oddech, zakażenia i ochrona stada",
+          "info": "Po zgodzie na zakończenie separacji sanitarnej przejdź do bezpiecznego zapoznawania. Zacznij od kontaktu wzrokowego i spokojnego towarzysza. Zapewnij przestrzeń do odejścia oraz rozstawione punkty siana. Sprawdź, czy nowy koń naprawdę dostaje się do wody i paszy.",
+          "img": null
+        },
+        {
+          "prompt": "Ile SM paszy objętościowej odpowiada 1,8% masy konia ważącego 500 kg?",
+          "answers": [
+            "1,8 kg",
+            "18 kg",
+            "9 kg",
+            "90 kg"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 20,
+          "topic": "Żywienie od siana do gotowej dawki",
+          "info": "Podstawą dawki jest bezpieczna pasza objętościowa. Sucha masa (SM) to masa paszy po odjęciu wody. Jako punkt wyjścia dla wielu zdrowych dorosłych koni rozważa się około 1,5–2% masy ciała na dobę w SM pasz objętościowych. To przykład planowania. Potrzeby zmieniają kondycja, choroby, praca i wypas.",
+          "img": null
+        },
+        {
+          "prompt": "Ile siana zawierającego 90% suchej masy dostarczy 9 kg SM?",
+          "answers": [
+            "10 kg",
+            "8,1 kg",
+            "9 kg",
+            "19 kg"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 20,
+          "topic": "Żywienie od siana do gotowej dawki",
+          "info": "Koń 500 kg, założenie 1,8% masy ciała. 500 × 0,018 = 9 kg SM. Jeżeli całe włókno pochodzi z siana o 90% SM, 9 ÷ 0,90 = 10 kg siana do zjedzenia na dobę. Uwzględnij pozostawione resztki i trawę. Nie dodawaj pełnej porcji siana automatycznie do pełnego wypasu.",
+          "img": null
+        },
+        {
+          "prompt": "Pusta miarka waży 200 g, pełna 950 g. Ile paszy podajesz?",
+          "answers": [
+            "950 g",
+            "1150 g",
+            "750 g",
+            "200 g"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 21,
+          "topic": "Żywienie od siana do gotowej dawki",
+          "info": "Zważ pustą miarkę i miarkę z paszą. Odejmij masę miarki i opisz wynik dla konkretnej paszy. Granulat i sieczka zajmujące tę samą objętość mogą ważyć zupełnie inaczej. Powtórz ważenie po zmianie produktu. Kontroluj też masę porcji siana, bo kostki są nierówne.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego przed dobraniem dodatków warto znać analizę siana?",
+          "answers": [
+            "Pozwala ocenić, co już wnosi podstawowa pasza",
+            "Kolor siana określa zawartość wszystkich minerałów",
+            "Każdy koń potrzebuje identycznych dodatków",
+            "Suplementy zawsze się wzajemnie znoszą"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 21,
+          "topic": "Żywienie od siana do gotowej dawki",
+          "info": "Analiza paszy pozwala ocenić suchą masę, energię, białko, cukry i minerały. Dwa podobne siana mogą dostarczać różnych ilości energii. W pierwszej kolejności zbilansuj bazę objętościową, następnie uzupełnij stwierdzone niedobory. Sprawdź sumę dawek selenu z kilku preparatów z żywieniowcem.",
+          "img": null
+        },
+        {
+          "prompt": "Jak zmienić partię pełnowartościowego siana u zdrowego konia?",
+          "answers": [
+            "Wymienić wszystko w jednym posiłku",
+            "Stopniowo zwiększać udział nowej partii i obserwować",
+            "Poprzedzić zmianę głodówką",
+            "Jednocześnie zmienić wszystkie dodatki"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 22,
+          "topic": "Żywienie od siana do gotowej dawki",
+          "info": "Przewód pokarmowy konia korzysta z fermentacji włókna w jelicie grubym. Nagła zmiana partii siana, duża porcja skrobi albo gwałtowne wejście na trawę może zaburzyć trawienie. Nową paszę zwykle wprowadzaj stopniowo przez około 10–14 dni, czasem dłużej. Spleśniałą lub skażoną wycofaj od razu.",
+          "img": null
+        },
+        {
+          "prompt": "Dla którego konia szczególnie ważna jest ocena lekarska przed wiosennym wypasem?",
+          "answers": [
+            "Koń z jaśniejszą maścią",
+            "Koń bez podków wyłącznie z tego powodu",
+            "Każdy koń z krótką grzywą",
+            "Kuc po ochwacie"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 22,
+          "topic": "Żywienie od siana do gotowej dawki",
+          "info": "Przy zmianie zdrowego siana na inną partię zacznij od małego dodatku nowego. Przez kolejne dni zwiększaj udział, oceniając apetyt i kał. Wypas wprowadzaj po ocenie ryzyka. Przy przebytym ochwacie lub zaburzeniach insuliny nawet krótki wypas może wymagać ograniczenia przez lekarza.",
+          "img": null
+        },
+        {
+          "prompt": "Co mierzy próba z wiadrem i stoperem przy poidle?",
+          "answers": [
+            "Rzeczywisty przepływ wody",
+            "Dokładną ilość wypitą przez konia wczoraj",
+            "Poziom elektrolitów we krwi",
+            "Suchą masę siana"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 23,
+          "topic": "Żywienie od siana do gotowej dawki",
+          "info": "Zdrowy koń powinien mieć stały dostęp do czystej wody. Zapotrzebowanie rośnie w upale, laktacji, przy suchej dawce i poceniu. Zimą sprawdzaj zamarzanie i przepływ w poidle. Podstaw wiadro na znany czas. Jeżeli w 30 sekund zbierasz 2 litry, przepływ to 4 l/min. Sprawdź wydajność z obsługą.",
+          "img": null
+        },
+        {
+          "prompt": "Koń po pracy nie chce wody z dodatkiem elektrolitów. Co zapewnić niezależnie od dodatku?",
+          "answers": [
+            "Wyłącznie bardziej stężony roztwór",
+            "Wstrzymanie pojenia do rana",
+            "Swobodny dostęp do zwykłej czystej wody",
+            "Przymusowe pojenie strzykawką"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 23,
+          "topic": "Żywienie od siana do gotowej dawki",
+          "info": "Spocony koń traci wodę i sole. Oferuj wodę po pracy i podczas przerw. Zaplanuj sól i ewentualne elektrolity według dawki i potliwości. Jeśli używasz roztworu, postaw też zwykłą wodę. Nie wlewaj nic na siłę osłabionemu koniowi. Utrzymująca się odmowa picia z apatią wymaga pilnej pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Co przede wszystkim mierzy BCS?",
+          "answers": [
+            "Otłuszczenie w określonych okolicach ciała",
+            "Siłę mięśni zadu",
+            "Wydolność krążenia",
+            "Dokładną masę w kilogramach"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 24,
+          "topic": "Kondycja, choroby metaboliczne i senior",
+          "info": "W skali Hennekego od 1 do 9 oceniasz otłuszczenie szyi, kłębu, okolicy za łopatką, żeber, lędźwi i nasady ogona. Oglądaj i dotykaj, bo zimowa sierść myli. Przy BCS 5 żebra zwykle są łatwe do wyczucia, ale słabo widoczne. Umięśnienie oceń oddzielnie.",
+          "img": null
+        },
+        {
+          "prompt": "Jak wiarygodniej śledzić zmianę masy konia pociągowego bez wagi?",
+          "answers": [
+            "Zmieniać taśmę przy każdej kontroli",
+            "Polegać na jednym zdjęciu zimą",
+            "Powtarzać pomiary w tych samych warunkach i zestawiać je z BCS",
+            "Oceniać tylko obwód szyi"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 24,
+          "topic": "Kondycja, choroby metaboliczne i senior",
+          "info": "Co 2–4 tygodnie użyj tej samej taśmy, miejsca pomiaru i pory dnia. Zdjęcia z boku i zadu rób w podobnej pozycji. Taśma daje przybliżenie, zwłaszcza u koni zimnokrwistych. Gdy potrzebna jest dokładna masa do leczenia, skorzystaj z wagi i porady lekarza.",
+          "img": null
+        },
+        {
+          "prompt": "Kuc ma wyraźny grzebień tłuszczowy i nawroty ochwatu. Co warto omówić?",
+          "answers": [
+            "Wyłącznie zwiększenie zboża",
+            "Tylko rodzaj dotychczasowej paszy",
+            "Zastąpienie badania oceną maści",
+            "Badanie regulacji insuliny"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 25,
+          "topic": "Kondycja, choroby metaboliczne i senior",
+          "info": "Tłuszcz na grzebieniu szyi i nawracający ochwat uzasadniają ocenę gospodarki insulinowej. Koński zespół metaboliczny (EMS) wiąże się z nieprawidłową regulacją insuliny i ryzykiem ochwatu. Także koń bez wyraźnej otyłości może być zagrożony.",
+          "img": null
+        },
+        {
+          "prompt": "Starszy koń długo nie linieje i traci mięśnie. Co warto uwzględnić w diagnostyce?",
+          "answers": [
+            "Wyłącznie zmianę podków",
+            "PPID",
+            "Wyłącznie alergię na siodło",
+            "Prawidłową reakcję każdego seniora"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 25,
+          "topic": "Kondycja, choroby metaboliczne i senior",
+          "info": "U starszego konia opóźnione linienie, ubytek mięśni grzbietu, wzmożone picie i infekcje mogą towarzyszyć zaburzeniu części pośredniej przysadki (PPID). Lekarz dobiera badania hormonalne i interpretuje je m.in. z uwzględnieniem sezonu. Oba problemy mogą współistnieć. Nie rozpoczynaj ćwiczeń przy bólu kopyt.",
+          "img": null
+        },
+        {
+          "prompt": "Koń zostawia zwitki siana i traci masę. Jakie badanie jest szczególnie istotne?",
+          "answers": [
+            "Wyłącznie oględziny kopyt",
+            "Próba pracy w zaprzęgu",
+            "Pełna ocena jamy ustnej i zębów",
+            "Tylko ocena sierści"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 26,
+          "topic": "Kondycja, choroby metaboliczne i senior",
+          "info": "Sprawdź, ile koń rzeczywiście zjada. Rozsypane ziarno, zwitki przeżutego siana, przykry zapach z pyska i powolne żucie sugerują problem stomatologiczny. Inne możliwości obejmują choroby przewlekłe, pasożyty, ból i konkurencję w grupie. Zaplanuj badanie przed zwiększaniem treściwej.",
+          "img": null
+        },
+        {
+          "prompt": "Co ułatwia żywienie seniora z upośledzonym żuciem?",
+          "answers": [
+            "Indywidualnie dobrana forma włókna i czas na spokojne jedzenie",
+            "Większa jednorazowa porcja suchego ziarna",
+            "Wspólna ciasna drabina na siano",
+            "Skrócenie czasu posiłku"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 26,
+          "topic": "Kondycja, choroby metaboliczne i senior",
+          "info": "U seniora z nieskutecznym żuciem uzgodnij odpowiedni zamiennik długiego włókna. Produkty wymagające namoczenia przygotuj według instrukcji producenta, małymi świeżymi porcjami. Zmierz czas jedzenia i zaplanuj spokojne karmienie osobno z zachowaniem kontaktu wzrokowego ze stadem.",
+          "img": null
+        },
+        {
+          "prompt": "Co w rozkładzie karmienia zwiększa ryzyko problemów żołądkowych?",
+          "answers": [
+            "Ważenie siana",
+            "Regularne pojenie",
+            "Długie przerwy bez włókna i duże porcje skrobi",
+            "Dostęp do wybiegu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 27,
+          "topic": "Kondycja, choroby metaboliczne i senior",
+          "info": "Wielogodzinne przerwy w dostępie do włókna, intensywny trening i duże posiłki bogate w skrobię zwiększają ryzyko niektórych zmian wrzodowych. Zapisz apetyt, reakcję przy popręgu i zmianę wyników. Niechęć do siodłania sama w sobie nie potwierdza wrzodów.",
+          "img": null
+        },
+        {
+          "prompt": "Które badanie pozwala bezpośrednio obejrzeć błonę śluzową żołądka?",
+          "answers": [
+            "Gastroskopia",
+            "Pomiar obwodu klatki",
+            "Badanie ruchu na kole",
+            "Ocena BCS"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 27,
+          "topic": "Kondycja, choroby metaboliczne i senior",
+          "info": "Ułóż plan całej doby z uwzględnieniem nocy i transportu. Ogranicz długie przerwy w pobieraniu włókna, rozdziel potrzebną paszę treściwą na mniejsze posiłki. Lekarz może zalecić gastroskopię i rozróżnić zmiany części gruczołowej i bezgruczołowej. Nie lecz w ciemno na podstawie zachowania.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie szczególnie dokładnie obejrzeć skórę przed założeniem uprzęży?",
+          "answers": [
+            "Tylko u nasady grzywy",
+            "Wzdłuż miejsc styku z pasami i szwami",
+            "Jedynie przy potylicy",
+            "Wyłącznie pod grzywą"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 28,
+          "topic": "Pielęgnacja i warunki utrzymania",
+          "info": "Przy spokojnym, zabezpieczonym koniu przesuwaj dłonie od szyi po grzbiet, okolice popręgu i zad. Porównuj strony. Rozdziel sierść w miejscu kontaktu z rzędem lub uprzężą. Szukaj strupów, ciepła, obrzęku, połamanych włosów i bolesności. Zachowaj bezpieczną pozycję przy zadzie.",
+          "img": null
+        },
+        {
+          "prompt": "Pod pasem pojawia się bolesne zgrubienie. Co jest pierwszym krokiem?",
+          "answers": [
+            "Mocniej dociągnąć pas",
+            "Ukryć zmianę pod grubszą podkładką",
+            "Kontynuować bez zmian do końca sezonu",
+            "Usunąć ucisk i ocenić skórę oraz sprzęt"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 28,
+          "topic": "Pielęgnacja i warunki utrzymania",
+          "info": "Przed pracą usuń zaschnięty pot i piasek, obejrzyj szwy. Po zdjęciu sprzętu sprawdź skórę ponownie i następnego dnia. Przy bolesności lub uszkodzeniu nie zakładaj uciskającego elementu. Zapisz położenie zmiany i poszukaj przyczyny z osobą dopasowującą sprzęt.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego u konia z bujnymi szczotkami trzeba rozchylić włosy?",
+          "answers": [
+            "Mogą skrywać wilgoć, strupy i zgrubienia skóry",
+            "Włosy zawsze wykluczają zapalenie",
+            "Sam kolor włosa wskazuje przyczynę",
+            "To wystarcza do rozpoznania pasożyta"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 29,
+          "topic": "Pielęgnacja i warunki utrzymania",
+          "info": "Gruda to określenie zapalenia skóry pęcin o różnych przyczynach. Wilgoć, uszkodzenia skóry, pasożyty i nadwrażliwość mogą dawać podobny obraz. U koni z obfitymi szczotkami rozchylaj włosy aż do skóry. Zwróć uwagę na świąd, tupanie, wilgotne strupy i zgrubienia.",
+          "img": null
+        },
+        {
+          "prompt": "Która zmiana przy problemach pęcin wymaga pilnego telefonu?",
+          "answers": [
+            "Suchy piasek na włosach",
+            "Luźny włos w okresie linienia",
+            "Szybko narastający bolesny obrzęk z gorączką",
+            "Równa temperatura zdrowych nóg"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 29,
+          "topic": "Pielęgnacja i warunki utrzymania",
+          "info": "Zapewnij suchą strefę odpoczynku, delikatnie usuń luźny brud i osusz. Nie zrywaj strupów ani nie stosuj drażniących preparatów. Przy rozległych zmianach skonsultuj przyczynę. Szybko narastający, gorący, bolesny obrzęk nogi lub gorączka wymagają pilnego badania.",
+          "img": null
+        },
+        {
+          "prompt": "Co kontrolować szczególnie przy bramie na padok?",
+          "answers": [
+            "Przyczepność podłoża, wystające części i luźne pętle",
+            "Tylko napięcie taśmy na przeciwległej ścianie wybiegu",
+            "Jedynie wysokość ogrodzenia na prostej",
+            "Tylko ilość trawy na całej kwaterze"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 30,
+          "topic": "Pielęgnacja i warunki utrzymania",
+          "info": "Codziennie przejdź wzdłuż ogrodzenia. Sprawdź widoczność taśm, wystające elementy, luźne pętle, śliskie bramy i dojście do wody. Usuń niebezpieczne przedmioty. Zapewnij suche miejsce do leżenia, możliwość swobodnego wstawania, wentylację i schronienie przed pogodą.",
+          "img": null
+        },
+        {
+          "prompt": "Na wybieg trafiły gałązki cisu i nie wiadomo, czy koń je jadł. Co robić?",
+          "answers": [
+            "Poczekać na pierwsze upadki",
+            "Wymieszać gałęzie z sianem",
+            "Odciąć dostęp i pilnie zadzwonić do lekarza",
+            "Sprawdzić apetyt następnego dnia"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 30,
+          "topic": "Pielęgnacja i warunki utrzymania",
+          "info": "Po burzy sprawdź gałęzie i dostęp do roślin trujących, np. cisu. Nie wrzucaj na wybieg ścinków ogrodowych ani skoszonej trawy z kosiarki. Przy podejrzeniu zjedzenia toksycznej rośliny odetnij dostęp całej grupie, sfotografuj roślinę i pilnie zadzwoń, nawet bez objawów.",
+          "img": null
+        },
+        {
+          "prompt": "Która obserwacja może sygnalizować problem z odpoczynkiem?",
+          "answers": [
+            "Spokojne leżenie w bezpiecznym miejscu",
+            "Zwykłe tarzanie po wypuszczeniu",
+            "Wspólne skubanie grzyw",
+            "Przysypianie z uginaniem nóg i otarcia nadgarstków"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 31,
+          "topic": "Pielęgnacja i warunki utrzymania",
+          "info": "Konie potrzebują regularnego swobodnego ruchu, kontaktu z innymi końmi i poczucia bezpieczeństwa. Do pełnego snu potrzebują możliwości położenia się. Otarte nadgarstki, przysypianie z uginaniem nóg lub brak śladów leżenia skłaniają do sprawdzenia bólu, miejsca i relacji w grupie.",
+          "img": null
+        },
+        {
+          "prompt": "Słabszy koń jest stale odpędzany od siana. Jak zmienić organizację?",
+          "answers": [
+            "Zebrać siano w jednym rogu",
+            "Rozsunąć dodatkowe punkty karmienia i zapewnić drogi odejścia",
+            "Zwęzić przejście do paśnika",
+            "Usunąć wszystkie przegrody bez obserwacji"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 31,
+          "topic": "Pielęgnacja i warunki utrzymania",
+          "info": "Przez kilka dni zapisuj, kto odpędza kogo i kiedy. Rozmieść więcej miejsc karmienia niż koni, zostaw drogi odejścia. Nowe tkanie, łykawość lub agresja wymagają przeglądu zdrowia, żywienia i środowiska. Samo mechaniczne zablokowanie zachowania nie usuwa przyczyny.",
+          "img": null
+        },
+        {
+          "prompt": "Co jest podstawą planu szczepień po zakupie?",
+          "answers": [
+            "Jedynie informacja, że koń był kiedyś szczepiony",
+            "Termin szczepienia sąsiada",
+            "Historia udokumentowanych dawek, wiek i profil ryzyka",
+            "Jedynie wiek w paszporcie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 32,
+          "topic": "Szczepienia i plan profilaktyki",
+          "info": "Zacznij od paszportu, potwierdzonych dat, nazw szczepionek, wieku, ciąży i planowanych wyjazdów. Z lekarzem omów tężec i grypę koni oraz wskazania do innych szczepień, np. przeciw herpeswirusom lub wirusowi Zachodniego Nilu zależnie od ryzyka. Uwzględnij lokalną sytuację i dostępność preparatów w Polsce.",
+          "img": null
+        },
+        {
+          "prompt": "Co zrobić, jeśli brakuje potwierdzenia serii podstawowej?",
+          "answers": [
+            "Ustalić z lekarzem sposób uzupełnienia ochrony",
+            "Wpisać przypuszczalne daty",
+            "Założyć dożywotnią odporność",
+            "Zrezygnować z profilaktyki do pierwszej choroby"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 32,
+          "topic": "Szczepienia i plan profilaktyki",
+          "info": "Dla każdej choroby rozpisz dawki podstawowe, przypominające i datę kolejnej kontroli według charakterystyki produktu. Brak dokumentacji po zakupie to wskazanie do ustalenia planu z lekarzem. Nie zgaduj dat i nie przenoś terminów z paszportu innego konia.",
+          "img": null
+        },
+        {
+          "prompt": "Która rana szczególnie skłania do pilnej oceny ochrony przeciw tężcowi?",
+          "answers": [
+            "Naturalna zmiana sierści",
+            "Nieuszkodzona skóra z kurzem",
+            "Głęboka rana kłuta zabrudzona ziemią",
+            "Ślad po szczotce na sierści"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 33,
+          "topic": "Szczepienia i plan profilaktyki",
+          "info": "Konie są szczególnie wrażliwe na tężec. Nawet mała głęboka rana kłuta może stwarzać ryzyko. Przekaż lekarzowi czas urazu, lokalizację, zanieczyszczenie i datę ostatniej potwierdzonej dawki. Po urazie nie czekaj na sztywność mięśni czy trudności z otwieraniem pyska.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego pojedyncza pierwsza dawka szczepionki po urazie może nie wystarczyć?",
+          "answers": [
+            "Rozwój czynnej odporności wymaga czasu",
+            "Ochrona powstaje zawsze w kilka sekund",
+            "Szczepionka działa tylko na otarcia",
+            "Tężec nie dotyczy koni zaprzęgowych"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 33,
+          "topic": "Szczepienia i plan profilaktyki",
+          "info": "Lekarz ocenia potrzebę dodatkowej ochrony zależnie od rany i historii szczepień. Szczepienie wymaga czasu na powstanie odporności. W wybranych sytuacjach lekarz rozważa krótkotrwałą ochronę bierną. Przebyte szczepienie nie usuwa potrzeby fachowej oceny rany kłutej.",
+          "img": null
+        },
+        {
+          "prompt": "Czy zgodność szczepień z planem zdrowotnym automatycznie dopuszcza do każdego startu?",
+          "answers": [
+            "Tak, w każdej dyscyplinie",
+            "Trzeba jeszcze zweryfikować aktualne reguły imprezy",
+            "Tak, jeśli koń jest dorosły",
+            "Tak, po przekroczeniu granicy województwa"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 34,
+          "topic": "Szczepienia i plan profilaktyki",
+          "info": "Przed sezonem porównaj plan lekarza z bieżącymi wymaganiami organizatora, PZJ lub FEI dla danego startu. Sprawdź dokładne odstępy w serii, datę ostatniej dawki, wymagane wpisy i okres przed przyjazdem, w którym szczepienie jest niedopuszczalne. Zasady sportowe mogą być bardziej rygorystyczne.",
+          "img": null
+        },
+        {
+          "prompt": "Koń ma prawidłowe wpisy, ale rano przed startem gorączkuje. Co decyduje?",
+          "answers": [
+            "Sam wpis w paszporcie",
+            "Brak kaszlu wczoraj",
+            "Uiszczona opłata startowa",
+            "Wstrzymanie wyjazdu i ocena zdrowia"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 34,
+          "topic": "Szczepienia i plan profilaktyki",
+          "info": "Zaznacz w kalendarzu wyjazd, przyjazd na miejsce i zapas czasu na ewentualne wyjaśnienia. Jeżeli odstęp jest wątpliwy, skontaktuj się z lekarzem i organizatorem przed załadunkiem. Szczepiony koń z kaszlem lub gorączką pozostaje w stajni pod oceną lekarza.",
+          "img": null
+        },
+        {
+          "prompt": "Co koniecznie zgłosić lekarzowi przed szczepieniem?",
+          "answers": [
+            "Wcześniejszą reakcję niepożądaną i aktualne choroby",
+            "Wyłącznie datę ostatniego transportu",
+            "Tylko numer paszportu",
+            "Wyłącznie dzień ostatniej korekcji kopyt"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 35,
+          "topic": "Szczepienia i plan profilaktyki",
+          "info": "Przed wizytą przekaż informacje o chorobach, lekach, ciąży i poprzednich reakcjach. Szczepienie planuj z wyprzedzeniem, bez łączenia go z ciężką pracą i dalekim transportem. O zdolności do szczepienia decyduje lekarz po ocenie konia.",
+          "img": null
+        },
+        {
+          "prompt": "Który objaw po szczepieniu jest alarmem?",
+          "answers": [
+            "Prawidłowy apetyt",
+            "Zwykła senność o stałej porze",
+            "Nagła duszność i obrzęk pyska",
+            "Chwilowa niewielka tkliwość bez innych objawów"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 35,
+          "topic": "Szczepienia i plan profilaktyki",
+          "info": "Zapisz datę, nazwę preparatu, serię, zalecenia i kolejny termin. Obserwuj zachowanie, temperaturę i miejsce podania. Niewielka tkliwość może być przejściowa. Narastający obrzęk, utrzymującą się gorączkę zgłoś lekarzowi. Duszność, nagły obrzęk pyska lub zapaść wymagają natychmiastowej pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Co oznacza skrót EPG w badaniu parazytologicznym kału?",
+          "answers": [
+            "Liczbę jaj w gramie kału",
+            "Masę pasożytów w całym jelicie",
+            "Liczbę wszystkich larw w tkankach",
+            "Poziom odporności krwi"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 36,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie",
+          "info": "Badanie liczby jaj w gramie kału (EPG) pomaga ocenić wydalanie jaj niektórych pasożytów i zanieczyszczanie pastwiska. Wynik zmienia się w czasie. Interpretuj go z lekarzem w kontekście wieku, sezonu, historii zabiegów i objawów. Samo EPG nie mierzy uszkodzenia jelita.",
+          "img": null
+        },
+        {
+          "prompt": "Koń chudnie, choć EPG jest niskie. Co wynika z tego zestawienia?",
+          "answers": [
+            "Wykluczono wszystkie pasożyty",
+            "Trzeba automatycznie podwoić dawkę leku",
+            "Potrzebna jest szersza diagnostyka",
+            "Jedyną możliwą przyczyną jest brak treningu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 36,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie",
+          "info": "Niski wynik nie wyklucza m.in. otorbionych larw małych słupkowców ani tasiemców. Koń z chudnięciem, bólem brzucha lub biegunką wymaga badania klinicznego bez względu na liczbę jaj. Nie ustalaj dawki leku według EPG.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego młode konie potrzebują odrębnego planu kontroli pasożytów?",
+          "answers": [
+            "Młode konie nie mają glist",
+            "Wypas usuwa wszystkie pasożyty",
+            "Źrebięta nie wymagają kontroli",
+            "Wiek zmienia odporność i znaczenie poszczególnych pasożytów"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 37,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie",
+          "info": "Źrebię, roczniak i dorosły koń mają różne ryzyko. U młodych znaczenie mają m.in. glisty, u dorosłych często małe słupkowce. Ustal z lekarzem plan podstawowy i wskazania do dodatkowych zabiegów. Nie przenoś schematu dla dorosłych na źrebię.",
+          "img": null
+        },
+        {
+          "prompt": "Jak zacząć opiekę nad wychudzonym źrebięciem bez dokumentacji odrobaczania?",
+          "answers": [
+            "Podanie resztek leku po klaczy",
+            "Ocena lekarska i plan odpowiedni do ryzyka",
+            "Połączenie kilku preparatów na próbę",
+            "Czekanie do dorosłości"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 37,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie",
+          "info": "Przed zakupem odtwórz daty i nazwy substancji czynnych. Przy nieznanej historii, zwłaszcza wychudzonego źrebięcia, najpierw potrzebna jest ocena lekarska. Duża inwazja glist może wiązać się z ryzykiem niedrożności. Po leczeniu ból brzucha wymaga pilnego zgłoszenia.",
+          "img": null
+        },
+        {
+          "prompt": "Czemu służy FECRT?",
+          "answers": [
+            "Wyliczeniu BCS",
+            "Rozpoznaniu wrzodów",
+            "Ocenie spadku wydalania jaj po leczeniu",
+            "Pomiarowi stężenia leku we krwi"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 38,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie",
+          "info": "Zapytaj lekarza o test redukcji liczby jaj w kale (FECRT). Porównuje on wyniki uzyskane przed leczeniem i po nim, w terminie dobranym do preparatu i pasożyta. Wnioski o skuteczności w stadzie wymagają właściwego doboru koni i interpretacji przez lekarza.",
+          "img": null
+        },
+        {
+          "prompt": "Koń wypluł część preparatu. Co robisz?",
+          "answers": [
+            "Zapisuję zdarzenie i konsultuję dalsze postępowanie",
+            "Od razu powtarzam całą dawkę",
+            "Uznaję to za pewny dowód oporności",
+            "Podaję środek innego konia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 38,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie",
+          "info": "Przy słabszym efekcie sprawdź z lekarzem szacowanie masy, sposób podania, wyplucie preparatu i dokładność dokumentacji. Nie powtarzaj samodzielnie leczenia. Zmiana nazwy handlowej nie gwarantuje zmiany substancji czynnej. Częste leczenie bez wskazań sprzyja selekcji oporności.",
+          "img": null
+        },
+        {
+          "prompt": "Który nawyk ogranicza zanieczyszczenie padoku jajami pasożytów?",
+          "answers": [
+            "Zwiększanie obsady",
+            "Stałe karmienie tuż przy odchodach",
+            "Regularne usuwanie odchodów",
+            "Wypas do gołej ziemi"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 39,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie",
+          "info": "Regularnie usuwaj odchody z wybiegów, w praktyce kilka razy w tygodniu lub częściej przy dużej obsadzie. Unikaj nadmiernego wyjadania roślinności. Organizuj rotację z uwzględnieniem klimatu i regeneracji runi. Samo przeniesienie stada nie usuwa ryzyka.",
+          "img": null
+        },
+        {
+          "prompt": "Co uwzględnić przy planowaniu rotacji kwater?",
+          "answers": [
+            "Obsadę, warunki pogodowe i odrost roślin",
+            "Wyłącznie liczbę bram",
+            "Tylko kolor ogrodzenia",
+            "Jednakową datę dla wszystkich regionów"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 39,
+          "topic": "Pasożyty i odpowiedzialne odrobaczanie",
+          "info": "Na planie padoków zaznacz zagęszczenie koni, miejsca karmienia i gromadzenia odchodów. Podawaj siano na czystym podłożu ograniczającym pobieranie piasku i kału. Ustal harmonogram sprzątania z przypisaniem odpowiedzialności. Oceń wykonanie razem z wynikami badań.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego dopasowanie ocenia się także podczas jazdy?",
+          "answers": [
+            "Na postoju koń nie ma kłębu",
+            "Ruch i ciężar jeźdźca zmieniają rozkład nacisku",
+            "Rozmiar siodła zmienia się z maścią",
+            "Tylko wygląd czapraka decyduje o ucisku"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 40,
+          "topic": "Koń wierzchowy od siodłania do powrotu",
+          "info": "Na równym podłożu obejrzyj symetrię grzbietu i delikatnie sprawdź reakcję na dotyk. Siodło powinno zapewniać swobodę łopatki, przestrzeń nad kręgosłupem i równomierne podparcie bez nacisku na lędźwie. Dopasowanie wymaga oceny także pod jeźdźcem przez kompetentnego specjalistę.",
+          "img": null
+        },
+        {
+          "prompt": "Po sezonie koń zmienił umięśnienie i reaguje bólem przy siodłaniu. Jaki plan wybrać?",
+          "answers": [
+            "Dołożyć kilka losowych podkładek",
+            "Mocniej dociągnąć popręg",
+            "Zwiększyć czas galopu",
+            "Wstrzymać jazdę, ocenić grzbiet i ponownie dopasować siodło"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 40,
+          "topic": "Koń wierzchowy od siodłania do powrotu",
+          "info": "Po zmianie masy lub umięśnienia stary sprzęt może uciskać. Sucha plama w mokrej sierści bywa wskazówką, sama nie potwierdza punktu ucisku. Powtarzające się obrzęki, reakcje bólowe lub nowe białe włosy w miejscu nacisku skłaniają do kontroli grzbietu i dopasowania.",
+          "img": null
+        },
+        {
+          "prompt": "Co sprawdzić w miejscu przejścia popręgu za łokciem?",
+          "answers": [
+            "Czy skóra nie jest otarta lub przycięta",
+            "Wyłącznie stronę zapięcia popręgu",
+            "Tylko długość popręgu z katalogu",
+            "Długość strzemion"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 41,
+          "topic": "Koń wierzchowy od siodłania do powrotu",
+          "info": "Obejrzyj kąciki warg, okolice potylicy i nosa. Sprawdź symetrię pasków, stan wędzidła, swobodę żuchwy i nozdrzy. Upewnij się, że popręg jest czysty i nie przyszczypuje skóry za łokciem. Dociągaj go stopniowo, obserwując reakcję.",
+          "img": null
+        },
+        {
+          "prompt": "Koń otwiera pysk i potrząsa głową pod jeźdźcem. Jaki jest rozsądny pierwszy krok?",
+          "answers": [
+            "Zaciśnięcie nachrapnika",
+            "Zwiększenie nacisku ręki",
+            "Przerwa i ocena bólu, sprzętu oraz sposobu jazdy",
+            "Zawsze zmiana na ostrzejsze wędzidło"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 41,
+          "topic": "Koń wierzchowy od siodłania do powrotu",
+          "info": "Otwieranie pyska, potrząsanie głową i niechęć do kontaktu mogą wiązać się z bólem zębów, urazem, dopasowaniem ogłowia lub działaniem ręki. Zatrzymaj pracę i szukaj przyczyny. Dociągnięcie nachrapnika może zamaskować sygnał bez poprawy komfortu.",
+          "img": null
+        },
+        {
+          "prompt": "Który plan pozwoli ocenić reakcję na wzrost obciążenia?",
+          "answers": [
+            "Wydłużenie łatwego odcinka przy niezmienionym tempie i terenie",
+            "Jednoczesne dodanie skoków, podjazdów i czasu",
+            "Podwojenie wszystkich obciążeń",
+            "Rezygnacja z dni odpoczynku"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 42,
+          "topic": "Koń wierzchowy od siodłania do powrotu",
+          "info": "Po okresie bez treningu oceń zdrowie, kopyta i kondycję. Po chorobie lub urazie potrzebna jest zgoda lekarza. Zacznij od spokojnych odcinków stępa po równym, stabilnym podłożu, w zakresie ustalonym dla konkretnego konia. Zaplanuj rozgrzewkę i wyciszenie.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego łatwe oddychanie po wysiłku nie wystarcza do powrotu na parkur?",
+          "answers": [
+            "Oddychanie ocenia stan wszystkich stawów",
+            "Wydolność zastępuje plan rehabilitacji",
+            "Ścięgna i kości adaptują się w innym tempie",
+            "Znaczenie ma wyłącznie chęć skakania"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 42,
+          "topic": "Koń wierzchowy od siodłania do powrotu",
+          "info": "Zwiększaj jedną rzecz naraz, np. czas, pozostawiając tempo, teren i trudność bez zmian. Zapisz oddech po wysiłku, zachowanie i stan nóg nazajutrz. Dobra wydolność serca nie oznacza jeszcze gotowości ścięgien do skoków. Nie nadrabiaj straconego tygodnia podwójną pracą.",
+          "img": null
+        },
+        {
+          "prompt": "Koń nagle zaczyna brykać podczas zagalopowania. Co trzeba uwzględnić przed zwiększeniem wymagań?",
+          "answers": [
+            "Wyłącznie upór",
+            "Wyłącznie rasę",
+            "Jedynie wiek jeźdźca",
+            "Możliwy ból, sprzęt i trudność zadania"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 43,
+          "topic": "Koń wierzchowy od siodłania do powrotu",
+          "info": "Nowa niechęć do przejść, brykanie, częsta zmiana nogi w galopie, potykanie lub usztywnienie grzbietu mogą sygnalizować dyskomfort. Przerwij niebezpieczną jazdę. Najpierw oceń zdrowie, podłoże i sprzęt, później trudność zadania i komunikację jeźdźca.",
+          "img": null
+        },
+        {
+          "prompt": "Co pomaga lekarzowi, gdy koń jest nierówny tylko w określonych warunkach?",
+          "answers": [
+            "Wielokrotne wymuszenie objawu",
+            "Opis warunków i istniejące nagranie",
+            "Zatajenie potknięć",
+            "Zmiana całego sprzętu bez zapisu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 43,
+          "topic": "Koń wierzchowy od siodłania do powrotu",
+          "info": "Jeżeli objawy pojawiają się tylko przy jednej wodzy lub po określonym czasie, zapisz tę zależność. Pokaż lekarzowi dostępne nagranie, bez odtwarzania bolesnej sytuacji. Po upadku jeźdźca zabezpiecz też człowieka i w razie zagrożenia wezwij 112.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego za nisko ułożony napierśnik może skracać krok?",
+          "answers": [
+            "Zawsze zwiększa wydolność",
+            "Zmniejsza długość dyszla",
+            "Może ograniczać ruch barku",
+            "Zmienia masę wozu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 44,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu",
+          "info": "Chomąto powinno przenosić siłę na odpowiednie powierzchnie barków, bez ucisku tchawicy i blokowania łopatki. Napierśnik za wysoko może uciskać szyję i drogi oddechowe, za nisko ograniczać ruch stawu ramiennego. Dobór zależy od budowy, pojazdu, zaczepu i rodzaju pracy.",
+          "img": null
+        },
+        {
+          "prompt": "Co porównać po krótkiej próbie w nowym chomącie?",
+          "answers": [
+            "Skórę, ciepło i bolesność obu barków",
+            "Tylko ślady kół",
+            "Jedynie stan ogona",
+            "Wyłącznie masę ładunku"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 44,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu",
+          "info": "Z doświadczonym instruktorem oceń dopasowanie w spoczynku oraz pod lekkim obciążeniem. Obserwuj oddech, długość kroku i przesuwanie się pasów. Po krótkiej próbie sprawdź oba barki. Narastający świst lub trudność w oddychaniu wymaga bezpiecznego zatrzymania i pilnej oceny.",
+          "img": null
+        },
+        {
+          "prompt": "Pęknięty szew pasa pociągowego wykryto przed wyjazdem. Co zrobić?",
+          "answers": [
+            "Sprawdzić go dopiero na podjeździe",
+            "Zabrać dodatkowy ładunek na próbę",
+            "Wycofać uszkodzony sprzęt do fachowej naprawy",
+            "Zignorować przy krótkiej trasie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 45,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu",
+          "info": "Przed zaprzęganiem z asekuracją przeszkolonej osoby skontroluj szwy, sprzączki, lejce, pasy pociągowe, zaczepy i elementy przytrzymujące pojazd. Sprawdź hamulce, koła, ogumienie i dyszel lub dyszelki. Uszkodzona część wyklucza próbę pod obciążeniem. Nie wchodź między niezabezpieczony pojazd i konia.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego zjazd może być trudny mimo braku ciągnięcia pod górę?",
+          "answers": [
+            "Pojazd może napierać na konia",
+            "Koła samoczynnie blokują każdy zjazd",
+            "Dyszle zawsze zatrzymują wóz bez hamowania",
+            "Siła grawitacji przestaje działać"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 45,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu",
+          "info": "Pasy pociągowe przenoszą siłę ciągnięcia. Przy zjeździe pojazd może napierać na konia. Zależnie od konstrukcji potrzebne są właściwe urządzenia przytrzymujące, np. naszelnik lub pas oporowy, oraz sprawne hamulce. Podjazd i zjazd stawiają odmienne wymagania. Ćwicz z instruktorem na zabezpieczonym placu.",
+          "img": null
+        },
+        {
+          "prompt": "Co może znacząco zwiększyć potrzebną siłę przy tej samej masie pojazdu?",
+          "answers": [
+            "Lżejszy ładunek na płaskiej drodze",
+            "Podjazd i głęboki piasek",
+            "Poprawa stanu łożysk w kołach",
+            "Równa, twarda nawierzchnia zamiast grząskiej"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 46,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu",
+          "info": "Nie istnieje jeden bezpieczny przelicznik kilogramów ładunku na masę konia. Uwzględnij masę samego pojazdu, pasażerów, nachylenie, opór nawierzchni, stan kół, tempo, pogodę, czas i przygotowanie konia. Ruszanie z miejsca i głęboki piasek mogą znacznie zwiększać potrzebną siłę.",
+          "img": null
+        },
+        {
+          "prompt": "Wóz 320 kg, cztery osoby po 75 kg i sprzęt 30 kg. Co oznacza wynik 650 kg?",
+          "answers": [
+            "Gwarantowaną bezpieczną masę dla każdego konia",
+            "Siłę uciągu w niutonach",
+            "Masę samych pasażerów",
+            "Masę pojazdu z obciążeniem, wymagającą dalszej oceny"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 46,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu",
+          "info": "Przykład. Wóz 320 kg, cztery osoby po 75 kg i 30 kg sprzętu dają razem 650 kg masy toczącej się. Ta liczba nie jest siłą uciągu ani zgodą na jazdę. Przed mokrym podjazdem zmniejsz ładunek lub zmień trasę. Zaplanuj wodę, bezpieczne postoje i możliwość przerwania kursu.",
+          "img": null
+        },
+        {
+          "prompt": "Co może oznaczać utrwalona asymetria napięcia pasów w parze?",
+          "answers": [
+            "Nierówną pracę, problem dopasowania lub ból",
+            "Pewność idealnego podziału wysiłku",
+            "Zawsze wyłącznie lenistwo",
+            "Brak potrzeby sprawdzania słabszego konia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 47,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu",
+          "info": "Przy pracy w parze dobierz konie pod względem tempa, wyszkolenia i kondycji. Z bezpiecznej pozycji obserwuj rytm, prostoliniowość i równomierność napięcia pasów pociągowych. Jeden koń może przejąć większy wysiłek, choć pojazd utrzymuje stałą prędkość.",
+          "img": null
+        },
+        {
+          "prompt": "Jeden koń w parze zaczyna skracać krok. Kiedy sprawdzić uprząż?",
+          "answers": [
+            "Podczas jazdy między końmi",
+            "Dopiero po pełnym dniu pracy",
+            "Po bezpiecznym zatrzymaniu i zabezpieczeniu pojazdu",
+            "W trakcie przyspieszania pod górę"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 47,
+          "topic": "Koń pociągowy i bezpieczna praca w zaprzęgu",
+          "info": "Gdy jeden pas stale zwisa, a drugi koń skraca krok, zatrzymaj zaprzęg w bezpiecznym miejscu, zabezpiecz pojazd i skorzystaj z pomocy. Sprawdź dopasowanie, sprzęt, otarcia i oznaki kulawizny. Nie koryguj pasów w ruchu. Powrót do pracy uzależnij od przyczyny i zdrowia obu koni.",
+          "img": null
+        },
+        {
+          "prompt": "Która obserwacja po pracy w upale wymaga natychmiastowej reakcji?",
+          "answers": [
+            "Chwiejność i uporczywie szybki oddech",
+            "Stopniowy powrót oddechu do normy",
+            "Zainteresowanie otoczeniem",
+            "Swobodne picie bez innych zmian"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 48,
+          "topic": "Wysiłek, upał i podróż",
+          "info": "Wysoka wilgotność utrudnia odparowanie potu. Szybki oddech bez poprawy, gorąca skóra, osłabienie, chwiejność lub zaburzenia świadomości po pracy to alarm. Pot może być obfity albo skąpy. Przerwij wysiłek, zabezpiecz konia i ludzi, wezwij lekarza. Zacznij chłodzenie od razu.",
+          "img": null
+        },
+        {
+          "prompt": "Jak chłodzić przegrzanego konia w oczekiwaniu na lekarza?",
+          "answers": [
+            "Czekać na samoistne wyschnięcie",
+            "Okryć grubą derką",
+            "Obficie i stale odnawiać wodę na ciele, zapewnić przewiew",
+            "Wymuszać kłus do ostygnięcia"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 48,
+          "topic": "Wysiłek, upał i podróż",
+          "info": "Gdy jest bezpiecznie, usuń sprzęt zatrzymujący ciepło. Polewaj dużą ilością chłodnej lub zimnej wody możliwie dużą powierzchnię ciała, stale odnawiając wodę. Zapewnij przewiew i cień. Nie przerywaj skutecznego chłodzenia na ciągłe ściąganie wody. Nie zmuszaj chwiejnego konia do chodzenia ani picia.",
+          "img": null
+        },
+        {
+          "prompt": "Koń podczas treningu nagle sztywnieje, poci się i odmawia ruchu. Co robisz?",
+          "answers": [
+            "Każę rozchodzić ból",
+            "Wykonuję serię podjazdów",
+            "Zwiększam obciążenie do rozluźnienia",
+            "Przerywam pracę, nie wymuszam marszu i pilnie dzwonię"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 49,
+          "topic": "Wysiłek, upał i podróż",
+          "info": "Nagłe skrócenie kroku, twarde bolesne mięśnie zadu, poty i niechęć do ruchu w trakcie lub po wysiłku mogą oznaczać rabdomiolizę, czyli uszkodzenie mięśni. Mocz może ciemnieć, lecz nie zawsze tak się dzieje. Przerwij wysiłek i natychmiast skontaktuj się z lekarzem.",
+          "img": null
+        },
+        {
+          "prompt": "Co pomaga lekarzowi wyjaśnić nawracającą sztywność wysiłkową?",
+          "answers": [
+            "Tylko długość jednego przejazdu",
+            "Dziennik obciążeń, dni wolnych, żywienia i objawów",
+            "Wyłącznie kolor moczu sprzed roku",
+            "Numer boksu bez historii pracy"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 49,
+          "topic": "Wysiłek, upał i podróż",
+          "info": "Nie zmuszaj do powrotu stępem i nie masuj intensywnie zadu. Zapewnij spokój, wodę i postępuj według wskazówek lekarza. Przy nawrotach przekaż historię dni wolnych, dawek i treningów. Lekarz może ocenić enzymy mięśniowe oraz wskazania do badań w kierunku miopatii, w tym PSSM1 u predysponowanych ras.",
+          "img": null
+        },
+        {
+          "prompt": "Co zmienić podczas nagłego wzrostu temperatury i wilgotności?",
+          "answers": [
+            "Tylko kolor czapraka",
+            "Wyłącznie godzinę karmienia po jeździe",
+            "Porę pracy, trasę, obciążenie i liczbę przerw",
+            "Nic, jeśli koń wczoraj ukończył trasę"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 50,
+          "topic": "Wysiłek, upał i podróż",
+          "info": "Jeszcze przed wyjazdem oceń pogodę, wilgotność, cień, wodę, stan podłoża i możliwe drogi powrotu. Koń z gęstą okrywą lub nieprzyzwyczajony do upału może oddawać ciepło wolniej. Wybierz chłodniejszą porę, skróć trasę i zmniejsz wysiłek. Zrezygnuj z pracy, gdy nie można zapewnić bezpieczeństwa.",
+          "img": null
+        },
+        {
+          "prompt": "Jak ocenić regenerację podczas postoju?",
+          "answers": [
+            "Obserwować trend tętna, oddechu, chodu i zachowania",
+            "Oceniać tylko długość przejechanej drogi",
+            "Sprawdzić wyłącznie pot na sierści",
+            "Porównać jedynie z najszybszym koniem"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 50,
+          "topic": "Wysiłek, upał i podróż",
+          "info": "Po odcinku zanotuj częstość oddechów i tętno, potem powtórz po kilku minutach odpoczynku. Porównuj z wcześniejszą regeneracją tego samego konia. Brak poprawy, osowiałość lub nieprawidłowy chód wykluczają dalszą pracę i wymagają oceny. Nie kieruj się wyłącznie godziną odjazdu.",
+          "img": null
+        },
+        {
+          "prompt": "Po co umożliwić bezpieczne opuszczenie głowy w transporcie?",
+          "answers": [
+            "Zastępuje dostęp do wody",
+            "Pozwala pominąć wentylację",
+            "Sprzyja oczyszczaniu dróg oddechowych",
+            "Gwarantuje brak zakażeń"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 51,
+          "topic": "Wysiłek, upał i podróż",
+          "info": "Przed wyjazdem sprawdź zdolność do transportu, paszport, wymagane dokumenty, podłogę, wentylację i zapas wody. Zaplanuj przerwy oraz kontakt z lekarzem na trasie. Z przeszkoloną obsługą zapewnij bezpieczną możliwość opuszczania głowy i zachowania równowagi podczas podróży.",
+          "img": null
+        },
+        {
+          "prompt": "Po długiej podróży koń gorączkuje i szybko oddycha. Jak postąpić?",
+          "answers": [
+            "Pilnie skontaktować się z lekarzem i wstrzymać pracę",
+            "Uznać to zawsze za zwykły stres",
+            "Rozpocząć trening rozluźniający",
+            "Włączyć go od razu do grupy"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 51,
+          "topic": "Wysiłek, upał i podróż",
+          "info": "Po przyjeździe i w następnych dniach kontroluj temperaturę, apetyt, oddech i kaszel. Gorączka, osowiałość lub przyspieszenie oddechu po długim przewozie mogą wskazywać na poważną chorobę płuc lub opłucnej. Wstrzymaj pracę i kontakty, pilnie zadzwoń i podaj czas podróży.",
+          "img": null
+        },
+        {
+          "prompt": "Czemu zakończenie kariery sportowej nie wystarcza do decyzji o rozrodzie?",
+          "answers": [
+            "Każda kontuzja poprawia płodność",
+            "Przyczyna wycofania może wpływać na dobrostan klaczy i potomstwa",
+            "Wynik sportowy zastępuje badanie",
+            "Ciąża usuwa przewlekły ból"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 52,
+          "topic": "Hodowla i przygotowanie do rozrodu",
+          "info": "Zdefiniuj cel hodowlany, plan opieki nad źrebięciem i budżet na powikłania. Oceń zdrowie, charakter, budowę i funkcjonalność rodziców. Uwzględnij historię kulawizn, wcześniejszych porodów i zdrowia potomstwa. Klacz wycofana ze sportu z powodu choroby może również źle znosić ciążę.",
+          "img": null
+        },
+        {
+          "prompt": "Co warto ustalić przed wyborem ogiera?",
+          "answers": [
+            "Wyłącznie maść",
+            "Jedynie wysokość opłaty",
+            "Tylko popularność w sezonie",
+            "Pokrewieństwo, zdrowie rodziców i ryzyka danej rasy"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 52,
+          "topic": "Hodowla i przygotowanie do rozrodu",
+          "info": "Zaplanuj z lekarzem ocenę ogólną i rozrodczą klaczy. Przejrzyj rodowody pod kątem pokrewieństwa i chorób dziedzicznych. Dla danej rasy sprawdź zalecane badania oraz warunki księgi stadnej. Zagwarantuj nadzór nad końcówką ciąży, opiekę dyżurną i możliwość przewozu klaczy ze źrebięciem.",
+          "img": null
+        },
+        {
+          "prompt": "Co najlepiej zapobiega pomyłce w historii leczenia dwóch koni o tym samym imieniu?",
+          "answers": [
+            "Sprawdzenie indywidualnego identyfikatora i dokumentu",
+            "Sama maść",
+            "Numer zajmowanego dziś boksu",
+            "Nazwisko grooma"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 53,
+          "topic": "Hodowla i przygotowanie do rozrodu",
+          "info": "Załóż kartę każdej klaczy i źrebięcia. Zapisuj identyfikator, pochodzenie, kontakty właściciela, badania, daty stanówki, rozpoznania ciąży, szczepienia, leki, poród i rozwój młodego. Dokumentację medyczną łącz z właściwym zwierzęciem także po zmianie imienia.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie sprawdzić aktualną procedurę zgłoszenia źrebięcia w Polsce?",
+          "answers": [
+            "Wyłącznie w regulaminie zawodów",
+            "W katalogu pasz",
+            "W ARiMR i właściwym podmiocie identyfikującym koniowate",
+            "Tylko w ogłoszeniu sprzedaży"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 53,
+          "topic": "Hodowla i przygotowanie do rozrodu",
+          "info": "W Polsce sprawdź bieżące zasady identyfikacji koniowatych, zgłoszeń w IRZplus i wymogów związku hodowlanego. Uzgodnij z podmiotem identyfikującym procedurę uzyskania dokumentu dla źrebięcia. Przed leczeniem udostępnij lekarzowi paszport i informację o statusie konia w łańcuchu żywnościowym.",
+          "img": null
+        },
+        {
+          "prompt": "Po co w planie hodowlanym uwzględnia się wczesne USG?",
+          "answers": [
+            "Między innymi do wykrycia ciąży bliźniaczej",
+            "Do dokładnego przewidzenia maści",
+            "Do gwarancji prawidłowego porodu",
+            "Do obliczenia siły uciągu źrebięcia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 54,
+          "topic": "Hodowla i przygotowanie do rozrodu",
+          "info": "Notuj daty obserwacji rui i stanówki, a termin badania ustal z lekarzem rozrodu. Brak kolejnej zauważonej rui nie potwierdza ciąży. Wczesne USG, często planowane około 14.–16. dnia po owulacji, pozwala m.in. ocenić liczbę pęcherzyków zarodkowych. Termin zależy od danych o owulacji.",
+          "img": null
+        },
+        {
+          "prompt": "Nie zaobserwowano powrotu rui. Co można stwierdzić?",
+          "answers": [
+            "Ciąża jest całkowicie pewna",
+            "Na pewno są bliźnięta",
+            "Potrzebne jest potwierdzenie ciąży przez lekarza",
+            "Można zrezygnować z badań kontrolnych"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 54,
+          "topic": "Hodowla i przygotowanie do rozrodu",
+          "info": "Ciąża bliźniacza u klaczy niesie duże ryzyko utraty ciąży i powikłań. Jeśli lekarz podejrzewa bliźnięta, ustal dalszą ocenę od razu. Kolejne badanie służy m.in. kontroli rozwoju i żywotności zarodka. Prowadź kalendarz wizyt nawet przy prawidłowym pierwszym wyniku.",
+          "img": null
+        },
+        {
+          "prompt": "Klacz poroniła, ale spokojnie je. Co zrobić?",
+          "answers": [
+            "Od razu wprowadzić pozostałe klacze",
+            "Poczekać do kolejnego krycia",
+            "Zlekceważyć, jeśli nie gorączkuje",
+            "Pilnie zgłosić zdarzenie i odseparować miejsce"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 55,
+          "topic": "Hodowla i przygotowanie do rozrodu",
+          "info": "Poronienie wymaga natychmiastowej konsultacji także wtedy, gdy klacz wygląda dobrze. Powstrzymaj przemieszczanie koni, oddziel miejsce zdarzenia od innych zwierząt i ludzi. Nie pozwól psom ani pozostałym klaczom zbliżać się do tkanek. Szczególnie chroń kobiety w ciąży.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego trzeba ograniczyć dostęp do miejsca poronienia?",
+          "answers": [
+            "Wyłącznie z powodu estetyki",
+            "Przyczyna może zagrażać innym zwierzętom lub ludziom",
+            "Aby konie mogły obwąchać łożysko",
+            "Ponieważ każda przyczyna jest dziedziczna"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 55,
+          "topic": "Hodowla i przygotowanie do rozrodu",
+          "info": "Nie dotykaj płodu ani łożyska bez instrukcji lekarza. Odgrodź teren i zapewnij oddzielną obsługę. Przekaż wiek ciąży, stan klaczy, informacje o gorączkach, podróżach i innych poronieniach. Lekarz ustali diagnostykę i dalsze zasady bezpieczeństwa. Sam wygląd płodu nie rozstrzyga przyczyny.",
+          "img": null
+        },
+        {
+          "prompt": "Jak dobierać dawkę w końcowej ciąży?",
+          "answers": [
+            "Zawsze podwoić ziarno",
+            "Ograniczyć wodę przed terminem",
+            "Według kondycji, etapu ciąży i analizy paszy",
+            "Ocenić wyłącznie wielkość brzucha"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 56,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie",
+          "info": "Ciąża trwa średnio około 11 miesięcy, ale dokładna data jest zmienna. W końcowym okresie szybko rosną potrzeby płodu. Co kilka tygodni oceniaj kondycję klaczy. Dopasuj z żywieniowcem energię, wartościowe białko oraz wapń, fosfor i mikroelementy do analizy dawki. Unikaj gwałtownego tuczenia.",
+          "img": null
+        },
+        {
+          "prompt": "Klacz zaczyna tracić mleko długo przed spodziewanym porodem. Co zrobić?",
+          "answers": [
+            "Pilnie powiadomić lekarza i omówić zabezpieczenie siary",
+            "Czekać wyłącznie na termin z kalendarza",
+            "Zwiększyć wysiłek",
+            "Odłączyć wodę"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 56,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie",
+          "info": "Z wyprzedzeniem zaplanuj z lekarzem profilaktykę i ewentualne szczepienia przedporodowe. Obserwuj wymię, apetyt i zachowanie. Przedwczesne wypełnienie wymienia, wypływ mleka, wydzielina ze sromu, gorączka lub ból brzucha wymagają pilnego kontaktu. Utrata siary jest ważna również dla źrebięcia.",
+          "img": null
+        },
+        {
+          "prompt": "Co poza kamerą jest niezbędne na nocnym dyżurze?",
+          "answers": [
+            "Wyłącznie zapis do późniejszego obejrzenia",
+            "Tylko harmonogram porannych karmień",
+            "Osoba gotowa do działania i ustalony kontakt z lekarzem",
+            "Muzyka i stały ruch przy boksie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 57,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie",
+          "info": "Z odpowiednim wyprzedzeniem przyzwyczaj klacz do przestronnego, spokojnego, suchego miejsca bez ostrych krawędzi. Zapewnij czystą ściółkę, dobre światło, zegar, bezpieczną obserwację i swobodny dojazd. Przygotuj numer dyżuru i plan wezwania pomocy. Sama kamera nie zastąpi osoby gotowej do działania.",
+          "img": null
+        },
+        {
+          "prompt": "Klacz przed terminem poci się i ma silny, narastający ból. Jak postąpić?",
+          "answers": [
+            "Natychmiast zasięgnąć pomocy bez zakładania prawidłowego porodu",
+            "Zawsze czekać do rana",
+            "Rozpocząć intensywny spacer",
+            "Zostawić bez nadzoru"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 57,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie",
+          "info": "W pierwszej fazie klacz może chodzić, pocić się, kłaść i wstawać. Obserwuj z dystansu i zapisuj czas. Nie zakładaj, że silny ból to zawsze prawidłowy początek porodu. Przy nasilonym bólu, pogorszeniu stanu lub niejasnym przebiegu dzwoń od razu.",
+          "img": null
+        },
+        {
+          "prompt": "Po odejściu wód klacz silnie prze, ale nie ma postępu. Kiedy zadzwonić?",
+          "answers": [
+            "Po pełnej godzinie",
+            "Natychmiast, przekazując godzinę odejścia wód i obserwacje",
+            "Dopiero po odejściu łożyska",
+            "Następnego dnia"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 58,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie",
+          "info": "Zanotuj godzinę odejścia wód. Faza wypierania u klaczy jest zwykle krótka, często trwa około 10–20 minut. Typowy obraz to jasna błona, dwa przednie kopytka jedno nieco przed drugim i nos między kończynami. Brak widocznego postępu po odejściu wód, nieprawidłowy układ lub silne bezskuteczne parcie są alarmem.",
+          "img": null
+        },
+        {
+          "prompt": "Co oznacza pojawienie się grubej czerwonej błony przy porodzie zamiast jasnej?",
+          "answers": [
+            "Pewny objaw prawidłowego zakończenia porodu",
+            "Zwykły sygnał rozpoczęcia laktacji",
+            "Wskazanie do pozostawienia klaczy samej",
+            "Podejrzenie oddzielenia łożyska i stan nagły"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 58,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie",
+          "info": "Gruba czerwona, aksamitna błona zamiast jasnego worka może oznaczać przedwczesne oddzielenie łożyska i zagrożenie niedotlenieniem. Dzwoń natychmiast na głośniku i wykonuj pilne wskazówki lekarza w czasie rzeczywistym. Nie czekaj na upływ podręcznikowego czasu. Nie ciągnij samodzielnie za kończyny ani nie próbuj zmieniać ułożenia.",
+          "img": null
+        },
+        {
+          "prompt": "Łożysko nadal nie odeszło 3 godziny po porodzie. Jak traktować sytuację?",
+          "answers": [
+            "Jako stan nagły wymagający lekarza",
+            "Jako normę do końca drugiej doby",
+            "Jako wskazanie do obciążenia błon",
+            "Jako problem wyłącznie źrebięcia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 59,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie",
+          "info": "Od urodzenia źrebięcia odmierz czas do wydalenia łożyska. Porozum się z lekarzem wcześniej, jeśli nie odchodzi, tak aby nie przekroczyć trzech godzin bez interwencji. Niewydalenie do 3 godzin to stan nagły. Nie ciągnij za błony i nie obciążaj ich. Lekarz powinien ocenić kompletność wydalonego łożyska.",
+          "img": null
+        },
+        {
+          "prompt": "Po co lekarz sprawdza kompletność łożyska?",
+          "answers": [
+            "Aby ustalić maść źrebięcia",
+            "Aby zważyć klacz",
+            "Pozostawiony fragment może wywołać ciężkie powikłania",
+            "Aby wykluczyć wszystkie choroby genetyczne"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 59,
+          "topic": "Ciąża, wyźrebienie i klacz po porodzie",
+          "info": "Nawet niewielki pozostawiony fragment może wywołać ciężkie zapalenie i ochwat. W kolejnych dniach obserwuj temperaturę, apetyt, wydzielinę i chód. Silny ból, chwiejność, bladość, osłabienie lub obfite krwawienie wymagają natychmiastowej pomocy, także gdy łożysko już odeszło.",
+          "img": null
+        },
+        {
+          "prompt": "Który element reguły 1–2–3 dotyczy matki?",
+          "answers": [
+            "Wydalenie łożyska do trzech godzin",
+            "Wstanie źrebięcia do godziny",
+            "Ssanie do dwóch godzin",
+            "Pierwszy start w treningu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 60,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia",
+          "info": "Najpierw sprawdź oddech i reakcję noworodka, nie przeszkadzając klaczy. Zapisz godzinę urodzenia. Orientacyjne punkty kontrolne to wstanie źrebięcia do godziny, skuteczne ssanie do dwóch i wydalenie łożyska przez klacz do trzech. Jeśli któryś etap się opóźnia, dzwoń do lekarza.",
+          "img": null
+        },
+        {
+          "prompt": "Źrebię ma 10 minut i z trudem oddycha. Czy czekać do pierwszej godziny?",
+          "answers": [
+            "Tak, bo zegar jest jedynym kryterium",
+            "Tak, do pierwszego ssania",
+            "Nie, potrzebna jest natychmiastowa pomoc",
+            "Tak, do wydalenia łożyska"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 60,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia",
+          "info": "Przy zaburzonym oddechu, wiotkości, braku prób wstania, osłabieniu lub odrzuceniu przez matkę działaj od razu. Te objawy są ważniejsze od zegarka. Uzgodnij badanie klaczy i źrebięcia w pierwszej dobie również po pozornie prawidłowym porodzie.",
+          "img": null
+        },
+        {
+          "prompt": "Co najlepiej wskazuje na rzeczywiste pobieranie siary przy klaczy?",
+          "answers": [
+            "Samo stanie przy wymieniu",
+            "Długa drzemka",
+            "Sam suchy pysk",
+            "Uchwycenie strzyka, rytmiczne ssanie i połykanie"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 61,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia",
+          "info": "Źrebię otrzymuje przeciwciała przede wszystkim z siary. Ich wchłanianie jest najskuteczniejsze w pierwszych godzinach życia i szybko maleje. Przyglądaj się, czy źrebię chwyta strzyk, rytmicznie ssie i połyka. Samo stanie pod wymieniem nie potwierdza pobrania siary.",
+          "img": null
+        },
+        {
+          "prompt": "Co pomaga lekarzowi ocenić uzyskanie odporności biernej?",
+          "answers": [
+            "Wiek źrebięcia jako jedyny wskaźnik",
+            "Stężenie IgG we krwi źrebięcia",
+            "Obwód klatki piersiowej",
+            "Czas trwania ciąży jako jedyne kryterium"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 61,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia",
+          "info": "Przy słabym ssaniu, utracie siary przed porodem lub wypływie mleka z nozdrzy dzwoń pilnie. Nie wlewaj mleka do pyska, bo grozi to zachłyśnięciem. Lekarz może zlecić pomiar IgG we krwi, często w pierwszych 12–24 godzinach lub wcześniej przy ryzyku, i dobrać sposób pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Noworodek wielokrotnie prze i nie wydalił smółki. Co zrobić?",
+          "answers": [
+            "Podać paszę treściwą",
+            "Wykonać samodzielną wlewkę",
+            "Pilnie zadzwonić i opisać parcie oraz stan brzucha",
+            "Poczekać kilka dni"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 62,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia",
+          "info": "Oglądaj pępek bez ciągnięcia. Obrzęk, bolesność, wilgotna wydzielina lub wyciek moczu wymagają szybkiej oceny. Z lekarzem ustal higienę kikuta. Obserwuj wydalenie smółki, pierwszego ciemnego kału. Wielokrotne parcie, niepokój i wzdęcie są alarmem. Nie wykonuj samodzielnych wlewek.",
+          "img": null
+        },
+        {
+          "prompt": "Źrebię kuleje, mniej ssie i ma obrzęk stawu bez gorączki. Jaka jest pilność?",
+          "answers": [
+            "Natychmiastowa ocena pod kątem zakażenia",
+            "Kontrola dopiero przy odsadzeniu",
+            "Powrót do obserwacji za tydzień",
+            "Wyłącznie wizyta kowala za miesiąc"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 62,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia",
+          "info": "Osowiałość, ograniczenie ssania, bolesny obrzęk stawu lub kulawizna u źrebięcia mogą wskazywać na ciężkie zakażenie nawet bez wysokiej gorączki. Pilnie wezwij lekarza. Nie przenoś norm tętna dorosłego na noworodka. Notuj też, czy źrebię regularnie wraca do wymienia.",
+          "img": null
+        },
+        {
+          "prompt": "Jaki cel żywienia młodego konia ogranicza ryzyko zaburzeń rozwoju?",
+          "answers": [
+            "Maksymalny możliwy przyrost za wszelką cenę",
+            "Samowolne mnożenie dodatków wapnia",
+            "Równomierny wzrost przy właściwie zbilansowanej dawce",
+            "Wyłącznie duże porcje skrobi"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 63,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia",
+          "info": "W regularnych odstępach oceniaj wzrost, masę, ustawienie kończyn, symetrię kopyt i swobodę ruchu. Szybki przyrost i niezbilansowana dawka zwiększają ryzyko problemów rozwojowych. Dopasuj energię, białko i minerały z żywieniowcem. Nową deformację lub obrzęk stawu pokaż lekarzowi wcześnie.",
+          "img": null
+        },
+        {
+          "prompt": "Jak ograniczyć stres odsadzenia?",
+          "answers": [
+            "Stopniowe przygotowanie, znane otoczenie i towarzystwo",
+            "Jednoczesny transport i zupełnie nowa pasza",
+            "Samotna izolacja w obcym miejscu",
+            "Odsadzenie bez oceny samodzielnego jedzenia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 63,
+          "topic": "Źrebię od pierwszej godziny do odsadzenia",
+          "info": "Odsadzenie planuj według zdrowia, samodzielnego jedzenia, wieku i warunków społecznych. Stopniowo przyzwyczajaj młode do krótkiej rozłąki, zapewnij spokojnego towarzysza i bezpieczne ogrodzenie. Unikaj kumulowania transportu, zmiany paszy i odsadzenia. Kontroluj apetyt młodego oraz wymię i temperaturę klaczy.",
+          "img": null
+        }
+      ]
+    }
+  ]
+}

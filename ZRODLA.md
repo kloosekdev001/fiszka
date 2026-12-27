@@ -79,3 +79,20 @@ Kurs opracowano po polsku jako pomoc do samodzielnej nauki. Podział na cztery e
 - [Numer alarmowy 112](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac), [Kodeks karny, art. 162](https://api.sejm.gov.pl/eli/acts/DU/1997/553/text/U/D19970553Lj.pdf) i [ustawa o Państwowym Ratownictwie Medycznym, art. 3–5 i 13–14](https://api.sejm.gov.pl/eli/acts/DU/2006/1410/text/U/D20061410Lj.pdf).
 - [Rozporządzenie w sprawie kursu KPP, tekst jednolity](https://api.sejm.gov.pl/eli/acts/DU/2021/411/text/O/D20210411.pdf), §§ 4–6 i 9, ramowy program w załączniku nr 1. Przed zapisem sprawdź [wykaz zmian](https://eli.gov.pl/eli/DU/2007/408/ogl) i zatwierdzenie programu organizatora.
 - [St John Ambulance](https://www.sja.org.uk/first-aid-advice/) – urazy, wstrząs, drgawki, omdlenie i zagrożenia środowiskowe. NHS – [oparzenia](https://www.nhs.uk/conditions/burns-and-scalds/) i [zatrucia](https://www.nhs.uk/conditions/poisoning/).
+
+## Konie · zdrowie, praca i hodowla
+
+Autorski kurs edukacyjny dla opiekunów koni. Odnośniki służą do dalszej nauki oraz weryfikacji aktualnych przepisów. Materiał nie został zrecenzowany przez lekarza weterynarii i nie zastępuje konsultacji, szkolenia praktycznego ani badania konia. Rezygnujemy z uniwersalnych schematów leczenia, dawek leków i kalendarza odrobaczania bez oceny ryzyka.
+
+- [MSD Veterinary Manual · konie](https://www.msdvetmanual.com/horse-owners)
+- [AAEP · opieka nad koniem](https://aaep.org/)
+- [University of Minnesota Extension · żywienie i utrzymanie](https://extension.umn.edu/animals-and-livestock/horse)
+- [AAEP · Vaccination Guidelines](https://aaep.org/guidelines-resources/vaccination-guidelines/)
+- [AAEP · Internal Parasite Control Guidelines](https://aaep.org/resource/internal-parasite-control-guidelines/)
+- [British Horse Society · opieka i dobrostan](https://www.bhs.org.uk/horse-care-and-welfare/)
+- [Brooke · dobrostan zwierząt pracujących](https://www.thebrooke.org/)
+- [ARiMR · identyfikacja i rejestracja zwierząt](https://www.gov.pl/web/arimr)
+- [Polski Związek Jeździecki · przepisy](https://pzj.pl/)
+- [FEI · Veterinary Regulations](https://inside.fei.org/fei/regulations/veterinary)
+
+Zalecenia AAEP pochodzą z USA. Dobór szczepień i zwalczanie pasożytów należy omówić z lekarzem w Polsce. Przed startem sprawdź regulamin konkretnej imprezy, a przy identyfikacji konia również zasady odpowiedniego związku hodowlanego. Zakresy parametrów spoczynkowych podano orientacyjnie dla dorosłych koni. Przykłady liczbowe nie wyznaczają dawki pokarmowej ani dopuszczalnej masy zaprzęgu.

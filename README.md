@@ -80,6 +80,19 @@ Prywatnie edytowany kurs zachowuje wcześniejszy materiał. Pełny test jest dos
 
 To autorski trening. Pytania mają cztery warianty odpowiedzi. Szkolenie, klubowy egzamin próbny i praktykę odbywasz poza aplikacją. Przed egzaminem sprawdź [przepisy i komunikaty organizatora](ZRODLA.md).
 
+## Konie · zdrowie, praca i hodowla
+
+[Otwórz kurs o koniach](https://kloosekdev001.github.io/fiszka/konie/) lub [pobierz wersję do importu](https://kloosekdev001.github.io/fiszka/konie/kurs.json). Od wydania 2.28.0 kurs jest dostępny w kategorii **Hobby**. Plik JSON służy do tworzenia oddzielnej, własnej kopii. Wbudowany kurs działa bez importu.
+
+**16 działów, 64 lekcje i 128 pytań.** Każda lekcja zawiera dwa powiązane pytania z uzasadnieniem. Po zapoznaniu się z materiałem wybierz quiz, fiszki albo trening **Decyzje opiekuna**, który losuje po jednym przypadku z każdego działu. Wyszukiwarka przyjmuje również hasła bez polskich znaków, np. „zrebie”.
+
+- W pierwszych pięciu działach przećwiczysz obchód stajni, rozpoznawanie alarmujących objawów, przygotowanie do rozmowy z lekarzem i ochronę stada.
+- Działy 6–10 obejmują żywienie, kondycję, pielęgnację, szczepienia i kontrolę pasożytów.
+- Działy 11–13 omawiają konie wierzchowe, pociągowe, obciążenie wozu, powrót do pracy, upał i transport.
+- Działy 14–16 prowadzą od planowania hodowli przez ciążę i poród po odsadzenie.
+
+W panelu **Praktyka w stajni** znajdziesz cztery listy kontrolne, numeryczne ćwiczenie z suchej masy siana i skrót objawów alarmowych. Zaznaczenia na listach są tymczasowe. Kurs nie stanowi dokumentacji medycznej. W nagłej sytuacji od razu zadzwoń do lekarza weterynarii. [Zakres i dalsza lektura](ZRODLA.md).
+
 ## Biologia dla klas 5–8
 
 [Otwórz kurs](https://kloosekdev001.github.io/fiszka/biologia/). Od wersji 2.26.0 w kategorii **Nauka** znajdziesz 32 działy, 128 lekcji i 256 pytań. Po każdym dziale z teorią są cztery rozwiązane przykłady. Każda klasa ma 16 takich przykładów. Cały kurs wzbogacono o 20 nowych schematów.
