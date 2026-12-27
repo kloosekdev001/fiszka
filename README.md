@@ -80,6 +80,20 @@ Prywatnie edytowany kurs zachowuje wcześniejszy materiał. Pełny test jest dos
 
 To autorski trening. Pytania mają cztery warianty odpowiedzi. Szkolenie, klubowy egzamin próbny i praktykę odbywasz poza aplikacją. Przed egzaminem sprawdź [przepisy i komunikaty organizatora](ZRODLA.md).
 
+## Chemia dla klas 7 i 8
+
+[Otwórz kurs](https://kloosekdev001.github.io/fiszka/chemia/). Od wersji 2.25.0 w kategorii **Nauka** znajdziesz 24 działy, 96 lekcji i 192 pytania. Po każdym dziale z teorią następują cztery przykłady z rozwiązaniami.
+
+1. Wybierz klasę. W części **Rozwiąż krok po kroku** wybierz przykład. W klasie 7 możesz zacząć od pomiaru gęstości, a w klasie 8 od nazw kwasów.
+2. Przeczytaj treść i pierwszy krok. Wybierz odpowiedź na pytanie pomocnicze. W razie pomyłki sprawdź uzasadnienie i spróbuj ponownie.
+3. Wybierz **Pokaż wynik i sprawdzenie**. Porównaj swój tok rozumowania z rozwiązaniem i przeczytaj wskazówkę o częstym błędzie. Dotknij schematu, aby go powiększyć.
+4. Przycisk **Ćwicz** otwiera dwa powiązane pytania. Po odpowiedzi rozwiń lekcję pod wyjaśnieniem. Po quizie możesz powtórzyć błędne odpowiedzi.
+
+Pytanie pomocnicze w przykładzie nie jest punktowane. Wyniki quizów i fiszek są zapisywane jak dotychczas. Kurs zawiera autorskie przykłady do nauki szkolnej. Opisane pokazy chemiczne omawiaj z nauczycielem w pracowni.
+
+Własna edycja chemii zachowuje dotychczasowe pytania i materiały. Przykłady z kursu wbudowanego możesz rozwiązywać również wtedy, gdy masz własną edycję. Pytania do przykładów są dostępne w pełnym kursie wbudowanym. Eksport kursu zawiera teksty rozwiązań i schematy. Interaktywny tryb krok po kroku działa we wbudowanym kursie Fiszki.
+
+
 ## Pierwsza pomoc w Polsce
 
 [Otwórz kurs](https://kloosekdev001.github.io/fiszka/pomoc/). Od wersji 2.24.0 w kategorii **Nauka** znajdziesz 32 działy, 128 lekcji i 256 autorskich pytań z uzasadnieniami. Materiał jest po polsku.

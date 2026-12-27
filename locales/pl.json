@@ -1082,6 +1082,22 @@
     "aidPass": "Próg osiągnięty",
     "aidLow": "Poniżej progu",
     "aidNext": "Kolejny krok",
-    "aidAgain": "Przećwicz ponownie"
+    "aidAgain": "Przećwicz ponownie",
+    "chemistry225": "Chemia dla klas 7 i 8 ma teraz 48 przykładów krok po kroku, 12 nowych schematów i 96 dodatkowych pytań. Po odpowiedzi możesz rozwinąć powiązaną lekcję.",
+    "chemCoach": "Rozwiąż krok po kroku",
+    "chemPick": "Wybierz zadanie",
+    "chemPrivate": "Przykłady pochodzą z kursu wbudowanego. Twoja edycja pozostaje bez zmian.",
+    "chemTry": "Zacznij zadanie",
+    "chemStart": "Od czego zacząć?",
+    "chemMethod": "Jak to obliczyć lub wyjaśnić?",
+    "chemCheck": "Wynik i sprawdzenie",
+    "chemShow": "Pokaż wynik i sprawdzenie",
+    "chemWatch": "Częsty błąd",
+    "chemNext": "Następne zadanie",
+    "chemRestart": "Od początku",
+    "chemRetry": "Spróbuj jeszcze raz",
+    "chemGuide": "Zacznij od przykładu. Wybierz odpowiedź w trakcie rozwiązania, a potem sprawdź się w dwóch podobnych zadaniach.",
+    "chemOpen": "Rozwiąż z podpowiedziami",
+    "chemCorrect": "Dobra odpowiedź!"
   }
 }

@@ -1072,6 +1072,22 @@
     "aidPass": "Threshold reached",
     "aidLow": "Below threshold",
     "aidNext": "Next step",
-    "aidAgain": "Practise again"
+    "aidAgain": "Practise again",
+    "chemistry225": "Chemistry for grades 7 and 8 adds 48 guided examples, 12 new diagrams and 96 more questions. Review the linked lesson after answering.",
+    "chemCoach": "Solve step by step",
+    "chemPick": "Choose a problem",
+    "chemPrivate": "These examples come from the original course. Your private edition is unchanged.",
+    "chemTry": "Start problem",
+    "chemStart": "Where to start",
+    "chemMethod": "Work it out",
+    "chemCheck": "Result and check",
+    "chemShow": "Show result and check",
+    "chemWatch": "Common mistake",
+    "chemNext": "Next problem",
+    "chemRestart": "Start again",
+    "chemRetry": "Try again",
+    "chemGuide": "Choose an example, answer a question along the way and try two related exercises.",
+    "chemOpen": "Solve with hints",
+    "chemCorrect": "Correct!"
   }
 }
