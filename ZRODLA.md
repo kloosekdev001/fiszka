@@ -40,7 +40,7 @@ Quiz „Stopnie służbowe” zawiera autorskie, uproszczone schematy naramienni
 
 Krój pisma Inter jest udostępniony na licencji SIL Open Font License 1.1. Tekst licencji i informacja o autorstwie znajdują się w plikach HTML.
 
-Licencja MIT projektu nie nadaje dodatkowych praw do materiałów pochodzących od innych podmiotów.
+Do elementów objętych odrębnymi licencjami stosuje się ich własne warunki. [Licencja Fiszki](LICENSE) nie zmienia tych warunków ani nie nadaje dodatkowych praw do materiałów innych podmiotów.
 
 ## Włoski od podstaw i Włoski · 2000 słów
 
@@ -143,3 +143,28 @@ Poniższe odnośniki prowadzą do instytucji i wytycznych tematycznych. Wytyczne
 - [NICE CG103 · Majaczenie](https://www.nice.org.uk/guidance/cg103)
 - [NICE NG236 · Rehabilitacja po udarze](https://www.nice.org.uk/guidance/ng236)
 - [NICE NG142 · Organizacja opieki u kresu życia](https://www.nice.org.uk/guidance/ng142)
+
+## Prowadzący strzelanie i instruktor strzelectwa
+
+Autorskie opracowanie dydaktyczne dla strzelectwa sportowego w Polsce. Pytania, scenariusze, konspekty i skale oceny są przykładami do samodzielnej nauki. Ćwiczenia w sali odbywają się na opisach i planach bez broni, amunicji i rzeczywistych połączeń alarmowych. Przykładowe kryteria oceny nie określają warunków oficjalnego egzaminu.
+
+Przed podjęciem funkcji sprawdź obowiązujące przepisy wraz ze zmianami, właściwy zakres art. 41 ustawy o sporcie, wymagania danej organizacji, zasady bezpieczeństwa oraz zatwierdzony regulamin konkretnego obiektu. Nie utożsamiaj patentu, licencji zawodniczej, pozwolenia na broń, przeszkolenia prowadzącego i kwalifikacji instruktora. Przy pracy z dziećmi sprawdź obowiązki organizatora i standardy ochrony małoletnich.
+
+### Materiały do dalszej nauki
+
+- [Ustawa o broni i amunicji · art. 11, 45–47](https://eli.gov.pl/eli/DU/1999/549/ogl)
+- [Wzorcowy regulamin strzelnic z późniejszymi zmianami](https://eli.gov.pl/eli/DU/2000/234/ogl)
+- [Zmiana wzorcowego regulaminu z 2002 r.](https://eli.gov.pl/eli/DU/2002/238/ogl)
+- [Ogólne zasady bezpieczeństwa PZSS](https://www.pzss.org.pl/assets/files/licencyjno-patentowa/ogolne-zasady-bezpieczenstwa.pdf)
+- [Patent strzelecki · PZSS](https://www.pzss.org.pl/patenty-licencje/patent-strzelecki)
+- [Ustawa o sporcie · art. 41](https://eli.gov.pl/eli/DU/2010/857/ogl)
+- [Polski Związek Strzelectwa Sportowego](https://www.pzss.org.pl/)
+- [Ochrona małoletnich · art. 21, 22b i 22c](https://eli.gov.pl/eli/DU/2016/862/ogl)
+- [Urząd Ochrony Danych Osobowych](https://uodo.gov.pl/)
+- [Polska Rada Resuscytacji](https://www.prc.krakow.pl/)
+- [Numer alarmowy 112](https://www.gov.pl/web/numer-alarmowy-112)
+- [Państwowa Inspekcja Pracy · bezpieczeństwo i higiena](https://www.pip.gov.pl/)
+- [EEF · informacja zwrotna w nauczaniu](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/feedback)
+- [EEF · samodzielna nauka i refleksja](https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/metacognition)
+
+Materiały Education Endowment Foundation dotyczą metodyki nauczania i informacji zwrotnej. Zasady dostępu do obiektu, pełnienia funkcji i organizacji zajęć należy ustalać w oparciu o właściwe przepisy i dokumenty organizatora.

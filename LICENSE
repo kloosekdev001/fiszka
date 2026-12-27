@@ -1,21 +1,86 @@
-MIT License
+FISZKA — LICENCJA NA PRYWATNY UŻYTEK NIEKOMERCYJNY
 
-Copyright (c) 2026 kloosekdev001
+Copyright © 2026 Kloosek (kloosekdev001)
+Wszelkie prawa zastrzeżone z uwzględnieniem poniższych postanowień.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Przedmiot i zakres
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Kloosek udziela osobie fizycznej bezpłatnej, niewyłącznej i nieprzenoszalnej
+licencji na korzystanie z Fiszki wyłącznie do własnych celów prywatnych
+i niekomercyjnych. Licencja obowiązuje na całym świecie, na czas nieoznaczony,
+bez prawa udzielania sublicencji.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Licencja obejmuje aplikację Fiszka, jej kod, interfejs, dokumentację,
+narzędzia oraz wbudowane kursy, w tym lekcje, pytania, odpowiedzi, fiszki,
+ilustracje i dobór oraz układ materiałów. Dotyczy wyłącznie elementów
+chronionych, w zakresie praw przysługujących Klooskowi.
+
+2. Dozwolone korzystanie
+
+W ramach prywatnego użytku niekomercyjnego możesz bezpłatnie
+
+a) otwierać i uruchamiać oficjalną aplikację w przeglądarce, instalować ją
+   na swoich urządzeniach jako PWA, aktualizować i korzystać z niej offline,
+b) wykonywać kopie techniczne niezbędne do tych czynności, w tym pobierać
+   pliki aplikacji do pamięci urządzenia i pamięci podręcznej przeglądarki,
+c) uczyć się z kursów, rozwiązywać quizy, korzystać z fiszek, zapisywać
+   postępy i dostosowywać materiały do własnej nauki za pomocą funkcji
+   aplikacji, w tym zapisywać prywatne edycje kursów,
+d) pobierać udostępnione pliki kursów, wykonywać prywatne kopie zapasowe
+   kursów i wyników, przywracać je i przenosić między swoimi urządzeniami,
+e) tworzyć własne kursy i korzystać z udostępnionego formatu danych,
+   instrukcji, przykładów i niezmienionego walidatora w tym celu,
+f) wysyłać innym linki i kody QR prowadzące do oficjalnej aplikacji lub
+   jej kursów oraz przekazywać własne materiały, do których masz takie prawa.
+
+3. Ograniczenia
+
+Ta licencja nie zezwala na użycie komercyjne. Korzystanie poza zakresem
+punktu 2 wymaga uprzedniej, wyraźnej zgody autora w zakresie jego praw,
+z zastrzeżeniem punktu 4. Bez odrębnej zgody zabronione jest w szczególności
+
+a) komercyjne, zarobkowe, zawodowe lub instytucjonalne wykorzystywanie
+   aplikacji albo objętych licencją kursów, także pośrednio, w tym w usługach,
+   płatnych i bezpłatnych szkoleniach organizowanych dla innych, reklamie,
+   sprzedaży, działalności firmy, szkoły, stowarzyszenia lub klubu,
+b) kopiowanie, utrwalanie i powielanie kodu lub materiałów w całości albo
+   w części poza zakresem dozwolonym w punkcie 2,
+c) dokonywanie jakichkolwiek zmian programistycznych, w tym poprawianie,
+   przebudowywanie, tłumaczenie i rozwijanie kodu, tworzenie jego przeróbek,
+   portów i odrębnych wersji oraz włączanie kodu do innych projektów,
+   również na własny użytek lub bez pobierania opłat,
+d) publikowanie, rozpowszechnianie, przekazywanie innym, sprzedaż, najem,
+   użyczanie lub udostępnianie kopii aplikacji, kodu albo objętych licencją
+   materiałów, w tym eksportów kursów wbudowanych i ich prywatnych edycji,
+e) uruchamianie własnych serwisów lub kopii Fiszki na innych serwerach,
+   osadzanie jej w innych usługach i oferowanie dostępu osobom trzecim.
+
+Dostęp do plików w publicznym repozytorium lub w przeglądarce, a także
+dostępność funkcji edycji, eksportu i udostępniania, same w sobie nie
+rozszerzają zakresu licencji. W sprawie odrębnej zgody skontaktuj się
+z autorem za pośrednictwem profilu https://github.com/kloosekdev001.
+
+4. Prawa zachowane i odrębne warunki
+
+Niniejsze warunki nie ograniczają uprawnień, których nie można wyłączyć
+umową, w tym wynikających z bezwzględnie obowiązujących przepisów
+o programach komputerowych (w Polsce w szczególności art. 75 ust. 2 i 3
+oraz art. 76 ustawy o prawie autorskim i prawach pokrewnych). Zachowane
+są również prawa przyznane odrębnie, w tym w warunkach korzystania
+z GitHuba dotyczących przeglądania publicznego repozytorium i tworzenia
+jego kopii w ramach funkcji fork na tej platformie.
+
+Do elementów objętych innymi licencjami stosuje się ich własne warunki.
+Dotyczy to w szczególności kroju Inter na SIL Open Font License 1.1 oraz
+opracowanych list słów z polskimi znaczeniami w kursach „Angielski · 2000
+słów” i „Hiszpański · 2000 słów” na CC BY-SA 4.0. Niniejsza licencja nie
+nakłada na te elementy dodatkowych ograniczeń. Źródła i odnośniki do
+odrębnych warunków zawiera plik ZRODLA.md w repozytorium Fiszki.
+
+Zachowujesz prawa do swoich materiałów. Włączenie do własnego kursu
+cudzych treści nie przenosi praw do tych treści. Licencja nie obejmuje
+samych faktów, informacji ani elementów pozostających w domenie publicznej.
+
+Warunki te dotyczą egzemplarzy udostępnianych z niniejszą licencją.
+Nie cofają ani nie ograniczają praw uzyskanych do egzemplarzy udostępnionych
+wcześniej na innych warunkach, w tym na licencji MIT.

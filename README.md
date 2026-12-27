@@ -2,6 +2,8 @@
 
 Fiszka to aplikacja do nauki z materiałów, quizów i fiszek. Jej autorem jest Kloosek. Działa w przeglądarce, a po pobraniu zasobów również offline. Kursy użytkownika i postępy są przechowywane lokalnie.
 
+**[Warunki korzystania](LICENSE)** · Fiszka i objęte licencją kursy są bezpłatne wyłącznie do prywatnej, niekomercyjnej nauki. Możesz zainstalować aplikację, używać jej offline i przenosić swoje postępy między urządzeniami. Kopiowanie lub modyfikowanie kodu, publikacja kopii, rozpowszechnianie wbudowanych materiałów i wykorzystanie komercyjne wymagają uprzedniej zgody autora, z uwzględnieniem wyjątków w licencji. [Materiały na odrębnych zasadach](ZRODLA.md) zachowują własne warunki.
+
 - [Otwórz Fiszkę](https://kloosekdev001.github.io/fiszka/telefon/)
 - [Instalacja na Androidzie i iPhonie](https://kloosekdev001.github.io/fiszka/telefon/?instalacja=1)
 - [Tworzenie kursów w JSON, struktura danych i prompt dla LLM](docs/kursy.md)
@@ -18,7 +20,7 @@ Wybierz **☰ → Udostępnij aplikację** i wskaż kurs w polu **Co chcesz udos
 - Wybierz **Udostępnij**, jeśli przeglądarka obsługuje systemowe udostępnianie, albo skopiuj zaproszenie. Odznacz **Dołącz instrukcję, opis i podpis autora**, aby wysłać sam adres.
 - W **☰ → Kod QR i link** możesz wybrać ten sam cel i pokazać kod drugiej osobie.
 - Link otwiera ekran kursu. Odbiorca może rozpocząć naukę w przeglądarce bez instalacji. Przykładowe zaproszenia prowadzą do kursów [Włoski w podróży](https://kloosekdev001.github.io/fiszka/wloski/), [Włoski od podstaw](https://kloosekdev001.github.io/fiszka/wloski/?kurs=podstawy) oraz [Włoski · 2000 słów](https://kloosekdev001.github.io/fiszka/wloski/?kurs=2000).
-- Linki dotyczą kursów wbudowanych. Wyniki i prywatne zmiany zostają u nadawcy. Jeśli chcesz przekazać własny materiał, wybierz go w grupie **Moje kursy i zmiany · plik**, a następnie wybierz **Przygotuj plik kursu**. Odbiorca może wczytać plik przez **☰ → Wczytaj kurs**.
+- Linki dotyczą kursów wbudowanych. Wyniki i prywatne zmiany zostają u nadawcy. Jeśli chcesz przekazać własny materiał i masz prawo udostępnić całą jego zawartość, wybierz go w grupie **Moje kursy i zmiany · plik**, a następnie wybierz **Przygotuj plik kursu**. Odbiorca może wczytać plik przez **☰ → Wczytaj kurs**.
 
 ## Prawo jazdy w Polsce
 
@@ -79,6 +81,17 @@ Prywatnie edytowany kurs zachowuje wcześniejszy materiał. Pełny test jest dos
 4. Od uruchomienia testu masz 20 minut, także po wyjściu z ekranu. Zatwierdzenie lub pominięcie przechodzi do następnego pytania. Po upływie czasu niezatwierdzone odpowiedzi liczą się jako błędne. Po zakończeniu sprawdź każdy obszar, rozwiń odpowiedzi i powtórz błędy bez limitu czasu.
 
 To autorski trening. Pytania mają cztery warianty odpowiedzi. Szkolenie, klubowy egzamin próbny i praktykę odbywasz poza aplikacją. Przed egzaminem sprawdź [przepisy i komunikaty organizatora](ZRODLA.md).
+
+## Strzelectwo sportowe · odpowiedzialność i nauczanie
+
+Wersja 2.31.0 dodaje dwa kursy w kategorii **Hobby**. Można je otworzyć również z panelu [Patent strzelecki](https://kloosekdev001.github.io/fiszka/patent/). Kolejność służy uporządkowaniu nauki i nie oznacza formalnej ścieżki uzyskiwania uprawnień.
+
+1. [Prowadzący strzelanie](https://kloosekdev001.github.io/fiszka/prowadzacy/) · [plik do importu](https://kloosekdev001.github.io/fiszka/prowadzacy/kurs.json). Od ustalenia odpowiedzialności i kontroli obiektu przez odprawę, STOP, warunki wznowienia i pomoc w zdarzeniach po przekazanie dyżuru. Zaplanuj przyjęcie ośmiu uczestników i dwóch gości. Wyjaśnij, dlaczego zgodna liczba osób po przerwie nie zawsze oznacza powrót wszystkich.
+2. [Instruktor strzelectwa](https://kloosekdev001.github.io/fiszka/instruktor/) · [plik do importu](https://kloosekdev001.github.io/fiszka/instruktor/kurs.json). Od ustalenia wymagań i celów lekcji przez pracę z różnymi grupami, ochronę dzieci, ocenę i informację zwrotną po przykładowy konspekt na 45 minut i warsztat dziesięciominutowy. Przeanalizuj wynik siedmiu punktów na osiem, gdy uczeń w krytycznej sytuacji potrzebował podpowiedzi.
+
+Każdy kurs zawiera 20 działów, 80 lekcji i 160 pytań z uzasadnieniami. Pierwsze pytanie do lekcji sprawdza pojęcie, drugie zastosowanie. W treningu sytuacyjnym aplikacja losuje po jednym przypadku z każdego dostępnego działu. Dostępne są również fiszki, wyszukiwarka, quiz działowy i pełny. Tymczasowe listy kontrolne i dodatkowe ćwiczenia należą do kursów wbudowanych. Pliki JSON zawierają lekcje i pytania.
+
+To autorski materiał teoretyczny dotyczący organizacji, bezpieczeństwa i metodyki. Nie stanowi oficjalnej bazy egzaminacyjnej, nie nadaje uprawnień i nie zastępuje wymaganego szkolenia praktycznego. [Kontekst i dalsza lektura](ZRODLA.md#prowadzący-strzelanie-i-instruktor-strzelectwa).
 
 ## Pielęgniarstwo i opieka nad pacjentem
 
@@ -174,7 +187,7 @@ Etapy są propozycją kolejności nauki. Fiszka nie wystawia certyfikatów i nie
 2. Jeśli przenosisz naukę na inne urządzenie, możesz zaznaczyć **Dołącz wyniki i rozpoczętą naukę**. Domyślnie te dane pozostają na urządzeniu.
 3. Wybierz **Przygotuj jedną paczkę**, a następnie **Pobierz plik** lub **Udostępnij**, jeśli przeglądarka obsługuje wysyłanie plików.
 
-Paczka zawiera wszystkie kursy wbudowane i własne wraz z prywatnymi zmianami, kategoriami, pytaniami, odpowiedziami i obrazkami. Zawiera też ukryte materiały do nauki. Pamiętaj o tym przed udostępnieniem pliku. Limit wynosi 64 MB.
+Paczka zawiera wszystkie kursy wbudowane i własne wraz z prywatnymi zmianami, kategoriami, pytaniami, odpowiedziami i obrazkami. Zawiera też ukryte materiały do nauki. Pełną paczkę zachowaj do prywatnego użytku. Znajomym wyślij link do wbudowanego kursu. Limit wynosi 64 MB.
 
 Na drugim urządzeniu otwórz **Kursy i kopia zapasowa → Import kursu, paczki lub kopii → Wybierz plik**. Sprawdź podgląd i wybierz **Wczytaj paczkę**. Fiszka pomija identyczne kursy i zachowuje aktualne oryginały wbudowane. Jeśli masz dwie różne prywatne wersje tego samego kursu wbudowanego, możesz zdecydować, czy zastąpić lokalną wersję.
 

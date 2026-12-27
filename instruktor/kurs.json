@@ -1,0 +1,3136 @@
+{
+  "format": "Fiszka",
+  "version": 2,
+  "kind": "course",
+  "category": "Hobby",
+  "images": [],
+  "courses": [
+    {
+      "name": "Instruktor strzelectwa",
+      "lessons": [
+        {
+          "title": "Zakres art. 41 ustawy o sporcie",
+          "text": "Ustal organizatora, dyscyplinę i strukturę współzawodnictwa. Przepis dotyczy określonego kontekstu. Sprawdź aktualne brzmienie i przepisy szczególne.\n\nJak zacząć analizę wymagań dla konkretnej oferty? Ustalić organizatora i rodzaj działalności. Oferta rekreacyjna i zajęcia klubu mogą podlegać różnym wymaganiom. Zasady bezpieczeństwa obiektu obowiązują w obu przypadkach.",
+          "source": "Do dalszej nauki · Ustawa o sporcie · art. 41",
+          "img": null,
+          "topic": "Instruktor w polskim sporcie strzeleckim"
+        },
+        {
+          "title": "Kwalifikacje instruktora sportu",
+          "text": "W zakresie określonym ustawą sprawdź ukończenie 18 lat, co najmniej wykształcenie średnie lub średnie branżowe, niezbędną wiedzę, doświadczenie i umiejętności oraz przesłanki dotyczące niekaralności.\n\nCzy medal dowodzi spełnienia wszystkich wymagań? Nie, obejmuje tylko część profilu. Osobno zbierz dowody przygotowania do pracy z ludźmi, bezpieczeństwa i oceny uczenia się. Zweryfikuj wymagania funkcji.",
+          "source": "Do dalszej nauki · Ustawa o sporcie · art. 41",
+          "img": null,
+          "topic": "Instruktor w polskim sporcie strzeleckim"
+        },
+        {
+          "title": "Wymagania organizacji sportowej",
+          "text": "Odróżniaj warunki ustawowe od zasad dopuszczenia do funkcji w klubie lub związku. Ustal, czy potrzebna jest licencja, jaki ma zakres i okres obowiązywania.\n\nReklama obiecuje automatyczną licencję związku. Co rozstrzyga? Aktualne warunki i decyzja właściwego podmiotu. Zaświadczenie ukończenia kursu nie przesądza o wydaniu odrębnej licencji. Sprawdź to u podmiotu, który ją wydaje.",
+          "source": "Do dalszej nauki · Ustawa o sporcie · art. 41",
+          "img": null,
+          "topic": "Instruktor w polskim sporcie strzeleckim"
+        },
+        {
+          "title": "Powierzenie konkretnej roli",
+          "text": "Instruktor organizuje naukę. Prowadzący odpowiada za bezpieczeństwo według zasad tej funkcji. Łączenie zadań wymaga spełnienia obu zestawów wymagań i zapewnienia nadzoru.\n\nInstruktor ma wyjść do osobnej sali, ale też prowadzi strzelanie. Co ustalić? Przerwę lub właściwe przejęcie nadzoru. Jeśli rozmowa indywidualna uniemożliwia nadzór nad resztą, rozdziel zadania lub zmień organizację.",
+          "source": "Do dalszej nauki · Ustawa o sporcie · art. 41",
+          "img": null,
+          "topic": "Instruktor w polskim sporcie strzeleckim"
+        },
+        {
+          "title": "Dobrowolność udziału",
+          "text": "Przedstaw cel i możliwość zgłoszenia przerwy. Szanuj rezygnację i odróżniaj ją od oceny osiągnięcia celu.\n\nKursant rezygnuje przed obserwacją. Co wpisać? Nie oceniono, potrzebna inna okazja. Przy silnej reakcji na hałas zapewnij spokojne miejsce, zapytaj o potrzeby i ustal dalszą bezpieczną formę nauki.",
+          "source": "Do dalszej nauki · Polski Związek Strzelectwa Sportowego",
+          "img": null,
+          "topic": "Etyka i granice relacji"
+        },
+        {
+          "title": "Zgoda na kontakt fizyczny",
+          "text": "Wyjaśnij cel i zakres kontaktu. Zaproponuj alternatywę, np. rysunek i opis. Uszanuj standardy ochrony dzieci.\n\nUczeń cofa wcześniejszą zgodę na dotyk. Co robisz? Przerywam i wybieram inną formę. Brak protestu nie oznacza komfortu. Nie zaskakuj uczestnika podczas zajęć, pytaj o preferowaną formę wyjaśnienia.",
+          "source": "Do dalszej nauki · Polski Związek Strzelectwa Sportowego",
+          "img": null,
+          "topic": "Etyka i granice relacji"
+        },
+        {
+          "title": "Bezstronność oceny",
+          "text": "Przedstaw wszystkim kryteria. Konflikt interesów ujawnij właściwej osobie, stosując procedurę organizatora i w razie potrzeby niezależną ocenę.\n\nZnajomy prosi o pominięcie błędu krytycznego. Co robisz? Stosuję te same kryteria i tryb oceny. Udokumentuj obserwację i wskaż ścieżkę powtórki na równych zasadach. Nie zmieniaj kryteriów po poznaniu wyniku.",
+          "source": "Do dalszej nauki · Polski Związek Strzelectwa Sportowego",
+          "img": null,
+          "topic": "Etyka i granice relacji"
+        },
+        {
+          "title": "Poufność rozmowy",
+          "text": "Pytaj o potrzebne wsparcie i ograniczenia. Zbieraj tylko informacje potrzebne do bezpiecznej organizacji. Przekazuj je właściwym osobom w niezbędnym zakresie.\n\nJak wyjaśnić grupie dodatkową próbę sygnałów po zgłoszeniu niedosłuchu? Podać wspólny cel bez diagnozy. Grupie wystarczy ustalenie wspólnego sposobu potwierdzania poleceń. Przy zagrożeniu przekaż służbom istotne informacje.",
+          "source": "Do dalszej nauki · Polski Związek Strzelectwa Sportowego",
+          "img": null,
+          "topic": "Etyka i granice relacji"
+        },
+        {
+          "title": "Cel uczestnika",
+          "text": "Zamiast ogólnej chęci poprawy określ konkretną potrzebę. Nowa osoba może potrzebować orientacji na obiekcie, pomocnik umiejętności zgłoszenia zdarzenia.\n\nKiedy wyjaśnić, że prezentacja nie nadaje uprawnień? Przed przyjęciem zgłoszenia. Podaj rezultat, rodzaj dokumentu i potrzebne dalsze szkolenie. Unikaj obietnic poza zakresem programu.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Rozpoznanie potrzeb"
+        },
+        {
+          "title": "Wiedza początkowa",
+          "text": "Zadaj pytanie bez podpowiedzi. Rozróżnij brak wiedzy i błędne przekonanie. Uczeń pewny błędnej odpowiedzi potrzebuje przykładu pokazującego jej skutek.\n\nCo ujawni błędne przekonanie ukryte za znaną definicją? Decyzja w nowym przypadku. Zestaw dwie przerwy. W jednej nadal nie wolno wejść, w drugiej wydano później osobną zgodę. Poproś o wskazanie różnicy.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Rozpoznanie potrzeb"
+        },
+        {
+          "title": "Warunki uczenia się",
+          "text": "Czasem duży druk i spokojna przestrzeń rozwiązują trudność skuteczniej od dłuższego wykładu. Zachowaj te same wymagania bezpieczeństwa.\n\nJak sprawdzić, czy przeszkodą w teście był drobny druk? Czytelna równoważna wersja. Oddziel sprawdzenie wiedzy od możliwości odczytania rzeczywistych oznaczeń. Obie sprawy trzeba rozwiązać przed praktyką.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Rozpoznanie potrzeb"
+        },
+        {
+          "title": "Gotowość do kolejnego etapu",
+          "text": "Określ warunki wejścia. Uczestnik rozpoznaje sygnał przerwania, wskazuje prowadzącego i wyjaśnia ograniczenia stref samodzielnie. Obowiązują też wymagania obiektu.\n\nKomplet punktów w quizie, ale brak reakcji na STOP w symulacji. Co teraz? Powrót do nauki reakcji i ponowna obserwacja. Test nie zastępuje reakcji. Ustal przyczynę i sprawdź zachowanie w prostszym, bezpiecznym zadaniu.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Rozpoznanie potrzeb"
+        },
+        {
+          "title": "Zachowanie obserwowalne",
+          "text": "Użyj czasownika, który pozwala zobaczyć lub usłyszeć wynik. „Zna regulamin” obejmuje zbyt wiele możliwości.\n\nKtóry cel da się sprawdzić bez zgadywania? Wskaże dwie granice dostępu. Poproś o rozpoznanie jednego zagrożenia i uzasadnienie decyzji. Obie odpowiedzi można ocenić oddzielnie.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Cele możliwe do oceny"
+        },
+        {
+          "title": "Warunki wykonania",
+          "text": "Ustal dostępne pomoce. Wyszukanie przepisu wymaga dokumentu, a natychmiastowa reakcja wymaga innego sprawdzenia.\n\nCo odnotować, gdy uczeń dostał numer właściwego przepisu? Zakres pomocy. Odnalezienie punktu po podpowiedzi i samodzielny wybór podstawy to różne osiągnięcia.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Cele możliwe do oceny"
+        },
+        {
+          "title": "Kryterium zaliczenia",
+          "text": "Opisz próg z góry i oddziel błędy zagrażające ludziom od braków w słownictwie. Przykładowe progi w kursie są dydaktyczne.\n\nCo sprawdzić przed interpretacją wyniku 90%? Czego dotyczył błąd. Jeśli dziesiąte zadanie dotyczyło krytycznej reakcji, pozostałe dziewięć nie zastąpi ponownej weryfikacji.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Cele możliwe do oceny"
+        },
+        {
+          "title": "Dowód osiągnięcia celu",
+          "text": "Plan opisuje zamiar nauczyciela. Trafna odpowiedź lub zachowanie zaobserwowane w określonych warunkach dokumentują wynik nauki.\n\nKtóry wpis potwierdza działanie ucznia? W symulacji podał adres i wjazd ratunkowy. Zapis „omówiono” dotyczy pracy prowadzącego. Symuluj rozmowę bez wykonywania próbnego połączenia na 112.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Cele możliwe do oceny"
+        },
+        {
+          "title": "Otwarcie i diagnoza",
+          "text": "Pierwsze 5 minut poświęć na cel, zasady bezpieczeństwa i diagnozę. Ćwicz na fikcyjnej mapie w sali bez broni, amunicji i rzeczywistych alarmów.\n\nJak poznać wiedzę całej grupy o tym, kto może ostrzec? Najpierw odpowiedzi indywidualne. Zbierz odpowiedzi przed dyskusją, żeby nie zamaskować braków przez naśladowanie pewnej siebie osoby.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Konspekt zajęć na 45 minut"
+        },
+        {
+          "title": "Modelowanie decyzji",
+          "text": "Nazwij fakt, zagrożenie i decyzję. Otwarta brama pozwala wejść w strefę z ograniczonym dostępem. Sam powrót widza nie usuwa ryzyka.\n\nCo pokaże sens ponownego sprawdzenia strefy? Porównanie różnych brakujących potwierdzeń. Zmień jeden warunek. Brama zamknięta, ale brakuje potwierdzenia powrotu człowieka. Zapytaj, czego jeszcze trzeba się dowiedzieć.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Konspekt zajęć na 45 minut"
+        },
+        {
+          "title": "Próba z pomocą",
+          "text": "Na kartach rozdziel role świadka, prowadzącego i obserwatora. Jedna osoba czyta, druga rozwiązuje, trzecia notuje. Rotuj role.\n\nJak zmniejszyć zależność od schematu? Stopniowo wycofywać wskazówki. Zacznij pytaniem „czego nie wiesz o ludziach w tej strefie?”. Jeśli to wystarczy, wycofaj pomoc w następnym przykładzie.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Konspekt zajęć na 45 minut"
+        },
+        {
+          "title": "Samodzielne sprawdzenie i zamknięcie",
+          "text": "Bez podpowiedzi każdy zapisuje pierwszą decyzję, powód i warunek dalszych działań. Omów błąd i ustal jedną czynność do powtórzenia.\n\nCzasu zabrakło na samodzielne zadanie. Co zrobić z oceną? Odnotować brak i zaplanować weryfikację. Przy opóźnieniu ogranicz liczbę przykładów. Nie potwierdzaj osiągnięcia, którego nie sprawdzono.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Konspekt zajęć na 45 minut"
+        },
+        {
+          "title": "Odprawa kadry",
+          "text": "Przejdź z prowadzącym przez plan. Wskaż miejsca wymagające pełnej uwagi instruktora, nadzór nad resztą i drogę alarmowania.\n\nCo ustalić przed rozdzieleniem grupy między sale? Imienną obsadę i zakres nadzoru. Gdy instruktor ma omawiać wyniki w innej sali, zaplanuj przerwę albo osobną obsadę. Unikaj wzajemnego domniemania obecności.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Współpraca z prowadzącym"
+        },
+        {
+          "title": "Granica decyzji instruktora",
+          "text": "Oddziel język oceny od poleceń dotyczących osi. Zwrot „zadanie zaliczone” opisuje wyłącznie rezultat.\n\nInstruktor kończy ocenę. Czy uczeń może od razu opuścić stanowisko? Czeka na wymaganą zgodę prowadzącego. Zatrzymaj samowolne wyjście i przypomnij, kto wydaje zgodę. Unikaj sformułowań sugerujących zwolnienie z obowiązków.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Współpraca z prowadzącym"
+        },
+        {
+          "title": "Interwencja bezpieczeństwa",
+          "text": "Przy zagrożeniu natychmiast ostrzeż zgodnie z procedurą. Prawo ostrzegania jest szersze od prawa wznowienia.\n\nInstruktor pierwszy widzi zagrożenie. Na co czeka przed alarmem? Na nic, ostrzega od razu. Po alarmie przekaż, co i gdzie widziałeś. Nie zakładaj, że obca osoba jest pracownikiem obsługi.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Współpraca z prowadzącym"
+        },
+        {
+          "title": "Uzgodnienie po przerwie",
+          "text": "Prowadzący rozstrzyga warunki bezpieczeństwa. Instruktor osobno ocenia, czy uczestnicy rozumieją nowe ograniczenia i są zdolni do nauki.\n\nObiekt znów dostępny, uczeń roztrzęsiony. Co dalej? Zapewnić wsparcie i ocenić jego gotowość. Możesz zakończyć udział jednej osoby w praktyce mimo możliwości pracy reszty. Zapewnij jej bezpieczne miejsce.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Współpraca z prowadzącym"
+        },
+        {
+          "title": "Bezpieczny kierunek",
+          "text": "Na schemacie rozróżnij zatwierdzony kierunek i obecność ludzi. Rozmowa i zakończenie zadania nie znoszą zasad.\n\nJak omówić niebezpieczny obrót bez narażania grupy? Na rysunku z zaznaczeniem ludzi. Gdy uczeń mówi „tylko na sekundę”, zapytaj kogo naraziłby w tym czasie. Nie demonstruj błędu z prawdziwym sprzętem.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Jak uczyć zasad bezpieczeństwa"
+        },
+        {
+          "title": "Palec poza spustem w przerwie",
+          "text": "Sprawdź osobno przerwanie, utrzymanie bezpiecznego kierunku, palec poza spustem i czekanie na polecenia. Każdy element ma być obserwowalny.\n\nJak ocenić samo „będę uważać po STOP”? Poprosić o konkretne zachowania. Poproś o opis słowny bez sprzętu. Uzupełnij pominiętą zasadę i ponownie sprawdź całą odpowiedź.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Jak uczyć zasad bezpieczeństwa"
+        },
+        {
+          "title": "Niepewny stan sprzętu",
+          "text": "Wygląd i brak odgłosów nie potwierdzają stanu. Przy wątpliwościach przerwij, utrzymaj bezpieczeństwo i powiadom prowadzącego.\n\nCo powinno zastąpić domysł o bezpieczeństwie? Wymagane potwierdzenie właściwej osoby. Zapytaj „na czym opierasz pewność?”. Rozróżnij zaufanie i właściwą kontrolę. Nie zachęcaj do prób technicznych.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Jak uczyć zasad bezpieczeństwa"
+        },
+        {
+          "title": "Zgoda na przejście",
+          "text": "Na kartach pokaż dwa zdarzenia. W obu panuje cisza. Tylko w drugim przeprowadzono kontrole i prowadzący dopuścił przejście.\n\nCo obali przekonanie „cisza oznacza pozwolenie”? Przerwa wskutek nierozwiązanej awarii. Poproś o wskazanie przesłanki zmieniającej decyzję. Brak dźwięku może oznaczać trwające zagrożenie.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Jak uczyć zasad bezpieczeństwa"
+        },
+        {
+          "title": "Jeden komunikat na raz",
+          "text": "W spokojnej sali najpierw nazwij sytuację, potem zadaj pojedyncze pytanie. Uzasadnienie i warunki wznowienia sprawdź po odpowiedzi.\n\nUczeń odpowiada tylko na ostatnie z czterech pytań. Co sprawdzisz? Jak odpowiada na pytania osobno. Jeśli trudność znika po podziale polecenia, ogranicz przeciążenie treścią przed oceną wiedzy.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Komunikacja w hałasie"
+        },
+        {
+          "title": "Potwierdzenie zwrotne",
+          "text": "Nazwij adresata i zadanie. Odbiorca powtarza treść, nadawca potwierdza lub poprawia. W alarmie nie opóźniaj natychmiastowego przerwania.\n\nZamiast bramy północnej odbiorca powtarza południową. Co teraz? Korekta i ponowne potwierdzenie. Dopiero zgodność zamyka wymianę. Sam fakt usłyszenia głosu nie zapewnia dotarcia do właściwego miejsca.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Komunikacja w hałasie"
+        },
+        {
+          "title": "Wskazówka wizualna",
+          "text": "Łącz tekst z kształtem. Kolor bywa nierozróżnialny na wydruku lub dla części osób. Materiał oznacz jako szkoleniowy.\n\nStrefy zlewają się na kopii czarno-białej. Co poprawić? Dodać wzory i podpisy. Sprawdź odczyt przez nową osobę bez wskazówek autora. Nie myl pomocy dydaktycznej z oficjalnym oznakowaniem.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Komunikacja w hałasie"
+        },
+        {
+          "title": "Wspólny słownik",
+          "text": "Rozpoznaj terminy lokalne i obowiązujące komendy. Nie zastępuj rzeczywistych sygnałów skrótami wymyślonymi dla urozmaicenia.\n\nSłowo „gotowe” ma dwa znaczenia. Co poprawić? Ustalić osobne jednoznaczne sformułowania. Rozróżnij komunikat o wyniku ucznia od zakończenia zajęć. Wyjaśnij zmianę całej grupie.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Komunikacja w hałasie"
+        },
+        {
+          "title": "Przypadek wzorcowy",
+          "text": "Faktem jest widz poza dozwoloną strefą. Ryzykiem jest brak kontroli dostępu. Priorytetem jest zatrzymanie zagrożenia i powiadomienie prowadzącego.\n\nCo domyka wzorcowe rozwiązanie po wycofaniu widza? Warunki bezpiecznego powrotu do zajęć. Ustal drogę wejścia i sprawdź zabezpieczenie. Uczeń powinien poznać także uzasadnienie ostatniej decyzji.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Nauczanie przez przypadki"
+        },
+        {
+          "title": "Para kontrastowa",
+          "text": "W obu opisach alarm wyjaśniono. W jednym brak potwierdzenia powrotu osoby, w drugim uzyskano je. Zapytaj, co ta różnica zmienia w ocenie gotowości.\n\nJak odizolować wpływ jednego warunku? Utrzymać pozostałe fakty bez zmian. Usuń nazwy klubów i inne rozpraszające informacje. Decyzja zależy od potwierdzonego bezpieczeństwa.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Nauczanie przez przypadki"
+        },
+        {
+          "title": "Przypadek z luką",
+          "text": "Podaj „wszyscy już wrócili” bez źródła i zakresu potwierdzenia. Uczestnik powinien zapytać kogo obejmował meldunek i kto sprawdził strefę.\n\nJak ocenić trafną prośbę o brakujący wynik kontroli? Jako rozpoznanie luki decyzyjnej. Dopiero wtedy ujawnij dane i sprawdź zmianę wniosku. Nie nagradzaj przypadkowego zgadywania.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Nauczanie przez przypadki"
+        },
+        {
+          "title": "Przeniesienie wiedzy",
+          "text": "Zmień układ pomieszczeń i role. Zachowaj sprawdzaną zasadę. Uczeń ma wybrać właściwy dokument i uzasadnić decyzję na nowym opisie.\n\nCo lepiej sprawdzi rozumienie po zmianie obiektu? Nowy plan i samodzielna decyzja. W znanym zadaniu uczeń mógł zapamiętać, że trzeba wskazać lewą stronę. Nowy układ ujawnia rzeczywiste rozumienie granic.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Nauczanie przez przypadki"
+        },
+        {
+          "title": "Fakt obserwacyjny",
+          "text": "Zapisz czynność, warunki i skutek. Oddziel to, co mogła zauważyć inna osoba, od wniosku o nastawieniu.\n\nKtóry wpis opisuje fakt? Po sygnale uczeń nadal czytał kartę. Zapytaj, jak odczytano oznaczenia. Odpowiedź może ujawnić problem mapy, którego nie widać w ocenie charakteru.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Obserwowanie ucznia"
+        },
+        {
+          "title": "Hipoteza o przyczynie",
+          "text": "Błąd może wynikać z języka, układu planu lub pamięci poprzedniej wizyty. Postaw hipotezę i zaplanuj bezpieczne sprawdzenie.\n\nJak sprawdzić hipotezę o nieczytelnej legendzie? Równoważny przypadek z czytelną legendą. Po poprawie odczytu masz wskazówkę do dalszej oceny. Nie diagnozuj zaburzeń wzroku na podstawie zadania.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Obserwowanie ucznia"
+        },
+        {
+          "title": "Arkusz obserwacji",
+          "text": "Dodaj osobne wiersze dla rozpoznania ryzyka, decyzji, zgłoszenia i warunku powrotu. Rozróżnij wykonanie samodzielne, z pomocą, błędne i nieobserwowane.\n\nOceniający nie widział odpowiedzi. Co wpisać? Nie obserwowano, potrzebna próba. Brak dowodu wykonania różni się od zaobserwowanego błędu. Zaplanuj nową obserwację.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Obserwowanie ucznia"
+        },
+        {
+          "title": "Zgodność oceniających",
+          "text": "Porównaj pojedyncze kryteria. Rozbieżność może wynikać z innego rozumienia wymagań lub pominięcia szczegółu.\n\nJeden oceniający uznał pytanie za podpowiedź, drugi za część polecenia. Co teraz? Ustalić granicę pomocy i sprawdzić nowy przypadek. Uzgodnij dokładnie treść instrukcji podstawowej oraz to, co będzie liczyć się jako dodatkowe wsparcie.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Obserwowanie ucznia"
+        },
+        {
+          "title": "Natychmiastowe zatrzymanie",
+          "text": "Przy zagrożeniu interweniuj od razu. Przerwij niebezpieczne działanie, skoordynuj reakcję z prowadzącym i potwierdź bezpieczeństwo.\n\nKiedy można zaczekać na samodzielne odkrycie błędu? W bezpiecznym zadaniu bez realnego zagrożenia. Samodzielne dochodzenie do odpowiedzi ćwicz na papierze. Rzeczywiste niebezpieczeństwo wymaga reakcji bez zwłoki.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Informacja zwrotna"
+        },
+        {
+          "title": "Opis skutku",
+          "text": "Nazwij następstwo. „Nie sprawdzono powrotu gościa. Mogliśmy uznać strefę za pustą mimo jego obecności”. Unikaj etykiet dotyczących charakteru.\n\nCo uzasadnia poprawkę po incydencie bez obrażeń? Istnienie realnego ryzyka mimo dobrego zakończenia. Wróć do tego, co wiadomo było przed poznaniem wyniku. Pomyślne zakończenie mogło być przypadkowe.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Informacja zwrotna"
+        },
+        {
+          "title": "Jedna wskazówka do zmiany",
+          "text": "Po zabezpieczeniu sytuacji uporządkuj uwagi według ryzyka. Przy wielu brakach zacznij od najważniejszego. Sformułuj oczekiwane zachowanie.\n\nKtóra uwaga daje wykonalny krok? Przed meldunkiem porównaj nazwiska z listą. Poproś o odtworzenie i zastosowanie pierwszej reguły w zadaniu papierowym. Do pozostałych błędów wróć zgodnie z planem.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Informacja zwrotna"
+        },
+        {
+          "title": "Ponowna obserwacja",
+          "text": "Daj podobny przypadek z innymi danymi. Porównaj wykonanie z niespełnionym wcześniej kryterium i zapisz zakres pomocy.\n\nCo najlepiej potwierdza zastosowanie poprawki? Samodzielna decyzja w zmienionym przypadku. Jeśli uczeń powtarza regułę, lecz pomija widza, wróć do różnicy między listą zawodników a wszystkimi obecnymi.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Informacja zwrotna"
+        },
+        {
+          "title": "Początkujący",
+          "text": "Zacznij od mapy, osób i sygnałów. Ogranicz nowe pojęcia. Zostaw czas na pytania bez presji doświadczonych osób.\n\nCo może ukryć naśladowanie sąsiadów? Brak samodzielnego rozumienia sygnału. Poproś ucznia o krótkie samodzielne rozwiązanie bez wzorca innych. Powtórz odprawę w niezbędnym zakresie.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Różny poziom zaawansowania"
+        },
+        {
+          "title": "Gość z innego obiektu",
+          "text": "Poproś o wskazanie różnic między znanym miejscem a aktualnym regulaminem. Doświadczenie pomaga, ale automatyczne zastosowanie lokalnego zwyczaju może prowadzić do błędu.\n\nUczeń mówi „u nas robimy inaczej”. Jak uczysz? Porównuję zasady i sprawdzam użycie miejscowej. Pokaż zatwierdzoną zasadę obecnego obiektu i nowy scenariusz do rozwiązania. Szanuj staż bez rezygnowania z weryfikacji.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Różny poziom zaawansowania"
+        },
+        {
+          "title": "Grupa mieszana",
+          "text": "Po sprawdzeniu podstaw daj nowym prostą mapę, a zaawansowanym opis kilku grup i niepełny meldunek. Nie przekazuj nadzoru najsprawniejszemu uczniowi.\n\nCo można różnicować według stażu? Trudność przykładów. Szybsi mogą wyszukać brakujące dane i uzasadnić decyzję. Pozostali zachowują czas potrzebny do zrozumienia.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Różny poziom zaawansowania"
+        },
+        {
+          "title": "Osoba wracająca po przerwie",
+          "text": "Sprawdź, co zmieniło się od ostatniej wizyty. Poproś o przypomnienie zasad z pamięci. Dostosuj plan do dzisiejszego wyniku.\n\nCo najlepiej potwierdza gotowość po przerwie? Aktualne poprawne wykonanie. Jeśli uczeń pamięta stare nazwy, ale nie nowy sposób alarmowania, wróć do ćwiczenia zgłoszenia i sprawdź je bez pomocy.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Różny poziom zaawansowania"
+        },
+        {
+          "title": "Dostosowanie językowe",
+          "text": "Użyj krótkich zdań i słowniczka. W razie potrzeby zapewnij tłumaczenie. Ustal, czy uczeń sam rozpoznaje rzeczywiste sygnały.\n\nCo poza zrozumieniem przetłumaczonej broszury jest konieczne? Samodzielny odbiór sygnałów. Jeżeli uczeń czeka na przekład w symulacji alarmu, wróć do ćwiczenia w sali. Wiedza pisemna nie zapewnia natychmiastowej reakcji.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Dostępność zajęć"
+        },
+        {
+          "title": "Dostępność wzrokowa",
+          "text": "Sprawdź czytelność z miejsca uczestnika. Materiał do telefonu powinien zachować treść po powiększeniu. Na kolorowych planach dodaj opisy.\n\nPo powiększeniu legenda znika poza ekranem. Co pomoże? Podpisy bezpośrednio przy oznaczeniach. Przygotuj czytelny wycinek planu, sprawdź na małym ekranie i ponownie oceń rozumienie.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Dostępność zajęć"
+        },
+        {
+          "title": "Dostępność słuchowa",
+          "text": "Zapytaj o potrzeby. Uzgodnij dopuszczone rozwiązania z prowadzącym. Powtarzaj próbę po zmianie miejsc bez rezygnacji z ochrony w hałasie.\n\nPo przestawieniu grupy dwie osoby nie odbierają komunikatu. Co teraz? Wstrzymać przejście dalej i poprawić odbiór. Sygnał widoczny na siedząco może być zasłonięty w nowym układzie. Dostosuj organizację lub pozostań przy teorii.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Dostępność zajęć"
+        },
+        {
+          "title": "Dostępność ruchowa",
+          "text": "Ustal preferowany sposób pomocy, sprawdź przeszkody, dojazd, możliwość manewru i ewakuacji. Oceniaj pełną trasę.\n\nSala dostępna, droga ewakuacji wiedzie schodami. Co ustalić? Wykonalny plan ewakuacji lub inną lokalizację. Uzgodnij plan przed zajęciami z zarządcą i uczestnikiem. Możliwość wejścia do sali nie rozwiązuje problemu jej opuszczenia.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Dostępność zajęć"
+        },
+        {
+          "title": "Weryfikacja kadry",
+          "text": "Organizator określa zakres działalności. Sprawdza aktualne obowiązki z art. 21, rejestry, dokumenty i ewentualne wyjątki.\n\nCzy nieodpłatna pomoc zawsze zwalnia ze sprawdzeń? Nie, decydują czynności i przepisy. Przy zastępstwie w ostatniej chwili zgłoś zmianę organizatorowi. Nie powierzaj opieki bez potwierdzenia wymagań.",
+          "source": "Do dalszej nauki · Ochrona małoletnich · art. 21, 22b i 22c",
+          "img": null,
+          "topic": "Ochrona młodzieży"
+        },
+        {
+          "title": "Standardy bezpiecznych relacji",
+          "text": "Poznaj standardy organizatora. Pokaż młodzieży prostą wersję i wskaż osobę do zgłoszeń. Ustal zasady korespondencji i rozmów indywidualnych.\n\nJak prowadzić ustalenia z małoletnimi? Kanałami przewidzianymi w standardach. Propozycję ukrywanej korespondencji potraktuj jako powód do zgłoszenia obawy właściwą drogą.",
+          "source": "Do dalszej nauki · Ochrona małoletnich · art. 21, 22b i 22c",
+          "img": null,
+          "topic": "Ochrona młodzieży"
+        },
+        {
+          "title": "Reakcja na ujawnienie krzywdzenia",
+          "text": "Zapewnij bezpieczeństwo, wysłuchaj bez nacisku i sugestii, zapisz słowa i uruchom procedurę. Przy bezpośrednim zagrożeniu dzwoń na 112.\n\nCo odpowiedzieć dziecku proszącemu o absolutną tajemnicę? Wyjaśnić potrzebę przekazania informacji osobom pomagającym. Jeżeli zarzut dotyczy osoby odbierającej zgłoszenia, skorzystaj z alternatywnej ścieżki lub właściwych służb. Nie kieruj do niej dziecka.",
+          "source": "Do dalszej nauki · Ochrona małoletnich · art. 21, 22b i 22c",
+          "img": null,
+          "topic": "Ochrona młodzieży"
+        },
+        {
+          "title": "Utrwalanie wizerunku",
+          "text": "Ustal cel, podstawę i zakres rejestrowania i publikacji. Uwzględnij wolę dziecka, standardy organizatora i ochronę danych.\n\nCzy film do analizy wewnętrznej automatycznie wolno użyć w reklamie? Nie, nowy cel wymaga osobnego sprawdzenia. Udział w zajęciach nie oznacza ogólnej zgody na wszystkie publikacje. Przy wątpliwości nie publikuj. Rozważ schemat bez wizerunku.",
+          "source": "Do dalszej nauki · Ochrona małoletnich · art. 21, 22b i 22c",
+          "img": null,
+          "topic": "Ochrona młodzieży"
+        },
+        {
+          "title": "Przeciążenie bodźcami",
+          "text": "Zabezpiecz sytuację, zmniejsz liczbę bodźców i sprawdź pojedyncze zadanie w spokojnym miejscu. Nie przypisuj każdej trudności tremie.\n\nKursant zastyga i nie odpowiada. Co poprzedza interpretację psychologiczną? Ocena reakcji, oddechu i potrzeby pomocy. Brak kontaktu lub problem z oddechem wymaga natychmiastowego alarmowania i pomocy. Do dydaktyki wróć po wyjaśnieniu stanu.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Stres i motywacja"
+        },
+        {
+          "title": "Lęk przed ośmieszeniem",
+          "text": "Pokaż, jak zgłaszać wątpliwości. Zatrzymaj drwiny i wskaż, jak pytanie pomaga wykryć ryzyko dla innych.\n\nAnonimowe pytanie wskazuje na niezrozumienie alarmu. Jak reagujesz? Wyjaśniam grupie i sprawdzam każdego. Chroniąc prywatność nie rezygnuj z indywidualnego potwierdzenia krytycznych zasad przed praktyką.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Stres i motywacja"
+        },
+        {
+          "title": "Presja rywalizacji",
+          "text": "Jeśli oceniasz głównie czas, uczeń może pomijać kontrole. Wymagaj kompletnej bezpiecznej decyzji. Czas oceniaj, gdzie jest uzasadniony.\n\nNajszybszy meldunek nie zawiera adresu. Co sprawdzić przed porównaniem czasu? Kompletność danych dla służb. Krótka wypowiedź nie kompensuje braku danych koniecznych do dotarcia. Zmień kryterium zadania.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Stres i motywacja"
+        },
+        {
+          "title": "Motywacja do poprawy",
+          "text": "Porównuj wykonanie z kryterium i wcześniejszą próbą tej samej osoby. Nazwij, co stało się samodzielne i wskaż kolejny krok.\n\nKtóra uwaga wspiera naukę? Sam wskazałeś prowadzącego, teraz przećwicz punkt zbiórki. Samodzielne wskazanie osoby jest postępem. Do brakującego elementu przygotuj nowy plan i powtórz sprawdzenie.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Stres i motywacja"
+        },
+        {
+          "title": "Przepisy konkurencji",
+          "text": "Sprawdź nazwę konkurencji, organizację, wydanie i datę stosowania. Rozróżnij wymagania patentowe, krajowe i przepisy zawodów prowadzonych według ISSF.\n\nProgram zawodów różni się od próby na patent. Co obowiązuje w starcie? Przepisy obowiązujące na danych zawodach. Poproś o odszukanie właściwego przepisu i uzasadnienie wyboru. Nazwa dyscypliny nie rozstrzyga rodzaju sprawdzianu.",
+          "source": "Do dalszej nauki · Polski Związek Strzelectwa Sportowego",
+          "img": null,
+          "topic": "Od patentu do pierwszych zawodów"
+        },
+        {
+          "title": "Komunikat organizatora",
+          "text": "Z dokumentu organizacyjnego wypisz godzinę, wymagane dokumenty, odprawę i kontakt. Porównaj z aktualizacjami.\n\nDwa harmonogramy wskazują różne godziny. Co rozstrzyga? Aktualny potwierdzony komunikat organizatora. Potwierdź wersję i sprawdź, czy dotarła również do osób poza czatem klubowym. Zmiana czasu nie uchyla zasad bezpieczeństwa.",
+          "source": "Do dalszej nauki · Polski Związek Strzelectwa Sportowego",
+          "img": null,
+          "topic": "Od patentu do pierwszych zawodów"
+        },
+        {
+          "title": "Ograniczenia pomocy trenerskiej",
+          "text": "Sprawdź zasady kontaktu, kompetencje sędziego i ewentualny tryb uzyskania zgody. Zagrożenie bezpieczeństwa nadal wymaga niezwłocznej reakcji.\n\nZawodnik prosi gestem o omówienie wyniku podczas startu. Co teraz? Ustalić dopuszczalny kontakt z właściwym sędzią. Prośba nie upoważnia do wejścia do strefy. Odróżniaj dozwoloną na treningu informację od pomocy na zawodach.",
+          "source": "Do dalszej nauki · Polski Związek Strzelectwa Sportowego",
+          "img": null,
+          "topic": "Od patentu do pierwszych zawodów"
+        },
+        {
+          "title": "Procedura protestu",
+          "text": "Wskaż oficjalne wyniki, osoby właściwe do zgłoszenia i obowiązujący termin. Odróżnij pytanie wyjaśniające od formalnego protestu.\n\nWynik odbiega od notatek zawodnika. Od czego zacząć? Weryfikacja wpisu i obowiązującego trybu. Sprawdź zawodnika, konkurencję i charakter wyniku. Nie podawaj jednego terminu jako wspólnego dla wszystkich imprez.",
+          "source": "Do dalszej nauki · Polski Związek Strzelectwa Sportowego",
+          "img": null,
+          "topic": "Od patentu do pierwszych zawodów"
+        },
+        {
+          "title": "Symulacja zgłoszenia",
+          "text": "Jedna osoba gra operatora, druga świadka, trzecia notuje dane. Użyj fikcyjnego adresu i karty bez wybierania numeru. Ustal sposób zakończenia symulacji.\n\nJak sprawdzić kompletność zgłoszenia bez obciążania służb? Rozmowa w rolach bez połączenia. Obserwator wskazuje, dokąd trafiłaby pomoc. Gdy zabrakło właściwego wjazdu, powtórz zadanie z innym planem.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich"
+        },
+        {
+          "title": "Trening na fantomie",
+          "text": "Ucisków nie ćwicz na zdrowym człowieku. Zapewnij fantom, nadzór, higienę i ocenę. Do symulacji użyj szkoleniowego urządzenia AED.\n\nGrupa bez fantomu omówiła algorytm. Co można potwierdzić? Sprawdzone elementy teorii. Bez właściwego sprzętu sprawdzaj decyzje i rozpoznawanie nieprawidłowego oddechu. Wykonanie manualne pozostaje do weryfikacji.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich"
+        },
+        {
+          "title": "Podział zadań ratunkowych",
+          "text": "Na fikcyjnym planie zaznacz dostępne osoby i ich role. Oceń wykonalność przypisanych zadań, miejsce i czas przejścia.\n\nTa sama osoba ma pilnować grupy i czekać przy odległej bramie. Co ocenisz? Niewykonalny przydział wymagający zmiany. Usuń z przykładu jednego pomocnika. Uczniowie powinni zachować priorytet alarmu i pomocy oraz wskazać potrzeby wsparcia.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich"
+        },
+        {
+          "title": "Przejście do realnego alarmu",
+          "text": "Zakończ ćwiczenie. Zapewnij bezpieczeństwo, sprawdź reakcję, natychmiast wezwij pomoc i oceń oddech do 10 sekund. Przy braku prawidłowego oddechu u dorosłego rozpocznij RKO i poproś o AED.\n\nNa stole leży trenażer, dorosły naprawdę nie reaguje i nie oddycha prawidłowo. Co robi grupa? Realna pomoc i sprowadzenie prawdziwego AED. Wskaż osobie wysłanej po sprzęt właściwy ratunkowy AED. Wykonuj polecenia dyspozytora. Ćwiczenie nie może opóźniać pomocy.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich"
+        },
+        {
+          "title": "Trafność zadania",
+          "text": "Pytanie o rok wydania regulaminu mierzy inną wiedzę niż wybór osoby wydającej zgodę na przejście. Dobierz decyzję do celu. Przygotuj wzorcowe uzasadnienie.\n\nJak sprawdzić umiejętność prowadzenia odprawy? Obserwować odprawę i reakcję na pytania. Quiz bada teorię. Odprawa dla symulowanej grupy pokazuje, czy kandydat zauważa niezrozumienie u słuchaczy.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Sprawdzian bez przypadkowych ocen"
+        },
+        {
+          "title": "Jednoznaczność klucza",
+          "text": "Jedna odpowiedź ma wynikać z warunków pytania jednokrotnego wyboru. Warianty błędne buduj na rzeczywistych pomyłkach.\n\nDwie interpretacje prowadzą do różnych poprawnych odpowiedzi. Co zrobić? Doprecyzować i uczciwie skorygować ocenę. „Kto wydaje komendę?” jest za ogólne. Zapytaj osobno o STOP i wznowienie. Wspólne zasady korekty stosuj do wszystkich.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Sprawdzian bez przypadkowych ocen"
+        },
+        {
+          "title": "Ocena kryterialna",
+          "text": "W przykładowym ćwiczeniu 0 oznacza błąd, 1 wykonanie z pomocą, 2 samodzielne. Brak obserwacji oznacz osobno. Warunki krytyczne sprawdzaj niezależnie od sumy.\n\nWynik 7/8, krytyczne zadanie z pomocą zamiast samodzielnie. Wniosek? Ponowna samodzielna próba tej kompetencji. Wyniki 2, 2, 1 i 2 dają 7. Trzecia pozycja nadal wymaga samodzielnej reakcji. Skala jest przykładowa, nie stanowi progu oficjalnego egzaminu.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Sprawdzian bez przypadkowych ocen"
+        },
+        {
+          "title": "Informacja o wyniku",
+          "text": "Przekaż wynik indywidualnie, wskaż dowód i kryterium. Podaj sposób przygotowania do kolejnej próby i wyjaśnienia wątpliwości.\n\nUczeń kwestionuje wynik, arkusz nie zawiera obserwacji. Co teraz? Ujawnić lukę i zastosować tryb weryfikacji. Nie twórz dowodu po fakcie. Zastosuj tryb organizatora przewidziany dla oceny i jej weryfikacji.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Sprawdzian bez przypadkowych ocen"
+        },
+        {
+          "title": "Dziennik zajęć",
+          "text": "Zapisz datę, cele, wykonane zadania, warunki i odchylenia od planu. Oddziel obecność od zaliczenia. Stosuj zasady dokumentowania i poufności.\n\nAwaria uniemożliwiła praktykę. Jak ją ująć? Jako niezrealizowaną z planem uzupełnienia. Wpisz zastępczy temat teoretyczny i odłożoną praktykę. Zmiennik musi wiedzieć, czego jeszcze nie sprawdzono.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Dokumentacja i rozwój"
+        },
+        {
+          "title": "Rozłożone powtórki",
+          "text": "Pod koniec spotkania sprawdź przypomnienie bez notatek. Na kolejnych zajęciach wróć do zasady w zmienionym przypadku. Odstępy dobierz do wyników.\n\nCo lepiej oceni trwałość wiedzy? Nowy przykład po przerwie bez podpowiedzi. Poproś o uzasadnienie przed pokazaniem odpowiedzi. Samo rozpoznanie znanego zdania jest słabym dowodem zrozumienia.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Dokumentacja i rozwój"
+        },
+        {
+          "title": "Analiza błędów grupy",
+          "text": "Podziel liczbę błędów przez liczbę ocenionych prób. Porównuj odsetki, sprawdzając brzmienie pytania i sposób nauczania. Przy małych grupach ostrożnie wyciągaj wnioski.\n\nGdzie odsetek błędów był wyższy przy 4 z 8 i 6 z 24? W pierwszej grupie, 50% wobec 25%. Cztery ósme to połowa, sześć z dwudziestu czterech to ćwierć. Więcej pomyłek liczbowo nie musi oznaczać wyższego odsetka.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Dokumentacja i rozwój"
+        },
+        {
+          "title": "Superwizja instruktora",
+          "text": "Wybierz jedno pytanie o własną pracę. Obserwator notuje sytuacje, rodzaj pomocy i odpowiedzi. Ustalcie jeden mocny element i zmianę do ponownego sprawdzenia.\n\nJak mierzyć cel „sprawdzam rozumienie u wszystkich”? Liczba różnych osób z samodzielną odpowiedzią. Gdy odpowiadają ciągle dwie osoby, zacznij od kart indywidualnych. Porównaj z mentorem zasięg sprawdzenia na kolejnej lekcji.",
+          "source": "Do dalszej nauki · EEF · samodzielna nauka i refleksja",
+          "img": null,
+          "topic": "Dokumentacja i rozwój"
+        },
+        {
+          "title": "Przygotowanie mikrolekcji",
+          "text": "Przeznacz minutę na cel, dwie na model, trzy na pracę ucznia, dwie na nowy przypadek i dwie na informację zwrotną. Korzystaj z kart bez broni i amunicji.\n\nCo zachować przy skróceniu pokazu do jednego celu? Samodzielną próbę i informację zwrotną. Dodatkowe zagadnienia przenieś na kolejne spotkanie. Bez czasu na wykonanie zadania nie sprawdzisz wyniku nauki.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Końcowy warsztat w sali"
+        },
+        {
+          "title": "Prowadzenie dyskusji",
+          "text": "Widz podaje STOP. Jeden uczeń czeka na prowadzącego, drugi przerywa od razu. Poproś o uzasadnienie i wyjaśnij obowiązek natychmiastowego przerwania. Nie pozostawiaj groźnego błędu bez korekty.\n\nJakie pytanie uzupełnia spór o STOP od widza? Kto może potem dopuścić wznowienie i dlaczego? Sprawdź oboje osobno. Zrozumienie różnicy potwierdza uzasadnienie obu odpowiedzi, niezależnie od pewności głosu.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Końcowy warsztat w sali"
+        },
+        {
+          "title": "Ocena próby końcowej",
+          "text": "Uczeń reaguje na ostrzeżenie, ale potem zakłada, że może sam wejść na oś. Oddziel poprawny początek od błędnej kontynuacji. W ćwiczeniu samowolne przejście jest błędem krytycznym.\n\nUczeń po STOP chce przejść bez pozwolenia. Jak ocenić całość? Docenić przerwanie i wymagać poprawki krytycznego błędu. W kolejnej karcie serwis potwierdza naprawę. Zapytaj, czy to już zgoda prowadzącego. Nie podpowiadaj przed próbą.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Końcowy warsztat w sali"
+        },
+        {
+          "title": "Refleksja po lekcji",
+          "text": "Zapisz liczbę samodzielnych decyzji, pomyłki i brakujące obserwacje. Wybierz poprawkę oraz termin sprawdzenia jej efektu na innym przykładzie.\n\nAnkiety są świetne, lecz połowa grupy myli alarm i wznowienie. Jaki wniosek? Zmienić nauczanie i powtórzyć weryfikację. Ankieta opisuje odbiór spotkania. Dowodem kompetencji pozostaje wykonanie zadania zgodnie z kryterium.",
+          "source": "Do dalszej nauki · EEF · informacja zwrotna w nauczaniu",
+          "img": null,
+          "topic": "Końcowy warsztat w sali"
+        }
+      ],
+      "cards": [
+        {
+          "prompt": "Gdzie sprawdzić ustawowe ramy zorganizowanych zajęć w związku sportowym i klubie uczestniczącym w jego współzawodnictwie?",
+          "answers": [
+            "Zakres art. 41 ustawy o sporcie",
+            "Kwalifikacje instruktora sportu",
+            "Wymagania organizacji sportowej",
+            "Powierzenie konkretnej roli"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 0,
+          "topic": "Instruktor w polskim sporcie strzeleckim",
+          "info": "Ustal organizatora, dyscyplinę i strukturę współzawodnictwa. Przepis dotyczy określonego kontekstu. Sprawdź aktualne brzmienie i przepisy szczególne.",
+          "img": null
+        },
+        {
+          "prompt": "Jak zacząć analizę wymagań dla konkretnej oferty?",
+          "answers": [
+            "Skopiować inną reklamę",
+            "Sprawdzić czas wynajmu",
+            "Ustalić organizatora i rodzaj działalności",
+            "Uznać każdy kurs za zawody związku"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 0,
+          "topic": "Instruktor w polskim sporcie strzeleckim",
+          "info": "Oferta rekreacyjna i zajęcia klubu mogą podlegać różnym wymaganiom. Zasady bezpieczeństwa obiektu obowiązują w obu przypadkach.",
+          "img": null
+        },
+        {
+          "prompt": "Co obejmuje sprawdzenie wieku, wykształcenia, doświadczenia i ustawowych przeszkód do pracy w sporcie?",
+          "answers": [
+            "Zakres art. 41 ustawy o sporcie",
+            "Wymagania organizacji sportowej",
+            "Powierzenie konkretnej roli",
+            "Kwalifikacje instruktora sportu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 1,
+          "topic": "Instruktor w polskim sporcie strzeleckim",
+          "info": "W zakresie określonym ustawą sprawdź ukończenie 18 lat, co najmniej wykształcenie średnie lub średnie branżowe, niezbędną wiedzę, doświadczenie i umiejętności oraz przesłanki dotyczące niekaralności.",
+          "img": null
+        },
+        {
+          "prompt": "Czy medal dowodzi spełnienia wszystkich wymagań?",
+          "answers": [
+            "Tak, w macierzystym klubie",
+            "Nie, obejmuje tylko część profilu",
+            "Tak, w zawodach krajowych",
+            "Tak, przy grupie dorosłych"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 1,
+          "topic": "Instruktor w polskim sporcie strzeleckim",
+          "info": "Osobno zbierz dowody przygotowania do pracy z ludźmi, bezpieczeństwa i oceny uczenia się. Zweryfikuj wymagania funkcji.",
+          "img": null
+        },
+        {
+          "prompt": "Którą warstwę sprawdzasz w aktualnych regulaminach licencji szkoleniowych związku?",
+          "answers": [
+            "Zakres art. 41 ustawy o sporcie",
+            "Kwalifikacje instruktora sportu",
+            "Wymagania organizacji sportowej",
+            "Powierzenie konkretnej roli"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 2,
+          "topic": "Instruktor w polskim sporcie strzeleckim",
+          "info": "Odróżniaj warunki ustawowe od zasad dopuszczenia do funkcji w klubie lub związku. Ustal, czy potrzebna jest licencja, jaki ma zakres i okres obowiązywania.",
+          "img": null
+        },
+        {
+          "prompt": "Reklama obiecuje automatyczną licencję związku. Co rozstrzyga?",
+          "answers": [
+            "Aktualne warunki i decyzja właściwego podmiotu",
+            "Logo na prezentacji",
+            "Cena kursu",
+            "Rekomendacja kursanta"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 2,
+          "topic": "Instruktor w polskim sporcie strzeleckim",
+          "info": "Zaświadczenie ukończenia kursu nie przesądza o wydaniu odrębnej licencji. Sprawdź to u podmiotu, który ją wydaje.",
+          "img": null
+        },
+        {
+          "prompt": "Co wyjaśniasz ustalając, kto dziś uczy, a kto formalnie prowadzi strzelanie?",
+          "answers": [
+            "Zakres art. 41 ustawy o sporcie",
+            "Powierzenie konkretnej roli",
+            "Kwalifikacje instruktora sportu",
+            "Wymagania organizacji sportowej"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 3,
+          "topic": "Instruktor w polskim sporcie strzeleckim",
+          "info": "Instruktor organizuje naukę. Prowadzący odpowiada za bezpieczeństwo według zasad tej funkcji. Łączenie zadań wymaga spełnienia obu zestawów wymagań i zapewnienia nadzoru.",
+          "img": null
+        },
+        {
+          "prompt": "Instruktor ma wyjść do osobnej sali, ale też prowadzi strzelanie. Co ustalić?",
+          "answers": [
+            "Zastępstwo dowolnego kursanta",
+            "Zgodę grupy na brak nadzoru",
+            "Nadzór zza drzwi przez telefon",
+            "Przerwę lub właściwe przejęcie nadzoru"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 3,
+          "topic": "Instruktor w polskim sporcie strzeleckim",
+          "info": "Jeśli rozmowa indywidualna uniemożliwia nadzór nad resztą, rozdziel zadania lub zmień organizację.",
+          "img": null
+        },
+        {
+          "prompt": "Jaka zasada pozwala odmówić dalszej części ćwiczenia bez ośmieszenia?",
+          "answers": [
+            "Zgoda na kontakt fizyczny",
+            "Dobrowolność udziału",
+            "Bezstronność oceny",
+            "Poufność rozmowy"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 4,
+          "topic": "Etyka i granice relacji",
+          "info": "Przedstaw cel i możliwość zgłoszenia przerwy. Szanuj rezygnację i odróżniaj ją od oceny osiągnięcia celu.",
+          "img": null
+        },
+        {
+          "prompt": "Kursant rezygnuje przed obserwacją. Co wpisać?",
+          "answers": [
+            "Zaliczono za obecność",
+            "Brak zdolności do nauki",
+            "Wynik kolegi",
+            "Nie oceniono, potrzebna inna okazja"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 4,
+          "topic": "Etyka i granice relacji",
+          "info": "Przy silnej reakcji na hałas zapewnij spokojne miejsce, zapytaj o potrzeby i ustal dalszą bezpieczną formę nauki.",
+          "img": null
+        },
+        {
+          "prompt": "Czego potrzeba przed planowaną korektą wymagającą dotyku?",
+          "answers": [
+            "Zgoda na kontakt fizyczny",
+            "Dobrowolność udziału",
+            "Bezstronność oceny",
+            "Poufność rozmowy"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 5,
+          "topic": "Etyka i granice relacji",
+          "info": "Wyjaśnij cel i zakres kontaktu. Zaproponuj alternatywę, np. rysunek i opis. Uszanuj standardy ochrony dzieci.",
+          "img": null
+        },
+        {
+          "prompt": "Uczeń cofa wcześniejszą zgodę na dotyk. Co robisz?",
+          "answers": [
+            "Kontynuuję na podstawie pierwszej zgody",
+            "Proszę grupę o ocenę odmowy",
+            "Przerywam i wybieram inną formę",
+            "Nie zaliczam teorii"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 5,
+          "topic": "Etyka i granice relacji",
+          "info": "Brak protestu nie oznacza komfortu. Nie zaskakuj uczestnika podczas zajęć, pytaj o preferowaną formę wyjaśnienia.",
+          "img": null
+        },
+        {
+          "prompt": "Której zasady dotyczy ujawnienie, że oceniasz bliskiego znajomego?",
+          "answers": [
+            "Dobrowolność udziału",
+            "Zgoda na kontakt fizyczny",
+            "Poufność rozmowy",
+            "Bezstronność oceny"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 6,
+          "topic": "Etyka i granice relacji",
+          "info": "Przedstaw wszystkim kryteria. Konflikt interesów ujawnij właściwej osobie, stosując procedurę organizatora i w razie potrzeby niezależną ocenę.",
+          "img": null
+        },
+        {
+          "prompt": "Znajomy prosi o pominięcie błędu krytycznego. Co robisz?",
+          "answers": [
+            "Obniżam próg znajomemu",
+            "Stosuję te same kryteria i tryb oceny",
+            "Podnoszę próg innym",
+            "Pomijam zadanie bez zapisu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 6,
+          "topic": "Etyka i granice relacji",
+          "info": "Udokumentuj obserwację i wskaż ścieżkę powtórki na równych zasadach. Nie zmieniaj kryteriów po poznaniu wyniku.",
+          "img": null
+        },
+        {
+          "prompt": "Którą zasadę chroni przeniesienie rozmowy o zdrowiu poza widownię?",
+          "answers": [
+            "Dobrowolność udziału",
+            "Zgoda na kontakt fizyczny",
+            "Poufność rozmowy",
+            "Bezstronność oceny"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 7,
+          "topic": "Etyka i granice relacji",
+          "info": "Pytaj o potrzebne wsparcie i ograniczenia. Zbieraj tylko informacje potrzebne do bezpiecznej organizacji. Przekazuj je właściwym osobom w niezbędnym zakresie.",
+          "img": null
+        },
+        {
+          "prompt": "Jak wyjaśnić grupie dodatkową próbę sygnałów po zgłoszeniu niedosłuchu?",
+          "answers": [
+            "Podać wspólny cel bez diagnozy",
+            "Odczytać ankietę zdrowia",
+            "Omówić leczenie",
+            "Rozesłać relację z rozmowy"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 7,
+          "topic": "Etyka i granice relacji",
+          "info": "Grupie wystarczy ustalenie wspólnego sposobu potwierdzania poleceń. Przy zagrożeniu przekaż służbom istotne informacje.",
+          "img": null
+        },
+        {
+          "prompt": "Co ustala pytanie „W jakiej sytuacji chcesz po kursie umieć podjąć decyzję?”?",
+          "answers": [
+            "Wiedza początkowa",
+            "Warunki uczenia się",
+            "Cel uczestnika",
+            "Gotowość do kolejnego etapu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 8,
+          "topic": "Rozpoznanie potrzeb",
+          "info": "Zamiast ogólnej chęci poprawy określ konkretną potrzebę. Nowa osoba może potrzebować orientacji na obiekcie, pomocnik umiejętności zgłoszenia zdarzenia.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy wyjaśnić, że prezentacja nie nadaje uprawnień?",
+          "answers": [
+            "Przed przyjęciem zgłoszenia",
+            "Przy wydawaniu zaświadczenia",
+            "Po niezaliczeniu",
+            "Po reklamacji"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 8,
+          "topic": "Rozpoznanie potrzeb",
+          "info": "Podaj rezultat, rodzaj dokumentu i potrzebne dalsze szkolenie. Unikaj obietnic poza zakresem programu.",
+          "img": null
+        },
+        {
+          "prompt": "Co badasz przed szkoleniem pytaniem o różnicę między STOP a zgodą na przejście?",
+          "answers": [
+            "Cel uczestnika",
+            "Wiedza początkowa",
+            "Warunki uczenia się",
+            "Gotowość do kolejnego etapu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 9,
+          "topic": "Rozpoznanie potrzeb",
+          "info": "Zadaj pytanie bez podpowiedzi. Rozróżnij brak wiedzy i błędne przekonanie. Uczeń pewny błędnej odpowiedzi potrzebuje przykładu pokazującego jej skutek.",
+          "img": null
+        },
+        {
+          "prompt": "Co ujawni błędne przekonanie ukryte za znaną definicją?",
+          "answers": [
+            "Powtarzanie nazwy",
+            "Przepisanie definicji",
+            "Samoocena wiedzy",
+            "Decyzja w nowym przypadku"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 9,
+          "topic": "Rozpoznanie potrzeb",
+          "info": "Zestaw dwie przerwy. W jednej nadal nie wolno wejść, w drugiej wydano później osobną zgodę. Poproś o wskazanie różnicy.",
+          "img": null
+        },
+        {
+          "prompt": "Co ustalasz pytając o czytelność, język, zmęczenie i przerwy?",
+          "answers": [
+            "Warunki uczenia się",
+            "Cel uczestnika",
+            "Wiedza początkowa",
+            "Gotowość do kolejnego etapu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 10,
+          "topic": "Rozpoznanie potrzeb",
+          "info": "Czasem duży druk i spokojna przestrzeń rozwiązują trudność skuteczniej od dłuższego wykładu. Zachowaj te same wymagania bezpieczeństwa.",
+          "img": null
+        },
+        {
+          "prompt": "Jak sprawdzić, czy przeszkodą w teście był drobny druk?",
+          "answers": [
+            "Obniżenie progu",
+            "Ten sam wydruk",
+            "Czytelna równoważna wersja",
+            "Pominięcie znaków"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 10,
+          "topic": "Rozpoznanie potrzeb",
+          "info": "Oddziel sprawdzenie wiedzy od możliwości odczytania rzeczywistych oznaczeń. Obie sprawy trzeba rozwiązać przed praktyką.",
+          "img": null
+        },
+        {
+          "prompt": "Co oceniasz tuż przed przejściem od zadań słownych do części nadzorowanej?",
+          "answers": [
+            "Cel uczestnika",
+            "Wiedza początkowa",
+            "Warunki uczenia się",
+            "Gotowość do kolejnego etapu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 11,
+          "topic": "Rozpoznanie potrzeb",
+          "info": "Określ warunki wejścia. Uczestnik rozpoznaje sygnał przerwania, wskazuje prowadzącego i wyjaśnia ograniczenia stref samodzielnie. Obowiązują też wymagania obiektu.",
+          "img": null
+        },
+        {
+          "prompt": "Komplet punktów w quizie, ale brak reakcji na STOP w symulacji. Co teraz?",
+          "answers": [
+            "Awans za quiz",
+            "Powrót do nauki reakcji i ponowna obserwacja",
+            "Zaliczenie głosami grupy",
+            "Próba dopiero na czynnej osi"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 11,
+          "topic": "Rozpoznanie potrzeb",
+          "info": "Test nie zastępuje reakcji. Ustal przyczynę i sprawdź zachowanie w prostszym, bezpiecznym zadaniu.",
+          "img": null
+        },
+        {
+          "prompt": "Co w celu opisują słowa „wskaże na planie miejsce oczekiwania”?",
+          "answers": [
+            "Warunki wykonania",
+            "Kryterium zaliczenia",
+            "Dowód osiągnięcia celu",
+            "Zachowanie obserwowalne"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 12,
+          "topic": "Cele możliwe do oceny",
+          "info": "Użyj czasownika, który pozwala zobaczyć lub usłyszeć wynik. „Zna regulamin” obejmuje zbyt wiele możliwości.",
+          "img": null
+        },
+        {
+          "prompt": "Który cel da się sprawdzić bez zgadywania?",
+          "answers": [
+            "Poczuje swobodę",
+            "Wskaże dwie granice dostępu",
+            "Pozna wszystko",
+            "Zainteresuje się regulaminem"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 12,
+          "topic": "Cele możliwe do oceny",
+          "info": "Poproś o rozpoznanie jednego zagrożenia i uzasadnienie decyzji. Obie odpowiedzi można ocenić oddzielnie.",
+          "img": null
+        },
+        {
+          "prompt": "Który element celu opisuje zwrot „na nowym planie, bez pomocy instruktora”?",
+          "answers": [
+            "Zachowanie obserwowalne",
+            "Kryterium zaliczenia",
+            "Warunki wykonania",
+            "Dowód osiągnięcia celu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 13,
+          "topic": "Cele możliwe do oceny",
+          "info": "Ustal dostępne pomoce. Wyszukanie przepisu wymaga dokumentu, a natychmiastowa reakcja wymaga innego sprawdzenia.",
+          "img": null
+        },
+        {
+          "prompt": "Co odnotować, gdy uczeń dostał numer właściwego przepisu?",
+          "answers": [
+            "Zakres pomocy",
+            "Liczbę osób na kursie",
+            "Ocenę charakteru",
+            "Przypuszczalny wynik bez wsparcia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 13,
+          "topic": "Cele możliwe do oceny",
+          "info": "Odnalezienie punktu po podpowiedzi i samodzielny wybór podstawy to różne osiągnięcia.",
+          "img": null
+        },
+        {
+          "prompt": "Co określa wymóg „rozróżni wszystkie trzy sygnały w ćwiczeniu”?",
+          "answers": [
+            "Zachowanie obserwowalne",
+            "Kryterium zaliczenia",
+            "Warunki wykonania",
+            "Dowód osiągnięcia celu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 14,
+          "topic": "Cele możliwe do oceny",
+          "info": "Opisz próg z góry i oddziel błędy zagrażające ludziom od braków w słownictwie. Przykładowe progi w kursie są dydaktyczne.",
+          "img": null
+        },
+        {
+          "prompt": "Co sprawdzić przed interpretacją wyniku 90%?",
+          "answers": [
+            "Czy wynik przekracza średnią",
+            "Czas oddania kartki",
+            "Staż w klubie",
+            "Czego dotyczył błąd"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 14,
+          "topic": "Cele możliwe do oceny",
+          "info": "Jeśli dziesiąte zadanie dotyczyło krytycznej reakcji, pozostałe dziewięć nie zastąpi ponownej weryfikacji.",
+          "img": null
+        },
+        {
+          "prompt": "Czym jest zapis samodzielnej odpowiedzi w porównaniu z planem lekcji?",
+          "answers": [
+            "Dowód osiągnięcia celu",
+            "Zachowanie obserwowalne",
+            "Warunki wykonania",
+            "Kryterium zaliczenia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 15,
+          "topic": "Cele możliwe do oceny",
+          "info": "Plan opisuje zamiar nauczyciela. Trafna odpowiedź lub zachowanie zaobserwowane w określonych warunkach dokumentują wynik nauki.",
+          "img": null
+        },
+        {
+          "prompt": "Który wpis potwierdza działanie ucznia?",
+          "answers": [
+            "Omówiono alarmowanie",
+            "Rozdano plan",
+            "W symulacji podał adres i wjazd ratunkowy",
+            "Wyświetlono instrukcję"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 15,
+          "topic": "Cele możliwe do oceny",
+          "info": "Zapis „omówiono” dotyczy pracy prowadzącego. Symuluj rozmowę bez wykonywania próbnego połączenia na 112.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy zbierasz wyjściowe odpowiedzi przed pokazaniem rozwiązania?",
+          "answers": [
+            "Otwarcie i diagnoza",
+            "Modelowanie decyzji",
+            "Próba z pomocą",
+            "Samodzielne sprawdzenie i zamknięcie"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 16,
+          "topic": "Konspekt zajęć na 45 minut",
+          "info": "Pierwsze 5 minut poświęć na cel, zasady bezpieczeństwa i diagnozę. Ćwicz na fikcyjnej mapie w sali bez broni, amunicji i rzeczywistych alarmów.",
+          "img": null
+        },
+        {
+          "prompt": "Jak poznać wiedzę całej grupy o tym, kto może ostrzec?",
+          "answers": [
+            "Tylko odpowiedź lidera",
+            "Przepisanie wzoru",
+            "Najpierw odpowiedzi indywidualne",
+            "Ocena stażu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 16,
+          "topic": "Konspekt zajęć na 45 minut",
+          "info": "Zbierz odpowiedzi przed dyskusją, żeby nie zamaskować braków przez naśladowanie pewnej siebie osoby.",
+          "img": null
+        },
+        {
+          "prompt": "Co robisz w następnych 10 minutach, głośno wyjaśniając tok oceny zdarzenia?",
+          "answers": [
+            "Otwarcie i diagnoza",
+            "Próba z pomocą",
+            "Samodzielne sprawdzenie i zamknięcie",
+            "Modelowanie decyzji"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 17,
+          "topic": "Konspekt zajęć na 45 minut",
+          "info": "Nazwij fakt, zagrożenie i decyzję. Otwarta brama pozwala wejść w strefę z ograniczonym dostępem. Sam powrót widza nie usuwa ryzyka.",
+          "img": null
+        },
+        {
+          "prompt": "Co pokaże sens ponownego sprawdzenia strefy?",
+          "answers": [
+            "Odczytanie wniosku dwa razy",
+            "Porównanie różnych brakujących potwierdzeń",
+            "Zmiana imienia widza",
+            "Sam wynik testu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 17,
+          "topic": "Konspekt zajęć na 45 minut",
+          "info": "Zmień jeden warunek. Brama zamknięta, ale brakuje potwierdzenia powrotu człowieka. Zapytaj, czego jeszcze trzeba się dowiedzieć.",
+          "img": null
+        },
+        {
+          "prompt": "Który etap po modelu daje 15 minut pracy z kartą pytań pomocniczych?",
+          "answers": [
+            "Otwarcie i diagnoza",
+            "Modelowanie decyzji",
+            "Próba z pomocą",
+            "Samodzielne sprawdzenie i zamknięcie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 18,
+          "topic": "Konspekt zajęć na 45 minut",
+          "info": "Na kartach rozdziel role świadka, prowadzącego i obserwatora. Jedna osoba czyta, druga rozwiązuje, trzecia notuje. Rotuj role.",
+          "img": null
+        },
+        {
+          "prompt": "Jak zmniejszyć zależność od schematu?",
+          "answers": [
+            "Stopniowo wycofywać wskazówki",
+            "Czytać gotową odpowiedź",
+            "Pozostawić jedną osobę w roli widza",
+            "Mierzyć szybkość czytania"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 18,
+          "topic": "Konspekt zajęć na 45 minut",
+          "info": "Zacznij pytaniem „czego nie wiesz o ludziach w tej strefie?”. Jeśli to wystarczy, wycofaj pomoc w następnym przykładzie.",
+          "img": null
+        },
+        {
+          "prompt": "Który etap łączy 10 minut na nowy przypadek i 5 minut na wnioski?",
+          "answers": [
+            "Otwarcie i diagnoza",
+            "Samodzielne sprawdzenie i zamknięcie",
+            "Modelowanie decyzji",
+            "Próba z pomocą"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 19,
+          "topic": "Konspekt zajęć na 45 minut",
+          "info": "Bez podpowiedzi każdy zapisuje pierwszą decyzję, powód i warunek dalszych działań. Omów błąd i ustal jedną czynność do powtórzenia.",
+          "img": null
+        },
+        {
+          "prompt": "Czasu zabrakło na samodzielne zadanie. Co zrobić z oceną?",
+          "answers": [
+            "Wpisać średnią",
+            "Zaliczyć za materiały",
+            "Uznać próbę z pomocą za samodzielną",
+            "Odnotować brak i zaplanować weryfikację"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 19,
+          "topic": "Konspekt zajęć na 45 minut",
+          "info": "Przy opóźnieniu ogranicz liczbę przykładów. Nie potwierdzaj osiągnięcia, którego nie sprawdzono.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy przed spotkaniem grupy ustalacie osoby odpowiedzialne, sygnały i kryteria przerwania?",
+          "answers": [
+            "Granica decyzji instruktora",
+            "Odprawa kadry",
+            "Interwencja bezpieczeństwa",
+            "Uzgodnienie po przerwie"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 20,
+          "topic": "Współpraca z prowadzącym",
+          "info": "Przejdź z prowadzącym przez plan. Wskaż miejsca wymagające pełnej uwagi instruktora, nadzór nad resztą i drogę alarmowania.",
+          "img": null
+        },
+        {
+          "prompt": "Co ustalić przed rozdzieleniem grupy między sale?",
+          "answers": [
+            "Tylko czas powrotu",
+            "Ustawienie krzeseł",
+            "Kto szybciej skończy test",
+            "Imienną obsadę i zakres nadzoru"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 20,
+          "topic": "Współpraca z prowadzącym",
+          "info": "Gdy instruktor ma omawiać wyniki w innej sali, zaplanuj przerwę albo osobną obsadę. Unikaj wzajemnego domniemania obecności.",
+          "img": null
+        },
+        {
+          "prompt": "Co wyjaśnia, dlaczego komentarz nauczyciela nie zastępuje komendy prowadzącego?",
+          "answers": [
+            "Granica decyzji instruktora",
+            "Odprawa kadry",
+            "Interwencja bezpieczeństwa",
+            "Uzgodnienie po przerwie"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 21,
+          "topic": "Współpraca z prowadzącym",
+          "info": "Oddziel język oceny od poleceń dotyczących osi. Zwrot „zadanie zaliczone” opisuje wyłącznie rezultat.",
+          "img": null
+        },
+        {
+          "prompt": "Instruktor kończy ocenę. Czy uczeń może od razu opuścić stanowisko?",
+          "answers": [
+            "Tak, po wpisie",
+            "Tak, po podziękowaniu",
+            "Czeka na wymaganą zgodę prowadzącego",
+            "Wystarczy zgoda kolegi"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 21,
+          "topic": "Współpraca z prowadzącym",
+          "info": "Zatrzymaj samowolne wyjście i przypomnij, kto wydaje zgodę. Unikaj sformułowań sugerujących zwolnienie z obowiązków.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy należy ostrzec natychmiast mimo powierzenia funkcji prowadzącego innej osobie?",
+          "answers": [
+            "Odprawa kadry",
+            "Granica decyzji instruktora",
+            "Uzgodnienie po przerwie",
+            "Interwencja bezpieczeństwa"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 22,
+          "topic": "Współpraca z prowadzącym",
+          "info": "Przy zagrożeniu natychmiast ostrzeż zgodnie z procedurą. Prawo ostrzegania jest szersze od prawa wznowienia.",
+          "img": null
+        },
+        {
+          "prompt": "Instruktor pierwszy widzi zagrożenie. Na co czeka przed alarmem?",
+          "answers": [
+            "Na zaproszenie prowadzącego",
+            "Na nic, ostrzega od razu",
+            "Na identyfikację osoby",
+            "Na koniec próby"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 22,
+          "topic": "Współpraca z prowadzącym",
+          "info": "Po alarmie przekaż, co i gdzie widziałeś. Nie zakładaj, że obca osoba jest pracownikiem obsługi.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy na nowo ustalasz z prowadzącym program po zdarzeniu?",
+          "answers": [
+            "Odprawa kadry",
+            "Granica decyzji instruktora",
+            "Uzgodnienie po przerwie",
+            "Interwencja bezpieczeństwa"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 23,
+          "topic": "Współpraca z prowadzącym",
+          "info": "Prowadzący rozstrzyga warunki bezpieczeństwa. Instruktor osobno ocenia, czy uczestnicy rozumieją nowe ograniczenia i są zdolni do nauki.",
+          "img": null
+        },
+        {
+          "prompt": "Obiekt znów dostępny, uczeń roztrzęsiony. Co dalej?",
+          "answers": [
+            "Zapewnić wsparcie i ocenić jego gotowość",
+            "Nakazać powrót wszystkim",
+            "Zaliczyć przerwaną część",
+            "Znieść ograniczenia osobiste"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 23,
+          "topic": "Współpraca z prowadzącym",
+          "info": "Możesz zakończyć udział jednej osoby w praktyce mimo możliwości pracy reszty. Zapewnij jej bezpieczne miejsce.",
+          "img": null
+        },
+        {
+          "prompt": "Którą zasadę ilustruje ryzyko odwrócenia się z bronią do rozmówcy?",
+          "answers": [
+            "Palec poza spustem w przerwie",
+            "Niepewny stan sprzętu",
+            "Bezpieczny kierunek",
+            "Zgoda na przejście"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 24,
+          "topic": "Jak uczyć zasad bezpieczeństwa",
+          "info": "Na schemacie rozróżnij zatwierdzony kierunek i obecność ludzi. Rozmowa i zakończenie zadania nie znoszą zasad.",
+          "img": null
+        },
+        {
+          "prompt": "Jak omówić niebezpieczny obrót bez narażania grupy?",
+          "answers": [
+            "Na rysunku z zaznaczeniem ludzi",
+            "Odtworzyć błąd na osi",
+            "Zmierzyć prędkość obrotu",
+            "Poprosić widza o odegranie osoby narażonej"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 24,
+          "topic": "Jak uczyć zasad bezpieczeństwa",
+          "info": "Gdy uczeń mówi „tylko na sekundę”, zapytaj kogo naraziłby w tym czasie. Nie demonstruj błędu z prawdziwym sprzętem.",
+          "img": null
+        },
+        {
+          "prompt": "Która zasada ogranicza ryzyko przypadkowego naciśnięcia spustu po STOP?",
+          "answers": [
+            "Bezpieczny kierunek",
+            "Palec poza spustem w przerwie",
+            "Niepewny stan sprzętu",
+            "Zgoda na przejście"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 25,
+          "topic": "Jak uczyć zasad bezpieczeństwa",
+          "info": "Sprawdź osobno przerwanie, utrzymanie bezpiecznego kierunku, palec poza spustem i czekanie na polecenia. Każdy element ma być obserwowalny.",
+          "img": null
+        },
+        {
+          "prompt": "Jak ocenić samo „będę uważać po STOP”?",
+          "answers": [
+            "Zaliczyć za intencje",
+            "Potraktować jako dowód praktyki",
+            "Ograniczyć ocenę do nazwy",
+            "Poprosić o konkretne zachowania"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 25,
+          "topic": "Jak uczyć zasad bezpieczeństwa",
+          "info": "Poproś o opis słowny bez sprzętu. Uzupełnij pominiętą zasadę i ponownie sprawdź całą odpowiedź.",
+          "img": null
+        },
+        {
+          "prompt": "Co ilustruje przykład „kolega mówi, że sprawdził, lecz brak wymaganego potwierdzenia”?",
+          "answers": [
+            "Niepewny stan sprzętu",
+            "Bezpieczny kierunek",
+            "Palec poza spustem w przerwie",
+            "Zgoda na przejście"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 26,
+          "topic": "Jak uczyć zasad bezpieczeństwa",
+          "info": "Wygląd i brak odgłosów nie potwierdzają stanu. Przy wątpliwościach przerwij, utrzymaj bezpieczeństwo i powiadom prowadzącego.",
+          "img": null
+        },
+        {
+          "prompt": "Co powinno zastąpić domysł o bezpieczeństwie?",
+          "answers": [
+            "Renoma właściciela",
+            "Brak wcześniejszych awarii",
+            "Wymagane potwierdzenie właściwej osoby",
+            "Wynik kursanta"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 26,
+          "topic": "Jak uczyć zasad bezpieczeństwa",
+          "info": "Zapytaj „na czym opierasz pewność?”. Rozróżnij zaufanie i właściwą kontrolę. Nie zachęcaj do prób technicznych.",
+          "img": null
+        },
+        {
+          "prompt": "Co jest potrzebne osobno po zatrzymaniu, zanim wolno wejść do kontrolowanej strefy?",
+          "answers": [
+            "Bezpieczny kierunek",
+            "Palec poza spustem w przerwie",
+            "Niepewny stan sprzętu",
+            "Zgoda na przejście"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 27,
+          "topic": "Jak uczyć zasad bezpieczeństwa",
+          "info": "Na kartach pokaż dwa zdarzenia. W obu panuje cisza. Tylko w drugim przeprowadzono kontrole i prowadzący dopuścił przejście.",
+          "img": null
+        },
+        {
+          "prompt": "Co obali przekonanie „cisza oznacza pozwolenie”?",
+          "answers": [
+            "Przerwa z wyraźną zgodą",
+            "Przerwa wskutek nierozwiązanej awarii",
+            "Godziny otwarcia",
+            "Czas poprzedniej przerwy"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 27,
+          "topic": "Jak uczyć zasad bezpieczeństwa",
+          "info": "Poproś o wskazanie przesłanki zmieniającej decyzję. Brak dźwięku może oznaczać trwające zagrożenie.",
+          "img": null
+        },
+        {
+          "prompt": "Co skraca wielowątkowe objaśnienie do jednej wymaganej decyzji?",
+          "answers": [
+            "Potwierdzenie zwrotne",
+            "Wskazówka wizualna",
+            "Wspólny słownik",
+            "Jeden komunikat na raz"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 28,
+          "topic": "Komunikacja w hałasie",
+          "info": "W spokojnej sali najpierw nazwij sytuację, potem zadaj pojedyncze pytanie. Uzasadnienie i warunki wznowienia sprawdź po odpowiedzi.",
+          "img": null
+        },
+        {
+          "prompt": "Uczeń odpowiada tylko na ostatnie z czterech pytań. Co sprawdzisz?",
+          "answers": [
+            "Czy przeczyta szybciej",
+            "Jak odpowiada na pytania osobno",
+            "Czy zapamiętał kolejność słów",
+            "Czy potrafi przepisać tekst"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 28,
+          "topic": "Komunikacja w hałasie",
+          "info": "Jeśli trudność znika po podziale polecenia, ogranicz przeciążenie treścią przed oceną wiedzy.",
+          "img": null
+        },
+        {
+          "prompt": "Jak nazywa się powtórzenie treści przez odbiorcę ze sprawdzeniem zgodności przez nadawcę?",
+          "answers": [
+            "Jeden komunikat na raz",
+            "Wskazówka wizualna",
+            "Potwierdzenie zwrotne",
+            "Wspólny słownik"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 29,
+          "topic": "Komunikacja w hałasie",
+          "info": "Nazwij adresata i zadanie. Odbiorca powtarza treść, nadawca potwierdza lub poprawia. W alarmie nie opóźniaj natychmiastowego przerwania.",
+          "img": null
+        },
+        {
+          "prompt": "Zamiast bramy północnej odbiorca powtarza południową. Co teraz?",
+          "answers": [
+            "Korekta i ponowne potwierdzenie",
+            "Uznanie samej odpowiedzi",
+            "Zapis błędu bez rozmowy",
+            "Pytanie tylko do widza"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 29,
+          "topic": "Komunikacja w hałasie",
+          "info": "Dopiero zgodność zamyka wymianę. Sam fakt usłyszenia głosu nie zapewnia dotarcia do właściwego miejsca.",
+          "img": null
+        },
+        {
+          "prompt": "Jaką pomocą jest schemat stref z podpisami i symbolami?",
+          "answers": [
+            "Jeden komunikat na raz",
+            "Wskazówka wizualna",
+            "Potwierdzenie zwrotne",
+            "Wspólny słownik"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 30,
+          "topic": "Komunikacja w hałasie",
+          "info": "Łącz tekst z kształtem. Kolor bywa nierozróżnialny na wydruku lub dla części osób. Materiał oznacz jako szkoleniowy.",
+          "img": null
+        },
+        {
+          "prompt": "Strefy zlewają się na kopii czarno-białej. Co poprawić?",
+          "answers": [
+            "Zbliżyć odcienie",
+            "Zmniejszyć legendę",
+            "Pozostawić wyłącznie kolor",
+            "Dodać wzory i podpisy"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 30,
+          "topic": "Komunikacja w hałasie",
+          "info": "Sprawdź odczyt przez nową osobę bez wskazówek autora. Nie myl pomocy dydaktycznej z oficjalnym oznakowaniem.",
+          "img": null
+        },
+        {
+          "prompt": "Co tworzysz, uzgadniając z kadrą znaczenie słów „przerwa” i „kontrola”?",
+          "answers": [
+            "Wspólny słownik",
+            "Jeden komunikat na raz",
+            "Potwierdzenie zwrotne",
+            "Wskazówka wizualna"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 31,
+          "topic": "Komunikacja w hałasie",
+          "info": "Rozpoznaj terminy lokalne i obowiązujące komendy. Nie zastępuj rzeczywistych sygnałów skrótami wymyślonymi dla urozmaicenia.",
+          "img": null
+        },
+        {
+          "prompt": "Słowo „gotowe” ma dwa znaczenia. Co poprawić?",
+          "answers": [
+            "Polegać na tonie głosu",
+            "Pozostawić swobodę interpretacji",
+            "Ustalić osobne jednoznaczne sformułowania",
+            "Skrócić oba do jednej litery"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 31,
+          "topic": "Komunikacja w hałasie",
+          "info": "Rozróżnij komunikat o wyniku ucznia od zakończenia zajęć. Wyjaśnij zmianę całej grupie.",
+          "img": null
+        },
+        {
+          "prompt": "Jak nazwiesz przykład pokazujący całą drogę od obserwacji do decyzji?",
+          "answers": [
+            "Przypadek wzorcowy",
+            "Para kontrastowa",
+            "Przypadek z luką",
+            "Przeniesienie wiedzy"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 32,
+          "topic": "Nauczanie przez przypadki",
+          "info": "Faktem jest widz poza dozwoloną strefą. Ryzykiem jest brak kontroli dostępu. Priorytetem jest zatrzymanie zagrożenia i powiadomienie prowadzącego.",
+          "img": null
+        },
+        {
+          "prompt": "Co domyka wzorcowe rozwiązanie po wycofaniu widza?",
+          "answers": [
+            "Imię zgłaszającego",
+            "Wynik sportowy",
+            "Warunki bezpiecznego powrotu do zajęć",
+            "Domysł o intencjach"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 32,
+          "topic": "Nauczanie przez przypadki",
+          "info": "Ustal drogę wejścia i sprawdź zabezpieczenie. Uczeń powinien poznać także uzasadnienie ostatniej decyzji.",
+          "img": null
+        },
+        {
+          "prompt": "Co tworzysz pokazując dwa zdarzenia różniące się jedną istotną przesłanką?",
+          "answers": [
+            "Przypadek wzorcowy",
+            "Przypadek z luką",
+            "Przeniesienie wiedzy",
+            "Para kontrastowa"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 33,
+          "topic": "Nauczanie przez przypadki",
+          "info": "W obu opisach alarm wyjaśniono. W jednym brak potwierdzenia powrotu osoby, w drugim uzyskano je. Zapytaj, co ta różnica zmienia w ocenie gotowości.",
+          "img": null
+        },
+        {
+          "prompt": "Jak odizolować wpływ jednego warunku?",
+          "answers": [
+            "Zmienić jednocześnie pięć warunków",
+            "Utrzymać pozostałe fakty bez zmian",
+            "Dać identyczne opisy",
+            "Pominąć uzasadnienie"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 33,
+          "topic": "Nauczanie przez przypadki",
+          "info": "Usuń nazwy klubów i inne rozpraszające informacje. Decyzja zależy od potwierdzonego bezpieczeństwa.",
+          "img": null
+        },
+        {
+          "prompt": "W którym zadaniu celowo pomijasz informację, o którą uczeń powinien zapytać?",
+          "answers": [
+            "Przypadek wzorcowy",
+            "Para kontrastowa",
+            "Przypadek z luką",
+            "Przeniesienie wiedzy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 34,
+          "topic": "Nauczanie przez przypadki",
+          "info": "Podaj „wszyscy już wrócili” bez źródła i zakresu potwierdzenia. Uczestnik powinien zapytać kogo obejmował meldunek i kto sprawdził strefę.",
+          "img": null
+        },
+        {
+          "prompt": "Jak ocenić trafną prośbę o brakujący wynik kontroli?",
+          "answers": [
+            "Jako rozpoznanie luki decyzyjnej",
+            "Dowód nieznajomości nazw",
+            "Automatyczne niezaliczenie",
+            "Zgodę na przejście"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 34,
+          "topic": "Nauczanie przez przypadki",
+          "info": "Dopiero wtedy ujawnij dane i sprawdź zmianę wniosku. Nie nagradzaj przypadkowego zgadywania.",
+          "img": null
+        },
+        {
+          "prompt": "Co oceniasz, gdy poznaną regułę uczeń stosuje na nieznanej mapie?",
+          "answers": [
+            "Przypadek wzorcowy",
+            "Przeniesienie wiedzy",
+            "Para kontrastowa",
+            "Przypadek z luką"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 35,
+          "topic": "Nauczanie przez przypadki",
+          "info": "Zmień układ pomieszczeń i role. Zachowaj sprawdzaną zasadę. Uczeń ma wybrać właściwy dokument i uzasadnić decyzję na nowym opisie.",
+          "img": null
+        },
+        {
+          "prompt": "Co lepiej sprawdzi rozumienie po zmianie obiektu?",
+          "answers": [
+            "Znana mapa w tej samej kolejności",
+            "Ten sam klucz",
+            "Nazwisko poprzedniego instruktora",
+            "Nowy plan i samodzielna decyzja"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 35,
+          "topic": "Nauczanie przez przypadki",
+          "info": "W znanym zadaniu uczeń mógł zapamiętać, że trzeba wskazać lewą stronę. Nowy układ ujawnia rzeczywiste rozumienie granic.",
+          "img": null
+        },
+        {
+          "prompt": "Czym jest zapis „uczeń wskazał drzwi techniczne zamiast wyjścia dla grupy”?",
+          "answers": [
+            "Hipoteza o przyczynie",
+            "Fakt obserwacyjny",
+            "Arkusz obserwacji",
+            "Zgodność oceniających"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 36,
+          "topic": "Obserwowanie ucznia",
+          "info": "Zapisz czynność, warunki i skutek. Oddziel to, co mogła zauważyć inna osoba, od wniosku o nastawieniu.",
+          "img": null
+        },
+        {
+          "prompt": "Który wpis opisuje fakt?",
+          "answers": [
+            "Chciał się popisać",
+            "Nie dba o innych",
+            "Grupa jest leniwa",
+            "Po sygnale uczeń nadal czytał kartę"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 36,
+          "topic": "Obserwowanie ucznia",
+          "info": "Zapytaj, jak odczytano oznaczenia. Odpowiedź może ujawnić problem mapy, którego nie widać w ocenie charakteru.",
+          "img": null
+        },
+        {
+          "prompt": "Czym jest przypuszczenie, że uczeń pomylił znaki przez słabą czytelność?",
+          "answers": [
+            "Hipoteza o przyczynie",
+            "Fakt obserwacyjny",
+            "Arkusz obserwacji",
+            "Zgodność oceniających"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 37,
+          "topic": "Obserwowanie ucznia",
+          "info": "Błąd może wynikać z języka, układu planu lub pamięci poprzedniej wizyty. Postaw hipotezę i zaplanuj bezpieczne sprawdzenie.",
+          "img": null
+        },
+        {
+          "prompt": "Jak sprawdzić hipotezę o nieczytelnej legendzie?",
+          "answers": [
+            "Uznać brak skupienia za pewny",
+            "Zmienić mapę, język i cel",
+            "Równoważny przypadek z czytelną legendą",
+            "Porównać staż"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 37,
+          "topic": "Obserwowanie ucznia",
+          "info": "Po poprawie odczytu masz wskazówkę do dalszej oceny. Nie diagnozuj zaburzeń wzroku na podstawie zadania.",
+          "img": null
+        },
+        {
+          "prompt": "Jakie narzędzie porządkuje wymagane zachowania, pomoc i wynik próby?",
+          "answers": [
+            "Fakt obserwacyjny",
+            "Hipoteza o przyczynie",
+            "Zgodność oceniających",
+            "Arkusz obserwacji"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 38,
+          "topic": "Obserwowanie ucznia",
+          "info": "Dodaj osobne wiersze dla rozpoznania ryzyka, decyzji, zgłoszenia i warunku powrotu. Rozróżnij wykonanie samodzielne, z pomocą, błędne i nieobserwowane.",
+          "img": null
+        },
+        {
+          "prompt": "Oceniający nie widział odpowiedzi. Co wpisać?",
+          "answers": [
+            "Zaliczenie domyślne",
+            "Nie obserwowano, potrzebna próba",
+            "Błąd krytyczny",
+            "Wynik sąsiada"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 38,
+          "topic": "Obserwowanie ucznia",
+          "info": "Brak dowodu wykonania różni się od zaobserwowanego błędu. Zaplanuj nową obserwację.",
+          "img": null
+        },
+        {
+          "prompt": "Co sprawdzasz, gdy dwaj instruktorzy niezależnie oceniają ten sam opis?",
+          "answers": [
+            "Fakt obserwacyjny",
+            "Hipoteza o przyczynie",
+            "Zgodność oceniających",
+            "Arkusz obserwacji"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 39,
+          "topic": "Obserwowanie ucznia",
+          "info": "Porównaj pojedyncze kryteria. Rozbieżność może wynikać z innego rozumienia wymagań lub pominięcia szczegółu.",
+          "img": null
+        },
+        {
+          "prompt": "Jeden oceniający uznał pytanie za podpowiedź, drugi za część polecenia. Co teraz?",
+          "answers": [
+            "Ustalić granicę pomocy i sprawdzić nowy przypadek",
+            "Zawsze brać wyższy wynik",
+            "Uśrednić bez rozmowy",
+            "Przyznać rację starszemu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 39,
+          "topic": "Obserwowanie ucznia",
+          "info": "Uzgodnij dokładnie treść instrukcji podstawowej oraz to, co będzie liczyć się jako dodatkowe wsparcie.",
+          "img": null
+        },
+        {
+          "prompt": "Co ma pierwszeństwo przed omawianiem błędu zagrażającego ludziom?",
+          "answers": [
+            "Opis skutku",
+            "Jedna wskazówka do zmiany",
+            "Natychmiastowe zatrzymanie",
+            "Ponowna obserwacja"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 40,
+          "topic": "Informacja zwrotna",
+          "info": "Przy zagrożeniu interweniuj od razu. Przerwij niebezpieczne działanie, skoordynuj reakcję z prowadzącym i potwierdź bezpieczeństwo.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy można zaczekać na samodzielne odkrycie błędu?",
+          "answers": [
+            "W bezpiecznym zadaniu bez realnego zagrożenia",
+            "Gdy narażona jest jedna osoba",
+            "Przy długim stażu",
+            "Gdy zostało mało czasu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 40,
+          "topic": "Informacja zwrotna",
+          "info": "Samodzielne dochodzenie do odpowiedzi ćwicz na papierze. Rzeczywiste niebezpieczeństwo wymaga reakcji bez zwłoki.",
+          "img": null
+        },
+        {
+          "prompt": "Co odpowiada na pytanie „dlaczego ta pomyłka ma znaczenie”?",
+          "answers": [
+            "Natychmiastowe zatrzymanie",
+            "Opis skutku",
+            "Jedna wskazówka do zmiany",
+            "Ponowna obserwacja"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 41,
+          "topic": "Informacja zwrotna",
+          "info": "Nazwij następstwo. „Nie sprawdzono powrotu gościa. Mogliśmy uznać strefę za pustą mimo jego obecności”. Unikaj etykiet dotyczących charakteru.",
+          "img": null
+        },
+        {
+          "prompt": "Co uzasadnia poprawkę po incydencie bez obrażeń?",
+          "answers": [
+            "Zła opinia kolegi",
+            "Potrzeba ukarania grupy",
+            "Liczba widzów",
+            "Istnienie realnego ryzyka mimo dobrego zakończenia"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 41,
+          "topic": "Informacja zwrotna",
+          "info": "Wróć do tego, co wiadomo było przed poznaniem wyniku. Pomyślne zakończenie mogło być przypadkowe.",
+          "img": null
+        },
+        {
+          "prompt": "Co podaje uczniowi konkretny krok do następnej próby?",
+          "answers": [
+            "Jedna wskazówka do zmiany",
+            "Natychmiastowe zatrzymanie",
+            "Opis skutku",
+            "Ponowna obserwacja"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 42,
+          "topic": "Informacja zwrotna",
+          "info": "Po zabezpieczeniu sytuacji uporządkuj uwagi według ryzyka. Przy wielu brakach zacznij od najważniejszego. Sformułuj oczekiwane zachowanie.",
+          "img": null
+        },
+        {
+          "prompt": "Która uwaga daje wykonalny krok?",
+          "answers": [
+            "Bądź profesjonalny",
+            "Zachowuj się lepiej",
+            "Przed meldunkiem porównaj nazwiska z listą",
+            "Uważaj na wszystko"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 42,
+          "topic": "Informacja zwrotna",
+          "info": "Poproś o odtworzenie i zastosowanie pierwszej reguły w zadaniu papierowym. Do pozostałych błędów wróć zgodnie z planem.",
+          "img": null
+        },
+        {
+          "prompt": "Co po wyjaśnieniu pozwala stwierdzić, czy uczeń rzeczywiście zmienił zachowanie?",
+          "answers": [
+            "Natychmiastowe zatrzymanie",
+            "Opis skutku",
+            "Jedna wskazówka do zmiany",
+            "Ponowna obserwacja"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 43,
+          "topic": "Informacja zwrotna",
+          "info": "Daj podobny przypadek z innymi danymi. Porównaj wykonanie z niespełnionym wcześniej kryterium i zapisz zakres pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Co najlepiej potwierdza zastosowanie poprawki?",
+          "answers": [
+            "Powtórzenie słów nauczyciela",
+            "Samodzielna decyzja w zmienionym przypadku",
+            "Przytaknięcie grupy",
+            "Wpisanie uwagi do konspektu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 43,
+          "topic": "Informacja zwrotna",
+          "info": "Jeśli uczeń powtarza regułę, lecz pomija widza, wróć do różnicy między listą zawodników a wszystkimi obecnymi.",
+          "img": null
+        },
+        {
+          "prompt": "Komu szczególnie potrzebna jest pierwsza orientacja na obiekcie przed wprowadzaniem skrótów?",
+          "answers": [
+            "Gość z innego obiektu",
+            "Grupa mieszana",
+            "Osoba wracająca po przerwie",
+            "Początkujący"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 44,
+          "topic": "Różny poziom zaawansowania",
+          "info": "Zacznij od mapy, osób i sygnałów. Ogranicz nowe pojęcia. Zostaw czas na pytania bez presji doświadczonych osób.",
+          "img": null
+        },
+        {
+          "prompt": "Co może ukryć naśladowanie sąsiadów?",
+          "answers": [
+            "Aktualność regulaminu",
+            "Brak samodzielnego rozumienia sygnału",
+            "Poprawność pracy obserwatora",
+            "Nadmiar dokumentacji"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 44,
+          "topic": "Różny poziom zaawansowania",
+          "info": "Poproś ucznia o krótkie samodzielne rozwiązanie bez wzorca innych. Powtórz odprawę w niezbędnym zakresie.",
+          "img": null
+        },
+        {
+          "prompt": "U kogo szczególnie sprawdzisz wpływ zwyczajów wyniesionych z innej strzelnicy?",
+          "answers": [
+            "Początkujący",
+            "Grupa mieszana",
+            "Gość z innego obiektu",
+            "Osoba wracająca po przerwie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 45,
+          "topic": "Różny poziom zaawansowania",
+          "info": "Poproś o wskazanie różnic między znanym miejscem a aktualnym regulaminem. Doświadczenie pomaga, ale automatyczne zastosowanie lokalnego zwyczaju może prowadzić do błędu.",
+          "img": null
+        },
+        {
+          "prompt": "Uczeń mówi „u nas robimy inaczej”. Jak uczysz?",
+          "answers": [
+            "Porównuję zasady i sprawdzam użycie miejscowej",
+            "Przyjmuję jego zwyczaj",
+            "Zwalniam z odprawy",
+            "Grupa wybiera wersję"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 45,
+          "topic": "Różny poziom zaawansowania",
+          "info": "Pokaż zatwierdzoną zasadę obecnego obiektu i nowy scenariusz do rozwiązania. Szanuj staż bez rezygnowania z weryfikacji.",
+          "img": null
+        },
+        {
+          "prompt": "Jaki skład wymaga wspólnego minimum bezpieczeństwa przy różnej złożoności zadań dla osób o różnym stażu?",
+          "answers": [
+            "Początkujący",
+            "Grupa mieszana",
+            "Gość z innego obiektu",
+            "Osoba wracająca po przerwie"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 46,
+          "topic": "Różny poziom zaawansowania",
+          "info": "Po sprawdzeniu podstaw daj nowym prostą mapę, a zaawansowanym opis kilku grup i niepełny meldunek. Nie przekazuj nadzoru najsprawniejszemu uczniowi.",
+          "img": null
+        },
+        {
+          "prompt": "Co można różnicować według stażu?",
+          "answers": [
+            "Obowiązek reagowania na STOP",
+            "Prawo zgłaszania ryzyka",
+            "Obowiązek przestrzegania granic",
+            "Trudność przykładów"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 46,
+          "topic": "Różny poziom zaawansowania",
+          "info": "Szybsi mogą wyszukać brakujące dane i uzasadnić decyzję. Pozostali zachowują czas potrzebny do zrozumienia.",
+          "img": null
+        },
+        {
+          "prompt": "Kto potrzebuje ponownej oceny wiedzy po kilku latach bez zajęć?",
+          "answers": [
+            "Osoba wracająca po przerwie",
+            "Początkujący",
+            "Gość z innego obiektu",
+            "Grupa mieszana"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 47,
+          "topic": "Różny poziom zaawansowania",
+          "info": "Sprawdź, co zmieniło się od ostatniej wizyty. Poproś o przypomnienie zasad z pamięci. Dostosuj plan do dzisiejszego wyniku.",
+          "img": null
+        },
+        {
+          "prompt": "Co najlepiej potwierdza gotowość po przerwie?",
+          "answers": [
+            "Dawny komplet punktów",
+            "Data pierwszego treningu",
+            "Aktualne poprawne wykonanie",
+            "Rozpoznanie przez obsługę"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 47,
+          "topic": "Różny poziom zaawansowania",
+          "info": "Jeśli uczeń pamięta stare nazwy, ale nie nowy sposób alarmowania, wróć do ćwiczenia zgłoszenia i sprawdź je bez pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Jaka zmiana pomaga, gdy trudność sprawia złożona polszczyzna?",
+          "answers": [
+            "Dostosowanie językowe",
+            "Dostępność wzrokowa",
+            "Dostępność słuchowa",
+            "Dostępność ruchowa"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 48,
+          "topic": "Dostępność zajęć",
+          "info": "Użyj krótkich zdań i słowniczka. W razie potrzeby zapewnij tłumaczenie. Ustal, czy uczeń sam rozpoznaje rzeczywiste sygnały.",
+          "img": null
+        },
+        {
+          "prompt": "Co poza zrozumieniem przetłumaczonej broszury jest konieczne?",
+          "answers": [
+            "Znajomość historii klubu",
+            "Przekład podręcznika",
+            "Samodzielny odbiór sygnałów",
+            "Wynik testu tłumacza"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 48,
+          "topic": "Dostępność zajęć",
+          "info": "Jeżeli uczeń czeka na przekład w symulacji alarmu, wróć do ćwiczenia w sali. Wiedza pisemna nie zapewnia natychmiastowej reakcji.",
+          "img": null
+        },
+        {
+          "prompt": "Co poprawiasz przez duży druk, kontrast i tekstowe odpowiedniki symboli?",
+          "answers": [
+            "Dostosowanie językowe",
+            "Dostępność słuchowa",
+            "Dostępność ruchowa",
+            "Dostępność wzrokowa"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 49,
+          "topic": "Dostępność zajęć",
+          "info": "Sprawdź czytelność z miejsca uczestnika. Materiał do telefonu powinien zachować treść po powiększeniu. Na kolorowych planach dodaj opisy.",
+          "img": null
+        },
+        {
+          "prompt": "Po powiększeniu legenda znika poza ekranem. Co pomoże?",
+          "answers": [
+            "Miniatura całej strony",
+            "Podpisy bezpośrednio przy oznaczeniach",
+            "Same barwy",
+            "Więcej skrótów bez objaśnień"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 49,
+          "topic": "Dostępność zajęć",
+          "info": "Przygotuj czytelny wycinek planu, sprawdź na małym ekranie i ponownie oceń rozumienie.",
+          "img": null
+        },
+        {
+          "prompt": "Jakiego problemu dotyczy próba sygnału pomocniczego w ochronnikach?",
+          "answers": [
+            "Dostosowanie językowe",
+            "Dostępność wzrokowa",
+            "Dostępność słuchowa",
+            "Dostępność ruchowa"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 50,
+          "topic": "Dostępność zajęć",
+          "info": "Zapytaj o potrzeby. Uzgodnij dopuszczone rozwiązania z prowadzącym. Powtarzaj próbę po zmianie miejsc bez rezygnacji z ochrony w hałasie.",
+          "img": null
+        },
+        {
+          "prompt": "Po przestawieniu grupy dwie osoby nie odbierają komunikatu. Co teraz?",
+          "answers": [
+            "Wstrzymać przejście dalej i poprawić odbiór",
+            "Ufać wcześniejszej próbie",
+            "Wyłączyć obowiązek reakcji",
+            "Polegać na przypadkowym sąsiedzie"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 50,
+          "topic": "Dostępność zajęć",
+          "info": "Sygnał widoczny na siedząco może być zasłonięty w nowym układzie. Dostosuj organizację lub pozostań przy teorii.",
+          "img": null
+        },
+        {
+          "prompt": "Co oceniasz sprawdzając drogę osoby na wózku do sali i wyjścia awaryjnego?",
+          "answers": [
+            "Dostosowanie językowe",
+            "Dostępność ruchowa",
+            "Dostępność wzrokowa",
+            "Dostępność słuchowa"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 51,
+          "topic": "Dostępność zajęć",
+          "info": "Ustal preferowany sposób pomocy, sprawdź przeszkody, dojazd, możliwość manewru i ewakuacji. Oceniaj pełną trasę.",
+          "img": null
+        },
+        {
+          "prompt": "Sala dostępna, droga ewakuacji wiedzie schodami. Co ustalić?",
+          "answers": [
+            "Tylko miejsce przy stole",
+            "Zgodę na utrudnienie",
+            "Improwizowane przenoszenie",
+            "Wykonalny plan ewakuacji lub inną lokalizację"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 51,
+          "topic": "Dostępność zajęć",
+          "info": "Uzgodnij plan przed zajęciami z zarządcą i uczestnikiem. Możliwość wejścia do sali nie rozwiązuje problemu jej opuszczenia.",
+          "img": null
+        },
+        {
+          "prompt": "Co obejmuje wymagane prawem sprawdzenia przed dopuszczeniem osób do pracy z dziećmi?",
+          "answers": [
+            "Standardy bezpiecznych relacji",
+            "Weryfikacja kadry",
+            "Reakcja na ujawnienie krzywdzenia",
+            "Utrwalanie wizerunku"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 52,
+          "topic": "Ochrona młodzieży",
+          "info": "Organizator określa zakres działalności. Sprawdza aktualne obowiązki z art. 21, rejestry, dokumenty i ewentualne wyjątki.",
+          "img": null
+        },
+        {
+          "prompt": "Czy nieodpłatna pomoc zawsze zwalnia ze sprawdzeń?",
+          "answers": [
+            "Tak, przy krótkim spotkaniu",
+            "Tak, dla zawodnika",
+            "Tak, dla znajomego",
+            "Nie, decydują czynności i przepisy"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 52,
+          "topic": "Ochrona młodzieży",
+          "info": "Przy zastępstwie w ostatniej chwili zgłoś zmianę organizatorowi. Nie powierzaj opieki bez potwierdzenia wymagań.",
+          "img": null
+        },
+        {
+          "prompt": "Co określa zasady kontaktu z dzieckiem i niedozwolone zachowania?",
+          "answers": [
+            "Standardy bezpiecznych relacji",
+            "Weryfikacja kadry",
+            "Reakcja na ujawnienie krzywdzenia",
+            "Utrwalanie wizerunku"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 53,
+          "topic": "Ochrona młodzieży",
+          "info": "Poznaj standardy organizatora. Pokaż młodzieży prostą wersję i wskaż osobę do zgłoszeń. Ustal zasady korespondencji i rozmów indywidualnych.",
+          "img": null
+        },
+        {
+          "prompt": "Jak prowadzić ustalenia z małoletnimi?",
+          "answers": [
+            "Tajnym czatem",
+            "Z prośbą o ukrycie kontaktu",
+            "Kanałami przewidzianymi w standardach",
+            "Bez sprawdzenia zasad"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 53,
+          "topic": "Ochrona młodzieży",
+          "info": "Propozycję ukrywanej korespondencji potraktuj jako powód do zgłoszenia obawy właściwą drogą.",
+          "img": null
+        },
+        {
+          "prompt": "Jaki proces rozpoczyna przyjęcie relacji dziecka o zachowaniu budzącym lęk?",
+          "answers": [
+            "Weryfikacja kadry",
+            "Standardy bezpiecznych relacji",
+            "Utrwalanie wizerunku",
+            "Reakcja na ujawnienie krzywdzenia"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 54,
+          "topic": "Ochrona młodzieży",
+          "info": "Zapewnij bezpieczeństwo, wysłuchaj bez nacisku i sugestii, zapisz słowa i uruchom procedurę. Przy bezpośrednim zagrożeniu dzwoń na 112.",
+          "img": null
+        },
+        {
+          "prompt": "Co odpowiedzieć dziecku proszącemu o absolutną tajemnicę?",
+          "answers": [
+            "Obiecać milczenie",
+            "Wyjaśnić potrzebę przekazania informacji osobom pomagającym",
+            "Zapowiedzieć publiczną dyskusję",
+            "Uzależnić pomoc od występu przed grupą"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 54,
+          "topic": "Ochrona młodzieży",
+          "info": "Jeżeli zarzut dotyczy osoby odbierającej zgłoszenia, skorzystaj z alternatywnej ścieżki lub właściwych służb. Nie kieruj do niej dziecka.",
+          "img": null
+        },
+        {
+          "prompt": "Jakiego zagadnienia dotyczy plan publikacji zdjęć z obozu na stronie klubu?",
+          "answers": [
+            "Weryfikacja kadry",
+            "Standardy bezpiecznych relacji",
+            "Utrwalanie wizerunku",
+            "Reakcja na ujawnienie krzywdzenia"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 55,
+          "topic": "Ochrona młodzieży",
+          "info": "Ustal cel, podstawę i zakres rejestrowania i publikacji. Uwzględnij wolę dziecka, standardy organizatora i ochronę danych.",
+          "img": null
+        },
+        {
+          "prompt": "Czy film do analizy wewnętrznej automatycznie wolno użyć w reklamie?",
+          "answers": [
+            "Nie, nowy cel wymaga osobnego sprawdzenia",
+            "Tak, klub ma plik",
+            "Tak, jeśli krótki",
+            "Tak, po wyciszeniu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 55,
+          "topic": "Ochrona młodzieży",
+          "info": "Udział w zajęciach nie oznacza ogólnej zgody na wszystkie publikacje. Przy wątpliwości nie publikuj. Rozważ schemat bez wizerunku.",
+          "img": null
+        },
+        {
+          "prompt": "Co może utrudnić wykonanie znanej reguły przy hałasie i wielu komunikatach?",
+          "answers": [
+            "Lęk przed ośmieszeniem",
+            "Presja rywalizacji",
+            "Przeciążenie bodźcami",
+            "Motywacja do poprawy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 56,
+          "topic": "Stres i motywacja",
+          "info": "Zabezpiecz sytuację, zmniejsz liczbę bodźców i sprawdź pojedyncze zadanie w spokojnym miejscu. Nie przypisuj każdej trudności tremie.",
+          "img": null
+        },
+        {
+          "prompt": "Kursant zastyga i nie odpowiada. Co poprzedza interpretację psychologiczną?",
+          "answers": [
+            "Ocena reakcji, oddechu i potrzeby pomocy",
+            "Przypomnienie o wyniku",
+            "Dodatkowe pytanie testowe",
+            "Ocena motywacji przez grupę"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 56,
+          "topic": "Stres i motywacja",
+          "info": "Brak kontaktu lub problem z oddechem wymaga natychmiastowego alarmowania i pomocy. Do dydaktyki wróć po wyjaśnieniu stanu.",
+          "img": null
+        },
+        {
+          "prompt": "Co może powstrzymywać zgłaszanie wątpliwości przy wyśmiewaniu pytań?",
+          "answers": [
+            "Przeciążenie bodźcami",
+            "Lęk przed ośmieszeniem",
+            "Presja rywalizacji",
+            "Motywacja do poprawy"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 57,
+          "topic": "Stres i motywacja",
+          "info": "Pokaż, jak zgłaszać wątpliwości. Zatrzymaj drwiny i wskaż, jak pytanie pomaga wykryć ryzyko dla innych.",
+          "img": null
+        },
+        {
+          "prompt": "Anonimowe pytanie wskazuje na niezrozumienie alarmu. Jak reagujesz?",
+          "answers": [
+            "Ignoruję anonim",
+            "Żądam ujawnienia autora",
+            "Oceniam tylko ochotników",
+            "Wyjaśniam grupie i sprawdzam każdego"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 57,
+          "topic": "Stres i motywacja",
+          "info": "Chroniąc prywatność nie rezygnuj z indywidualnego potwierdzenia krytycznych zasad przed praktyką.",
+          "img": null
+        },
+        {
+          "prompt": "Jaki czynnik wprowadza ranking premiujący czas mimo pominięć?",
+          "answers": [
+            "Presja rywalizacji",
+            "Przeciążenie bodźcami",
+            "Lęk przed ośmieszeniem",
+            "Motywacja do poprawy"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 58,
+          "topic": "Stres i motywacja",
+          "info": "Jeśli oceniasz głównie czas, uczeń może pomijać kontrole. Wymagaj kompletnej bezpiecznej decyzji. Czas oceniaj, gdzie jest uzasadniony.",
+          "img": null
+        },
+        {
+          "prompt": "Najszybszy meldunek nie zawiera adresu. Co sprawdzić przed porównaniem czasu?",
+          "answers": [
+            "Liczbę skrótów",
+            "Brak pauz",
+            "Kompletność danych dla służb",
+            "Tempo mówienia członków zespołu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 58,
+          "topic": "Stres i motywacja",
+          "info": "Krótka wypowiedź nie kompensuje braku danych koniecznych do dotarcia. Zmień kryterium zadania.",
+          "img": null
+        },
+        {
+          "prompt": "Co wzmacniasz pokazując konkretny postęp między pierwszą i trzecią próbą?",
+          "answers": [
+            "Przeciążenie bodźcami",
+            "Lęk przed ośmieszeniem",
+            "Presja rywalizacji",
+            "Motywacja do poprawy"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 59,
+          "topic": "Stres i motywacja",
+          "info": "Porównuj wykonanie z kryterium i wcześniejszą próbą tej samej osoby. Nazwij, co stało się samodzielne i wskaż kolejny krok.",
+          "img": null
+        },
+        {
+          "prompt": "Która uwaga wspiera naukę?",
+          "answers": [
+            "Masz mniej talentu niż kolega",
+            "Sam wskazałeś prowadzącego, teraz przećwicz punkt zbiórki",
+            "Pewnie już wszystko umiesz",
+            "Postaraj się wypaść lepiej"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 59,
+          "topic": "Stres i motywacja",
+          "info": "Samodzielne wskazanie osoby jest postępem. Do brakującego elementu przygotuj nowy plan i powtórz sprawdzenie.",
+          "img": null
+        },
+        {
+          "prompt": "W jakim źródle uczeń powinien ustalić wymagania danej konkurencji sportowej i aktualność jej programu?",
+          "answers": [
+            "Komunikat organizatora",
+            "Ograniczenia pomocy trenerskiej",
+            "Procedura protestu",
+            "Przepisy konkurencji"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 60,
+          "topic": "Od patentu do pierwszych zawodów",
+          "info": "Sprawdź nazwę konkurencji, organizację, wydanie i datę stosowania. Rozróżnij wymagania patentowe, krajowe i przepisy zawodów prowadzonych według ISSF.",
+          "img": null
+        },
+        {
+          "prompt": "Program zawodów różni się od próby na patent. Co obowiązuje w starcie?",
+          "answers": [
+            "Skrócony program egzaminu",
+            "Przepisy obowiązujące na danych zawodach",
+            "Dłuższy wariant",
+            "Wariant wybrany przez zawodnika"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 60,
+          "topic": "Od patentu do pierwszych zawodów",
+          "info": "Poproś o odszukanie właściwego przepisu i uzasadnienie wyboru. Nazwa dyscypliny nie rozstrzyga rodzaju sprawdzianu.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie zazwyczaj sprawdzisz godzinę odprawy i logistykę imprezy?",
+          "answers": [
+            "Przepisy konkurencji",
+            "Ograniczenia pomocy trenerskiej",
+            "Komunikat organizatora",
+            "Procedura protestu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 61,
+          "topic": "Od patentu do pierwszych zawodów",
+          "info": "Z dokumentu organizacyjnego wypisz godzinę, wymagane dokumenty, odprawę i kontakt. Porównaj z aktualizacjami.",
+          "img": null
+        },
+        {
+          "prompt": "Dwa harmonogramy wskazują różne godziny. Co rozstrzyga?",
+          "answers": [
+            "Aktualny potwierdzony komunikat organizatora",
+            "Pierwszy zrzut ekranu",
+            "Korzystniejsza godzina",
+            "Plan poprzednich zawodów"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 61,
+          "topic": "Od patentu do pierwszych zawodów",
+          "info": "Potwierdź wersję i sprawdź, czy dotarła również do osób poza czatem klubowym. Zmiana czasu nie uchyla zasad bezpieczeństwa.",
+          "img": null
+        },
+        {
+          "prompt": "Co sprawdzisz przed rozmową szkoleniową z zawodnikiem w trakcie startu?",
+          "answers": [
+            "Przepisy konkurencji",
+            "Ograniczenia pomocy trenerskiej",
+            "Komunikat organizatora",
+            "Procedura protestu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 62,
+          "topic": "Od patentu do pierwszych zawodów",
+          "info": "Sprawdź zasady kontaktu, kompetencje sędziego i ewentualny tryb uzyskania zgody. Zagrożenie bezpieczeństwa nadal wymaga niezwłocznej reakcji.",
+          "img": null
+        },
+        {
+          "prompt": "Zawodnik prosi gestem o omówienie wyniku podczas startu. Co teraz?",
+          "answers": [
+            "Stosować zwyczaje treningowe",
+            "Uznać gest za zezwolenie",
+            "Podejść, jeśli miejsce jest wolne",
+            "Ustalić dopuszczalny kontakt z właściwym sędzią"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 62,
+          "topic": "Od patentu do pierwszych zawodów",
+          "info": "Prośba nie upoważnia do wejścia do strefy. Odróżniaj dozwoloną na treningu informację od pomocy na zawodach.",
+          "img": null
+        },
+        {
+          "prompt": "Co wyjaśnisz uczniowi kwestionującemu opublikowany rezultat?",
+          "answers": [
+            "Procedura protestu",
+            "Przepisy konkurencji",
+            "Komunikat organizatora",
+            "Ograniczenia pomocy trenerskiej"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 63,
+          "topic": "Od patentu do pierwszych zawodów",
+          "info": "Wskaż oficjalne wyniki, osoby właściwe do zgłoszenia i obowiązujący termin. Odróżnij pytanie wyjaśniające od formalnego protestu.",
+          "img": null
+        },
+        {
+          "prompt": "Wynik odbiega od notatek zawodnika. Od czego zacząć?",
+          "answers": [
+            "Samodzielna korekta tablicy",
+            "Głosowanie drużyny",
+            "Weryfikacja wpisu i obowiązującego trybu",
+            "Czekanie do upływu terminów"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 63,
+          "topic": "Od patentu do pierwszych zawodów",
+          "info": "Sprawdź zawodnika, konkurencję i charakter wyniku. Nie podawaj jednego terminu jako wspólnego dla wszystkich imprez.",
+          "img": null
+        },
+        {
+          "prompt": "Co pozwala ćwiczyć podanie miejsca, zagrożeń i liczby rannych bez zajmowania 112?",
+          "answers": [
+            "Symulacja zgłoszenia",
+            "Trening na fantomie",
+            "Podział zadań ratunkowych",
+            "Przejście do realnego alarmu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 64,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich",
+          "info": "Jedna osoba gra operatora, druga świadka, trzecia notuje dane. Użyj fikcyjnego adresu i karty bez wybierania numeru. Ustal sposób zakończenia symulacji.",
+          "img": null
+        },
+        {
+          "prompt": "Jak sprawdzić kompletność zgłoszenia bez obciążania służb?",
+          "answers": [
+            "Próbny telefon na 112",
+            "Zgłoszenie ze zmyślonym adresem",
+            "Rozmowa w rolach bez połączenia",
+            "Połączenie z telefonu instruktora"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 64,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich",
+          "info": "Obserwator wskazuje, dokąd trafiłaby pomoc. Gdy zabrakło właściwego wjazdu, powtórz zadanie z innym planem.",
+          "img": null
+        },
+        {
+          "prompt": "Jaka forma pracy umożliwia ćwiczenie ucisków pod nadzorem przygotowanej kadry?",
+          "answers": [
+            "Symulacja zgłoszenia",
+            "Podział zadań ratunkowych",
+            "Przejście do realnego alarmu",
+            "Trening na fantomie"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 65,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich",
+          "info": "Ucisków nie ćwicz na zdrowym człowieku. Zapewnij fantom, nadzór, higienę i ocenę. Do symulacji użyj szkoleniowego urządzenia AED.",
+          "img": null
+        },
+        {
+          "prompt": "Grupa bez fantomu omówiła algorytm. Co można potwierdzić?",
+          "answers": [
+            "Głębokość rzeczywistych ucisków",
+            "Sprawdzone elementy teorii",
+            "Uprawnienia ratownicze",
+            "Pełną praktykę"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 65,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich",
+          "info": "Bez właściwego sprzętu sprawdzaj decyzje i rozpoznawanie nieprawidłowego oddechu. Wykonanie manualne pozostaje do weryfikacji.",
+          "img": null
+        },
+        {
+          "prompt": "Co ćwiczysz wyznaczając osoby do telefonu, odbioru służb i nadzoru nad grupą?",
+          "answers": [
+            "Symulacja zgłoszenia",
+            "Trening na fantomie",
+            "Podział zadań ratunkowych",
+            "Przejście do realnego alarmu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 66,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich",
+          "info": "Na fikcyjnym planie zaznacz dostępne osoby i ich role. Oceń wykonalność przypisanych zadań, miejsce i czas przejścia.",
+          "img": null
+        },
+        {
+          "prompt": "Ta sama osoba ma pilnować grupy i czekać przy odległej bramie. Co ocenisz?",
+          "answers": [
+            "Niewykonalny przydział wymagający zmiany",
+            "Oszczędność obsady",
+            "Poprawność po wpisaniu obu ról",
+            "Możliwość dowolnego wykonania"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 66,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich",
+          "info": "Usuń z przykładu jednego pomocnika. Uczniowie powinni zachować priorytet alarmu i pomocy oraz wskazać potrzeby wsparcia.",
+          "img": null
+        },
+        {
+          "prompt": "Co jest potrzebne, gdy podczas symulacji ktoś naprawdę traci przytomność?",
+          "answers": [
+            "Symulacja zgłoszenia",
+            "Przejście do realnego alarmu",
+            "Trening na fantomie",
+            "Podział zadań ratunkowych"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 67,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich",
+          "info": "Zakończ ćwiczenie. Zapewnij bezpieczeństwo, sprawdź reakcję, natychmiast wezwij pomoc i oceń oddech do 10 sekund. Przy braku prawidłowego oddechu u dorosłego rozpocznij RKO i poproś o AED.",
+          "img": null
+        },
+        {
+          "prompt": "Na stole leży trenażer, dorosły naprawdę nie reaguje i nie oddycha prawidłowo. Co robi grupa?",
+          "answers": [
+            "Kontynuacja ról",
+            "Użycie trenażera do ratowania",
+            "Oczekiwanie na ocenę lekcji",
+            "Realna pomoc i sprowadzenie prawdziwego AED"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 67,
+          "topic": "Pierwsza pomoc na zajęciach instruktorskich",
+          "info": "Wskaż osobie wysłanej po sprzęt właściwy ratunkowy AED. Wykonuj polecenia dyspozytora. Ćwiczenie nie może opóźniać pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Co oceniasz sprawdzając, czy test mierzy dokładnie to, co obiecuje program?",
+          "answers": [
+            "Jednoznaczność klucza",
+            "Trafność zadania",
+            "Ocena kryterialna",
+            "Informacja o wyniku"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 68,
+          "topic": "Sprawdzian bez przypadkowych ocen",
+          "info": "Pytanie o rok wydania regulaminu mierzy inną wiedzę niż wybór osoby wydającej zgodę na przejście. Dobierz decyzję do celu. Przygotuj wzorcowe uzasadnienie.",
+          "img": null
+        },
+        {
+          "prompt": "Jak sprawdzić umiejętność prowadzenia odprawy?",
+          "answers": [
+            "Policzyć slajdy",
+            "Zapytać o tytuł ustawy",
+            "Zmierzyć obecność",
+            "Obserwować odprawę i reakcję na pytania"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 68,
+          "topic": "Sprawdzian bez przypadkowych ocen",
+          "info": "Quiz bada teorię. Odprawa dla symulowanej grupy pokazuje, czy kandydat zauważa niezrozumienie u słuchaczy.",
+          "img": null
+        },
+        {
+          "prompt": "Co poprawiasz dopisując, czy pytanie dotyczy ostrzegania, czy wznowienia?",
+          "answers": [
+            "Jednoznaczność klucza",
+            "Trafność zadania",
+            "Ocena kryterialna",
+            "Informacja o wyniku"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 69,
+          "topic": "Sprawdzian bez przypadkowych ocen",
+          "info": "Jedna odpowiedź ma wynikać z warunków pytania jednokrotnego wyboru. Warianty błędne buduj na rzeczywistych pomyłkach.",
+          "img": null
+        },
+        {
+          "prompt": "Dwie interpretacje prowadzą do różnych poprawnych odpowiedzi. Co zrobić?",
+          "answers": [
+            "Wybrać dłuższą odpowiedź",
+            "Pominąć problem",
+            "Doprecyzować i uczciwie skorygować ocenę",
+            "Wyjaśnić sens tylko wybranym"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 69,
+          "topic": "Sprawdzian bez przypadkowych ocen",
+          "info": "„Kto wydaje komendę?” jest za ogólne. Zapytaj osobno o STOP i wznowienie. Wspólne zasady korekty stosuj do wszystkich.",
+          "img": null
+        },
+        {
+          "prompt": "Jak nazywa się porównanie wyniku z wcześniej ustalonym standardem zamiast z rankingiem?",
+          "answers": [
+            "Trafność zadania",
+            "Jednoznaczność klucza",
+            "Informacja o wyniku",
+            "Ocena kryterialna"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 70,
+          "topic": "Sprawdzian bez przypadkowych ocen",
+          "info": "W przykładowym ćwiczeniu 0 oznacza błąd, 1 wykonanie z pomocą, 2 samodzielne. Brak obserwacji oznacz osobno. Warunki krytyczne sprawdzaj niezależnie od sumy.",
+          "img": null
+        },
+        {
+          "prompt": "Wynik 7/8, krytyczne zadanie z pomocą zamiast samodzielnie. Wniosek?",
+          "answers": [
+            "Automatyczne zaliczenie",
+            "Ponowna samodzielna próba tej kompetencji",
+            "Decyzja według średniej",
+            "Podwyższenie punktu za pomoc"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 70,
+          "topic": "Sprawdzian bez przypadkowych ocen",
+          "info": "Wyniki 2, 2, 1 i 2 dają 7. Trzecia pozycja nadal wymaga samodzielnej reakcji. Skala jest przykładowa, nie stanowi progu oficjalnego egzaminu.",
+          "img": null
+        },
+        {
+          "prompt": "Co zawiera opis spełnionych wymagań, braków i warunków powtórki?",
+          "answers": [
+            "Trafność zadania",
+            "Jednoznaczność klucza",
+            "Informacja o wyniku",
+            "Ocena kryterialna"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 71,
+          "topic": "Sprawdzian bez przypadkowych ocen",
+          "info": "Przekaż wynik indywidualnie, wskaż dowód i kryterium. Podaj sposób przygotowania do kolejnej próby i wyjaśnienia wątpliwości.",
+          "img": null
+        },
+        {
+          "prompt": "Uczeń kwestionuje wynik, arkusz nie zawiera obserwacji. Co teraz?",
+          "answers": [
+            "Ujawnić lukę i zastosować tryb weryfikacji",
+            "Dopisać niepewne wspomnienie jako fakt",
+            "Zastąpić wpis opinią grupy",
+            "Odmówić wyjaśnień"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 71,
+          "topic": "Sprawdzian bez przypadkowych ocen",
+          "info": "Nie twórz dowodu po fakcie. Zastosuj tryb organizatora przewidziany dla oceny i jej weryfikacji.",
+          "img": null
+        },
+        {
+          "prompt": "Który zapis pozwala kolejnemu instruktorowi ustalić, co grupa faktycznie przećwiczyła?",
+          "answers": [
+            "Rozłożone powtórki",
+            "Analiza błędów grupy",
+            "Dziennik zajęć",
+            "Superwizja instruktora"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 72,
+          "topic": "Dokumentacja i rozwój",
+          "info": "Zapisz datę, cele, wykonane zadania, warunki i odchylenia od planu. Oddziel obecność od zaliczenia. Stosuj zasady dokumentowania i poufności.",
+          "img": null
+        },
+        {
+          "prompt": "Awaria uniemożliwiła praktykę. Jak ją ująć?",
+          "answers": [
+            "Jako niezrealizowaną z planem uzupełnienia",
+            "Zgodnie z pierwotnym planem jako wykonaną",
+            "Zaliczoną za obecność",
+            "Powtórzoną przez wszystkich w domu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 72,
+          "topic": "Dokumentacja i rozwój",
+          "info": "Wpisz zastępczy temat teoretyczny i odłożoną praktykę. Zmiennik musi wiedzieć, czego jeszcze nie sprawdzono.",
+          "img": null
+        },
+        {
+          "prompt": "Jakie rozwiązanie przywraca temat po przerwie zamiast wielokrotnej lektury tego dnia?",
+          "answers": [
+            "Dziennik zajęć",
+            "Rozłożone powtórki",
+            "Analiza błędów grupy",
+            "Superwizja instruktora"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 73,
+          "topic": "Dokumentacja i rozwój",
+          "info": "Pod koniec spotkania sprawdź przypomnienie bez notatek. Na kolejnych zajęciach wróć do zasady w zmienionym przypadku. Odstępy dobierz do wyników.",
+          "img": null
+        },
+        {
+          "prompt": "Co lepiej oceni trwałość wiedzy?",
+          "answers": [
+            "Czwarte czytanie tej samej odpowiedzi",
+            "Odtworzenie liter klucza",
+            "Odpowiedź przy otwartym rozwiązaniu",
+            "Nowy przykład po przerwie bez podpowiedzi"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 73,
+          "topic": "Dokumentacja i rozwój",
+          "info": "Poproś o uzasadnienie przed pokazaniem odpowiedzi. Samo rozpoznanie znanego zdania jest słabym dowodem zrozumienia.",
+          "img": null
+        },
+        {
+          "prompt": "Co robisz zestawiając odsetki niepoprawnych odpowiedzi według tematów?",
+          "answers": [
+            "Analiza błędów grupy",
+            "Dziennik zajęć",
+            "Rozłożone powtórki",
+            "Superwizja instruktora"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 74,
+          "topic": "Dokumentacja i rozwój",
+          "info": "Podziel liczbę błędów przez liczbę ocenionych prób. Porównuj odsetki, sprawdzając brzmienie pytania i sposób nauczania. Przy małych grupach ostrożnie wyciągaj wnioski.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie odsetek błędów był wyższy przy 4 z 8 i 6 z 24?",
+          "answers": [
+            "W drugiej, bo 6 jest większe od 4",
+            "Obie po 25%",
+            "W pierwszej grupie, 50% wobec 25%",
+            "W pierwszej, 75% wobec 50%"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 74,
+          "topic": "Dokumentacja i rozwój",
+          "info": "Cztery ósme to połowa, sześć z dwudziestu czterech to ćwierć. Więcej pomyłek liczbowo nie musi oznaczać wyższego odsetka.",
+          "img": null
+        },
+        {
+          "prompt": "Co zyskujesz prosząc mentora o obserwację lekcji według ustalonych kryteriów?",
+          "answers": [
+            "Dziennik zajęć",
+            "Rozłożone powtórki",
+            "Analiza błędów grupy",
+            "Superwizja instruktora"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 75,
+          "topic": "Dokumentacja i rozwój",
+          "info": "Wybierz jedno pytanie o własną pracę. Obserwator notuje sytuacje, rodzaj pomocy i odpowiedzi. Ustalcie jeden mocny element i zmianę do ponownego sprawdzenia.",
+          "img": null
+        },
+        {
+          "prompt": "Jak mierzyć cel „sprawdzam rozumienie u wszystkich”?",
+          "answers": [
+            "Liczba wypowiedzi lidera",
+            "Liczba różnych osób z samodzielną odpowiedzią",
+            "Długość wykładu",
+            "Liczba materiałów"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 75,
+          "topic": "Dokumentacja i rozwój",
+          "info": "Gdy odpowiadają ciągle dwie osoby, zacznij od kart indywidualnych. Porównaj z mentorem zasięg sprawdzenia na kolejnej lekcji.",
+          "img": null
+        },
+        {
+          "prompt": "Co opracowujesz wybierając na dziesięciominutowy pokaz jeden cel, mapę i kryterium?",
+          "answers": [
+            "Prowadzenie dyskusji",
+            "Ocena próby końcowej",
+            "Refleksja po lekcji",
+            "Przygotowanie mikrolekcji"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 76,
+          "topic": "Końcowy warsztat w sali",
+          "info": "Przeznacz minutę na cel, dwie na model, trzy na pracę ucznia, dwie na nowy przypadek i dwie na informację zwrotną. Korzystaj z kart bez broni i amunicji.",
+          "img": null
+        },
+        {
+          "prompt": "Co zachować przy skróceniu pokazu do jednego celu?",
+          "answers": [
+            "Wyłącznie długi wstęp",
+            "Samodzielną próbę i informację zwrotną",
+            "Wykład kosztem odpowiedzi",
+            "Samo wyświetlenie kryterium"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 76,
+          "topic": "Końcowy warsztat w sali",
+          "info": "Dodatkowe zagadnienia przenieś na kolejne spotkanie. Bez czasu na wykonanie zadania nie sprawdzisz wyniku nauki.",
+          "img": null
+        },
+        {
+          "prompt": "Co ćwiczysz rozstrzygając odmienne interpretacje tej samej karty?",
+          "answers": [
+            "Przygotowanie mikrolekcji",
+            "Ocena próby końcowej",
+            "Prowadzenie dyskusji",
+            "Refleksja po lekcji"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 77,
+          "topic": "Końcowy warsztat w sali",
+          "info": "Widz podaje STOP. Jeden uczeń czeka na prowadzącego, drugi przerywa od razu. Poproś o uzasadnienie i wyjaśnij obowiązek natychmiastowego przerwania. Nie pozostawiaj groźnego błędu bez korekty.",
+          "img": null
+        },
+        {
+          "prompt": "Jakie pytanie uzupełnia spór o STOP od widza?",
+          "answers": [
+            "Kto może potem dopuścić wznowienie i dlaczego?",
+            "Kto mówił głośniej?",
+            "Kto ma dłuższy staż?",
+            "Ile osób popiera pierwszego ucznia?"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 77,
+          "topic": "Końcowy warsztat w sali",
+          "info": "Sprawdź oboje osobno. Zrozumienie różnicy potwierdza uzasadnienie obu odpowiedzi, niezależnie od pewności głosu.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy kandydat porównuje samodzielną reakcję ucznia z rubryką i uzasadnia wynik?",
+          "answers": [
+            "Przygotowanie mikrolekcji",
+            "Ocena próby końcowej",
+            "Prowadzenie dyskusji",
+            "Refleksja po lekcji"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 78,
+          "topic": "Końcowy warsztat w sali",
+          "info": "Uczeń reaguje na ostrzeżenie, ale potem zakłada, że może sam wejść na oś. Oddziel poprawny początek od błędnej kontynuacji. W ćwiczeniu samowolne przejście jest błędem krytycznym.",
+          "img": null
+        },
+        {
+          "prompt": "Uczeń po STOP chce przejść bez pozwolenia. Jak ocenić całość?",
+          "answers": [
+            "Zaliczyć za szybką reakcję",
+            "Pominąć dalszą decyzję",
+            "Przepisać wynik grupy",
+            "Docenić przerwanie i wymagać poprawki krytycznego błędu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 78,
+          "topic": "Końcowy warsztat w sali",
+          "info": "W kolejnej karcie serwis potwierdza naprawę. Zapytaj, czy to już zgoda prowadzącego. Nie podpowiadaj przed próbą.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy po wyjściu grupy porównujesz założenia nauczyciela z dowodami uczenia się?",
+          "answers": [
+            "Refleksja po lekcji",
+            "Przygotowanie mikrolekcji",
+            "Prowadzenie dyskusji",
+            "Ocena próby końcowej"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 79,
+          "topic": "Końcowy warsztat w sali",
+          "info": "Zapisz liczbę samodzielnych decyzji, pomyłki i brakujące obserwacje. Wybierz poprawkę oraz termin sprawdzenia jej efektu na innym przykładzie.",
+          "img": null
+        },
+        {
+          "prompt": "Ankiety są świetne, lecz połowa grupy myli alarm i wznowienie. Jaki wniosek?",
+          "answers": [
+            "Uznać satysfakcję za dowód wiedzy",
+            "Zrezygnować z pytań",
+            "Zmienić nauczanie i powtórzyć weryfikację",
+            "Zachować najlepsze ankiety"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 79,
+          "topic": "Końcowy warsztat w sali",
+          "info": "Ankieta opisuje odbiór spotkania. Dowodem kompetencji pozostaje wykonanie zadania zgodnie z kryterium.",
+          "img": null
+        }
+      ]
+    }
+  ]
+}

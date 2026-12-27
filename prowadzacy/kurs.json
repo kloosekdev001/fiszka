@@ -1,0 +1,3136 @@
+{
+  "format": "Fiszka",
+  "version": 2,
+  "kind": "course",
+  "category": "Hobby",
+  "images": [],
+  "courses": [
+    {
+      "name": "Prowadzący strzelanie",
+      "lessons": [
+        {
+          "title": "Patent strzelecki",
+          "text": "Patent dotyczy uprawiania sportu strzeleckiego. Odpowiedzialność za innych wymaga osobnego sprawdzenia przygotowania.\n\nZwycięzca zawodów ma tylko patent. Co z zastępstwem prowadzącego? Zweryfikować odrębne wymagania. Zanim powierzysz funkcję, sprawdź przeszkolenie i obsadę. Jeśli brakuje właściwej osoby, wstrzymaj zajęcia.",
+          "source": "Do dalszej nauki · Patent strzelecki · PZSS",
+          "img": null,
+          "topic": "Od patentu do prowadzenia zajęć"
+        },
+        {
+          "title": "Licencja zawodnicza",
+          "text": "Rozdziel warunki startu od dopuszczenia do nadzoru. Rejestracja zawodnika odpowiada na inne pytanie niż weryfikacja kadry.\n\nZawodnik jest na liście startowej. Co przesądza o dopuszczeniu do obsługi? Wymagania danej funkcji. Przygotuj osobne listy wymagań dla startujących i kadry. Ta sama osoba wymaga weryfikacji w każdej roli.",
+          "source": "Do dalszej nauki · Patent strzelecki · PZSS",
+          "img": null,
+          "topic": "Od patentu do prowadzenia zajęć"
+        },
+        {
+          "title": "Pozwolenie na broń",
+          "text": "Posiadanie broni i prowadzenie strzelania to różne kwestie. Sprawdź, jaki zakres uprawnienia rzeczywiście wynika z dokumentu.\n\nCzy wyjątek z art. 11 pkt 2 pozwala gościowi zabrać broń do domu? Nie, dotyczy używania w określonym miejscu i celu. Wyjątek dotyczy używania broni w celach sportowych, szkoleniowych lub rekreacyjnych na strzelnicy spełniającej warunki ustawy. Nie rozszerzaj go na inne czynności.",
+          "source": "Do dalszej nauki · Patent strzelecki · PZSS",
+          "img": null,
+          "topic": "Od patentu do prowadzenia zajęć"
+        },
+        {
+          "title": "Przeszkolenie prowadzącego",
+          "text": "Sprawdź aktualną definicję prowadzącego, zakres przeszkolenia oraz wskazane podmioty. Porównaj dokument ukończenia z wymaganiami.\n\nKurs online obiecuje uprawnienia po quizie. Co zweryfikujesz? Podmiot, program i podstawę wydania dokumentu. Zapytaj o praktykę, sprawdzian i rodzaj dokumentu. Fiszka wspiera przygotowanie teoretyczne. Nie nadaje uprawnień.",
+          "source": "Do dalszej nauki · Patent strzelecki · PZSS",
+          "img": null,
+          "topic": "Od patentu do prowadzenia zajęć"
+        },
+        {
+          "title": "Ustawa o broni i amunicji",
+          "text": "Odszukaj przepisy o miejscu używania broni do treningów, wymaganiach wobec obiektu i zatwierdzeniu regulaminu. Sprawdź tekst obowiązujący.\n\nWynajęta oś zamknięta. Czy zgoda właściciela łąki wystarczy do przeniesienia tam treningu strzeleckiego? Nie, wymagany jest właściwy obiekt. Własność gruntu nie czyni z niego strzelnicy. Odwołaj tę część zajęć i zorganizuj legalny obiekt.",
+          "source": "Do dalszej nauki · Ustawa o broni i amunicji · art. 11, 45–47",
+          "img": null,
+          "topic": "Źródła wymagań na obiekcie"
+        },
+        {
+          "title": "Wzorcowy regulamin strzelnic",
+          "text": "Wzorzec określa obowiązki prowadzącego i użytkowników. Pierwotny załącznik może mieć historyczne brzmienie.\n\nDwa wydruki zawierają różne definicje. Co porównać? Akty zmieniające i daty obowiązywania. Sprawdź identyfikator aktu i późniejsze zmiany, m.in. nowelizację z 2002 r. Nowo dodany skan może pokazywać dawne przepisy.",
+          "source": "Do dalszej nauki · Ustawa o broni i amunicji · art. 11, 45–47",
+          "img": null,
+          "topic": "Źródła wymagań na obiekcie"
+        },
+        {
+          "title": "Regulamin danej strzelnicy",
+          "text": "Regulamin konkretnej strzelnicy zatwierdza decyzją właściwy wójt, burmistrz lub prezydent miasta. Sprawdź także szczegóły dla używanej osi.\n\nTablica i dokument inaczej wskazują strefę gości. Co robisz? Wyjaśniam z zarządcą przed wejściem. Wstrzymaj wejście do uzgodnienia właściwych granic i usunięcia niejednoznaczności. Pokaż grupie miejsce w terenie.",
+          "source": "Do dalszej nauki · Ustawa o broni i amunicji · art. 11, 45–47",
+          "img": null,
+          "topic": "Źródła wymagań na obiekcie"
+        },
+        {
+          "title": "Regulamin zawodów",
+          "text": "Reguły współzawodnictwa opisują ocenę i protesty. Przed wydarzeniem uzgodnij współpracę z sędziami.\n\nCzas startu upływa podczas alarmu. Kto rozstrzyga wpływ przerwy na wynik? Właściwa obsada sędziowska. Utrzymaj przerwę i usuń zagrożenie. Zapisz moment przerwania i przekaż sprawę sędziom. Presja wyniku nie uzasadnia kontynuacji.",
+          "source": "Do dalszej nauki · Ustawa o broni i amunicji · art. 11, 45–47",
+          "img": null,
+          "topic": "Źródła wymagań na obiekcie"
+        },
+        {
+          "title": "Prowadzący strzelanie",
+          "text": "Prowadzący odpowiada za bezpieczeństwo użytkowników i osób towarzyszących. Musi znać skład grup, położenie ludzi i ograniczenia dostępu.\n\nPrzybyło więcej osób, niż możesz nadzorować. Co zmienić? Wielkość grup lub harmonogram. Ponownie oceń obserwację, słyszalność i przestrzeń. Podziel wejścia lub ogranicz liczbę osób, jeśli warunki tego wymagają.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Podział odpowiedzialności"
+        },
+        {
+          "title": "Zarządca obiektu",
+          "text": "Ustal kontakt do obsługi technicznej. Przerwij niebezpieczne zajęcia. Oceny sprawności dokonuje osoba o odpowiednich kompetencjach.\n\nPo potwierdzeniu naprawy co pozostaje przed wznowieniem? Ocena całej przestrzeni i grupy. Potwierdzenie techniczne dotyczy konkretnego elementu. Sprawdź pozostałe warunki i wydaj odpowiedni komunikat zgodnie z procedurą.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Podział odpowiedzialności"
+        },
+        {
+          "title": "Korzystający ze strzelnicy",
+          "text": "Korzystający respektuje zasady, wykonuje polecenia i reaguje na zagrożenia. Podpis jednej osoby za grupę nie realizuje indywidualnych oświadczeń.\n\nKierownik przynosi zbiorczą listę. Do czego służy? Do organizacji obecności. Dopilnuj wymaganych wpisów i indywidualnego potwierdzenia. Ustal oddzielnie z obiektem zasady udziału małoletnich.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Podział odpowiedzialności"
+        },
+        {
+          "title": "Osoba towarzysząca",
+          "text": "Gość pozostaje w miejscu wskazanym przez prowadzącego. Uwzględnij ochronę słuchu i wzroku także u obserwatorów.\n\nCzy zgoda zawodnika na zdjęcie pozwala widzowi podejść na stanowisko? Nie, granice dostępu pozostają w mocy. Wskaż dozwolone miejsce. Zgoda na zdjęcie, ochrona wizerunku i dostęp do stref to osobne sprawy.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Podział odpowiedzialności"
+        },
+        {
+          "title": "Książka rejestru pobytu",
+          "text": "Porównaj formularz z aktualnym wzorcem. Ustal imię, nazwisko, dane zależne od posiadania pozwolenia oraz wymagane potwierdzenie podpisem.\n\nCo przewiduje wzorzec w odpowiedniej rubryce dla korzystającego bez pozwolenia? Adres miejsca zamieszkania. Nie wymyślaj numeru dokumentu. Wskaż właściwą rubrykę, chroniąc wpisy innych osób przed wglądem.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Dokumentacja i ochrona danych"
+        },
+        {
+          "title": "Oświadczenie korzystającego",
+          "text": "Najpierw udostępnij regulamin i przepisy bezpieczeństwa. Zapewnij możliwość zadawania pytań. Podpis nie zwalnia prowadzącego z nadzoru.\n\nPo podpisaniu wpisu uczestnik myli znaczenie STOP. Co dalej? Wrócić do odprawy i sprawdzić rozumienie. Wstrzymaj udział do poprawnej odpowiedzi. Poproś o opis reakcji na przykładzie, zamiast polegać na samej deklaracji.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Dokumentacja i ochrona danych"
+        },
+        {
+          "title": "Lista organizacyjna",
+          "text": "Oddziel informacje do planowania od ewidencji wymaganej przepisami. Nie przenoś adresów i numerów dokumentów do publicznego harmonogramu.\n\nCo wywiesić na tablicy z godzinami wejść? Godziny i symbole grup. Wersja bez danych uczestników pozwala odnaleźć termin bez ujawniania cudzych informacji. Nie fotografuj otwartej książki.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Dokumentacja i ochrona danych"
+        },
+        {
+          "title": "Notatka o zdarzeniu",
+          "text": "Użyj procedury obiektu. Oddziel własne obserwacje, relacje świadków i wnioski. Dokumentacja wewnętrzna nie zastępuje wymaganego alarmowania.\n\nKtóry wpis opisuje fakt? O 11.04 usłyszałem STOP z miejsca dla gości. Podaj moment i źródło wiadomości oraz decyzję. Przypisywanie intencji bez dowodów utrudnia odtworzenie przebiegu.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Dokumentacja i ochrona danych"
+        },
+        {
+          "title": "Plan strzelnicy",
+          "text": "Porównaj plan z rzeczywistością. Zlokalizuj drogi opuszczenia miejsca, wyposażenie ratunkowe i sposób alarmowania. Wskaż punkt zbiórki.\n\nRemont zamknął korytarz z planu. Co poprzedza wejście grupy? Potwierdzenie bezpiecznej drogi z zarządcą. Sprawdź dopuszczone przejście przed odprawą i poproś o poprawę oznakowania. Nie przekraczaj zamkniętych stref.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Przegląd obiektu przed zajęciami"
+        },
+        {
+          "title": "Granice dostępu",
+          "text": "Zweryfikuj oznaczenia, bariery i kontrolę wejść. Prześledź drogę nowej osoby od recepcji do miejsca oczekiwania.\n\nNaprawiono zerwaną barierę, ale ktoś mógł przejść. Co dalej? Utrzymać przerwę do sprawdzenia strefy. Przywrócenie bariery zapobiega kolejnym wejściom. Nadal trzeba potwierdzić, że nikt nie znalazł się po drugiej stronie.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Przegląd obiektu przed zajęciami"
+        },
+        {
+          "title": "Warunki obserwacji",
+          "text": "Sprawdź, czy widać wszystkie potrzebne odcinki i reakcje ludzi. Widoczność jednego stanowiska nie daje kontroli nad całą przestrzenią.\n\nGrupa widzi prowadzącego, ale on przestaje widzieć jej część. Co robi? Przerywa i przywraca możliwość nadzoru. Zmień organizację w dopuszczalny sposób i ponów sprawdzenie. Jeżeli problem pozostaje, odwołaj tę część programu.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Przegląd obiektu przed zajęciami"
+        },
+        {
+          "title": "Warunki słyszalności",
+          "text": "Przed praktyką sprawdź odbiór sygnałów w różnych miejscach. Uzgodnij zgodne z procedurą sygnały pomocnicze.\n\nPo czym poznasz odbiór właściwego komunikatu przez ostatni rząd? Poprawnie odtwarza treść i znaczenie. Sama reakcja na dźwięk nie wykazuje zrozumienia. Popraw komunikację i powtórz próbę. Nie zdejmuj ochronników w hałasie.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Przegląd obiektu przed zajęciami"
+        },
+        {
+          "title": "Podejrzenie nietrzeźwości",
+          "text": "Wstrzymaj udział i włącz obsługę. Opisz widoczne zachowanie bez pochopnego orzekania przyczyny. Zataczanie się może też wynikać z choroby.\n\nUczestnik nagle mówi niewyraźnie i słabnie. Priorytet? Zabezpieczenie grupy i pilna pomoc medyczna. Nagła zmiana mowy i sprawności może oznaczać udar. Wezwij 112 i podaj czas ostatniego prawidłowego kontaktu.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Ocena gotowości grupy"
+        },
+        {
+          "title": "Zmęczenie",
+          "text": "Obserwuj czas reakcji i powtarzalność pomyłek. Umożliwiaj zgłoszenie potrzeby odpoczynku bez presji ukończenia programu.\n\nPo przerwie osoba nadal myli sygnały. Co wybierasz? Wycofanie z tej części zajęć. Ustal bezpieczne miejsce i potrzebną pomoc. Dawny wynik nie potwierdza dzisiejszej gotowości.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Ocena gotowości grupy"
+        },
+        {
+          "title": "Bariera językowa",
+          "text": "Ustal język odprawy, zapewnij potrzebny przekład i sprawdź samodzielny odbiór sygnałów. Alarm wymaga reakcji bez czekania na tłumacza.\n\nJak ocenić gotowość po przetłumaczonej odprawie? Próbą samodzielnej reakcji w bezpiecznych warunkach. Jeśli gość nadal czeka na przekład, pozostań przy ćwiczeniach słownych poza praktyką.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Ocena gotowości grupy"
+        },
+        {
+          "title": "Potrzeba dostosowania",
+          "text": "Zapytaj o potrzebne wsparcie. Sprawdź dozwolone sygnały wzrokowe i możliwość stałego kontaktu. Nie oceniaj gotowości po wyglądzie.\n\nCzy próba sygnału wzrokowego w recepcji wystarczy? Trzeba sprawdzić miejsca zajęć. Jeśli zmiana miejsca uniemożliwia odbiór, zmień warunki lub zakres udziału. Zrób to przed rozpoczęciem.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Ocena gotowości grupy"
+        },
+        {
+          "title": "Obecność opiekuna",
+          "text": "Wzorzec wiąże pobyt dzieci z opieką rodziców lub opiekunów. Sprawdź wymagania organizatora i regulamin strzelnicy.\n\nRodzic wychodzi po zostawieniu kartki ze zgodą. Co ustalić? Kto przejmuje rzeczywistą opiekę zgodnie z zasadami. Sama kartka nie zapewnia nadzoru. Bez uzgodnionego przejęcia opieki nie pozostawiaj dziecka w grupie.",
+          "source": "Do dalszej nauki · Ochrona małoletnich · art. 21, 22b i 22c",
+          "img": null,
+          "topic": "Małoletni i goście"
+        },
+        {
+          "title": "Ochrona małoletnich",
+          "text": "Ustal osobę przyjmującą zgłoszenia i sprawdź z organizatorem wymagania wobec kadry. Zgoda na udział nie zwalnia z tych obowiązków.\n\nDziecko zgłasza lęk przed dorosłym. Co zrobisz? Zapewnię bezpieczeństwo i uruchomię procedurę. Wysłuchaj bez przesłuchiwania, zapisz słowa i zgłoś według standardów. W bezpośrednim zagrożeniu dzwoń na 112.",
+          "source": "Do dalszej nauki · Ochrona małoletnich · art. 21, 22b i 22c",
+          "img": null,
+          "topic": "Małoletni i goście"
+        },
+        {
+          "title": "Nadzór nad widownią",
+          "text": "Widzom również pokaż granice i sposób alarmowania. Ustal, kto przyjmie spóźnionych bez odciągania prowadzącego od nadzoru.\n\nRodzic na widowni chce wejść na stanowisko dziecka. Co robi? Zgłasza potrzebę prowadzącemu. Opieka nad dzieckiem nie uchyla ograniczeń strefy. W razie potrzeby zorganizuj pomoc po bezpiecznym przerwaniu.",
+          "source": "Do dalszej nauki · Ochrona małoletnich · art. 21, 22b i 22c",
+          "img": null,
+          "topic": "Małoletni i goście"
+        },
+        {
+          "title": "Przekazanie dziecka",
+          "text": "Ustal punkt odbioru, potwierdzenie upoważnienia i postępowanie przy spóźnieniu. Zachowaj opiekę do rzeczywistego przekazania.\n\nNieznany dorosły zna imię dziecka i zastępuje rodzica. Co teraz? Weryfikacja upoważnienia przy zachowaniu nadzoru. Użyj wcześniej ustalonego kanału kontaktu. Znajomość danych nie dowodzi uprawnienia do odbioru.",
+          "source": "Do dalszej nauki · Ochrona małoletnich · art. 21, 22b i 22c",
+          "img": null,
+          "topic": "Małoletni i goście"
+        },
+        {
+          "title": "Przedstawienie odpowiedzialnych",
+          "text": "Wskaż prowadzącego i osoby wspierające. Każdy może ostrzec o zagrożeniu, lecz o wznowieniu decyduje prowadzący.\n\nGrupa wskazuje dwie różne osoby jako upoważnione do wznowienia jednej osi. Co dalej? Wyjaśnić role przed startem. Poproś o wskazanie odpowiedzialnej osoby. Przy zmianie obsady powtórz ten element odprawy.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Skuteczna odprawa"
+        },
+        {
+          "title": "Omówienie granic",
+          "text": "Pokaż punkty w terenie, miejsca oczekiwania i przejścia wyłączone. Wyjaśnij sposób zgłoszenia potrzeby pomocy.\n\nJak wykryć posługiwanie się zapamiętaną, nieaktualną trasą? Poprosić o wskazanie dozwolonego przejścia. Po stwierdzeniu błędu zatrzymaj grupę przed granicą. Wyjaśnij zmianę i sprawdź odbiór także u innych.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Skuteczna odprawa"
+        },
+        {
+          "title": "Próba zrozumienia",
+          "text": "Przed częścią praktyczną przedstaw prostą sytuację słownie. Sprawdź przerwanie, zgłoszenie i warunek dalszych działań.\n\nJedna osoba odpowiada za wszystkich. Jak poznać wiedzę reszty? Indywidualne odpowiedzi na zmienione przypadki. Grupa może naśladować lidera bez zrozumienia. Nie zaczynaj praktyki bez potwierdzenia niezbędnych reakcji.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Skuteczna odprawa"
+        },
+        {
+          "title": "Odprawa uzupełniająca",
+          "text": "Spóźniony czeka w bezpiecznym miejscu. Zweryfikuj formalności, przeprowadź potrzebny instruktaż i sprawdź zrozumienie przed dołączeniem.\n\nGość prosi o objaśnienie za drzwiami czynnej sali. Jak zachować nadzór? Zapewnić właściwe wsparcie lub poczekać do przerwy. Nie podejmuj czynności, która uniemożliwia obserwację nadzorowanej grupy.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Skuteczna odprawa"
+        },
+        {
+          "title": "Sygnał STOP",
+          "text": "Na STOP każdy natychmiast przerywa strzelanie, utrzymuje bezpieczny kierunek, palec poza spustem i czeka na polecenia.\n\nWidz krzyczy STOP, lecz przyczyna jest niewidoczna. Co pierwsze? Natychmiast przerwać. Świadek może dostrzec zagrożenie niewidoczne dla innych. Ustal przyczynę po zatrzymaniu i w razie potrzeby ostrzeż sąsiednią oś.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Przerwanie i bezpieczne wznowienie"
+        },
+        {
+          "title": "Kontrola wykonania",
+          "text": "Obserwuj reakcje wszystkich. Przy braku reakcji zastosuj ustaloną metodę alarmowania i wsparcie, bez wchodzenia w strefę zagrożenia.\n\nDlaczego cisza po sygnale nie wystarcza? Nie potwierdza świadomej reakcji każdej osoby. Przed dalszymi zajęciami usuń przyczynę braku odbioru komunikatu i ponownie sprawdź łączność.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Przerwanie i bezpieczne wznowienie"
+        },
+        {
+          "title": "Usunięcie przyczyny",
+          "text": "Oddziel ustąpienie objawu od naprawy zabezpieczenia. Powrót gościa do swojej strefy nie naprawia otwartej bramy.\n\nGość wrócił, lecz bramy nie można zamknąć. Dlaczego utrzymać przerwę? Nadal możliwe jest wtargnięcie. Jeśli nie ma dopuszczonej alternatywy zabezpieczenia, pozostaw zagrożoną część nieczynną.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Przerwanie i bezpieczne wznowienie"
+        },
+        {
+          "title": "Zgoda na wznowienie",
+          "text": "Prowadzący potwierdza stan ludzi, stref, stanowisk i łączności. Następnie wydaje jednoznaczną komendę według procedury.\n\nSerwisant powiedział „gotowe”. Kto decyduje o kontynuacji? Prowadzący po sprawdzeniu warunków. Ustal zakres meldunku. Informacja o naprawie jednego elementu nie jest poleceniem dla grupy.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Przerwanie i bezpieczne wznowienie"
+        },
+        {
+          "title": "Przerwanie strzelania",
+          "text": "W przerwie wykonuj wyłącznie właściwe polecenia bezpieczeństwa. Samo przerwanie nie upoważnia do przekraczania linii.\n\nTelefon upadł przed linię. Czy po STOP można go od razu podnieść? Nie, potrzeba odrębnej zgody. Zgłoś potrzebę z bezpiecznego miejsca. Odzyskanie przedmiotu poczeka na właściwą procedurę.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Ruch podczas przerwy"
+        },
+        {
+          "title": "Kontrola stanowisk",
+          "text": "Dopilnuj wymaganych kontroli przed przejściem. Brak odgłosów lub puste stanowisko nie dowodzą zakończenia procedury.\n\nBrakuje potwierdzenia jednego stanowiska. Co teraz? Wstrzymać przejście i uzupełnić kontrolę. Ustal co się wydarzyło i zapewnij sprawdzenie przez właściwą osobę przed wydaniem zgody.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Ruch podczas przerwy"
+        },
+        {
+          "title": "Pobyt ludzi przy tarczach",
+          "text": "Po dopuszczeniu ruchu zapewnij nadzór w obu strefach. Wszyscy muszą wiedzieć o ludziach przed linią i zakazie samowolnych czynności przy sprzęcie.\n\nCzęść grupy nadal jest przy tarczach. Czy zgodzić się na poprawianie sprzętu na stanowisku? Nie, utrzymać ograniczenia. Powstrzymaj próbę manipulowania sprzętem, utrzymaj przerwę i przed dalszymi decyzjami ponownie sprawdź strefy.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Ruch podczas przerwy"
+        },
+        {
+          "title": "Rozliczenie powrotu",
+          "text": "Porównaj osoby z faktyczną grupą wychodzącą. Potwierdź opróżnienie całej strefy właściwą metodą.\n\nWyszło sześć osób, wróciło sześć, w tym nowy pracownik. Co wynika z rachunku? Brakuje potwierdzenia powrotu uczestnika. Zgodna liczba może oznaczać inny skład. Utrzymaj przerwę i ustal położenie brakującej osoby zgodnie z procedurą.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Ruch podczas przerwy"
+        },
+        {
+          "title": "Ochrona słuchu",
+          "text": "Włosy, nakrycie głowy i zauszniki mogą pogorszyć dopasowanie. Sprawdź równocześnie ochronę i odbiór poleceń.\n\nUczestnik odchyla muszlę, żeby słyszeć. Co poprawić? Komunikację i dopasowanie ochrony. Przerwij narażenie i w bezpiecznych warunkach ponów próbę z poprawnie założonymi ochronnikami.",
+          "source": "Do dalszej nauki · Państwowa Inspekcja Pracy · bezpieczeństwo i higiena",
+          "img": null,
+          "topic": "Ochrona zdrowia"
+        },
+        {
+          "title": "Ochrona oczu",
+          "text": "Zwykłe okulary korekcyjne nie muszą zapewniać wymaganej ochrony. Sprawdź właściwości, widoczność i stabilność.\n\nOkulary silnie parują. Co robisz? Przerywam udział i rozwiązuję problem poza narażeniem. Sprawdź widoczność sygnałów po korekcie. Nie pozwalaj odsłaniać oczu w strefie zagrożenia.",
+          "source": "Do dalszej nauki · Państwowa Inspekcja Pracy · bezpieczeństwo i higiena",
+          "img": null,
+          "topic": "Ochrona zdrowia"
+        },
+        {
+          "title": "Higiena po kontakcie z pyłem",
+          "text": "Pył może zawierać ołów. Oddziel miejsce jedzenia od strefy narażenia. Dokładnie umyj ręce i twarz zgodnie z zaleceniami obiektu.\n\nDlaczego żel alkoholowy nie wystarcza do usunięcia osadu ołowiu? Odkażanie nie zapewnia usunięcia metalu. Przed jedzeniem przejdź do czystej strefy po umyciu. Oddziel zabrudzone rzeczy, a sprzątanie pyłu pozostaw przeszkolonej obsłudze.",
+          "source": "Do dalszej nauki · Państwowa Inspekcja Pracy · bezpieczeństwo i higiena",
+          "img": null,
+          "topic": "Ochrona zdrowia"
+        },
+        {
+          "title": "Wentylacja",
+          "text": "Sprawdź gotowość instalacji z obsługą. Przy awarii przerwij zajęcia, wyprowadź ludzi zgodnie z procedurą i zapewnij pomoc źle czującym się osobom.\n\nPo alarmie nie czuć zapachu. Czy można wrócić? Dopiero po potwierdzeniu bezpieczeństwa. Szkodliwe zanieczyszczenia mogą nie mieć wyraźnego zapachu. Zaczekaj na wymaganą ocenę instalacji.",
+          "source": "Do dalszej nauki · Państwowa Inspekcja Pracy · bezpieczeństwo i higiena",
+          "img": null,
+          "topic": "Ochrona zdrowia"
+        },
+        {
+          "title": "Brak oczekiwanego strzału",
+          "text": "Przerwij, utrzymaj bezpieczny kierunek i palec poza spustem. Zasygnalizuj problem bez obracania broni. Czekaj na prowadzącego.\n\nKolega chce podejść i szybko sprawdzić problem. Co robisz? Zatrzymuję go i stosuję procedurę obiektu. Zabezpiecz otoczenie. Nie dopuszczaj do samodzielnych prób naprawy. Nie ma podstaw do uznania ciszy za dowód bezpieczeństwa.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Nieprawidłowości na stanowisku"
+        },
+        {
+          "title": "Nietypowy odgłos",
+          "text": "Odmienny dźwięk może wskazywać nieprawidłowość. Zatrzymaj działanie, zgłoś obserwację i wyłącz sprzęt z użytkowania do właściwej oceny.\n\nJak potwierdzić bezpieczeństwo po nietypowym odgłosie? Oceną właściwej osoby przed użyciem. Odróżniaj przypuszczenie od zweryfikowanego stanu. Nie sprawdzaj usterki drogą kolejnej próby.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Nieprawidłowości na stanowisku"
+        },
+        {
+          "title": "Upuszczenie broni",
+          "text": "Ostrzeż, przerwij zajęcia i zachowaj dystans. Gwałtowne próby chwytania lub podnoszenia grożą utratą kontroli.\n\nWidz chce podać upuszczoną broń. Co robisz? Powstrzymuję ruch i zabezpieczam sytuację. Odsuń postronnych w bezpieczny sposób. Dalsze postępowanie powierz właściwej osobie zgodnie z procedurą.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Nieprawidłowości na stanowisku"
+        },
+        {
+          "title": "Utrata bezpiecznego kierunku",
+          "text": "Natychmiast ostrzeż i zatrzymaj strzelanie. Nie wchodź na linię zagrożenia. Zapewnij wykonanie właściwych poleceń i sprawdź stan pozostałych.\n\nPo niebezpiecznym obrocie uczestnik przeprasza. Co decyduje o dalszym udziale? Regulamin i ocena ryzyka. Odnotuj fakty i zastosuj zasady obiektu. Niepewność co do bezpieczeństwa wyklucza powrót do praktyki.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Nieprawidłowości na stanowisku"
+        },
+        {
+          "title": "Zakres odpowiedzialności",
+          "text": "Nazwij odpowiedzialnych za poszczególne części obiektu. Wskaż strefy wspólne i sposób alarmowania obu grup.\n\nObie grupy przypisują nadzór nad przejściem sąsiadom. Co teraz? Uzgodnić obsadę przed użyciem. Potwierdź nadzór nad przejściem i przekaż obu grupom tę samą informację.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Kilka osi i zmiana dyżuru"
+        },
+        {
+          "title": "Łączność prowadzących",
+          "text": "Uzgodnij kanał podstawowy i awaryjny. Podawaj adresata, miejsce i oczekiwane działanie. Poproś o powtórzenie treści.\n\nRadio milczy po prośbie o zgodę na wspólne przejście. Co to oznacza? Brak potwierdzenia. Skorzystaj z kanału zastępczego. Nie rozpoczynaj działania zależnego od sąsiada do chwili potwierdzenia.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Kilka osi i zmiana dyżuru"
+        },
+        {
+          "title": "Współzależność stref",
+          "text": "Sprawdź na planie i z obsługą, które decyzje wymagają potwierdzenia kilku osób. Odległość stanowisk nie przesądza o niezależności dróg.\n\nDrogę kontrolują dwie grupy, gotowa jest jedna. Czy wejść? Poczekać na potwierdzenia obu stron. Ogranicz zgodę do potwierdzonego zakresu. Lokalna gotowość nie gwarantuje bezpieczeństwa całej trasy.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Kilka osi i zmiana dyżuru"
+        },
+        {
+          "title": "Przekazanie dyżuru",
+          "text": "Zaplanuj bezpieczną przerwę. Sprawdź następcę, przekaż stan stref, liczbę osób, ograniczenia i otwarte problemy. Poinformuj grupę o zmianie.\n\nNastępca napisał „jestem na parkingu”. Kiedy możesz odejść? Po rzeczywistym przejęciu nadzoru. Zapewnij ciągłość. Jeśli następca nie przejął funkcji, pozostań albo bezpiecznie zakończ zajęcia.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Kilka osi i zmiana dyżuru"
+        },
+        {
+          "title": "Dokładne miejsce",
+          "text": "Przygotuj nazwę, adres, gminę, opis wjazdu i lokalizację wewnątrz. Przy współrzędnych podaj, czego dotyczą.\n\nDzwonisz z recepcji, ranny leży w innym budynku. Co podajesz? Oba miejsca z wyjaśnieniem. Wyraźnie wskaż położenie rannego i sposób dojścia. Adres zgłaszającego może kierować pomoc w złe miejsce.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Alarm i wezwanie służb"
+        },
+        {
+          "title": "Charakter zagrożenia",
+          "text": "W nagłym zagrożeniu dzwoń na 112. Podaj stan poszkodowanych w zakresie własnej wiedzy i fakt, że to strzelnica. Opisz bezpieczeństwo dostępu.\n\nStan drugiej osoby nieznany. Kiedy zadzwonić? Od razu, zaznaczając niewiadome. Nie zwlekaj, aby zebrać komplet danych. Odpowiadaj na pytania operatora i przekazuj istotne zmiany.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Alarm i wezwanie służb"
+        },
+        {
+          "title": "Przydział zadań",
+          "text": "Skieruj polecenie do konkretnej osoby i odbierz potwierdzenie. Rozdziel nadzór nad ludźmi, alarmowanie i pomoc według dostępnych możliwości.\n\nJak upewnić się, że alarm zgłoszono? Odebrać potwierdzenie połączenia od wyznaczonej osoby. Jeśli kilka osób poszło po sprzęt i nikt nie dzwoni, natychmiast wyznacz dzwoniącego albo zadzwoń sam.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Alarm i wezwanie służb"
+        },
+        {
+          "title": "Dojazd zespołu",
+          "text": "Udrożnij dojazd bez narażania ludzi. Osoba kierująca służby musi znać drogę i ograniczenia dostępu. Utrzymaj pomoc przy rannym.\n\nBrama właśnie została zablokowana. Co aktualizujesz? Dojazd u dyspozytora i miejsce naprowadzania. Przekaż uzgodnioną alternatywę i bezpiecznie zmień położenie osoby odbierającej zespół.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Alarm i wezwanie służb"
+        },
+        {
+          "title": "Bezpieczeństwo ratownika",
+          "text": "Natychmiast zaalarmuj, przerwij niebezpieczną aktywność i wezwij pomoc. Przed podejściem potwierdź bezpieczny dostęp.\n\nCzy widoczność rannego dowodzi bezpiecznego dojścia? Nie, potrzebna ocena zagrożeń. Jeżeli niebezpieczeństwo trwa, ostrzeż innych, powiadom służby i koordynuj bezpieczny dostęp. Nie wysyłaj kolejnej osoby w zagrożenie.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc na strzelnicy"
+        },
+        {
+          "title": "Silny krwotok zewnętrzny",
+          "text": "Zapewnij wezwanie 112 i mocno uciskaj przez opatrunek lub czysty materiał. Użyj dostępnych rękawic. Nie wyjmuj wbitego przedmiotu, uciskaj wokół niego.\n\nCo przekazać po zastosowaniu opaski uciskowej na kończynę? Miejsce, czas założenia i efekt. Gdy ucisk nie tamuje zagrażającego życiu krwotoku z kończyny, postępuj według przeszkolenia i dyspozytora. Założonej opaski nie luzuj samodzielnie.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc na strzelnicy"
+        },
+        {
+          "title": "Brak prawidłowego oddechu",
+          "text": "Przy braku reakcji wezwij pomoc na głośniku. Udrożnij drogi oddechowe i oceń oddech do 10 sekund. Przy braku prawidłowego oddechu rozpocznij RKO i poproś o AED.\n\nAED nie zalecił wyładowania, nadal brak prawidłowego oddechu. Co dalej? Wznowić RKO według poleceń. Podczas analizy i wyładowania nikt nie dotyka rannego. Brak wskazania do wyładowania nie oznacza powrotu prawidłowego oddychania.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc na strzelnicy"
+        },
+        {
+          "title": "Przekazanie poszkodowanego",
+          "text": "Podaj zdarzenie, czas, zaobserwowane objawy, działania i skutek. Oddziel informacje z drugiej ręki od pewnych obserwacji.\n\nCzy samo wejście ratownika kończy uciski? Nie, kontynuuj do przejęcia lub polecenia. Inna osoba może przekazać informacje bez przerywania prowadzonej pomocy. Wykonuj polecenia zespołu.",
+          "source": "Do dalszej nauki · Polska Rada Resuscytacji",
+          "img": null,
+          "topic": "Pierwsza pomoc na strzelnicy"
+        },
+        {
+          "title": "Pożar lub zadymienie",
+          "text": "Ostrzeż, przerwij zajęcia, powiadom służby i realizuj plan ewakuacji. Poinformuj ratowników o charakterze obiektu i szczególnych zagrożeniach.\n\nDym odcina zwykłe wyjście. Co wybrać? Bezpieczną alternatywę z planu. Nie prowadź ludzi przez dym ani nie wracaj po sprzęt. Kieruj do miejsca zbiórki i rozlicz obecność.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Ewakuacja i zakłócenia"
+        },
+        {
+          "title": "Zanik zasilania",
+          "text": "Zatrzymaj zajęcia. Ustal, czy można bezpiecznie pozostać. W razie potrzeby wdroż ewakuację, rozpoznając drogę i utrzymując kontrolę ludzi.\n\nŚwiatła wróciły, wentylacja nadal alarmuje. Co z zajęciami? Pozostają wstrzymane. Powrót jednego systemu nie dowodzi sprawności pozostałych. Sprawdź z obsługą wszystkie potrzebne instalacje.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Ewakuacja i zakłócenia"
+        },
+        {
+          "title": "Zagrożenie pogodowe",
+          "text": "Sprawdź prognozę i czas dotarcia do bezpiecznego budynku. Po grzmocie przerwij zgodnie z planem. Otwarta wiata nie daje ochrony solidnego budynku.\n\nDeszcz ustał, grzmoty trwają. Co robisz? Utrzymuję schronienie i przerwę. Nie uzależniaj powrotu od opadów. Po burzy zweryfikuj pogodę, szkody, drożność tras i infrastrukturę.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Ewakuacja i zakłócenia"
+        },
+        {
+          "title": "Brak osoby na zbiórce",
+          "text": "Porównaj obecność z listami, uwzględniając gości, obsługę i wcześniejsze wyjścia. Nie wysyłaj uczestników do zagrożonej strefy.\n\nŚwiadek sądzi, że kolega odjechał. Jak zgłosić? Jako niepotwierdzoną informację. Przekaż służbom niepewność i zaktualizuj meldunek natychmiast po wiarygodnym potwierdzeniu.",
+          "source": "Do dalszej nauki · Numer alarmowy 112",
+          "img": null,
+          "topic": "Ewakuacja i zakłócenia"
+        },
+        {
+          "title": "Jednoznaczne polecenie",
+          "text": "Najpierw zatrzymaj zagrożenie ustalonym sygnałem. Potem krótko wskaż adresata i oczekiwane zachowanie. Sprawdź wykonanie.\n\nJak poprawić niejasne „uważajcie”? Nazwać adresata i działanie. Zamiast nieokreślonej przestrogi wskaż grupę i granicę, której nie wolno przekroczyć. Wyjaśnienie podaj po zabezpieczeniu.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Reakcja na naruszenia"
+        },
+        {
+          "title": "Odmowa zastosowania się",
+          "text": "Utrzymaj przerwę i wezwij obsługę. Wzorzec przewiduje usunięcie naruszającego regulamin. Nie podejmuj ryzykownej konfrontacji.\n\nOsoba grozi innym i ignoruje polecenia. Priorytet? Ochrona ludzi i wezwanie pomocy. Zadbaj o dystans i bezpieczeństwo. Przy bezpośrednim zagrożeniu dzwoń na 112 bez czekania na zakończenie dyskusji.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Reakcja na naruszenia"
+        },
+        {
+          "title": "Presja grupy",
+          "text": "Powstrzymaj wyśmiewanie alarmującego. Oczekuj zgłoszeń ryzyka i wyjaśnij, że prowadzący weryfikuje przyczynę przerwy.\n\nJak reagować na niepotwierdzony alarm w dobrej wierze? Docenić zgłoszenie i wyjaśnić przyczynę. Omów, co zmyliło świadka i jak zmienić oznaczenia. Odróżnij pomyłkę od świadomego łamania zasad.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Reakcja na naruszenia"
+        },
+        {
+          "title": "Rozmowa po interwencji",
+          "text": "Wybierz spokojne miejsce, zachowując nadzór nad grupą. Opisz zachowanie i skutek. Zapytaj, jak uczestnik zrozumiał komunikat.\n\nKursant pomylił dwie instrukcje. Co jeszcze sprawdzisz? Jak odebrali je inni. Niejasność może dotyczyć całej grupy. Usuń jej przyczynę, stosując jednocześnie wymagane konsekwencje naruszenia.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Reakcja na naruszenia"
+        },
+        {
+          "title": "Zdarzenie potencjalnie wypadkowe",
+          "text": "Zarejestruj zdarzenie według procedury. Ustal, które zabezpieczenie zawiodło i co zapobiegło wypadkowi. Sprawdź poprawkę.\n\nJak zweryfikować nową tablicę po pomyłce widza? Poprosić o odczyt nową osobę. Autor zna zamysł tablicy. Osoba nieznająca obiektu lepiej ujawni mylące oznaczenie.",
+          "source": "Do dalszej nauki · Urząd Ochrony Danych Osobowych",
+          "img": null,
+          "topic": "Zdarzenia i prywatność"
+        },
+        {
+          "title": "Zabezpieczenie miejsca",
+          "text": "Najpierw ratuj i alarmuj. Zgodnie z poleceniami służb ogranicz dostęp, zaniechaj porządkowania i zbędnego przemieszczania przedmiotów.\n\nDla ratowania przesunięto przeszkodę. Co dalej? Opisać fakt i powód służbom. Konieczną zmianę opisz z czasem i osobą. Nie próbuj odtwarzać pierwotnego układu dla fotografii.",
+          "source": "Do dalszej nauki · Urząd Ochrony Danych Osobowych",
+          "img": null,
+          "topic": "Zdarzenia i prywatność"
+        },
+        {
+          "title": "Relacja świadka",
+          "text": "Oddziel informacje własne od cudzego przekazu. Zachowaj źródło zgodnie z procedurą. Nie sugeruj odpowiedzi.\n\nŚwiadkowie podają 10.02 i 10.06. Jak zapisać? Obie godziny z ich źródłami. Rozbieżność może wynikać z różnych zegarów. Wyliczona średnia tworzyłaby pozorną dokładność.",
+          "source": "Do dalszej nauki · Urząd Ochrony Danych Osobowych",
+          "img": null,
+          "topic": "Zdarzenia i prywatność"
+        },
+        {
+          "title": "Ograniczenie dostępu do danych",
+          "text": "Dokumenty przekazuj uprawnionym osobom we właściwym zakresie i kanałem. Do omówienia profilaktycznego nie potrzeba danych medycznych identyfikujących osobę.\n\nCzy usunięcie nazwiska zawsze anonimizuje opis? Nie, szczegóły mogą wskazać człowieka. Data, stanowisko i rzadki uraz mogą wystarczyć do identyfikacji. Zmień również zbędne szczegóły pośrednie.",
+          "source": "Do dalszej nauki · Urząd Ochrony Danych Osobowych",
+          "img": null,
+          "topic": "Zdarzenia i prywatność"
+        },
+        {
+          "title": "Zakończenie na stanowiskach",
+          "text": "Zapowiedz koniec, przeprowadź wymagane kontrole i wydaj odpowiednie zgody. Upewnij się, że każda osoba została rozliczona.\n\nKiedy kolejna grupa może przejąć miejsca? Po kontrolach i uzgodnionym przekazaniu. Koniec rezerwacji nie kończy automatycznie nadzoru. Następna grupa pozostaje w miejscu oczekiwania.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Zamknięcie zajęć"
+        },
+        {
+          "title": "Rozliczenie powierzonego mienia",
+          "text": "Wspólnie z upoważnioną obsługą porównaj stan rzeczywisty z dokumentacją. Przy niezgodności zabezpiecz sytuację. Nie potwierdzaj fikcyjnej zgodności.\n\nBrakuje powierzonej broni. Co teraz? Natychmiastowa procedura utraty i powiadomienia. Podejrzenie utraty broni wymaga niezwłocznej reakcji i właściwych powiadomień. Nie czekaj na kolejny dyżur.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Zamknięcie zajęć"
+        },
+        {
+          "title": "Przekazanie usterki",
+          "text": "Opisz miejsce, objaw i zakres ograniczenia. Potwierdź przyjęcie zgłoszenia i uprzedź kolejną zmianę.\n\nCzy termin naprawy wystarcza do ponownego udostępnienia miejsca? Potrzebne jest potwierdzenie usunięcia usterki. Dyżurni muszą wiedzieć, jakie ograniczenie trwa, kto może je odwołać i jakie potwierdzenie jest potrzebne.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Zamknięcie zajęć"
+        },
+        {
+          "title": "Ocena skuteczności poprawki",
+          "text": "Ustal odpowiedzialnego, termin i mierzalny warunek poprawy. Zapisz wyniki i wprowadź dalszą zmianę, jeśli problem pozostaje.\n\nCo potwierdzi rozwiązanie problemu słyszalności? Próba z każdym w jego warunkach. Brak skarg słabo mierzy odbiór. Sprawdź rozpoznanie komunikatu przed praktyką, w tym w najdalszym miejscu.",
+          "source": "Do dalszej nauki · Wzorcowy regulamin strzelnic z późniejszymi zmianami",
+          "img": null,
+          "topic": "Zamknięcie zajęć"
+        },
+        {
+          "title": "Decyzja o otwarciu",
+          "text": "O 8.00 instruktor przywozi grupę, rezerwacja ważna, brak potwierdzenia obsady prowadzącego. Nie rozpoczynaj praktyki. Sprawdź obsadę i warunki.\n\nO 8.15 prowadzący dotarł, grupa ominęła odprawę. Co dalej? Odprawa i sprawdzenie gotowości. Rozwiązanie jednego problemu nie kończy weryfikacji. Dokończ formalności, instruktaż i próbę odbioru sygnałów.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Symulacja pełnego dyżuru"
+        },
+        {
+          "title": "Decyzja o zatrzymaniu",
+          "text": "O 9.10 przerwij, potwierdź reakcję grupy i zabezpiecz dostęp. Ustal, czy problem obejmuje sąsiednią część obiektu.\n\nKtóry meldunek to domysł? To prawdopodobnie cień. Nie zdejmuj ograniczeń na podstawie domysłu. Uzyskaj potwierdzenie właściwą metodą bez wysyłania przypadkowych osób.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Symulacja pełnego dyżuru"
+        },
+        {
+          "title": "Decyzja o niewznawianiu",
+          "text": "O 9.25 teren jest pusty, ale bramka uszkodzona i brak dopuszczonej alternatywy. Wyłącz zagrożony obszar. Zmień plan z zarządcą.\n\nCo można zaproponować przy zamkniętej osi? Analizę przypadku w bezpiecznej sali po zapewnieniu dozoru. Przed przeniesieniem grupy ustal, kto pilnuje zamkniętej części. Teoria nie może odciągać od obowiązkowego nadzoru.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Symulacja pełnego dyżuru"
+        },
+        {
+          "title": "Decyzja o zamknięciu sprawy",
+          "text": "Po dyżurze zbierz fakty i wyznacz odpowiedzialnego. Koniec zajęć, naprawa i ocena działań zapobiegawczych mogą przypadać w różnych terminach.\n\nBrama naprawiona, zmiennicy nie poznali nowych zasad. Czego brakuje? Wdrożenia zmiany w całym zespole. Sprawdź naprawę i znajomość nowych ustaleń. Zamknij zadania z datą i wynikiem kontroli.",
+          "source": "Do dalszej nauki · Ogólne zasady bezpieczeństwa PZSS",
+          "img": null,
+          "topic": "Symulacja pełnego dyżuru"
+        }
+      ],
+      "cards": [
+        {
+          "prompt": "Co potwierdza kwalifikacje sportowe w objętych dokumentem dyscyplinach?",
+          "answers": [
+            "Patent strzelecki",
+            "Licencja zawodnicza",
+            "Pozwolenie na broń",
+            "Przeszkolenie prowadzącego"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 0,
+          "topic": "Od patentu do prowadzenia zajęć",
+          "info": "Patent dotyczy uprawiania sportu strzeleckiego. Odpowiedzialność za innych wymaga osobnego sprawdzenia przygotowania.",
+          "img": null
+        },
+        {
+          "prompt": "Zwycięzca zawodów ma tylko patent. Co z zastępstwem prowadzącego?",
+          "answers": [
+            "Wystarczy najwyższy wynik",
+            "Decyduje głosowanie uczestników",
+            "Zweryfikować odrębne wymagania",
+            "Wystarczy patent w trzech dyscyplinach"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 0,
+          "topic": "Od patentu do prowadzenia zajęć",
+          "info": "Zanim powierzysz funkcję, sprawdź przeszkolenie i obsadę. Jeśli brakuje właściwej osoby, wstrzymaj zajęcia.",
+          "img": null
+        },
+        {
+          "prompt": "Który dokument dotyczy uczestnictwa zawodnika we współzawodnictwie PZSS?",
+          "answers": [
+            "Patent strzelecki",
+            "Pozwolenie na broń",
+            "Przeszkolenie prowadzącego",
+            "Licencja zawodnicza"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 1,
+          "topic": "Od patentu do prowadzenia zajęć",
+          "info": "Rozdziel warunki startu od dopuszczenia do nadzoru. Rejestracja zawodnika odpowiada na inne pytanie niż weryfikacja kadry.",
+          "img": null
+        },
+        {
+          "prompt": "Zawodnik jest na liście startowej. Co przesądza o dopuszczeniu do obsługi?",
+          "answers": [
+            "Sama ważność licencji zawodniczej",
+            "Wymagania danej funkcji",
+            "Liczba konkurencji",
+            "Kolejność zgłoszeń"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 1,
+          "topic": "Od patentu do prowadzenia zajęć",
+          "info": "Przygotuj osobne listy wymagań dla startujących i kadry. Ta sama osoba wymaga weryfikacji w każdej roli.",
+          "img": null
+        },
+        {
+          "prompt": "Która decyzja administracyjna dotyczy posiadania broni w określonym zakresie?",
+          "answers": [
+            "Patent strzelecki",
+            "Licencja zawodnicza",
+            "Pozwolenie na broń",
+            "Przeszkolenie prowadzącego"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 2,
+          "topic": "Od patentu do prowadzenia zajęć",
+          "info": "Posiadanie broni i prowadzenie strzelania to różne kwestie. Sprawdź, jaki zakres uprawnienia rzeczywiście wynika z dokumentu.",
+          "img": null
+        },
+        {
+          "prompt": "Czy wyjątek z art. 11 pkt 2 pozwala gościowi zabrać broń do domu?",
+          "answers": [
+            "Nie, dotyczy używania w określonym miejscu i celu",
+            "Tak, po podpisie",
+            "Tak, za ustną zgodą kolegi",
+            "Tak, po zakończeniu rezerwacji"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 2,
+          "topic": "Od patentu do prowadzenia zajęć",
+          "info": "Wyjątek dotyczy używania broni w celach sportowych, szkoleniowych lub rekreacyjnych na strzelnicy spełniającej warunki ustawy. Nie rozszerzaj go na inne czynności.",
+          "img": null
+        },
+        {
+          "prompt": "Czego dotyczy wymaganie przygotowania z prowadzenia strzelania i pomocy medycznej we wzorcu?",
+          "answers": [
+            "Patent strzelecki",
+            "Przeszkolenie prowadzącego",
+            "Licencja zawodnicza",
+            "Pozwolenie na broń"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 3,
+          "topic": "Od patentu do prowadzenia zajęć",
+          "info": "Sprawdź aktualną definicję prowadzącego, zakres przeszkolenia oraz wskazane podmioty. Porównaj dokument ukończenia z wymaganiami.",
+          "img": null
+        },
+        {
+          "prompt": "Kurs online obiecuje uprawnienia po quizie. Co zweryfikujesz?",
+          "answers": [
+            "Liczbę gwiazdek",
+            "Tytuł reklamy",
+            "Samą liczbę pytań",
+            "Podmiot, program i podstawę wydania dokumentu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 3,
+          "topic": "Od patentu do prowadzenia zajęć",
+          "info": "Zapytaj o praktykę, sprawdzian i rodzaj dokumentu. Fiszka wspiera przygotowanie teoretyczne. Nie nadaje uprawnień.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie sprawdzisz zasady dotyczące strzelnic w art. 45–47?",
+          "answers": [
+            "Wzorcowy regulamin strzelnic",
+            "Ustawa o broni i amunicji",
+            "Regulamin danej strzelnicy",
+            "Regulamin zawodów"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 4,
+          "topic": "Źródła wymagań na obiekcie",
+          "info": "Odszukaj przepisy o miejscu używania broni do treningów, wymaganiach wobec obiektu i zatwierdzeniu regulaminu. Sprawdź tekst obowiązujący.",
+          "img": null
+        },
+        {
+          "prompt": "Wynajęta oś zamknięta. Czy zgoda właściciela łąki wystarczy do przeniesienia tam treningu strzeleckiego?",
+          "answers": [
+            "Tak, gdy grupa jest mała",
+            "Tak, po podpisach",
+            "Tak, z instruktorem",
+            "Nie, wymagany jest właściwy obiekt"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 4,
+          "topic": "Źródła wymagań na obiekcie",
+          "info": "Własność gruntu nie czyni z niego strzelnicy. Odwołaj tę część zajęć i zorganizuj legalny obiekt.",
+          "img": null
+        },
+        {
+          "prompt": "Co stanowi ogólnopolski wzorzec w załączniku do rozporządzenia MSWiA?",
+          "answers": [
+            "Wzorcowy regulamin strzelnic",
+            "Ustawa o broni i amunicji",
+            "Regulamin danej strzelnicy",
+            "Regulamin zawodów"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 5,
+          "topic": "Źródła wymagań na obiekcie",
+          "info": "Wzorzec określa obowiązki prowadzącego i użytkowników. Pierwotny załącznik może mieć historyczne brzmienie.",
+          "img": null
+        },
+        {
+          "prompt": "Dwa wydruki zawierają różne definicje. Co porównać?",
+          "answers": [
+            "Daty wydrukowania",
+            "Popularność plików",
+            "Akty zmieniające i daty obowiązywania",
+            "Staż ich właścicieli"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 5,
+          "topic": "Źródła wymagań na obiekcie",
+          "info": "Sprawdź identyfikator aktu i późniejsze zmiany, m.in. nowelizację z 2002 r. Nowo dodany skan może pokazywać dawne przepisy.",
+          "img": null
+        },
+        {
+          "prompt": "Który dokument opisuje zatwierdzone zasady odwiedzanego obiektu?",
+          "answers": [
+            "Ustawa o broni i amunicji",
+            "Wzorcowy regulamin strzelnic",
+            "Regulamin zawodów",
+            "Regulamin danej strzelnicy"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 6,
+          "topic": "Źródła wymagań na obiekcie",
+          "info": "Regulamin konkretnej strzelnicy zatwierdza decyzją właściwy wójt, burmistrz lub prezydent miasta. Sprawdź także szczegóły dla używanej osi.",
+          "img": null
+        },
+        {
+          "prompt": "Tablica i dokument inaczej wskazują strefę gości. Co robisz?",
+          "answers": [
+            "Stosuję zwyczaj innego klubu",
+            "Wyjaśniam z zarządcą przed wejściem",
+            "Wybieram większe miejsce",
+            "Pozwalam wybrać gościom"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 6,
+          "topic": "Źródła wymagań na obiekcie",
+          "info": "Wstrzymaj wejście do uzgodnienia właściwych granic i usunięcia niejednoznaczności. Pokaż grupie miejsce w terenie.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie szukać trybu rozstrzygnięcia protestu sportowego podczas imprezy?",
+          "answers": [
+            "Ustawa o broni i amunicji",
+            "Wzorcowy regulamin strzelnic",
+            "Regulamin zawodów",
+            "Regulamin danej strzelnicy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 7,
+          "topic": "Źródła wymagań na obiekcie",
+          "info": "Reguły współzawodnictwa opisują ocenę i protesty. Przed wydarzeniem uzgodnij współpracę z sędziami.",
+          "img": null
+        },
+        {
+          "prompt": "Czas startu upływa podczas alarmu. Kto rozstrzyga wpływ przerwy na wynik?",
+          "answers": [
+            "Właściwa obsada sędziowska",
+            "Publiczność",
+            "Pierwszy startujący",
+            "Osoba zgłaszająca STOP"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 7,
+          "topic": "Źródła wymagań na obiekcie",
+          "info": "Utrzymaj przerwę i usuń zagrożenie. Zapisz moment przerwania i przekaż sprawę sędziom. Presja wyniku nie uzasadnia kontynuacji.",
+          "img": null
+        },
+        {
+          "prompt": "Kto wyznacza stanowiska i bezpieczne miejsce osobom towarzyszącym?",
+          "answers": [
+            "Zarządca obiektu",
+            "Korzystający ze strzelnicy",
+            "Prowadzący strzelanie",
+            "Osoba towarzysząca"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 8,
+          "topic": "Podział odpowiedzialności",
+          "info": "Prowadzący odpowiada za bezpieczeństwo użytkowników i osób towarzyszących. Musi znać skład grup, położenie ludzi i ograniczenia dostępu.",
+          "img": null
+        },
+        {
+          "prompt": "Przybyło więcej osób, niż możesz nadzorować. Co zmienić?",
+          "answers": [
+            "Wielkość grup lub harmonogram",
+            "Tylko długość odprawy",
+            "Kolejność podpisów",
+            "Wysokość opłaty"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 8,
+          "topic": "Podział odpowiedzialności",
+          "info": "Ponownie oceń obserwację, słyszalność i przestrzeń. Podziel wejścia lub ogranicz liczbę osób, jeśli warunki tego wymagają.",
+          "img": null
+        },
+        {
+          "prompt": "Do kogo zgłosić niesprawną instalację wymagającą przeglądu technicznego?",
+          "answers": [
+            "Prowadzący strzelanie",
+            "Zarządca obiektu",
+            "Korzystający ze strzelnicy",
+            "Osoba towarzysząca"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 9,
+          "topic": "Podział odpowiedzialności",
+          "info": "Ustal kontakt do obsługi technicznej. Przerwij niebezpieczne zajęcia. Oceny sprawności dokonuje osoba o odpowiednich kompetencjach.",
+          "img": null
+        },
+        {
+          "prompt": "Po potwierdzeniu naprawy co pozostaje przed wznowieniem?",
+          "answers": [
+            "Automatyczne wznowienie przez technika",
+            "Decyzja pierwszej gotowej osoby",
+            "Tylko zwrot za przestój",
+            "Ocena całej przestrzeni i grupy"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 9,
+          "topic": "Podział odpowiedzialności",
+          "info": "Potwierdzenie techniczne dotyczy konkretnego elementu. Sprawdź pozostałe warunki i wydaj odpowiedni komunikat zgodnie z procedurą.",
+          "img": null
+        },
+        {
+          "prompt": "Kto osobiście potwierdza zapoznanie się z regulaminem we wpisie użytkownika?",
+          "answers": [
+            "Korzystający ze strzelnicy",
+            "Prowadzący strzelanie",
+            "Zarządca obiektu",
+            "Osoba towarzysząca"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 10,
+          "topic": "Podział odpowiedzialności",
+          "info": "Korzystający respektuje zasady, wykonuje polecenia i reaguje na zagrożenia. Podpis jednej osoby za grupę nie realizuje indywidualnych oświadczeń.",
+          "img": null
+        },
+        {
+          "prompt": "Kierownik przynosi zbiorczą listę. Do czego służy?",
+          "answers": [
+            "Zastępuje osobiste oświadczenia",
+            "Zwalnia z odprawy",
+            "Do organizacji obecności",
+            "Upoważnia do przydziału miejsc"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 10,
+          "topic": "Podział odpowiedzialności",
+          "info": "Dopilnuj wymaganych wpisów i indywidualnego potwierdzenia. Ustal oddzielnie z obiektem zasady udziału małoletnich.",
+          "img": null
+        },
+        {
+          "prompt": "Kto jako widz pozostaje poza stanowiskami bez styczności z bronią?",
+          "answers": [
+            "Prowadzący strzelanie",
+            "Zarządca obiektu",
+            "Korzystający ze strzelnicy",
+            "Osoba towarzysząca"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 11,
+          "topic": "Podział odpowiedzialności",
+          "info": "Gość pozostaje w miejscu wskazanym przez prowadzącego. Uwzględnij ochronę słuchu i wzroku także u obserwatorów.",
+          "img": null
+        },
+        {
+          "prompt": "Czy zgoda zawodnika na zdjęcie pozwala widzowi podejść na stanowisko?",
+          "answers": [
+            "Tak, bez lampy",
+            "Nie, granice dostępu pozostają w mocy",
+            "Tak, dla członka klubu",
+            "Tak, jeśli zdjęcie jest bezpłatne"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 11,
+          "topic": "Podział odpowiedzialności",
+          "info": "Wskaż dozwolone miejsce. Zgoda na zdjęcie, ochrona wizerunku i dostęp do stref to osobne sprawy.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie prowadzący odnotowuje wymagane dane osób korzystających?",
+          "answers": [
+            "Oświadczenie korzystającego",
+            "Lista organizacyjna",
+            "Notatka o zdarzeniu",
+            "Książka rejestru pobytu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 12,
+          "topic": "Dokumentacja i ochrona danych",
+          "info": "Porównaj formularz z aktualnym wzorcem. Ustal imię, nazwisko, dane zależne od posiadania pozwolenia oraz wymagane potwierdzenie podpisem.",
+          "img": null
+        },
+        {
+          "prompt": "Co przewiduje wzorzec w odpowiedniej rubryce dla korzystającego bez pozwolenia?",
+          "answers": [
+            "Numer pozwolenia kolegi",
+            "Adres miejsca zamieszkania",
+            "Numer rezerwacji",
+            "Nazwę klubu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 12,
+          "topic": "Dokumentacja i ochrona danych",
+          "info": "Nie wymyślaj numeru dokumentu. Wskaż właściwą rubrykę, chroniąc wpisy innych osób przed wglądem.",
+          "img": null
+        },
+        {
+          "prompt": "Co użytkownik potwierdza podpisem w związku z zapoznaniem się z zasadami?",
+          "answers": [
+            "Książka rejestru pobytu",
+            "Lista organizacyjna",
+            "Oświadczenie korzystającego",
+            "Notatka o zdarzeniu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 13,
+          "topic": "Dokumentacja i ochrona danych",
+          "info": "Najpierw udostępnij regulamin i przepisy bezpieczeństwa. Zapewnij możliwość zadawania pytań. Podpis nie zwalnia prowadzącego z nadzoru.",
+          "img": null
+        },
+        {
+          "prompt": "Po podpisaniu wpisu uczestnik myli znaczenie STOP. Co dalej?",
+          "answers": [
+            "Wrócić do odprawy i sprawdzić rozumienie",
+            "Uznać podpis za wystarczający",
+            "Poprosić o drugi podpis",
+            "Zaufać zapewnieniu kolegi"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 13,
+          "topic": "Dokumentacja i ochrona danych",
+          "info": "Wstrzymaj udział do poprawnej odpowiedzi. Poproś o opis reakcji na przykładzie, zamiast polegać na samej deklaracji.",
+          "img": null
+        },
+        {
+          "prompt": "Jakie zestawienie służy pomocniczo do podziału grup na godziny wejścia?",
+          "answers": [
+            "Książka rejestru pobytu",
+            "Lista organizacyjna",
+            "Oświadczenie korzystającego",
+            "Notatka o zdarzeniu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 14,
+          "topic": "Dokumentacja i ochrona danych",
+          "info": "Oddziel informacje do planowania od ewidencji wymaganej przepisami. Nie przenoś adresów i numerów dokumentów do publicznego harmonogramu.",
+          "img": null
+        },
+        {
+          "prompt": "Co wywiesić na tablicy z godzinami wejść?",
+          "answers": [
+            "Kopię rejestru pobytu",
+            "Adresy do sprawdzenia",
+            "Numery dokumentów zamiast nazwisk",
+            "Godziny i symbole grup"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 14,
+          "topic": "Dokumentacja i ochrona danych",
+          "info": "Wersja bez danych uczestników pozwala odnaleźć termin bez ujawniania cudzych informacji. Nie fotografuj otwartej książki.",
+          "img": null
+        },
+        {
+          "prompt": "Gdzie w analizie bezpieczeństwa opisać godzinę alarmu, reakcję i skutek?",
+          "answers": [
+            "Notatka o zdarzeniu",
+            "Książka rejestru pobytu",
+            "Oświadczenie korzystającego",
+            "Lista organizacyjna"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 15,
+          "topic": "Dokumentacja i ochrona danych",
+          "info": "Użyj procedury obiektu. Oddziel własne obserwacje, relacje świadków i wnioski. Dokumentacja wewnętrzna nie zastępuje wymaganego alarmowania.",
+          "img": null
+        },
+        {
+          "prompt": "Który wpis opisuje fakt?",
+          "answers": [
+            "Widz chciał przeszkodzić",
+            "Grupa jest lekkomyślna",
+            "O 11.04 usłyszałem STOP z miejsca dla gości",
+            "Alarm na pewno był złośliwy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 15,
+          "topic": "Dokumentacja i ochrona danych",
+          "info": "Podaj moment i źródło wiadomości oraz decyzję. Przypisywanie intencji bez dowodów utrudnia odtworzenie przebiegu.",
+          "img": null
+        },
+        {
+          "prompt": "Na czym odszukasz położenie stref i punktów pomocy?",
+          "answers": [
+            "Plan strzelnicy",
+            "Granice dostępu",
+            "Warunki obserwacji",
+            "Warunki słyszalności"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 16,
+          "topic": "Przegląd obiektu przed zajęciami",
+          "info": "Porównaj plan z rzeczywistością. Zlokalizuj drogi opuszczenia miejsca, wyposażenie ratunkowe i sposób alarmowania. Wskaż punkt zbiórki.",
+          "img": null
+        },
+        {
+          "prompt": "Remont zamknął korytarz z planu. Co poprzedza wejście grupy?",
+          "answers": [
+            "Rozdanie starego schematu",
+            "Zapamiętanie skrótu przez oś",
+            "Potwierdzenie bezpiecznej drogi z zarządcą",
+            "Ustalenie trasy dopiero w alarmie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 16,
+          "topic": "Przegląd obiektu przed zajęciami",
+          "info": "Sprawdź dopuszczone przejście przed odprawą i poproś o poprawę oznakowania. Nie przekraczaj zamkniętych stref.",
+          "img": null
+        },
+        {
+          "prompt": "Co sprawdzasz, gdy widz może omyłkowo wejść do strefy zastrzeżonej?",
+          "answers": [
+            "Plan strzelnicy",
+            "Warunki obserwacji",
+            "Warunki słyszalności",
+            "Granice dostępu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 17,
+          "topic": "Przegląd obiektu przed zajęciami",
+          "info": "Zweryfikuj oznaczenia, bariery i kontrolę wejść. Prześledź drogę nowej osoby od recepcji do miejsca oczekiwania.",
+          "img": null
+        },
+        {
+          "prompt": "Naprawiono zerwaną barierę, ale ktoś mógł przejść. Co dalej?",
+          "answers": [
+            "Uznać naprawę za dowód braku ludzi",
+            "Utrzymać przerwę do sprawdzenia strefy",
+            "Wysłać widza na poszukiwanie",
+            "Rozpocząć, jeśli nikt się nie zgłasza"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 17,
+          "topic": "Przegląd obiektu przed zajęciami",
+          "info": "Przywrócenie bariery zapobiega kolejnym wejściom. Nadal trzeba potwierdzić, że nikt nie znalazł się po drugiej stronie.",
+          "img": null
+        },
+        {
+          "prompt": "Który aspekt nadzoru ogranicza mgła lub olśnienie?",
+          "answers": [
+            "Plan strzelnicy",
+            "Granice dostępu",
+            "Warunki obserwacji",
+            "Warunki słyszalności"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 18,
+          "topic": "Przegląd obiektu przed zajęciami",
+          "info": "Sprawdź, czy widać wszystkie potrzebne odcinki i reakcje ludzi. Widoczność jednego stanowiska nie daje kontroli nad całą przestrzenią.",
+          "img": null
+        },
+        {
+          "prompt": "Grupa widzi prowadzącego, ale on przestaje widzieć jej część. Co robi?",
+          "answers": [
+            "Przerywa i przywraca możliwość nadzoru",
+            "Kontynuuje przy widoczności jednostronnej",
+            "Ufa doświadczonym",
+            "Skraca jedynie czas zajęć"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 18,
+          "topic": "Przegląd obiektu przed zajęciami",
+          "info": "Zmień organizację w dopuszczalny sposób i ponów sprawdzenie. Jeżeli problem pozostaje, odwołaj tę część programu.",
+          "img": null
+        },
+        {
+          "prompt": "Co oceniasz w próbie odbioru komunikatu w ochronnikach?",
+          "answers": [
+            "Plan strzelnicy",
+            "Warunki słyszalności",
+            "Granice dostępu",
+            "Warunki obserwacji"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 19,
+          "topic": "Przegląd obiektu przed zajęciami",
+          "info": "Przed praktyką sprawdź odbiór sygnałów w różnych miejscach. Uzgodnij zgodne z procedurą sygnały pomocnicze.",
+          "img": null
+        },
+        {
+          "prompt": "Po czym poznasz odbiór właściwego komunikatu przez ostatni rząd?",
+          "answers": [
+            "Widoczny ruch głów",
+            "Potwierdzenie pierwszego rzędu",
+            "Prowadzący słyszy własny głos",
+            "Poprawnie odtwarza treść i znaczenie"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 19,
+          "topic": "Przegląd obiektu przed zajęciami",
+          "info": "Sama reakcja na dźwięk nie wykazuje zrozumienia. Popraw komunikację i powtórz próbę. Nie zdejmuj ochronników w hałasie.",
+          "img": null
+        },
+        {
+          "prompt": "Czego dotyczy zakaz przebywania pod wpływem alkoholu lub środków odurzających?",
+          "answers": [
+            "Zmęczenie",
+            "Podejrzenie nietrzeźwości",
+            "Bariera językowa",
+            "Potrzeba dostosowania"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 20,
+          "topic": "Ocena gotowości grupy",
+          "info": "Wstrzymaj udział i włącz obsługę. Opisz widoczne zachowanie bez pochopnego orzekania przyczyny. Zataczanie się może też wynikać z choroby.",
+          "img": null
+        },
+        {
+          "prompt": "Uczestnik nagle mówi niewyraźnie i słabnie. Priorytet?",
+          "answers": [
+            "Publiczne ustalenie czy pił",
+            "Samotny powrót do domu",
+            "Pisemne wyjaśnienia przed alarmem",
+            "Zabezpieczenie grupy i pilna pomoc medyczna"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 20,
+          "topic": "Ocena gotowości grupy",
+          "info": "Nagła zmiana mowy i sprawności może oznaczać udar. Wezwij 112 i podaj czas ostatniego prawidłowego kontaktu.",
+          "img": null
+        },
+        {
+          "prompt": "Które ryzyko rośnie po bezsennej nocy mimo doświadczenia?",
+          "answers": [
+            "Zmęczenie",
+            "Podejrzenie nietrzeźwości",
+            "Bariera językowa",
+            "Potrzeba dostosowania"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 21,
+          "topic": "Ocena gotowości grupy",
+          "info": "Obserwuj czas reakcji i powtarzalność pomyłek. Umożliwiaj zgłoszenie potrzeby odpoczynku bez presji ukończenia programu.",
+          "img": null
+        },
+        {
+          "prompt": "Po przerwie osoba nadal myli sygnały. Co wybierasz?",
+          "answers": [
+            "Dopuszczenie na podstawie stażu",
+            "Skrócenie odprawy",
+            "Wycofanie z tej części zajęć",
+            "Poręczenie przez kolegę"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 21,
+          "topic": "Ocena gotowości grupy",
+          "info": "Ustal bezpieczne miejsce i potrzebną pomoc. Dawny wynik nie potwierdza dzisiejszej gotowości.",
+          "img": null
+        },
+        {
+          "prompt": "Co rozpoznajesz, gdy gość reaguje dopiero po tłumaczeniu słów?",
+          "answers": [
+            "Podejrzenie nietrzeźwości",
+            "Zmęczenie",
+            "Potrzeba dostosowania",
+            "Bariera językowa"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 22,
+          "topic": "Ocena gotowości grupy",
+          "info": "Ustal język odprawy, zapewnij potrzebny przekład i sprawdź samodzielny odbiór sygnałów. Alarm wymaga reakcji bez czekania na tłumacza.",
+          "img": null
+        },
+        {
+          "prompt": "Jak ocenić gotowość po przetłumaczonej odprawie?",
+          "answers": [
+            "Podpisem tłumacza",
+            "Próbą samodzielnej reakcji w bezpiecznych warunkach",
+            "Tłumaczeniem całego podręcznika",
+            "Oceną kolegi"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 22,
+          "topic": "Ocena gotowości grupy",
+          "info": "Jeśli gość nadal czeka na przekład, pozostań przy ćwiczeniach słownych poza praktyką.",
+          "img": null
+        },
+        {
+          "prompt": "Co ustalić, gdy uczestnik zgłasza trudność słyszenia w hałasie?",
+          "answers": [
+            "Podejrzenie nietrzeźwości",
+            "Zmęczenie",
+            "Potrzeba dostosowania",
+            "Bariera językowa"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 23,
+          "topic": "Ocena gotowości grupy",
+          "info": "Zapytaj o potrzebne wsparcie. Sprawdź dozwolone sygnały wzrokowe i możliwość stałego kontaktu. Nie oceniaj gotowości po wyglądzie.",
+          "img": null
+        },
+        {
+          "prompt": "Czy próba sygnału wzrokowego w recepcji wystarczy?",
+          "answers": [
+            "Trzeba sprawdzić miejsca zajęć",
+            "Tak, widać go wszędzie",
+            "Tak, przy jednym uczestniku",
+            "Wystarczy sprawdzić po zakończeniu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 23,
+          "topic": "Ocena gotowości grupy",
+          "info": "Jeśli zmiana miejsca uniemożliwia odbiór, zmień warunki lub zakres udziału. Zrób to przed rozpoczęciem.",
+          "img": null
+        },
+        {
+          "prompt": "Czego dotyczy warunek wzorca dotyczący przebywania dzieci na obiekcie?",
+          "answers": [
+            "Ochrona małoletnich",
+            "Nadzór nad widownią",
+            "Obecność opiekuna",
+            "Przekazanie dziecka"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 24,
+          "topic": "Małoletni i goście",
+          "info": "Wzorzec wiąże pobyt dzieci z opieką rodziców lub opiekunów. Sprawdź wymagania organizatora i regulamin strzelnicy.",
+          "img": null
+        },
+        {
+          "prompt": "Rodzic wychodzi po zostawieniu kartki ze zgodą. Co ustalić?",
+          "answers": [
+            "Kto przejmuje rzeczywistą opiekę zgodnie z zasadami",
+            "Czy dziecko zna drogę",
+            "Czy w pobliżu są dorośli",
+            "Czy zgoda jest wydrukowana"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 24,
+          "topic": "Małoletni i goście",
+          "info": "Sama kartka nie zapewnia nadzoru. Bez uzgodnionego przejęcia opieki nie pozostawiaj dziecka w grupie.",
+          "img": null
+        },
+        {
+          "prompt": "Które standardy regulują bezpieczne relacje i zgłaszanie krzywdzenia?",
+          "answers": [
+            "Obecność opiekuna",
+            "Ochrona małoletnich",
+            "Nadzór nad widownią",
+            "Przekazanie dziecka"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 25,
+          "topic": "Małoletni i goście",
+          "info": "Ustal osobę przyjmującą zgłoszenia i sprawdź z organizatorem wymagania wobec kadry. Zgoda na udział nie zwalnia z tych obowiązków.",
+          "img": null
+        },
+        {
+          "prompt": "Dziecko zgłasza lęk przed dorosłym. Co zrobisz?",
+          "answers": [
+            "Zorganizuję publiczną konfrontację",
+            "Obiecam tajemnicę",
+            "Poczekam na drugie zgłoszenie",
+            "Zapewnię bezpieczeństwo i uruchomię procedurę"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 25,
+          "topic": "Małoletni i goście",
+          "info": "Wysłuchaj bez przesłuchiwania, zapisz słowa i zgłoś według standardów. W bezpośrednim zagrożeniu dzwoń na 112.",
+          "img": null
+        },
+        {
+          "prompt": "Które zadanie wymaga upewnienia się, że dorośli goście respektują granice strefy oglądania?",
+          "answers": [
+            "Nadzór nad widownią",
+            "Obecność opiekuna",
+            "Ochrona małoletnich",
+            "Przekazanie dziecka"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 26,
+          "topic": "Małoletni i goście",
+          "info": "Widzom również pokaż granice i sposób alarmowania. Ustal, kto przyjmie spóźnionych bez odciągania prowadzącego od nadzoru.",
+          "img": null
+        },
+        {
+          "prompt": "Rodzic na widowni chce wejść na stanowisko dziecka. Co robi?",
+          "answers": [
+            "Wchodzi bez pytania",
+            "Uprzedza tylko dziecko",
+            "Zgłasza potrzebę prowadzącemu",
+            "Prosi innego widza o zgodę"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 26,
+          "topic": "Małoletni i goście",
+          "info": "Opieka nad dzieckiem nie uchyla ograniczeń strefy. W razie potrzeby zorganizuj pomoc po bezpiecznym przerwaniu.",
+          "img": null
+        },
+        {
+          "prompt": "Co trzeba zorganizować po zakończeniu zajęć przy odbiorze przez upoważnioną osobę?",
+          "answers": [
+            "Obecność opiekuna",
+            "Ochrona małoletnich",
+            "Nadzór nad widownią",
+            "Przekazanie dziecka"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 27,
+          "topic": "Małoletni i goście",
+          "info": "Ustal punkt odbioru, potwierdzenie upoważnienia i postępowanie przy spóźnieniu. Zachowaj opiekę do rzeczywistego przekazania.",
+          "img": null
+        },
+        {
+          "prompt": "Nieznany dorosły zna imię dziecka i zastępuje rodzica. Co teraz?",
+          "answers": [
+            "Wydanie po podaniu imienia",
+            "Weryfikacja upoważnienia przy zachowaniu nadzoru",
+            "Decyzja innego rodzica",
+            "Odesłanie dziecka na parking"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 27,
+          "topic": "Małoletni i goście",
+          "info": "Użyj wcześniej ustalonego kanału kontaktu. Znajomość danych nie dowodzi uprawnienia do odbioru.",
+          "img": null
+        },
+        {
+          "prompt": "Jaki element odprawy odpowiada na pytanie, kto kieruje osią?",
+          "answers": [
+            "Omówienie granic",
+            "Próba zrozumienia",
+            "Odprawa uzupełniająca",
+            "Przedstawienie odpowiedzialnych"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 28,
+          "topic": "Skuteczna odprawa",
+          "info": "Wskaż prowadzącego i osoby wspierające. Każdy może ostrzec o zagrożeniu, lecz o wznowieniu decyduje prowadzący.",
+          "img": null
+        },
+        {
+          "prompt": "Grupa wskazuje dwie różne osoby jako upoważnione do wznowienia jednej osi. Co dalej?",
+          "answers": [
+            "Zostawić wybór kursantom",
+            "Wyjaśnić role przed startem",
+            "Rozstrzygnąć dopiero w alarmie",
+            "Kierować się podobieństwem stroju"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 28,
+          "topic": "Skuteczna odprawa",
+          "info": "Poproś o wskazanie odpowiedzialnej osoby. Przy zmianie obsady powtórz ten element odprawy.",
+          "img": null
+        },
+        {
+          "prompt": "Co pokazuje, gdzie wolno czekać, a gdzie potrzeba zgody?",
+          "answers": [
+            "Przedstawienie odpowiedzialnych",
+            "Próba zrozumienia",
+            "Omówienie granic",
+            "Odprawa uzupełniająca"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 29,
+          "topic": "Skuteczna odprawa",
+          "info": "Pokaż punkty w terenie, miejsca oczekiwania i przejścia wyłączone. Wyjaśnij sposób zgłoszenia potrzeby pomocy.",
+          "img": null
+        },
+        {
+          "prompt": "Jak wykryć posługiwanie się zapamiętaną, nieaktualną trasą?",
+          "answers": [
+            "Poprosić o wskazanie dozwolonego przejścia",
+            "Zapytać o liczbę wizyt",
+            "Sprawdzić datę zakupu karnetu",
+            "Odczytać deklarację klubową"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 29,
+          "topic": "Skuteczna odprawa",
+          "info": "Po stwierdzeniu błędu zatrzymaj grupę przed granicą. Wyjaśnij zmianę i sprawdź odbiór także u innych.",
+          "img": null
+        },
+        {
+          "prompt": "Co wykonujesz, prosząc każdego o opisanie własnymi słowami reakcji na STOP?",
+          "answers": [
+            "Przedstawienie odpowiedzialnych",
+            "Próba zrozumienia",
+            "Omówienie granic",
+            "Odprawa uzupełniająca"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 30,
+          "topic": "Skuteczna odprawa",
+          "info": "Przed częścią praktyczną przedstaw prostą sytuację słownie. Sprawdź przerwanie, zgłoszenie i warunek dalszych działań.",
+          "img": null
+        },
+        {
+          "prompt": "Jedna osoba odpowiada za wszystkich. Jak poznać wiedzę reszty?",
+          "answers": [
+            "Chóralne potwierdzenie",
+            "Dłuższy wykład",
+            "Odpowiedź osoby z najdłuższym stażem",
+            "Indywidualne odpowiedzi na zmienione przypadki"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 30,
+          "topic": "Skuteczna odprawa",
+          "info": "Grupa może naśladować lidera bez zrozumienia. Nie zaczynaj praktyki bez potwierdzenia niezbędnych reakcji.",
+          "img": null
+        },
+        {
+          "prompt": "Czego potrzebuje spóźniona osoba, która ominęła informacje o sygnałach?",
+          "answers": [
+            "Odprawa uzupełniająca",
+            "Przedstawienie odpowiedzialnych",
+            "Omówienie granic",
+            "Próba zrozumienia"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 31,
+          "topic": "Skuteczna odprawa",
+          "info": "Spóźniony czeka w bezpiecznym miejscu. Zweryfikuj formalności, przeprowadź potrzebny instruktaż i sprawdź zrozumienie przed dołączeniem.",
+          "img": null
+        },
+        {
+          "prompt": "Gość prosi o objaśnienie za drzwiami czynnej sali. Jak zachować nadzór?",
+          "answers": [
+            "Wyjść tylko na minutę",
+            "Wyznaczyć dowolnego kursanta w zastępstwie",
+            "Zapewnić właściwe wsparcie lub poczekać do przerwy",
+            "Wpuścić bez odprawy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 31,
+          "topic": "Skuteczna odprawa",
+          "info": "Nie podejmuj czynności, która uniemożliwia obserwację nadzorowanej grupy.",
+          "img": null
+        },
+        {
+          "prompt": "Jaki sygnał wymaga przerwania także wtedy, gdy podaje go widz?",
+          "answers": [
+            "Sygnał STOP",
+            "Kontrola wykonania",
+            "Usunięcie przyczyny",
+            "Zgoda na wznowienie"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 32,
+          "topic": "Przerwanie i bezpieczne wznowienie",
+          "info": "Na STOP każdy natychmiast przerywa strzelanie, utrzymuje bezpieczny kierunek, palec poza spustem i czeka na polecenia.",
+          "img": null
+        },
+        {
+          "prompt": "Widz krzyczy STOP, lecz przyczyna jest niewidoczna. Co pierwsze?",
+          "answers": [
+            "Sprawdzić uprawnienia widza",
+            "Czekać na potwierdzenie sędziego",
+            "Natychmiast przerwać",
+            "Dokończyć serię"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 32,
+          "topic": "Przerwanie i bezpieczne wznowienie",
+          "info": "Świadek może dostrzec zagrożenie niewidoczne dla innych. Ustal przyczynę po zatrzymaniu i w razie potrzeby ostrzeż sąsiednią oś.",
+          "img": null
+        },
+        {
+          "prompt": "Który etap po sygnale ustala, czy wszyscy rzeczywiście przerwali działanie?",
+          "answers": [
+            "Sygnał STOP",
+            "Usunięcie przyczyny",
+            "Zgoda na wznowienie",
+            "Kontrola wykonania"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 33,
+          "topic": "Przerwanie i bezpieczne wznowienie",
+          "info": "Obserwuj reakcje wszystkich. Przy braku reakcji zastosuj ustaloną metodę alarmowania i wsparcie, bez wchodzenia w strefę zagrożenia.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego cisza po sygnale nie wystarcza?",
+          "answers": [
+            "Oznacza koniec dnia",
+            "Nie potwierdza świadomej reakcji każdej osoby",
+            "Zastępuje kontrolę stanowisk",
+            "Daje zgodę na przejście"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 33,
+          "topic": "Przerwanie i bezpieczne wznowienie",
+          "info": "Przed dalszymi zajęciami usuń przyczynę braku odbioru komunikatu i ponownie sprawdź łączność.",
+          "img": null
+        },
+        {
+          "prompt": "Który etap ma wykluczyć ponowne wystąpienie tego samego zagrożenia?",
+          "answers": [
+            "Sygnał STOP",
+            "Kontrola wykonania",
+            "Usunięcie przyczyny",
+            "Zgoda na wznowienie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 34,
+          "topic": "Przerwanie i bezpieczne wznowienie",
+          "info": "Oddziel ustąpienie objawu od naprawy zabezpieczenia. Powrót gościa do swojej strefy nie naprawia otwartej bramy.",
+          "img": null
+        },
+        {
+          "prompt": "Gość wrócił, lecz bramy nie można zamknąć. Dlaczego utrzymać przerwę?",
+          "answers": [
+            "Nadal możliwe jest wtargnięcie",
+            "Gość już przeprosił",
+            "W książce są wszyscy",
+            "Zostało mało czasu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 34,
+          "topic": "Przerwanie i bezpieczne wznowienie",
+          "info": "Jeśli nie ma dopuszczonej alternatywy zabezpieczenia, pozostaw zagrożoną część nieczynną.",
+          "img": null
+        },
+        {
+          "prompt": "Czego po ustaniu zagrożenia oczekuje grupa przed powrotem do zajęć?",
+          "answers": [
+            "Sygnał STOP",
+            "Zgoda na wznowienie",
+            "Kontrola wykonania",
+            "Usunięcie przyczyny"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 35,
+          "topic": "Przerwanie i bezpieczne wznowienie",
+          "info": "Prowadzący potwierdza stan ludzi, stref, stanowisk i łączności. Następnie wydaje jednoznaczną komendę według procedury.",
+          "img": null
+        },
+        {
+          "prompt": "Serwisant powiedział „gotowe”. Kto decyduje o kontynuacji?",
+          "answers": [
+            "Serwisant",
+            "Pierwszy gotowy uczestnik",
+            "Organizator rezerwacji",
+            "Prowadzący po sprawdzeniu warunków"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 35,
+          "topic": "Przerwanie i bezpieczne wznowienie",
+          "info": "Ustal zakres meldunku. Informacja o naprawie jednego elementu nie jest poleceniem dla grupy.",
+          "img": null
+        },
+        {
+          "prompt": "Który stan następuje bezpośrednio po STOP przed dalszymi poleceniami?",
+          "answers": [
+            "Kontrola stanowisk",
+            "Przerwanie strzelania",
+            "Pobyt ludzi przy tarczach",
+            "Rozliczenie powrotu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 36,
+          "topic": "Ruch podczas przerwy",
+          "info": "W przerwie wykonuj wyłącznie właściwe polecenia bezpieczeństwa. Samo przerwanie nie upoważnia do przekraczania linii.",
+          "img": null
+        },
+        {
+          "prompt": "Telefon upadł przed linię. Czy po STOP można go od razu podnieść?",
+          "answers": [
+            "Tak, jeśli panuje cisza",
+            "Tak, za zgodą właściciela",
+            "Tak, jeśli leży blisko",
+            "Nie, potrzeba odrębnej zgody"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 36,
+          "topic": "Ruch podczas przerwy",
+          "info": "Zgłoś potrzebę z bezpiecznego miejsca. Odzyskanie przedmiotu poczeka na właściwą procedurę.",
+          "img": null
+        },
+        {
+          "prompt": "Który etap potwierdza przewidziany procedurą stan każdego miejsca przed dopuszczeniem ruchu?",
+          "answers": [
+            "Kontrola stanowisk",
+            "Przerwanie strzelania",
+            "Pobyt ludzi przy tarczach",
+            "Rozliczenie powrotu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 37,
+          "topic": "Ruch podczas przerwy",
+          "info": "Dopilnuj wymaganych kontroli przed przejściem. Brak odgłosów lub puste stanowisko nie dowodzą zakończenia procedury.",
+          "img": null
+        },
+        {
+          "prompt": "Brakuje potwierdzenia jednego stanowiska. Co teraz?",
+          "answers": [
+            "Zaliczyć je jako puste",
+            "Przyjąć zgodę większości",
+            "Wstrzymać przejście i uzupełnić kontrolę",
+            "Wysłać widza na sprawdzenie"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 37,
+          "topic": "Ruch podczas przerwy",
+          "info": "Ustal co się wydarzyło i zapewnij sprawdzenie przez właściwą osobę przed wydaniem zgody.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy należy szczególnie kontrolować osoby pozostające z tyłu, bo inni są przed linią?",
+          "answers": [
+            "Przerwanie strzelania",
+            "Kontrola stanowisk",
+            "Rozliczenie powrotu",
+            "Pobyt ludzi przy tarczach"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 38,
+          "topic": "Ruch podczas przerwy",
+          "info": "Po dopuszczeniu ruchu zapewnij nadzór w obu strefach. Wszyscy muszą wiedzieć o ludziach przed linią i zakazie samowolnych czynności przy sprzęcie.",
+          "img": null
+        },
+        {
+          "prompt": "Część grupy nadal jest przy tarczach. Czy zgodzić się na poprawianie sprzętu na stanowisku?",
+          "answers": [
+            "Tak, po powrocie połowy",
+            "Nie, utrzymać ograniczenia",
+            "Tak, dla posiadacza patentu",
+            "Tak, za zgodą sąsiada"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 38,
+          "topic": "Ruch podczas przerwy",
+          "info": "Powstrzymaj próbę manipulowania sprzętem, utrzymaj przerwę i przed dalszymi decyzjami ponownie sprawdź strefy.",
+          "img": null
+        },
+        {
+          "prompt": "Jaki etap pozwala wykryć brak jednego z uczestników wysłanych do tarcz?",
+          "answers": [
+            "Przerwanie strzelania",
+            "Kontrola stanowisk",
+            "Rozliczenie powrotu",
+            "Pobyt ludzi przy tarczach"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 39,
+          "topic": "Ruch podczas przerwy",
+          "info": "Porównaj osoby z faktyczną grupą wychodzącą. Potwierdź opróżnienie całej strefy właściwą metodą.",
+          "img": null
+        },
+        {
+          "prompt": "Wyszło sześć osób, wróciło sześć, w tym nowy pracownik. Co wynika z rachunku?",
+          "answers": [
+            "Brakuje potwierdzenia powrotu uczestnika",
+            "Wszyscy wrócili",
+            "Pracownik zastąpił kontrolę",
+            "Można wznowić bez weryfikacji"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 39,
+          "topic": "Ruch podczas przerwy",
+          "info": "Zgodna liczba może oznaczać inny skład. Utrzymaj przerwę i ustal położenie brakującej osoby zgodnie z procedurą.",
+          "img": null
+        },
+        {
+          "prompt": "Co ocenisz przy przerwie w przyleganiu muszli ochronnika do głowy?",
+          "answers": [
+            "Ochrona oczu",
+            "Higiena po kontakcie z pyłem",
+            "Ochrona słuchu",
+            "Wentylacja"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 40,
+          "topic": "Ochrona zdrowia",
+          "info": "Włosy, nakrycie głowy i zauszniki mogą pogorszyć dopasowanie. Sprawdź równocześnie ochronę i odbiór poleceń.",
+          "img": null
+        },
+        {
+          "prompt": "Uczestnik odchyla muszlę, żeby słyszeć. Co poprawić?",
+          "answers": [
+            "Komunikację i dopasowanie ochrony",
+            "Zalecić odchylanie przy każdej komendzie",
+            "Oprzeć odbiór na sąsiedzie",
+            "Zrezygnować z prób"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 40,
+          "topic": "Ochrona zdrowia",
+          "info": "Przerwij narażenie i w bezpiecznych warunkach ponów próbę z poprawnie założonymi ochronnikami.",
+          "img": null
+        },
+        {
+          "prompt": "Które zabezpieczenie wymaga sprawdzenia okularów pod kątem odporności na odpryski?",
+          "answers": [
+            "Ochrona słuchu",
+            "Ochrona oczu",
+            "Higiena po kontakcie z pyłem",
+            "Wentylacja"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 41,
+          "topic": "Ochrona zdrowia",
+          "info": "Zwykłe okulary korekcyjne nie muszą zapewniać wymaganej ochrony. Sprawdź właściwości, widoczność i stabilność.",
+          "img": null
+        },
+        {
+          "prompt": "Okulary silnie parują. Co robisz?",
+          "answers": [
+            "Pozwalam chwilowo je zdjąć na osi",
+            "Zastępuję je okularami do czytania",
+            "Ignoruję utratę widoczności",
+            "Przerywam udział i rozwiązuję problem poza narażeniem"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 41,
+          "topic": "Ochrona zdrowia",
+          "info": "Sprawdź widoczność sygnałów po korekcie. Nie pozwalaj odsłaniać oczu w strefie zagrożenia.",
+          "img": null
+        },
+        {
+          "prompt": "Co ogranicza przeniesienie osadów z obiektu na żywność?",
+          "answers": [
+            "Higiena po kontakcie z pyłem",
+            "Ochrona słuchu",
+            "Ochrona oczu",
+            "Wentylacja"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 42,
+          "topic": "Ochrona zdrowia",
+          "info": "Pył może zawierać ołów. Oddziel miejsce jedzenia od strefy narażenia. Dokładnie umyj ręce i twarz zgodnie z zaleceniami obiektu.",
+          "img": null
+        },
+        {
+          "prompt": "Dlaczego żel alkoholowy nie wystarcza do usunięcia osadu ołowiu?",
+          "answers": [
+            "Ołów odparowuje z żelem",
+            "Wystarczy odczekać minutę",
+            "Odkażanie nie zapewnia usunięcia metalu",
+            "Ryzyko trwa tylko podczas hałasu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 42,
+          "topic": "Ochrona zdrowia",
+          "info": "Przed jedzeniem przejdź do czystej strefy po umyciu. Oddziel zabrudzone rzeczy, a sprzątanie pyłu pozostaw przeszkolonej obsłudze.",
+          "img": null
+        },
+        {
+          "prompt": "Co zgłaszasz do oceny przy alarmie wymiany powietrza na osi krytej?",
+          "answers": [
+            "Ochrona słuchu",
+            "Ochrona oczu",
+            "Higiena po kontakcie z pyłem",
+            "Wentylacja"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 43,
+          "topic": "Ochrona zdrowia",
+          "info": "Sprawdź gotowość instalacji z obsługą. Przy awarii przerwij zajęcia, wyprowadź ludzi zgodnie z procedurą i zapewnij pomoc źle czującym się osobom.",
+          "img": null
+        },
+        {
+          "prompt": "Po alarmie nie czuć zapachu. Czy można wrócić?",
+          "answers": [
+            "Tak, po otwarciu drzwi",
+            "Dopiero po potwierdzeniu bezpieczeństwa",
+            "Tak, jeśli nikt nie kaszle",
+            "Tak, po głosowaniu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 43,
+          "topic": "Ochrona zdrowia",
+          "info": "Szkodliwe zanieczyszczenia mogą nie mieć wyraźnego zapachu. Zaczekaj na wymaganą ocenę instalacji.",
+          "img": null
+        },
+        {
+          "prompt": "Które zdarzenie wiąże się z nieoczekiwaną ciszą i niepewnym stanem sprzętu?",
+          "answers": [
+            "Nietypowy odgłos",
+            "Upuszczenie broni",
+            "Utrata bezpiecznego kierunku",
+            "Brak oczekiwanego strzału"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 44,
+          "topic": "Nieprawidłowości na stanowisku",
+          "info": "Przerwij, utrzymaj bezpieczny kierunek i palec poza spustem. Zasygnalizuj problem bez obracania broni. Czekaj na prowadzącego.",
+          "img": null
+        },
+        {
+          "prompt": "Kolega chce podejść i szybko sprawdzić problem. Co robisz?",
+          "answers": [
+            "Zapraszam, jeśli zna model",
+            "Zatrzymuję go i stosuję procedurę obiektu",
+            "Pytam o poradę widza",
+            "Stosuję czas oczekiwania z forum"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 44,
+          "topic": "Nieprawidłowości na stanowisku",
+          "info": "Zabezpiecz otoczenie. Nie dopuszczaj do samodzielnych prób naprawy. Nie ma podstaw do uznania ciszy za dowód bezpieczeństwa.",
+          "img": null
+        },
+        {
+          "prompt": "Co uzasadnia przerwanie, gdy ostatnie zdarzenie brzmiało inaczej niż poprzednie?",
+          "answers": [
+            "Brak oczekiwanego strzału",
+            "Upuszczenie broni",
+            "Nietypowy odgłos",
+            "Utrata bezpiecznego kierunku"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 45,
+          "topic": "Nieprawidłowości na stanowisku",
+          "info": "Odmienny dźwięk może wskazywać nieprawidłowość. Zatrzymaj działanie, zgłoś obserwację i wyłącz sprzęt z użytkowania do właściwej oceny.",
+          "img": null
+        },
+        {
+          "prompt": "Jak potwierdzić bezpieczeństwo po nietypowym odgłosie?",
+          "answers": [
+            "Oceną właściwej osoby przed użyciem",
+            "Kolejnym strzałem próbnym",
+            "Zapewnieniem właściciela",
+            "Wynikiem poprzedniej serii"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 45,
+          "topic": "Nieprawidłowości na stanowisku",
+          "info": "Odróżniaj przypuszczenie od zweryfikowanego stanu. Nie sprawdzaj usterki drogą kolejnej próby.",
+          "img": null
+        },
+        {
+          "prompt": "Które zdarzenie wymaga powstrzymania odruchu chwytania spadającego sprzętu?",
+          "answers": [
+            "Brak oczekiwanego strzału",
+            "Upuszczenie broni",
+            "Nietypowy odgłos",
+            "Utrata bezpiecznego kierunku"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 46,
+          "topic": "Nieprawidłowości na stanowisku",
+          "info": "Ostrzeż, przerwij zajęcia i zachowaj dystans. Gwałtowne próby chwytania lub podnoszenia grożą utratą kontroli.",
+          "img": null
+        },
+        {
+          "prompt": "Widz chce podać upuszczoną broń. Co robisz?",
+          "answers": [
+            "Pozwalam najbliższej osobie ją podać",
+            "Proszę go o sprawdzenie",
+            "Czekam na decyzję widza",
+            "Powstrzymuję ruch i zabezpieczam sytuację"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 46,
+          "topic": "Nieprawidłowości na stanowisku",
+          "info": "Odsuń postronnych w bezpieczny sposób. Dalsze postępowanie powierz właściwej osobie zgodnie z procedurą.",
+          "img": null
+        },
+        {
+          "prompt": "Jakie naruszenie widzisz, gdy uczestnik obraca się z bronią do rozmówcy?",
+          "answers": [
+            "Utrata bezpiecznego kierunku",
+            "Brak oczekiwanego strzału",
+            "Nietypowy odgłos",
+            "Upuszczenie broni"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 47,
+          "topic": "Nieprawidłowości na stanowisku",
+          "info": "Natychmiast ostrzeż i zatrzymaj strzelanie. Nie wchodź na linię zagrożenia. Zapewnij wykonanie właściwych poleceń i sprawdź stan pozostałych.",
+          "img": null
+        },
+        {
+          "prompt": "Po niebezpiecznym obrocie uczestnik przeprasza. Co decyduje o dalszym udziale?",
+          "answers": [
+            "Same przeprosiny",
+            "Brak strat materialnych",
+            "Regulamin i ocena ryzyka",
+            "Wynik zawodnika"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 47,
+          "topic": "Nieprawidłowości na stanowisku",
+          "info": "Odnotuj fakty i zastosuj zasady obiektu. Niepewność co do bezpieczeństwa wyklucza powrót do praktyki.",
+          "img": null
+        },
+        {
+          "prompt": "Co ustalić, gdy sąsiednia grupa uważa, że wspólnym wejściem zajmujesz się Ty?",
+          "answers": [
+            "Zakres odpowiedzialności",
+            "Łączność prowadzących",
+            "Współzależność stref",
+            "Przekazanie dyżuru"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 48,
+          "topic": "Kilka osi i zmiana dyżuru",
+          "info": "Nazwij odpowiedzialnych za poszczególne części obiektu. Wskaż strefy wspólne i sposób alarmowania obu grup.",
+          "img": null
+        },
+        {
+          "prompt": "Obie grupy przypisują nadzór nad przejściem sąsiadom. Co teraz?",
+          "answers": [
+            "Decyduje numer osi",
+            "Odpowiada najbliższy widz",
+            "Uzgodnić obsadę przed użyciem",
+            "Osobne rezerwacje rozwiązują problem"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 48,
+          "topic": "Kilka osi i zmiana dyżuru",
+          "info": "Potwierdź nadzór nad przejściem i przekaż obu grupom tę samą informację.",
+          "img": null
+        },
+        {
+          "prompt": "Co sprawdzasz próbą przekazania i potwierdzenia wiadomości drugiej osi?",
+          "answers": [
+            "Zakres odpowiedzialności",
+            "Współzależność stref",
+            "Przekazanie dyżuru",
+            "Łączność prowadzących"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 49,
+          "topic": "Kilka osi i zmiana dyżuru",
+          "info": "Uzgodnij kanał podstawowy i awaryjny. Podawaj adresata, miejsce i oczekiwane działanie. Poproś o powtórzenie treści.",
+          "img": null
+        },
+        {
+          "prompt": "Radio milczy po prośbie o zgodę na wspólne przejście. Co to oznacza?",
+          "answers": [
+            "Domyślną zgodę",
+            "Brak potwierdzenia",
+            "Koniec pracy sąsiada",
+            "Przekazanie nadzoru"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 49,
+          "topic": "Kilka osi i zmiana dyżuru",
+          "info": "Skorzystaj z kanału zastępczego. Nie rozpoczynaj działania zależnego od sąsiada do chwili potwierdzenia.",
+          "img": null
+        },
+        {
+          "prompt": "Co analizujesz, gdy trasa jednej grupy przecina teren kontrolowany przez drugą?",
+          "answers": [
+            "Zakres odpowiedzialności",
+            "Łączność prowadzących",
+            "Współzależność stref",
+            "Przekazanie dyżuru"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 50,
+          "topic": "Kilka osi i zmiana dyżuru",
+          "info": "Sprawdź na planie i z obsługą, które decyzje wymagają potwierdzenia kilku osób. Odległość stanowisk nie przesądza o niezależności dróg.",
+          "img": null
+        },
+        {
+          "prompt": "Drogę kontrolują dwie grupy, gotowa jest jedna. Czy wejść?",
+          "answers": [
+            "Poczekać na potwierdzenia obu stron",
+            "Tak, gdy grupa jest większa",
+            "Tak, jeśli nie ma protestu",
+            "Tak, po własnej kontroli"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 50,
+          "topic": "Kilka osi i zmiana dyżuru",
+          "info": "Ogranicz zgodę do potwierdzonego zakresu. Lokalna gotowość nie gwarantuje bezpieczeństwa całej trasy.",
+          "img": null
+        },
+        {
+          "prompt": "Która czynność wymaga jawnego potwierdzenia przejęcia nadzoru przez następcę?",
+          "answers": [
+            "Zakres odpowiedzialności",
+            "Przekazanie dyżuru",
+            "Łączność prowadzących",
+            "Współzależność stref"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 51,
+          "topic": "Kilka osi i zmiana dyżuru",
+          "info": "Zaplanuj bezpieczną przerwę. Sprawdź następcę, przekaż stan stref, liczbę osób, ograniczenia i otwarte problemy. Poinformuj grupę o zmianie.",
+          "img": null
+        },
+        {
+          "prompt": "Następca napisał „jestem na parkingu”. Kiedy możesz odejść?",
+          "answers": [
+            "O godzinie z grafiku",
+            "Po wysłaniu wiadomości",
+            "Po otwarciu bramy",
+            "Po rzeczywistym przejęciu nadzoru"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 51,
+          "topic": "Kilka osi i zmiana dyżuru",
+          "info": "Zapewnij ciągłość. Jeśli następca nie przejął funkcji, pozostań albo bezpiecznie zakończ zajęcia.",
+          "img": null
+        },
+        {
+          "prompt": "Co w zgłoszeniu pozwala odróżnić wjazd ratunkowy od bramy głównej?",
+          "answers": [
+            "Charakter zagrożenia",
+            "Dokładne miejsce",
+            "Przydział zadań",
+            "Dojazd zespołu"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 52,
+          "topic": "Alarm i wezwanie służb",
+          "info": "Przygotuj nazwę, adres, gminę, opis wjazdu i lokalizację wewnątrz. Przy współrzędnych podaj, czego dotyczą.",
+          "img": null
+        },
+        {
+          "prompt": "Dzwonisz z recepcji, ranny leży w innym budynku. Co podajesz?",
+          "answers": [
+            "Tylko pozycję telefonu",
+            "Adres siedziby klubu",
+            "Sam numer stanowiska",
+            "Oba miejsca z wyjaśnieniem"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 52,
+          "topic": "Alarm i wezwanie służb",
+          "info": "Wyraźnie wskaż położenie rannego i sposób dojścia. Adres zgłaszającego może kierować pomoc w złe miejsce.",
+          "img": null
+        },
+        {
+          "prompt": "Który element zgłoszenia opisuje zdarzenie, rannych i aktualne ryzyko?",
+          "answers": [
+            "Charakter zagrożenia",
+            "Dokładne miejsce",
+            "Przydział zadań",
+            "Dojazd zespołu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 53,
+          "topic": "Alarm i wezwanie służb",
+          "info": "W nagłym zagrożeniu dzwoń na 112. Podaj stan poszkodowanych w zakresie własnej wiedzy i fakt, że to strzelnica. Opisz bezpieczeństwo dostępu.",
+          "img": null
+        },
+        {
+          "prompt": "Stan drugiej osoby nieznany. Kiedy zadzwonić?",
+          "answers": [
+            "Po rozpoznaniu wszystkich urazów",
+            "Po zebraniu zeznań",
+            "Od razu, zaznaczając niewiadome",
+            "Po weryfikacji dokumentów"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 53,
+          "topic": "Alarm i wezwanie służb",
+          "info": "Nie zwlekaj, aby zebrać komplet danych. Odpowiadaj na pytania operatora i przekazuj istotne zmiany.",
+          "img": null
+        },
+        {
+          "prompt": "Co robisz, wyznaczając imiennie jedną osobę do telefonu i drugą po AED?",
+          "answers": [
+            "Dokładne miejsce",
+            "Charakter zagrożenia",
+            "Dojazd zespołu",
+            "Przydział zadań"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 54,
+          "topic": "Alarm i wezwanie służb",
+          "info": "Skieruj polecenie do konkretnej osoby i odbierz potwierdzenie. Rozdziel nadzór nad ludźmi, alarmowanie i pomoc według dostępnych możliwości.",
+          "img": null
+        },
+        {
+          "prompt": "Jak upewnić się, że alarm zgłoszono?",
+          "answers": [
+            "Zobaczyć telefon w ręce",
+            "Odebrać potwierdzenie połączenia od wyznaczonej osoby",
+            "Powtarzać „niech ktoś zadzwoni”",
+            "Policzyć świadków"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 54,
+          "topic": "Alarm i wezwanie służb",
+          "info": "Jeśli kilka osób poszło po sprzęt i nikt nie dzwoni, natychmiast wyznacz dzwoniącego albo zadzwoń sam.",
+          "img": null
+        },
+        {
+          "prompt": "Czego dotyczy wysłanie osoby do bezpiecznego miejsca spotkania z karetką?",
+          "answers": [
+            "Dokładne miejsce",
+            "Charakter zagrożenia",
+            "Dojazd zespołu",
+            "Przydział zadań"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 55,
+          "topic": "Alarm i wezwanie służb",
+          "info": "Udrożnij dojazd bez narażania ludzi. Osoba kierująca służby musi znać drogę i ograniczenia dostępu. Utrzymaj pomoc przy rannym.",
+          "img": null
+        },
+        {
+          "prompt": "Brama właśnie została zablokowana. Co aktualizujesz?",
+          "answers": [
+            "Dojazd u dyspozytora i miejsce naprowadzania",
+            "Tylko godzinę w raporcie",
+            "Plan następnych zawodów",
+            "Nic, kierowca znajdzie drogę"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 55,
+          "topic": "Alarm i wezwanie służb",
+          "info": "Przekaż uzgodnioną alternatywę i bezpiecznie zmień położenie osoby odbierającej zespół.",
+          "img": null
+        },
+        {
+          "prompt": "Co sprawdzasz przed zbliżeniem się do rannego w zagrożonej strefie?",
+          "answers": [
+            "Silny krwotok zewnętrzny",
+            "Brak prawidłowego oddechu",
+            "Bezpieczeństwo ratownika",
+            "Przekazanie poszkodowanego"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 56,
+          "topic": "Pierwsza pomoc na strzelnicy",
+          "info": "Natychmiast zaalarmuj, przerwij niebezpieczną aktywność i wezwij pomoc. Przed podejściem potwierdź bezpieczny dostęp.",
+          "img": null
+        },
+        {
+          "prompt": "Czy widoczność rannego dowodzi bezpiecznego dojścia?",
+          "answers": [
+            "Nie, potrzebna ocena zagrożeń",
+            "Tak, gdy jest blisko",
+            "Tak, gdy woła",
+            "Tak, przy kilku świadkach"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 56,
+          "topic": "Pierwsza pomoc na strzelnicy",
+          "info": "Jeżeli niebezpieczeństwo trwa, ostrzeż innych, powiadom służby i koordynuj bezpieczny dostęp. Nie wysyłaj kolejnej osoby w zagrożenie.",
+          "img": null
+        },
+        {
+          "prompt": "Który stan wymaga natychmiastowego ucisku miejsca krwawienia po bezpiecznym podejściu?",
+          "answers": [
+            "Bezpieczeństwo ratownika",
+            "Silny krwotok zewnętrzny",
+            "Brak prawidłowego oddechu",
+            "Przekazanie poszkodowanego"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 57,
+          "topic": "Pierwsza pomoc na strzelnicy",
+          "info": "Zapewnij wezwanie 112 i mocno uciskaj przez opatrunek lub czysty materiał. Użyj dostępnych rękawic. Nie wyjmuj wbitego przedmiotu, uciskaj wokół niego.",
+          "img": null
+        },
+        {
+          "prompt": "Co przekazać po zastosowaniu opaski uciskowej na kończynę?",
+          "answers": [
+            "Tylko markę materiału",
+            "Godzinę przyjazdu zespołu",
+            "Plan okresowego luzowania",
+            "Miejsce, czas założenia i efekt"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 57,
+          "topic": "Pierwsza pomoc na strzelnicy",
+          "info": "Gdy ucisk nie tamuje zagrażającego życiu krwotoku z kończyny, postępuj według przeszkolenia i dyspozytora. Założonej opaski nie luzuj samodzielnie.",
+          "img": null
+        },
+        {
+          "prompt": "Co rozpoznajesz u nieprzytomnego dorosłego tylko pojedynczo łapiącego powietrze?",
+          "answers": [
+            "Brak prawidłowego oddechu",
+            "Bezpieczeństwo ratownika",
+            "Silny krwotok zewnętrzny",
+            "Przekazanie poszkodowanego"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 58,
+          "topic": "Pierwsza pomoc na strzelnicy",
+          "info": "Przy braku reakcji wezwij pomoc na głośniku. Udrożnij drogi oddechowe i oceń oddech do 10 sekund. Przy braku prawidłowego oddechu rozpocznij RKO i poproś o AED.",
+          "img": null
+        },
+        {
+          "prompt": "AED nie zalecił wyładowania, nadal brak prawidłowego oddechu. Co dalej?",
+          "answers": [
+            "Uznać powrót krążenia",
+            "Odłączyć AED i czekać",
+            "Wznowić RKO według poleceń",
+            "Czekać na kolejną analizę"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 58,
+          "topic": "Pierwsza pomoc na strzelnicy",
+          "info": "Podczas analizy i wyładowania nikt nie dotyka rannego. Brak wskazania do wyładowania nie oznacza powrotu prawidłowego oddychania.",
+          "img": null
+        },
+        {
+          "prompt": "Jaki etap obejmuje meldunek ratownikom o urazie, zmianach stanu i wykonanej pomocy?",
+          "answers": [
+            "Bezpieczeństwo ratownika",
+            "Silny krwotok zewnętrzny",
+            "Brak prawidłowego oddechu",
+            "Przekazanie poszkodowanego"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 59,
+          "topic": "Pierwsza pomoc na strzelnicy",
+          "info": "Podaj zdarzenie, czas, zaobserwowane objawy, działania i skutek. Oddziel informacje z drugiej ręki od pewnych obserwacji.",
+          "img": null
+        },
+        {
+          "prompt": "Czy samo wejście ratownika kończy uciski?",
+          "answers": [
+            "Tak, na czas przedstawienia się",
+            "Nie, kontynuuj do przejęcia lub polecenia",
+            "Tak, przed meldunkiem",
+            "Tak, już na dźwięk syreny"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 59,
+          "topic": "Pierwsza pomoc na strzelnicy",
+          "info": "Inna osoba może przekazać informacje bez przerywania prowadzonej pomocy. Wykonuj polecenia zespołu.",
+          "img": null
+        },
+        {
+          "prompt": "Co wymaga ochrony ludzi przed dymem i uruchomienia alarmu pożarowego?",
+          "answers": [
+            "Zanik zasilania",
+            "Zagrożenie pogodowe",
+            "Brak osoby na zbiórce",
+            "Pożar lub zadymienie"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 60,
+          "topic": "Ewakuacja i zakłócenia",
+          "info": "Ostrzeż, przerwij zajęcia, powiadom służby i realizuj plan ewakuacji. Poinformuj ratowników o charakterze obiektu i szczególnych zagrożeniach.",
+          "img": null
+        },
+        {
+          "prompt": "Dym odcina zwykłe wyjście. Co wybrać?",
+          "answers": [
+            "Powrót po rzeczy",
+            "Bezpieczną alternatywę z planu",
+            "Przejście przez dym z chustką",
+            "Wysłanie widza na próbę"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 60,
+          "topic": "Ewakuacja i zakłócenia",
+          "info": "Nie prowadź ludzi przez dym ani nie wracaj po sprzęt. Kieruj do miejsca zbiórki i rozlicz obecność.",
+          "img": null
+        },
+        {
+          "prompt": "Jaki incydent może jednocześnie wyłączyć światło, wentylację i łączność?",
+          "answers": [
+            "Pożar lub zadymienie",
+            "Zagrożenie pogodowe",
+            "Zanik zasilania",
+            "Brak osoby na zbiórce"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 61,
+          "topic": "Ewakuacja i zakłócenia",
+          "info": "Zatrzymaj zajęcia. Ustal, czy można bezpiecznie pozostać. W razie potrzeby wdroż ewakuację, rozpoznając drogę i utrzymując kontrolę ludzi.",
+          "img": null
+        },
+        {
+          "prompt": "Światła wróciły, wentylacja nadal alarmuje. Co z zajęciami?",
+          "answers": [
+            "Pozostają wstrzymane",
+            "Wznawiane automatycznie",
+            "Tylko dla doświadczonych",
+            "Wystarczy otworzyć drzwi"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 61,
+          "topic": "Ewakuacja i zakłócenia",
+          "info": "Powrót jednego systemu nie dowodzi sprawności pozostałych. Sprawdź z obsługą wszystkie potrzebne instalacje.",
+          "img": null
+        },
+        {
+          "prompt": "Co uwzględniasz, gdy na otwartej strzelnicy słychać burzę?",
+          "answers": [
+            "Pożar lub zadymienie",
+            "Zagrożenie pogodowe",
+            "Zanik zasilania",
+            "Brak osoby na zbiórce"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 62,
+          "topic": "Ewakuacja i zakłócenia",
+          "info": "Sprawdź prognozę i czas dotarcia do bezpiecznego budynku. Po grzmocie przerwij zgodnie z planem. Otwarta wiata nie daje ochrony solidnego budynku.",
+          "img": null
+        },
+        {
+          "prompt": "Deszcz ustał, grzmoty trwają. Co robisz?",
+          "answers": [
+            "Wznawiam przy suchych tarczach",
+            "Prowadzę pod samotne drzewo",
+            "Czekam tylko na przejaśnienie",
+            "Utrzymuję schronienie i przerwę"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 62,
+          "topic": "Ewakuacja i zakłócenia",
+          "info": "Nie uzależniaj powrotu od opadów. Po burzy zweryfikuj pogodę, szkody, drożność tras i infrastrukturę.",
+          "img": null
+        },
+        {
+          "prompt": "Co wymaga podania służbom ostatniego miejsca pobytu człowieka po ewakuacji?",
+          "answers": [
+            "Brak osoby na zbiórce",
+            "Pożar lub zadymienie",
+            "Zanik zasilania",
+            "Zagrożenie pogodowe"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 63,
+          "topic": "Ewakuacja i zakłócenia",
+          "info": "Porównaj obecność z listami, uwzględniając gości, obsługę i wcześniejsze wyjścia. Nie wysyłaj uczestników do zagrożonej strefy.",
+          "img": null
+        },
+        {
+          "prompt": "Świadek sądzi, że kolega odjechał. Jak zgłosić?",
+          "answers": [
+            "Jako pewny wyjazd",
+            "Jako dowód pobytu w budynku",
+            "Jako niepotwierdzoną informację",
+            "Dopiero po przeszukaniu obiektu"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 63,
+          "topic": "Ewakuacja i zakłócenia",
+          "info": "Przekaż służbom niepewność i zaktualizuj meldunek natychmiast po wiarygodnym potwierdzeniu.",
+          "img": null
+        },
+        {
+          "prompt": "Jakiej formy komunikatu użyjesz, gdy trzeba natychmiast powstrzymać zachowanie?",
+          "answers": [
+            "Jednoznaczne polecenie",
+            "Odmowa zastosowania się",
+            "Presja grupy",
+            "Rozmowa po interwencji"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 64,
+          "topic": "Reakcja na naruszenia",
+          "info": "Najpierw zatrzymaj zagrożenie ustalonym sygnałem. Potem krótko wskaż adresata i oczekiwane zachowanie. Sprawdź wykonanie.",
+          "img": null
+        },
+        {
+          "prompt": "Jak poprawić niejasne „uważajcie”?",
+          "answers": [
+            "Powtórzyć szybciej",
+            "Ocenić charakter uczestnika",
+            "Nazwać adresata i działanie",
+            "Zacząć od historii wypadku"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 64,
+          "topic": "Reakcja na naruszenia",
+          "info": "Zamiast nieokreślonej przestrogi wskaż grupę i granicę, której nie wolno przekroczyć. Wyjaśnienie podaj po zabezpieczeniu.",
+          "img": null
+        },
+        {
+          "prompt": "Jak nazwiesz sytuację, gdy ktoś rozumie nakaz bezpieczeństwa i jawnie odmawia wykonania?",
+          "answers": [
+            "Jednoznaczne polecenie",
+            "Presja grupy",
+            "Rozmowa po interwencji",
+            "Odmowa zastosowania się"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 65,
+          "topic": "Reakcja na naruszenia",
+          "info": "Utrzymaj przerwę i wezwij obsługę. Wzorzec przewiduje usunięcie naruszającego regulamin. Nie podejmuj ryzykownej konfrontacji.",
+          "img": null
+        },
+        {
+          "prompt": "Osoba grozi innym i ignoruje polecenia. Priorytet?",
+          "answers": [
+            "Spór o opłatę",
+            "Ochrona ludzi i wezwanie pomocy",
+            "Najpierw nagranie rozmowy",
+            "Głosowanie nad karą"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 65,
+          "topic": "Reakcja na naruszenia",
+          "info": "Zadbaj o dystans i bezpieczeństwo. Przy bezpośrednim zagrożeniu dzwoń na 112 bez czekania na zakończenie dyskusji.",
+          "img": null
+        },
+        {
+          "prompt": "Co rozpoznajesz, gdy inni nakłaniają do przemilczenia ryzyka dla oszczędności czasu?",
+          "answers": [
+            "Jednoznaczne polecenie",
+            "Odmowa zastosowania się",
+            "Presja grupy",
+            "Rozmowa po interwencji"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 66,
+          "topic": "Reakcja na naruszenia",
+          "info": "Powstrzymaj wyśmiewanie alarmującego. Oczekuj zgłoszeń ryzyka i wyjaśnij, że prowadzący weryfikuje przyczynę przerwy.",
+          "img": null
+        },
+        {
+          "prompt": "Jak reagować na niepotwierdzony alarm w dobrej wierze?",
+          "answers": [
+            "Docenić zgłoszenie i wyjaśnić przyczynę",
+            "Zakazać ostrzegania widzom",
+            "Wymagać dwóch świadków",
+            "Ukarać za czas przerwy"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 66,
+          "topic": "Reakcja na naruszenia",
+          "info": "Omów, co zmyliło świadka i jak zmienić oznaczenia. Odróżnij pomyłkę od świadomego łamania zasad.",
+          "img": null
+        },
+        {
+          "prompt": "W jakim etapie po zabezpieczeniu omawiasz fakt, możliwy skutek i zasadę na przyszłość?",
+          "answers": [
+            "Jednoznaczne polecenie",
+            "Rozmowa po interwencji",
+            "Odmowa zastosowania się",
+            "Presja grupy"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 67,
+          "topic": "Reakcja na naruszenia",
+          "info": "Wybierz spokojne miejsce, zachowując nadzór nad grupą. Opisz zachowanie i skutek. Zapytaj, jak uczestnik zrozumiał komunikat.",
+          "img": null
+        },
+        {
+          "prompt": "Kursant pomylił dwie instrukcje. Co jeszcze sprawdzisz?",
+          "answers": [
+            "Tylko liczbę jego wizyt",
+            "Kto opłacił rezerwację",
+            "Czy widzowie zauważyli błąd",
+            "Jak odebrali je inni"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 67,
+          "topic": "Reakcja na naruszenia",
+          "info": "Niejasność może dotyczyć całej grupy. Usuń jej przyczynę, stosując jednocześnie wymagane konsekwencje naruszenia.",
+          "img": null
+        },
+        {
+          "prompt": "Co opisuje przypadek niemal dokonanego wejścia do strefy zagrożenia bez obrażeń?",
+          "answers": [
+            "Zabezpieczenie miejsca",
+            "Zdarzenie potencjalnie wypadkowe",
+            "Relacja świadka",
+            "Ograniczenie dostępu do danych"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 68,
+          "topic": "Zdarzenia i prywatność",
+          "info": "Zarejestruj zdarzenie według procedury. Ustal, które zabezpieczenie zawiodło i co zapobiegło wypadkowi. Sprawdź poprawkę.",
+          "img": null
+        },
+        {
+          "prompt": "Jak zweryfikować nową tablicę po pomyłce widza?",
+          "answers": [
+            "Uznać montaż za dowód",
+            "Zapytać tylko autora",
+            "Porównać koszt z poprzednią",
+            "Poprosić o odczyt nową osobę"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 68,
+          "topic": "Zdarzenia i prywatność",
+          "info": "Autor zna zamysł tablicy. Osoba nieznająca obiektu lepiej ujawni mylące oznaczenie.",
+          "img": null
+        },
+        {
+          "prompt": "Co po ratowaniu życia ogranicza utratę śladów i dostęp ciekawskich?",
+          "answers": [
+            "Zabezpieczenie miejsca",
+            "Zdarzenie potencjalnie wypadkowe",
+            "Relacja świadka",
+            "Ograniczenie dostępu do danych"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 69,
+          "topic": "Zdarzenia i prywatność",
+          "info": "Najpierw ratuj i alarmuj. Zgodnie z poleceniami służb ogranicz dostęp, zaniechaj porządkowania i zbędnego przemieszczania przedmiotów.",
+          "img": null
+        },
+        {
+          "prompt": "Dla ratowania przesunięto przeszkodę. Co dalej?",
+          "answers": [
+            "Odtworzyć samemu scenę",
+            "Zataić zmianę",
+            "Opisać fakt i powód służbom",
+            "Wstrzymać dalszą pomoc na zdjęcia"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 69,
+          "topic": "Zdarzenia i prywatność",
+          "info": "Konieczną zmianę opisz z czasem i osobą. Nie próbuj odtwarzać pierwotnego układu dla fotografii.",
+          "img": null
+        },
+        {
+          "prompt": "Jak oznaczyć wiadomość znaną wyłącznie z opowieści obserwatora?",
+          "answers": [
+            "Zdarzenie potencjalnie wypadkowe",
+            "Zabezpieczenie miejsca",
+            "Ograniczenie dostępu do danych",
+            "Relacja świadka"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 70,
+          "topic": "Zdarzenia i prywatność",
+          "info": "Oddziel informacje własne od cudzego przekazu. Zachowaj źródło zgodnie z procedurą. Nie sugeruj odpowiedzi.",
+          "img": null
+        },
+        {
+          "prompt": "Świadkowie podają 10.02 i 10.06. Jak zapisać?",
+          "answers": [
+            "10.04 jako pewny fakt",
+            "Obie godziny z ich źródłami",
+            "Pierwszą bez adnotacji",
+            "Wynik głosowania"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 70,
+          "topic": "Zdarzenia i prywatność",
+          "info": "Rozbieżność może wynikać z różnych zegarów. Wyliczona średnia tworzyłaby pozorną dokładność.",
+          "img": null
+        },
+        {
+          "prompt": "Która zasada powstrzymuje rozesłanie raportu medycznego na czat klubu?",
+          "answers": [
+            "Zdarzenie potencjalnie wypadkowe",
+            "Zabezpieczenie miejsca",
+            "Ograniczenie dostępu do danych",
+            "Relacja świadka"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 71,
+          "topic": "Zdarzenia i prywatność",
+          "info": "Dokumenty przekazuj uprawnionym osobom we właściwym zakresie i kanałem. Do omówienia profilaktycznego nie potrzeba danych medycznych identyfikujących osobę.",
+          "img": null
+        },
+        {
+          "prompt": "Czy usunięcie nazwiska zawsze anonimizuje opis?",
+          "answers": [
+            "Nie, szczegóły mogą wskazać człowieka",
+            "Tak, w małym klubie",
+            "Tak, po wpisaniu inicjałów",
+            "Tak, na zamkniętym czacie"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 71,
+          "topic": "Zdarzenia i prywatność",
+          "info": "Data, stanowisko i rzadki uraz mogą wystarczyć do identyfikacji. Zmień również zbędne szczegóły pośrednie.",
+          "img": null
+        },
+        {
+          "prompt": "Która faza wymaga końcowych kontroli przed opuszczeniem miejsc przez uczestników?",
+          "answers": [
+            "Rozliczenie powierzonego mienia",
+            "Przekazanie usterki",
+            "Zakończenie na stanowiskach",
+            "Ocena skuteczności poprawki"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 72,
+          "topic": "Zamknięcie zajęć",
+          "info": "Zapowiedz koniec, przeprowadź wymagane kontrole i wydaj odpowiednie zgody. Upewnij się, że każda osoba została rozliczona.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy kolejna grupa może przejąć miejsca?",
+          "answers": [
+            "Po kontrolach i uzgodnionym przekazaniu",
+            "O godzinie z rezerwacji",
+            "Po pierwszej wychodzącej osobie",
+            "Po wniesieniu opłaty"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 72,
+          "topic": "Zamknięcie zajęć",
+          "info": "Koniec rezerwacji nie kończy automatycznie nadzoru. Następna grupa pozostaje w miejscu oczekiwania.",
+          "img": null
+        },
+        {
+          "prompt": "Co wymaga porównania zwrotów z wykazem wydań?",
+          "answers": [
+            "Zakończenie na stanowiskach",
+            "Rozliczenie powierzonego mienia",
+            "Przekazanie usterki",
+            "Ocena skuteczności poprawki"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 73,
+          "topic": "Zamknięcie zajęć",
+          "info": "Wspólnie z upoważnioną obsługą porównaj stan rzeczywisty z dokumentacją. Przy niezgodności zabezpiecz sytuację. Nie potwierdzaj fikcyjnej zgodności.",
+          "img": null
+        },
+        {
+          "prompt": "Brakuje powierzonej broni. Co teraz?",
+          "answers": [
+            "Korekta liczby na liście",
+            "Odłożenie do następnego dyżuru",
+            "Tylko wpis na forum",
+            "Natychmiastowa procedura utraty i powiadomienia"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 73,
+          "topic": "Zamknięcie zajęć",
+          "info": "Podejrzenie utraty broni wymaga niezwłocznej reakcji i właściwych powiadomień. Nie czekaj na kolejny dyżur.",
+          "img": null
+        },
+        {
+          "prompt": "Co obejmuje wpis o uszkodzeniu, wyłączeniu z użycia i osobie powiadomionej?",
+          "answers": [
+            "Przekazanie usterki",
+            "Zakończenie na stanowiskach",
+            "Rozliczenie powierzonego mienia",
+            "Ocena skuteczności poprawki"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 74,
+          "topic": "Zamknięcie zajęć",
+          "info": "Opisz miejsce, objaw i zakres ograniczenia. Potwierdź przyjęcie zgłoszenia i uprzedź kolejną zmianę.",
+          "img": null
+        },
+        {
+          "prompt": "Czy termin naprawy wystarcza do ponownego udostępnienia miejsca?",
+          "answers": [
+            "Tak, od rana",
+            "Tak, po zleceniu",
+            "Potrzebne jest potwierdzenie usunięcia usterki",
+            "Tak, po uprzedzeniu recepcji"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 74,
+          "topic": "Zamknięcie zajęć",
+          "info": "Dyżurni muszą wiedzieć, jakie ograniczenie trwa, kto może je odwołać i jakie potwierdzenie jest potrzebne.",
+          "img": null
+        },
+        {
+          "prompt": "Co wykonujesz tydzień po zmianie organizacji grup, by sprawdzić, czy problem ustąpił?",
+          "answers": [
+            "Zakończenie na stanowiskach",
+            "Rozliczenie powierzonego mienia",
+            "Przekazanie usterki",
+            "Ocena skuteczności poprawki"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 75,
+          "topic": "Zamknięcie zajęć",
+          "info": "Ustal odpowiedzialnego, termin i mierzalny warunek poprawy. Zapisz wyniki i wprowadź dalszą zmianę, jeśli problem pozostaje.",
+          "img": null
+        },
+        {
+          "prompt": "Co potwierdzi rozwiązanie problemu słyszalności?",
+          "answers": [
+            "Brak skarg",
+            "Próba z każdym w jego warunkach",
+            "Zakup droższego nagłośnienia",
+            "Dłuższa instrukcja"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 75,
+          "topic": "Zamknięcie zajęć",
+          "info": "Brak skarg słabo mierzy odbiór. Sprawdź rozpoznanie komunikatu przed praktyką, w tym w najdalszym miejscu.",
+          "img": null
+        },
+        {
+          "prompt": "Kiedy oceniasz łącznie przygotowanie obsady, obiektu i grupy przed rozpoczęciem?",
+          "answers": [
+            "Decyzja o zatrzymaniu",
+            "Decyzja o niewznawianiu",
+            "Decyzja o zamknięciu sprawy",
+            "Decyzja o otwarciu"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 76,
+          "topic": "Symulacja pełnego dyżuru",
+          "info": "O 8.00 instruktor przywozi grupę, rezerwacja ważna, brak potwierdzenia obsady prowadzącego. Nie rozpoczynaj praktyki. Sprawdź obsadę i warunki.",
+          "img": null
+        },
+        {
+          "prompt": "O 8.15 prowadzący dotarł, grupa ominęła odprawę. Co dalej?",
+          "answers": [
+            "Pominąć próby",
+            "Odprawa i sprawdzenie gotowości",
+            "Zaufać znajomości innych obiektów",
+            "Wystarczy podpis instruktora"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 76,
+          "topic": "Symulacja pełnego dyżuru",
+          "info": "Rozwiązanie jednego problemu nie kończy weryfikacji. Dokończ formalności, instruktaż i próbę odbioru sygnałów.",
+          "img": null
+        },
+        {
+          "prompt": "Jaką decyzję podejmujesz bezzwłocznie, gdy widz sygnalizuje ruch w zamkniętej strefie?",
+          "answers": [
+            "Decyzja o otwarciu",
+            "Decyzja o niewznawianiu",
+            "Decyzja o zatrzymaniu",
+            "Decyzja o zamknięciu sprawy"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 77,
+          "topic": "Symulacja pełnego dyżuru",
+          "info": "O 9.10 przerwij, potwierdź reakcję grupy i zabezpiecz dostęp. Ustal, czy problem obejmuje sąsiednią część obiektu.",
+          "img": null
+        },
+        {
+          "prompt": "Który meldunek to domysł?",
+          "answers": [
+            "To prawdopodobnie cień",
+            "Sprawdzono całą strefę",
+            "Obsługa potwierdziła zabezpieczenie wejścia",
+            "Porównano obecność z listą"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 77,
+          "topic": "Symulacja pełnego dyżuru",
+          "info": "Nie zdejmuj ograniczeń na podstawie domysłu. Uzyskaj potwierdzenie właściwą metodą bez wysyłania przypadkowych osób.",
+          "img": null
+        },
+        {
+          "prompt": "Która decyzja dotyczy dalszej części dnia, jeśli po przerwie nie da się kontrolować wejść?",
+          "answers": [
+            "Decyzja o otwarciu",
+            "Decyzja o niewznawianiu",
+            "Decyzja o zatrzymaniu",
+            "Decyzja o zamknięciu sprawy"
+          ],
+          "key": [
+            1
+          ],
+          "lesson": 78,
+          "topic": "Symulacja pełnego dyżuru",
+          "info": "O 9.25 teren jest pusty, ale bramka uszkodzona i brak dopuszczonej alternatywy. Wyłącz zagrożony obszar. Zmień plan z zarządcą.",
+          "img": null
+        },
+        {
+          "prompt": "Co można zaproponować przy zamkniętej osi?",
+          "answers": [
+            "Praktykę dla chętnych",
+            "Przeniesienie na niesprawdzony teren",
+            "Wznowienie na pięć minut",
+            "Analizę przypadku w bezpiecznej sali po zapewnieniu dozoru"
+          ],
+          "key": [
+            3
+          ],
+          "lesson": 78,
+          "topic": "Symulacja pełnego dyżuru",
+          "info": "Przed przeniesieniem grupy ustal, kto pilnuje zamkniętej części. Teoria nie może odciągać od obowiązkowego nadzoru.",
+          "img": null
+        },
+        {
+          "prompt": "Co wymaga potwierdzenia, że po zdarzeniu wdrożono i sprawdzono zalecenia?",
+          "answers": [
+            "Decyzja o zamknięciu sprawy",
+            "Decyzja o otwarciu",
+            "Decyzja o zatrzymaniu",
+            "Decyzja o niewznawianiu"
+          ],
+          "key": [
+            0
+          ],
+          "lesson": 79,
+          "topic": "Symulacja pełnego dyżuru",
+          "info": "Po dyżurze zbierz fakty i wyznacz odpowiedzialnego. Koniec zajęć, naprawa i ocena działań zapobiegawczych mogą przypadać w różnych terminach.",
+          "img": null
+        },
+        {
+          "prompt": "Brama naprawiona, zmiennicy nie poznali nowych zasad. Czego brakuje?",
+          "answers": [
+            "Powtórnego zakupu bramy",
+            "Głosowania gości",
+            "Wdrożenia zmiany w całym zespole",
+            "Zamknięcia wpisu bez odbioru"
+          ],
+          "key": [
+            2
+          ],
+          "lesson": 79,
+          "topic": "Symulacja pełnego dyżuru",
+          "info": "Sprawdź naprawę i znajomość nowych ustaleń. Zamknij zadania z datą i wynikiem kontroli.",
+          "img": null
+        }
+      ]
+    }
+  ]
+}
