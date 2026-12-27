@@ -20,6 +20,17 @@ Wybierz **☰ → Udostępnij aplikację** i wskaż kurs w polu **Co chcesz udos
 - Link otwiera ekran kursu. Odbiorca może rozpocząć naukę w przeglądarce bez instalacji. Przykładowe zaproszenia prowadzą do kursów [Włoski w podróży](https://kloosekdev001.github.io/fiszka/wloski/), [Włoski od podstaw](https://kloosekdev001.github.io/fiszka/wloski/?kurs=podstawy) oraz [Włoski · 2000 słów](https://kloosekdev001.github.io/fiszka/wloski/?kurs=2000).
 - Linki dotyczą kursów wbudowanych. Wyniki i prywatne zmiany zostają u nadawcy. Jeśli chcesz przekazać własny materiał, wybierz go w grupie **Moje kursy i zmiany · plik**, a następnie wybierz **Przygotuj plik kursu**. Odbiorca może wczytać plik przez **☰ → Wczytaj kurs**.
 
+## Prawo jazdy na motocykl
+
+Wybierz [kategorię A](https://kloosekdev001.github.io/fiszka/motocykl/?kat=A) lub [kategorię A2](https://kloosekdev001.github.io/fiszka/motocykl/?kat=A2). Obie ścieżki mają po 20 działów i 160 pytań. Każda zawiera 16 pytań właściwych dla kategorii i 144 wspólne. Zaproszenie wysłane z kursu otwiera wybraną kategorię.
+
+- Rozwiń temat i przeczytaj osiem krótkich lekcji. Przećwicz dział w quizie lub na fiszkach. **Losuj 20 pytań** wybiera po jednym pytaniu z każdego działu.
+- W dziale **Skrzyżowania na rysunkach** jesteś motocyklistą A. Dotknij rysunku, aby go powiększyć.
+- Po jeździe z instruktorem zaznacz wykonane ćwiczenia na liście zadań na placu. Odhaczenia są zapamiętywane tylko w tej przeglądarce, osobno dla A i A2. Kopia kursów ich nie obejmuje.
+- W **Kalkulatorze limitów A2** sprawdź np. motocykl o mocy 35 kW i masie własnej 174 kg. Zmień masę na 175 kg i porównaj wyniki. Kalkulator sprawdza jedynie limity liczbowe. Ocenę konkretnego pojazdu oprzyj na jego dokumentacji.
+
+Kurs jest autorskim materiałem do nauki. Pytania nie pochodzą z oficjalnej bazy egzaminacyjnej WORD. [Zobacz źródła](ZRODLA.md).
+
 ## Eksport wszystkich kursów
 
 1. W Fiszce 2.17.0 lub nowszej wybierz **☰ → Kursy i kopia zapasowa → Eksport wszystkich kursów**.
