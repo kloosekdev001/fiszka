@@ -80,6 +80,20 @@ Prywatnie edytowany kurs zachowuje wcześniejszy materiał. Pełny test jest dos
 
 To autorski trening. Pytania mają cztery warianty odpowiedzi. Szkolenie, klubowy egzamin próbny i praktykę odbywasz poza aplikacją. Przed egzaminem sprawdź [przepisy i komunikaty organizatora](ZRODLA.md).
 
+## Pierwsza pomoc w Polsce
+
+[Otwórz kurs](https://kloosekdev001.github.io/fiszka/pomoc/). Od wersji 2.24.0 w kategorii **Nauka** znajdziesz 32 działy, 128 lekcji i 256 autorskich pytań z uzasadnieniami. Materiał jest po polsku.
+
+1. **Podstawy** obejmują pierwszą minutę, RKO dorosłego, AED, zadławienie i krwotok.
+2. **Dzieci i choroby** obejmują PBLS, zagrożenia u niemowląt oraz nagłe zachorowania u dzieci i dorosłych.
+3. **Urazy** obejmują m.in. wstrząs, oparzenia, urazy kręgosłupa, tonięcie i zagrożenia środowiskowe.
+4. **Teoria KPP** wprowadza w ocenę ABCDE, wywiad SAMPLE, przekazanie MIST, segregację wstępną oraz współpracę zespołu.
+
+Wybierz etap, przeczytaj lekcję i sprawdź się w quizie lub na fiszkach. **12 sytuacji** losuje pytania o decyzje w wybranym zakresie. **Scenariusze krok po kroku** prowadzą przez trzy kolejne decyzje w każdym z czterech zdarzeń. **Test KPP** korzysta ze wszystkich etapów i pokazuje próg 27/30. Zawiera autorskie pytania z wyjaśnieniami. Oryginalny bank egzaminacyjny publikuje CEM.
+
+Etapy są propozycją kolejności nauki. Fiszka nie wystawia certyfikatów i nie zastępuje zajęć z instruktorem ani formalnego kursu i egzaminu KPP. Szczegóły w [wykazie źródeł](ZRODLA.md). W nagłym zagrożeniu w Polsce dzwoń pod 112 lub 999 i postępuj zgodnie z poleceniami dyspozytora.
+
+
 ## Eksport wszystkich kursów
 
 1. W Fiszce 2.17.0 lub nowszej wybierz **☰ → Kursy i kopia zapasowa → Eksport wszystkich kursów**.
