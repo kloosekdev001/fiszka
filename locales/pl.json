@@ -1098,6 +1098,10 @@
     "chemRetry": "Spróbuj jeszcze raz",
     "chemGuide": "Zacznij od przykładu. Wybierz odpowiedź w trakcie rozwiązania, a potem sprawdź się w dwóch podobnych zadaniach.",
     "chemOpen": "Rozwiąż z podpowiedziami",
-    "chemCorrect": "Dobra odpowiedź!"
+    "chemCorrect": "Dobra odpowiedź!",
+    "biology226": "Biologia dla klas 5–8 ma teraz 64 przykłady krok po kroku, 20 nowych schematów i 128 dodatkowych pytań. Po odpowiedzi możesz rozwinąć lekcję i sprawdzić, skąd wynika wniosek.",
+    "bioMethod": "Jak to wyjaśnić?",
+    "bioCheck": "Wniosek i sprawdzenie",
+    "bioShow": "Pokaż wniosek i sprawdzenie"
   }
 }

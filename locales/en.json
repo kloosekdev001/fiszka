@@ -1088,6 +1088,10 @@
     "chemRetry": "Try again",
     "chemGuide": "Choose an example, answer a question along the way and try two related exercises.",
     "chemOpen": "Solve with hints",
-    "chemCorrect": "Correct!"
+    "chemCorrect": "Correct!",
+    "biology226": "Biology for grades 5–8 adds 64 guided examples, 20 diagrams and 128 more questions. Open the linked lesson after answering to review the reasoning.",
+    "bioMethod": "How does it work?",
+    "bioCheck": "Conclusion and check",
+    "bioShow": "Show conclusion and check"
   }
 }

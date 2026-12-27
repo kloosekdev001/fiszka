@@ -80,6 +80,24 @@ Prywatnie edytowany kurs zachowuje wcześniejszy materiał. Pełny test jest dos
 
 To autorski trening. Pytania mają cztery warianty odpowiedzi. Szkolenie, klubowy egzamin próbny i praktykę odbywasz poza aplikacją. Przed egzaminem sprawdź [przepisy i komunikaty organizatora](ZRODLA.md).
 
+## Biologia dla klas 5–8
+
+[Otwórz kurs](https://kloosekdev001.github.io/fiszka/biologia/). Od wersji 2.26.0 w kategorii **Nauka** znajdziesz 32 działy, 128 lekcji i 256 pytań. Po każdym dziale z teorią są cztery rozwiązane przykłady. Każda klasa ma 16 takich przykładów. Cały kurs wzbogacono o 20 nowych schematów.
+
+| Klasa | Przykładowe zadanie |
+| --- | --- |
+| 5 | Wybierz dwie doniczki, które pozwolą sprawdzić wpływ światła przy tej samej ilości wody. |
+| 6 | Odczytaj z wykresu temperatury ciała, która linia opisuje jaszczurkę, a która wróbla. |
+| 7 | Prześledź drogę krwinki z prawej komory przez płuca do lewego przedsionka. |
+| 8 | Ułóż krzyżówkę Aa × Aa i porównaj prawdopodobieństwo genotypu Aa z prawdopodobieństwem wystąpienia cechy dominującej. |
+
+Wybierz klasę i przykład w sekcji **Rozwiąż krok po kroku** lub przejdź do niego z bazy wiedzy przez **Rozwiąż z podpowiedziami**. Odpowiedz na pytanie pomocnicze. Po wyjaśnieniu wybierz **Pokaż wniosek i sprawdzenie**. Porównaj swoje rozumowanie z rozwiązaniem i przeczytaj wskazówkę o częstym błędzie. Dotknij ilustracji, aby ją powiększyć.
+
+Pytanie pomocnicze nie jest punktowane. Przycisk **Ćwicz** otwiera dwa powiązane pytania w quizie. Po odpowiedzi można rozwinąć lekcję, a po zakończeniu sprawdzić listę działów do powtórki.
+
+Własne edycje zachowują dotychczasowe materiały i pytania. Nadal można w nich przeglądać przykłady z kursu wbudowanego. Pełen zestaw powiązanych quizów jest dostępny w oryginalnym kursie. Eksport obejmuje tekstowe rozwiązania i schematy, a interaktywne kroki są częścią wbudowanego kursu Fiszki.
+
+
 ## Chemia dla klas 7 i 8
 
 [Otwórz kurs](https://kloosekdev001.github.io/fiszka/chemia/). Od wersji 2.25.0 w kategorii **Nauka** znajdziesz 24 działy, 96 lekcji i 192 pytania. Po każdym dziale z teorią następują cztery przykłady z rozwiązaniami.
