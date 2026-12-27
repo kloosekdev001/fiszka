@@ -69,6 +69,17 @@ Test zawiera pytania autorskie z informacją zwrotną. Można uczyć się bez li
 
 Prywatnie edytowany kurs zachowuje wcześniejszy materiał. Pełny test jest dostępny, jeśli edycja zawiera co najmniej 30 pytań z pięciu działów bezpieczeństwa i 70 z pozostałych działów.
 
+## Patent strzelecki · przygotowanie do teorii PZSS
+
+[Otwórz kurs](https://kloosekdev001.github.io/fiszka/patent/). Od wersji 2.23.0 w kategorii **Hobby** znajdziesz 30 działów, 120 opracowań i 240 autorskich pytań z uzasadnieniami. Materiał jest po polsku.
+
+1. W bazie wiedzy zacznij od zasad egzaminu i formalności. Wybierz lekcję, żeby przejść do jej pytań. Po sprawdzeniu odpowiedzi w zwykłym quizie możesz rozwinąć powiązaną lekcję.
+2. Wybierz **Ćwicz wybrany obszar** lub **Pułapki i zagadki**. Drugi tryb losuje 12 ze 120 zadań. W zagadce „Czy 9/10 wystarczy?” zmieniaj pozycje błędów i obserwuj wynik.
+3. **Test próbny** obejmuje po dwa pytania z każdego z pięciu obszarów. Pierwsze cztery dotyczą ustawy, przepisów wykonawczych oraz bezpieczeństwa. Trzeba odpowiedzieć poprawnie na wszystkie cztery i zdobyć łącznie przynajmniej 9/10.
+4. Od uruchomienia testu masz 20 minut, także po wyjściu z ekranu. Zatwierdzenie lub pominięcie przechodzi do następnego pytania. Po upływie czasu niezatwierdzone odpowiedzi liczą się jako błędne. Po zakończeniu sprawdź każdy obszar, rozwiń odpowiedzi i powtórz błędy bez limitu czasu.
+
+To autorski trening. Pytania mają cztery warianty odpowiedzi. Szkolenie, klubowy egzamin próbny i praktykę odbywasz poza aplikacją. Przed egzaminem sprawdź [przepisy i komunikaty organizatora](ZRODLA.md).
+
 ## Eksport wszystkich kursów
 
 1. W Fiszce 2.17.0 lub nowszej wybierz **☰ → Kursy i kopia zapasowa → Eksport wszystkich kursów**.
