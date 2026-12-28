@@ -1242,6 +1242,20 @@
     "thumbUpdate": "Na liście kursów i w Ulubionych kursy włoskiego, hiszpańskiego i angielskiego mają nowe miniaturki. Otwarta książka oznacza kurs od podstaw, a stos fiszek oznacza kurs „2000 słów”.",
     "groupListDate": "27 grudnia 2026",
     "groupListUpdate": "Na liście „Wszystkie” kursy są zebrane w alfabetyczne sekcje. Stuknij nazwę kategorii, aby ją zwinąć lub rozwinąć. W każdej kategorii możesz ustawić kolejność kursów. Ulubione zachowują własną kolejność.",
-    "groupOrderHelp": "Zmieniaj kolejność w obrębie kategorii. Przeciągnij kurs za uchwyt lub wybierz go i stuknij docelowe miejsce w tej samej kategorii."
+    "groupOrderHelp": "Zmieniaj kolejność w obrębie kategorii. Przeciągnij kurs za uchwyt lub wybierz go i stuknij docelowe miejsce w tej samej kategorii.",
+    "effectsTitle": "Dźwięki i wibracje",
+    "answerTones": "Dźwięki odpowiedzi",
+    "toneVolume": "Głośność sygnałów",
+    "toneGood": "Dobrze",
+    "toneRetry": "Spróbuj ponownie",
+    "toneHint": "Stuknij przycisk, aby odsłuchać sygnał. Głośność lektora pozostanie bez zmian.",
+    "toneUnsupported": "Ta przeglądarka nie obsługuje dźwięków odpowiedzi.",
+    "tapFeedback": "Wibracje przycisków",
+    "tapHint": "Krótkie wibracje po stuknięciu wymagają obsługi przez urządzenie i włączonych wibracji w systemie.",
+    "tapUnsupported": "Ta przeglądarka nie udostępnia wibracji. Przyciski nadal reagują wizualnie.",
+    "toneFailed": "Nie udało się odtworzyć sygnału. Sprawdź ustawienia dźwięku i spróbuj ponownie.",
+    "effectsTemporary": "Ustawienia zmieniono tylko na tę sesję.",
+    "effectsDate": "28 grudnia 2026",
+    "effectsRelease": "Quizy, fiszki i trening głosowy mają osobne sygnały dla dobrej odpowiedzi i powtórki. W menu „Dźwięki i wibracje” możesz je odsłuchać, zmienić głośność i wyłączyć wibracje przycisków na obsługiwanych urządzeniach."
   }
 }

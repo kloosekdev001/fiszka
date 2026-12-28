@@ -1232,6 +1232,20 @@
     "thumbUpdate": "New thumbnails in All courses and Favorites distinguish the Italian, Spanish and English courses. Look for an open book for the basics and a stack of flashcards for 2,000 words.",
     "groupListDate": "27 December 2026",
     "groupListUpdate": "All courses are grouped into alphabetical sections. Tap a category name to collapse or expand it. You can reorder courses within each category. Favorites keep their own order.",
-    "groupOrderHelp": "Reorder courses within each category. Drag a course by its handle or select it and tap its new position in the same category."
+    "groupOrderHelp": "Reorder courses within each category. Drag a course by its handle or select it and tap its new position in the same category.",
+    "effectsTitle": "Sounds and vibration",
+    "answerTones": "Answer sounds",
+    "toneVolume": "Sound volume",
+    "toneGood": "Correct",
+    "toneRetry": "Try again",
+    "toneHint": "Tap a button to preview a sound. This setting does not affect the reading voice.",
+    "toneUnsupported": "This browser does not support answer sounds.",
+    "tapFeedback": "Button vibration",
+    "tapHint": "Short vibrations on tap require a compatible device with vibration enabled in system settings.",
+    "tapUnsupported": "Vibration is unavailable in this browser. Buttons still respond visually.",
+    "toneFailed": "Could not play the sound. Check your audio settings and try again.",
+    "effectsTemporary": "Settings were changed for this session only.",
+    "effectsDate": "28 December 2026",
+    "effectsRelease": "Quizzes, flashcards and voice practice now have distinct sounds for correct answers and retries. Open Sounds and vibration to preview them, adjust the volume or disable button vibration on supported devices."
   }
 }

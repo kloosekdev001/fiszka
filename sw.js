@@ -1,4 +1,4 @@
-const VERSION='32ca2612272147'
+const VERSION='33fb2612280645'
 const PREFIX='fiszka-offline-'
 const CACHE=PREFIX+VERSION
 const pages=['','kolej/','angielski/','wloski/','hiszpanski/','motocykl/','samochod/','stopnie/','chemia/','biologia/','pierwiastki/','wedkarstwo/','myslistwo/','patent/','pomoc/','konie/','po/','pielegniarstwo/','prowadzacy/','instruktor/','telefon/']
